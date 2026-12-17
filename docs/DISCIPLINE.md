@@ -1,0 +1,9 @@
+# Abandonos, recuperación y descanso
+
+La configuración inicial cuenta abandonos confirmados en una ventana de 24 horas. La primera salida cuesta 25 puntos, la segunda 50 y la tercera 75 con 15 minutos de descanso de campaña. El perfil muestra cuántos puntos hay que recuperar cuando el resultado es negativo. Volver a cero restablece Bronce. La XP, las ayudas de la bolsa y las colecciones permanecen separadas del cálculo.
+
+El juego pide el coste al servidor y confirma la salida sobre el intento y la versión vistos. El servidor bloquea la cuenta, comprueba la cotización y el estado de la partida, registra el movimiento y aplica la política de racha. Cerrar la aplicación no confirma el aviso. La recuperación de un intento interrumpido depende del plazo y la política publicados. El servidor revisa el vencimiento al volver, incluso después de cerrar la aplicación. Los avisos son internos.
+
+En [Disciplina](../admin/discipline.php) se configuran etapas, costes, pausas, alcance de modos, recuperación y avisos. Los textos admiten {coste}, {numero}, {limite}, {pausa}, {duracion} y {ciclo}. Revisar los efectos antes de publicar. Las intervenciones administrativas conservan el historial y el motivo. La política de pausa y la condición de puntos negativos son independientes.
+
+Las reglas, ciclos, pausas y acciones quedan en discipline_rules, discipline_cycles, discipline_bans y discipline_log. La lógica está en php/includes/discipline.php y discipline_admin.php. El Estudio de Diseño ofrece ejemplos de las tres etapas y del regreso. El juego y las notificaciones comparten los WebP V2 de imgs/mobile/discipline. Se conservan también los SVG originales. Comprobar en el laboratorio las etapas, interrupciones, vencimiento, reembolso, deuda y recuperación con cuentas de prueba. Ejecutar tests/discipline.php para verificar las reglas sin alterar a jugadores reales.

@@ -1,0 +1,3 @@
+<FilesMatch "^story_(seed\.php|schema\.sql|hints\.php)$">
+    Require all denied
+</FilesMatch>

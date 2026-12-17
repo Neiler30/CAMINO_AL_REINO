@@ -1,0 +1,25 @@
+.daily-word{position:fixed;inset:auto 0 0;margin:0 auto;width:min(100%,480px);max-width:100%;max-height:94dvh;padding:0;border:0;border-radius:30px 30px 0 0;overflow:auto;overscroll-behavior:contain;background:#fff3d9;color:#244e60;font-family:'Trebuchet MS',Arial,sans-serif;box-shadow:0 -8px 40px #082c4850;scrollbar-width:thin}
+.daily-word::backdrop{background:#08293ab3;backdrop-filter:blur(4px)}
+.daily-word,.daily-word *{box-sizing:border-box}.daily-word [hidden]{display:none!important}
+.daily-word[open]{animation:daily-word-rise .3s cubic-bezier(.2,.8,.2,1)}
+.daily-word-panel{margin:0;padding:0;background:#fff3d9;border:2px solid #fff7df;border-bottom:0;border-radius:30px 30px 0 0;overflow:hidden}
+.daily-word-header{position:relative;display:flex;align-items:center;flex-direction:column;justify-content:flex-end;height:194px;padding:20px 20px 14px;background:linear-gradient(#d8f4ee08,#d8eed740 65%,#fff3d9),url('../imgs/mobile/characters/garden-v1.webp') center 30%/cover}
+.daily-word-handle{position:absolute;top:9px;left:calc(50% - 21px);width:42px;height:4px;background:#416d7366;border-radius:9px}
+.daily-word-close{position:absolute;right:12px;top:16px;width:44px;height:44px;display:grid;place-items:center;border:2px solid #fff9de;border-radius:50%;background:#fff3d9ed;box-shadow:0 2px #b5a27b;color:#785c39;font:500 28px/1 Arial;cursor:pointer}
+.daily-word-header>img{width:94px;height:94px;object-fit:contain;filter:drop-shadow(0 5px 3px #6a63334a)}
+.daily-word .daily-word-title{margin:5px 0 0;color:#155d80;font:900 29px/1.15 'Trebuchet MS',sans-serif;text-shadow:0 2px #fff9e7;letter-spacing:-.5px}
+.daily-word-content{padding:0 25px calc(20px + env(safe-area-inset-bottom));text-align:center}
+.daily-word-kicker{font-size:10px;font-weight:900;letter-spacing:2px;color:#8d6a35;margin:1px 0 22px}
+.daily-word-reading{margin:0;position:relative;padding:2px 0 0}
+.daily-word-quote{position:relative;margin:0;color:#264f5a;font:700 clamp(17px,4.6vw,21px)/1.65 'Trebuchet MS',sans-serif;white-space:pre-line;overflow-wrap:anywhere;user-select:text}
+.daily-word-quote:not(:empty):before{content:'“';display:block;height:21px;font:900 52px/1 Georgia,serif;color:#c99b42;margin-bottom:5px}
+.daily-word-reference:not(:empty){display:inline-block;margin:16px auto 0;padding:7px 18px;background:#e3ebd2;border:1px solid #c6d8b6;border-radius:20px;color:#436851;font-size:13px;font-weight:900}
+.daily-word-pause{margin:22px auto 0;padding-top:17px;border-top:1px solid #dfcba4;max-width:310px;font-size:12px;line-height:1.6;color:#8a7656}
+.daily-word-status{font-size:12px;line-height:1.5;color:#54715e;margin:12px 0}.daily-word-status:empty{display:none}
+.daily-word-actions{display:grid;gap:8px;margin-top:22px}.daily-word button{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.daily-word-primary{width:100%;min-height:50px;padding:12px;border:2px solid #fff4c3;border-radius:16px;background:linear-gradient(#ffdd73,#efb841);box-shadow:0 4px #a87532;color:#64451f;font:900 15px 'Trebuchet MS',sans-serif;cursor:pointer}
+.daily-word-copy,.daily-word-retry{min-height:44px;padding:10px;background:transparent;border:0;color:#296884;font:700 12px 'Trebuchet MS',sans-serif;cursor:pointer}.daily-word-copy:disabled{opacity:.45;cursor:default}.daily-word-retry{text-decoration:underline}
+.daily-word-primary:active{transform:translateY(2px);box-shadow:0 2px #a87532}.daily-word button:focus-visible{outline:3px solid #2b87bb;outline-offset:3px}
+@keyframes daily-word-rise{from{transform:translateY(45px);opacity:0}to{transform:translateY(0);opacity:1}}
+@media(max-height:700px){.daily-word-header{height:148px;padding-top:18px;padding-bottom:10px}.daily-word-header>img{width:65px;height:65px}.daily-word .daily-word-title{font-size:25px}.daily-word-kicker{margin-bottom:13px}.daily-word-pause{margin-top:15px;padding-top:12px}.daily-word-actions{margin-top:16px}.daily-word-quote{font-size:17px;line-height:1.5}.daily-word-content{padding-inline:20px}}
+@media(prefers-reduced-motion:reduce){.daily-word[open]{animation:none}}

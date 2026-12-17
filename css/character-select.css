@@ -1,0 +1,83 @@
+/* Character art is rendered independently of the profile and persistence API. */
+.kingdom-profile .central-scene{overflow-y:auto!important;height:auto!important;min-height:0}
+.kingdom-profile .profile-scene-layout{display:flex;flex-direction:column;gap:12px;padding:0 14px 24px;height:auto}
+.kingdom-profile .profile-top-row{display:flex;flex-direction:column;gap:12px;flex-wrap:nowrap;min-height:0;flex:none}
+.kingdom-profile .profile-character-stage{position:relative;isolation:isolate;flex:none;width:100%;height:330px;min-height:330px;border:2px solid #ffe5a6!important;border-radius:26px;background:#7ac5df url('../imgs/mobile/characters/garden-v1.webp') center 62%/cover!important;overflow:hidden;box-shadow:0 5px 0 #73543155!important}
+.idle-character{position:absolute;width:260px;height:357.5px;left:50%;bottom:0;transform:translateX(-50%);transform-origin:50% 96%;pointer-events:none;z-index:2}
+.idle-character img,.idle-character canvas{display:block;width:100%;height:100%;object-fit:contain;background:none;border:0;box-shadow:none}
+.idle-character [hidden]{display:none!important}
+.profile-character-stage .idle-character{width:208px;height:286px;bottom:27px}
+.character-shadow{position:absolute;left:50%;bottom:20px;width:126px;height:18px;border-radius:50%;transform:translateX(-50%);background:#4c362a3b;filter:blur(4px);pointer-events:none}
+.profile-character-stage .character-shadow{bottom:31px}
+.profile-character-caption{position:absolute;top:15px;left:15px;z-index:3;display:flex;flex-direction:column;color:#183f54;text-shadow:0 1px #fff8dd}
+.profile-character-caption span{font-size:8px;letter-spacing:1.3px;font-weight:900}
+.profile-character-caption strong{font:900 21px 'Trebuchet MS',sans-serif}
+.character-change{position:absolute;z-index:3;bottom:10px;left:50%;transform:translateX(-50%);min-height:42px;white-space:nowrap;padding:8px 22px;border:2px solid #ffecb7;border-radius:15px;background:linear-gradient(#fbbd3e,#e69a20);box-shadow:0 3px 0 #916022;color:#513815;font:900 13px 'Trebuchet MS',sans-serif;cursor:pointer}
+.character-change span{margin-left:8px;font-size:20px;line-height:12px}
+.kingdom-profile .profile-info-stage{flex:none;width:100%}
+.kingdom-profile .stats-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.kingdom-profile .stat-card{min-height:67px;padding:8px 2px!important}
+.kingdom-profile .stat-label{font-size:9px}
+.kingdom-profile .info-card{background:#fff4dc!important;border:2px solid #fffcdf!important;border-radius:20px!important;box-shadow:0 4px 0 #9c7e4d30!important}
+.kingdom-profile .profile-actions-row{flex:none}
+.kingdom-profile .kingdom-page-heading h1{font-size:23px}
+.character-select{box-sizing:border-box;position:fixed;inset:0;margin:auto;width:min(100%,520px);height:100dvh;max-width:100%;max-height:100dvh;padding:0;border:0;border-radius:0;color:#193e52;overflow:hidden;background:#87cce6;font-family:'Trebuchet MS',sans-serif}
+.character-select::backdrop{background:#102734e8;backdrop-filter:blur(5px)}
+.character-select-open{overflow:hidden}
+.character-selection-scene{height:100%;min-height:520px;display:grid;grid-template-rows:auto auto minmax(140px,1fr) auto;position:relative;background:url('../imgs/mobile/characters/garden-v1.webp') center center/cover;isolation:isolate}
+.character-selection-scene::before{content:'';position:absolute;inset:0;background:linear-gradient(#123b5255,transparent 24%,transparent 72%,#563a2733);z-index:-1;pointer-events:none}
+.character-select-header{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:calc(12px + env(safe-area-inset-top)) 16px 6px;color:#fff6df;text-align:center;text-shadow:0 2px 1px #173e55}
+.character-select-header span{font-size:9px;font-weight:900;letter-spacing:1.8px}
+.character-select-header h2{font:900 27px 'Trebuchet MS',sans-serif;margin:0}
+.character-round{display:grid;place-items:center;flex:none;width:44px;height:44px;min-height:44px;border:2px solid #fff0bb;border-radius:50%;background:linear-gradient(#2788bc,#145a88);box-shadow:0 3px 0 #153e5a;color:#fff9e7;font:900 34px/1 'Trebuchet MS',sans-serif;cursor:pointer;touch-action:manipulation}
+.character-motion{font-size:19px}
+.character-select button:focus-visible,.character-change:focus-visible{outline:3px solid #fff;outline-offset:3px;box-shadow:0 0 0 6px #145a88}
+.character-select button:active:not(:disabled){translate:0 2px}
+.character-nameplate{text-align:center;align-self:start;padding:16px 20px 0;text-shadow:0 2px #fff4d9,0 0 20px #fff2cc}
+.character-nameplate span{font-size:11px;font-weight:900;letter-spacing:.5px}
+.character-nameplate h3{font:900 clamp(32px,9vw,43px)/1.1 'Trebuchet MS',sans-serif;margin:4px 0 0;color:#1a4b65;letter-spacing:-1px}
+.character-theatre{position:relative;min-height:0;touch-action:pan-y;overflow:hidden}
+.character-theatre .idle-character{height:94%;width:auto;aspect-ratio:320/440;max-width:84%;bottom:12px}
+.character-theatre .character-shadow{bottom:18px;width:33%;height:18px}
+.character-prev,.character-next{position:absolute;top:45%;z-index:4;width:44px;height:48px;border-radius:18px}
+.character-prev{left:12px}.character-next{right:12px}
+.character-counter{position:absolute;bottom:0;left:50%;transform:translateX(-50%);padding:2px 10px;border-radius:20px;background:#183c5599;color:#fff1cc;font-size:10px;font-weight:900;z-index:3}
+.character-dock{padding:10px 14px calc(8px + env(safe-area-inset-bottom));background:linear-gradient(#fff2d8f5,#f4d8b2);border-top:3px solid #fff5d8;border-radius:28px 28px 0 0;box-shadow:0 -4px 18px #614d2622;z-index:3}
+.character-bio{text-align:center;font-size:12px;line-height:1.35;font-weight:700;margin:0 auto 12px;max-width:320px;min-height:32px;color:#655441}
+.character-roster{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;margin:0 0 12px}
+.character-portrait{position:relative;min-width:0;min-height:65px;border:0;padding:0 0 3px;border-radius:15px;background:none;color:#6f5a43;font:800 9px 'Trebuchet MS',sans-serif;cursor:pointer}
+.character-portrait img{display:block;width:100%;height:auto;aspect-ratio:1;border:2px solid #c9ae7b;box-sizing:border-box;object-fit:cover;background:#c0d5bc;border-radius:16px;box-shadow:0 3px 0 #a78a56;transition:transform .2s,border-color .2s}
+.character-portrait span{display:block;margin-top:6px;white-space:nowrap;letter-spacing:-.3px}
+.character-portrait[aria-pressed=true] img{border:3px solid #ffe092;background:#77b7cb;box-shadow:0 0 0 2px #267596,0 3px 0 2px #1b4f6b;transform:translateY(-3px)}
+.character-portrait[aria-pressed=true] span{color:#125a83}
+.character-portrait.is-equipped::after{content:'✓';position:absolute;right:-2px;top:-4px;display:grid;place-items:center;width:16px;height:16px;border-radius:50%;background:#3a805d;color:white;border:1px solid #fff4c7;font-size:11px}
+.character-equip{display:block;width:100%;min-height:51px;border:2px solid #fff2b7;border-radius:17px;background:linear-gradient(#ffd15b,#efa92a);box-shadow:0 4px 0 #a36920,0 6px 8px #75441d25;font:900 18px 'Trebuchet MS',sans-serif;color:#593c16;cursor:pointer;text-shadow:0 1px #ffe6a9}
+.character-equip.is-equipped{background:linear-gradient(#4caa83,#2c8368);color:#fff9df;box-shadow:0 4px 0 #245d4a;text-shadow:0 1px #245d4a;border-color:#c4e4bb;opacity:1}
+.character-equip:disabled:not(.is-equipped){opacity:.7;cursor:wait}
+.character-status{min-height:16px;margin:8px 0 0;text-align:center;font-size:11px;font-weight:800;line-height:1.3;color:#255d58}
+.character-arrive{animation:character-enter .25s ease-out}
+@keyframes character-enter{from{opacity:0;translate:10px 0}to{opacity:1;translate:0 0}}
+@media(min-height:780px){.character-select-header{padding-top:calc(20px + env(safe-area-inset-top))}.character-dock{padding:16px 18px calc(16px + env(safe-area-inset-bottom))}.character-nameplate{padding-top:22px}.character-roster{gap:9px;margin-bottom:17px}.character-bio{margin-bottom:18px}}
+@media(max-height:650px){.character-select-header h2{font-size:23px}.character-select-header{padding-top:6px}.character-nameplate{padding-top:3px}.character-nameplate h3{font-size:30px}.character-nameplate span{font-size:10px}.character-dock{padding:7px 12px 5px}.character-bio{min-height:26px;font-size:10px;margin-bottom:6px}.character-roster{margin-bottom:7px;gap:5px}.character-portrait{min-height:55px}.character-portrait img{max-height:44px;width:44px;max-width:100%;margin:auto}.character-equip{min-height:44px;font-size:16px}.character-status{margin-top:6px;min-height:14px;font-size:10px}.kingdom-profile .profile-character-stage{height:280px;min-height:280px}.profile-character-stage .idle-character{height:250px;width:182px;bottom:18px}}
+@media(max-height:519px){.character-select{overflow-y:auto}.character-selection-scene{min-height:620px}}
+@media(prefers-reduced-motion:reduce){.character-select *,.idle-character{animation:none!important;transition:none!important}}
+
+/* Profile: a companion at your side, with the player's story beside them. */
+.kingdom-profile .profile-top-row{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);align-items:center;gap:7px;min-height:300px}
+.kingdom-profile .profile-character-stage{height:300px;min-height:300px;width:100%;border:0!important;border-radius:0;background:none!important;box-shadow:none!important;overflow:visible}
+.profile-character-stage .idle-character{width:100%;height:auto;aspect-ratio:320/440;bottom:59px;max-height:252px}
+.profile-character-stage .character-shadow{bottom:64px;width:70%;height:14px}
+.profile-character-caption{top:auto;bottom:38px;left:0;right:0;text-align:center;color:#174f75}
+.profile-character-caption span{display:none}.profile-character-caption strong{font-size:18px}
+.character-change{bottom:-6px;padding:6px 18px;min-height:40px;font-size:12px}
+.kingdom-profile .profile-info-stage{min-width:0;width:auto;flex:none}
+.kingdom-profile .info-card{padding:12px 8px!important}
+.kingdom-profile .player-name-display{font-size:17px;overflow-wrap:anywhere;line-height:1.25}
+.kingdom-profile .stats-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin-top:12px}
+.kingdom-profile .stat-value{font-size:18px}.kingdom-profile .stat-label{font-size:8px}
+.kingdom-profile .profile-actions-row{margin-top:10px}
+.kingdom-profile .profile-actions-row button{flex:1}
+@media(max-width:350px){.kingdom-profile .profile-top-row{gap:4px;min-height:285px}.kingdom-profile .profile-character-stage{height:285px;min-height:285px}.kingdom-profile .player-name-display{font-size:15px}.kingdom-profile .stat-value{font-size:16px}.character-change{padding:6px 12px}}
+/* A horizontal collection scales beyond sixteen without shrinking portraits. */
+.character-roster{display:flex!important;overflow-x:auto;gap:8px;scroll-snap-type:x mandatory;scrollbar-width:thin;padding:5px 3px 8px}.character-portrait{flex:0 0 58px;scroll-snap-align:center}.character-portrait.is-locked img{filter:saturate(.35);opacity:.65}.character-portrait.is-locked:after{content:'◇';position:absolute;right:3px;top:3px;color:#725a31}.character-unlock{font-size:10px;color:#536e71;line-height:1.4;text-align:center;margin:3px 0 6px}.character-equip:disabled:not(.is-equipped){background:#c4c7b5;box-shadow:0 3px #7f9186;color:#53635b}
+.character-selection-scene{min-width:0;grid-template-columns:minmax(0,1fr)}.character-dock,.character-theatre,.character-roster{min-width:0;max-width:100%}.character-roster{width:100%;box-sizing:border-box}

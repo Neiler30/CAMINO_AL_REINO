@@ -1,0 +1,3 @@
+<FilesMatch "^ACHIEVEMENTS.*\.(md|json|csv|html)$">
+  Require all denied
+</FilesMatch>

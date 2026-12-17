@@ -1,0 +1,180 @@
+/* Collection V2. --edge and --ink come from data/character-rarities.json. */
+.character-select [hidden],.companion-sheet [hidden]{display:none!important}
+.character-select .character-selection-scene{grid-template-rows:auto auto minmax(120px,1fr) auto;min-height:505px}
+.character-select .character-nameplate{padding:6px 6px 0;z-index:1}
+.character-nameplate .companion-tier,.companion-tier{display:inline-flex;align-items:center;gap:4px;background:linear-gradient(#fff3,transparent),var(--ink);border:2px solid var(--edge);color:#fff;text-shadow:0 1px 2px #0008;border-radius:20px;font:900 12px/1.25 'Trebuchet MS',sans-serif;padding:4px 13px;box-shadow:0 2px 0 #18283b55}
+.character-select .character-nameplate h3{font-size:clamp(23px,7.3vw,33px);color:#173f62;text-shadow:0 2px #fff3cf,0 0 10px #fff7d4;letter-spacing:-.7px}
+.character-theatre:before{content:"";position:absolute;inset:0 6%;background:radial-gradient(ellipse closest-side,var(--edge),transparent);opacity:.56;border-radius:50%}
+.character-select[data-tier=legendary] .character-theatre:before,.character-select[data-tier=epic] .character-theatre:before{opacity:.88}
+.character-select .character-counter{font-size:11px;padding:4px 11px;background:#103454ce;bottom:4px}
+.character-select .character-dock{position:relative;z-index:1;border-radius:26px 26px 0 0;padding:9px 14px calc(14px + env(safe-area-inset-bottom));box-shadow:0 -4px 16px #62301225}
+.companion-tools{display:flex;gap:8px}
+.companion-tools button,.companion-results button{flex:1;border:1px solid #c49c60;border-radius:15px;color:#204765;font:900 14px 'Trebuchet MS',sans-serif;min-height:44px;cursor:pointer;box-shadow:0 2px #c49c60;background:linear-gradient(#fffefa,#ffeabc)}
+.companion-tools button:first-child{color:#fff;background:linear-gradient(#218acc,#0d5797);border:1px solid #fff4dc;box-shadow:0 2px #163e6b}
+.character-select .character-unlock{margin:8px auto 3px;font:700 12px/1.3 'Trebuchet MS',sans-serif;color:#354d57;text-wrap:balance}
+.character-select progress{display:block;appearance:none;border:none;margin:5px auto;width:78%;background:#dbbf95;border-radius:8px;height:7px;overflow:hidden;accent-color:var(--ink)}
+.character-select progress::-webkit-progress-bar{background:#d5bc93;box-shadow:inset 0 1px 3px #44231155}
+.character-select progress::-webkit-progress-value{background:linear-gradient(var(--edge),var(--ink));border-radius:8px}
+.character-select .character-roster{padding:8px 4px 4px;margin:1px 0 7px;gap:10px;scrollbar-width:none}
+:is(.character-select,.companion-sheet) .character-portrait{position:relative;display:flex;align-items:center;flex-direction:column;gap:4px;min-width:0;flex:0 0 58px}
+:is(.character-select,.companion-sheet) .character-portrait>img{display:block;box-sizing:border-box;aspect-ratio:1;width:100%;height:auto;border:3px solid var(--edge);border-radius:19px;background:linear-gradient(145deg,#fff9,var(--edge));box-shadow:0 2px var(--ink),0 0 0 1px var(--ink)}
+:is(.character-select,.companion-sheet) .character-portrait[aria-pressed=true]>img{outline:2px solid #155188;outline-offset:2px;transform:translateY(-2px)}
+:is(.character-select,.companion-sheet) .character-portrait span{max-width:100%;margin:2px 0 0;color:#364c5b;overflow:hidden;text-overflow:ellipsis;font-size:11px}
+:is(.character-select,.companion-sheet) .character-portrait.is-locked>img{opacity:1;filter:saturate(.62)}
+:is(.character-select,.companion-sheet) .character-portrait.is-locked:after,.character-portrait.is-ready:after{position:absolute;top:-4px;right:-3px;background:#304659;border:1px solid #fff3cf;border-radius:50%;content:"";width:19px;height:19px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Crect x='5' y='9' rx='2' width='10' height='8' fill='%23fff3cf'/%3E%3Cpath d='M7 10V7a3 3 0 0 1 6 0v3' stroke='%23fff3cf' stroke-width='2' fill='none'/%3E%3C/svg%3E")}
+.character-portrait.is-ready:after{content:'★';font-size:14px;background:#086945;color:#ffdb58}
+.character-select .character-status:empty{display:none}
+.character-select .character-equip:disabled{cursor:default}
+.companion-sheet{position:fixed;inset:auto 0 0;margin:0 auto;border:2px solid #fff3c9;border-radius:25px 25px 0 0;padding:10px 14px calc(14px + env(safe-area-inset-bottom));box-sizing:border-box;width:min(100%,520px);max-width:100%;max-height:94dvh;background:linear-gradient(#fff8e9,#f9dfb3);color:#193e52;font:700 15px 'Trebuchet MS',sans-serif;overscroll-behavior:contain}
+.companion-sheet::backdrop{background:#062d50ac;backdrop-filter:blur(3px)}
+.companion-sheet header,.companion-results{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.companion-sheet h3{margin:0;font:900 22px 'Trebuchet MS',sans-serif}
+.companion-sheet input,.companion-sheet select{display:block;width:100%;min-width:0;min-height:44px;border:1px solid #cca56b;border-radius:13px;background:#fffcf4;color:#23445a;padding:5px 8px;font:700 13px 'Trebuchet MS',sans-serif}
+.companion-sheet input{font-size:16px;margin:10px 0 6px}
+.companion-filters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+.companion-results button{flex:none;padding:0 15px;background:none;border:0;box-shadow:none;text-decoration:underline}
+.companion-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px 10px;padding:8px;max-height:calc(89dvh - 268px);overflow-y:auto;overscroll-behavior:contain}
+.companion-sheet .character-portrait{justify-content:start;padding:0}
+.companion-sheet .character-portrait span{white-space:normal;overflow-wrap:anywhere}
+.companion-sheet small{display:block;color:var(--ink);font-size:11px}
+.companion-reveal{z-index:10;position:absolute;pointer-events:none;inset:41% 7% auto;padding:14px;text-align:center;color:white;background:var(--ink);font:900 18px 'Trebuchet MS',sans-serif;border:3px solid var(--edge);border-radius:22px;box-shadow:0 0 35px var(--edge)}
+.companion-reveal i{position:absolute;left:48%;top:50%;color:var(--edge);text-shadow:0 0 4px white;opacity:0}
+@media(prefers-reduced-motion:no-preference){
+ .companion-reveal,.companion-sheet[open]{animation:companion-enter .28s ease-out both}
+ .companion-reveal i{animation:companion-star var(--duration) ease-out both}
+ .character-select[data-tier=legendary] .character-theatre:before{animation:companion-light 3s ease-in-out alternate infinite}
+}
+@keyframes companion-star{from{transform:rotate(var(--turn)) translateY(-20px);opacity:0}30%{opacity:1}to{transform:rotate(var(--turn)) translateY(-140px) scale(.6);opacity:0}}
+@keyframes companion-enter{from{opacity:0;translate:0 20px}to{opacity:1;translate:0 0}}
+@keyframes companion-light{to{opacity:.56;transform:scale(.85)}}
+@media(max-height:650px){
+ .character-select .character-dock{padding:6px 10px calc(9px + env(safe-area-inset-bottom))}
+ .character-select .character-nameplate{padding:0 3px}
+ .character-select .character-nameplate h3{font-size:23px}
+ .character-select .character-portrait{flex-basis:47px}
+ .character-select .character-unlock{font-size:11px}
+ .character-select .character-roster{margin-bottom:2px}
+}
+@media(max-height:550px){.character-select{overflow-y:auto}.character-select .character-selection-scene{min-height:560px}}
+@media(max-width:360px){.companion-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+#profile-character-name{white-space:normal;line-height:1.05;text-wrap:balance}
+.companion-sheet .companion-grid .character-portrait>img{max-height:none;aspect-ratio:1;object-fit:contain}
+.character-select .character-select-header h2{font-size:clamp(18px,5.6vw,26px);white-space:nowrap}
+.character-select .character-equip:disabled:not(.is-equipped){background:#e0d8be;color:#625137;opacity:1;box-shadow:0 3px #a68f64;text-shadow:none}
+.character-select .character-portrait span{font-size:10px}
+.character-select .character-portrait.is-locked::after{top:-2px}
+.character-select[data-tier=legendary]:has([data-motion][aria-pressed=true]) .character-theatre:before{animation-play-state:paused}
+#admin-workspace.studio a.companion-tier,.achievement-character-card .companion-tier{color:#fff!important;line-height:1.3}
+.achievement-character-card .companion-tier{font-size:11px;padding:3px 8px}
+/* Camino emblems are shared by profile, achievements and the design studio. */
+.companion-tier .tier-emblem,.cast-tier .tier-emblem,.companion-grid small .tier-emblem,.companion-reveal .tier-emblem{
+ display:inline-block;flex:none;object-fit:contain;width:30px;height:30px;max-height:none;
+ margin:-6px 2px -6px -10px;border:0;background:none;border-radius:0;box-shadow:none;
+ filter:drop-shadow(0 2px 1px #32170250);vertical-align:middle
+}
+.companion-tier .tier-emblem{transform:rotate(-7deg)}
+.cast-tier,.companion-grid .character-portrait small{display:flex;align-items:center;justify-content:center;gap:3px}
+.cast-tier{justify-content:start}
+.cast-tier .tier-emblem{width:23px;height:23px;margin:0}
+.companion-grid small .tier-emblem{width:18px;height:18px;margin:0}
+.companion-grid .character-portrait small{font-size:11px;line-height:1.08}
+.achievement-character-card .companion-tier .tier-emblem{width:23px;height:23px;margin:-4px 0 -4px -6px}
+.companion-reveal .tier-emblem{display:block;width:70px;height:70px;margin:-54px auto 6px;filter:drop-shadow(0 3px 1px #47290799)}
+.companion-tools button{display:flex;align-items:center;justify-content:center;gap:6px}
+.companion-tools [data-info] img{transform:rotate(-9deg)}
+.studio-emblems{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(121px,100%),1fr));gap:10px;margin:16px 0}
+.studio-emblems a{display:grid;justify-items:center;align-content:start;padding:10px 3px;text-align:center;gap:4px;border:2px solid var(--edge);border-radius:18px;background:linear-gradient(160deg,#fffdf5,#fff2d5);box-shadow:0 3px var(--ink);text-decoration:none}
+.studio-emblems a b{font-size:14px;color:var(--ink)}
+.studio-emblems a small{font-size:12px;color:#684e37}
+.studio-story-link{display:inline-flex;align-items:center;gap:8px}
+/* Illustrated story sheet. Keep the stage intact when moving it out of the carousel. */
+.companion-sheet.is-story{
+ padding:0;border:2px solid #ffe4a5;border-bottom:0;max-height:94dvh;overflow-y:auto;
+ background:#fff4d8;box-shadow:0 -8px 42px #08243f80;scrollbar-width:thin
+}
+.is-story #sheet-heading{display:none}
+.is-story>header{position:absolute;right:10px;top:9px;z-index:5}
+.is-story>header button{font-size:27px}
+.story-scene{
+ position:relative;isolation:isolate;display:flex;align-items:center;justify-content:end;
+ min-height:clamp(178px,26dvh,236px);background:#377298 center/cover;
+ border-bottom:4px solid #e5ad42;box-shadow:0 3px #fff7ce;z-index:1
+}
+[data-era="antiguo"] .story-scene{background-image:url('../imgs/mobile/characters/kit/antiguo-v1.webp')}
+[data-era="nuevo"] .story-scene{background-image:url('../imgs/mobile/characters/kit/nuevo-v1.webp')}
+[data-era="guia"] .story-scene{background-image:url('../imgs/mobile/characters/kit/guia-v1.webp')}
+.story-scene:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(105deg,transparent 10%,#05294b30 34%,#062a5099 55%,#072b52da 100%),linear-gradient(transparent 55%,#082e5060)}
+.story-figure{position:absolute;inset:0;overflow:hidden;z-index:-1}
+.story-figure .idle-character{height:144%;width:auto;aspect-ratio:320/440;max-width:60%;left:21%;bottom:auto;top:1%;filter:drop-shadow(1px 4px 4px #35200e50)}
+.story-figure .idle-character :is(canvas,img){object-position:center top}
+.story-heading{width:59%;padding:49px 10px 34px 0;text-align:center;color:#fff;text-shadow:0 2px 2px #0a2644;box-sizing:border-box}
+.story-heading span{display:block;font-size:13px;text-wrap:balance}
+.story-heading [data-era-title]{font:900 11px 'Trebuchet MS',sans-serif;letter-spacing:1px;text-transform:uppercase;color:#ffe4a0}
+.story-heading #story-name{margin:5px auto;font:900 clamp(24px,7.2vw,35px)/1.03 'Trebuchet MS',sans-serif;color:#fffaf0;letter-spacing:-.6px;text-wrap:balance;overflow-wrap:anywhere;text-shadow:0 3px 0 #143451,0 4px 9px #06223c}
+.story-seal{
+ position:absolute;right:5%;bottom:-19px;display:flex;gap:7px;align-items:center;
+ padding:7px 14px 7px 8px;max-width:83%;box-sizing:border-box;
+ border:2px solid var(--edge);border-radius:24px;color:white;background:linear-gradient(#ffffff19,transparent),var(--ink);
+ box-shadow:0 3px 0 #5c381a,0 6px 8px #512c1133;font-size:14px;text-shadow:0 1px 2px #0006
+}
+.story-seal img{width:47px;height:47px;margin:-14px 0 -12px -19px;filter:drop-shadow(0 2px 1px #45230680)}
+.story-paper{padding:25px clamp(16px,5vw,26px) 0;background:linear-gradient(90deg,#f4d69860,transparent 8%,transparent 92%,#f4d69860),linear-gradient(#fff2cf,#fffaf0 40%,#fff2d3)}
+.story-paper h4{margin:0;display:flex;align-items:center;gap:8px;color:#15496d;font:900 22px/1.2 'Trebuchet MS',sans-serif}
+.story-paper>h4 img{transform:rotate(-9deg)}
+.story-paper>h4:after{content:"";flex:1;height:2px;background:linear-gradient(90deg,#ddac55,transparent)}
+.story-paper [data-narrative]{margin:10px auto 13px;font:600 clamp(15px,3.9vw,17px)/1.48 'Trebuchet MS',sans-serif;color:#39352d;text-wrap:pretty}
+.story-reference{display:flex;align-items:center;gap:9px;color:#185681;font-size:14px;line-height:1.25;padding-bottom:13px}
+.story-reference img{object-fit:contain;flex:none}
+.story-goal{position:relative;margin:3px 0 0;padding:12px 15px 12px 16px;background:linear-gradient(115deg,#fff9e7,#ffefc5);border:1px solid #e5ba72;border-radius:16px;box-shadow:inset 0 0 0 2px #fffdf3,0 3px #b888432b}
+.story-goal h4{font-size:16px;color:#834913}
+.story-goal p{font-size:14px;line-height:1.35;margin:5px 0 0;color:#294257}
+.story-goal [data-targets]>div{display:flex;align-items:center;gap:9px;margin-top:6px}
+.story-goal progress{accent-color:#238554;height:10px;flex:1;min-width:0;width:0;appearance:none;border:0;border-radius:20px;background:#e5c793;overflow:hidden}
+.story-goal progress::-webkit-progress-bar{background:#e5c793;box-shadow:inset 0 2px 3px #6738084a}
+.story-goal progress::-webkit-progress-value{background:linear-gradient(#8ed648,#329353);border-radius:20px}
+.story-goal b{font-size:13px;color:#32563a;font-variant-numeric:tabular-nums}
+.story-goal [data-pending]{margin-top:7px;color:#77572e;font:600 13px/1.3 'Trebuchet MS',sans-serif}
+.story-paper details{font:600 13px/1.4 'Trebuchet MS',sans-serif;color:#46616d}
+.story-paper summary{cursor:pointer;line-height:44px}
+.story-paper details p{margin:0;padding:0 0 15px}
+.is-story nav{
+ position:sticky;bottom:0;display:flex;align-items:center;gap:12px;
+ padding:10px 17px calc(14px + env(safe-area-inset-bottom));
+ background:linear-gradient(#ffefc9,#f0cf92);border-top:2px solid #fff7dc;box-shadow:0 -2px 7px #60432226;z-index:3
+}
+.is-story nav .character-round{height:45px}
+.is-story nav button:disabled{opacity:.52;cursor:default}
+.is-story [data-return]{flex:1;min-height:45px;border:2px solid #fff9bf;border-radius:16px;color:#65340c;background:linear-gradient(#ffe984,#ffb633);box-shadow:0 4px #a75c11;cursor:pointer;font:900 16px 'Trebuchet MS',sans-serif}
+.is-story [data-return]:active{transform:translateY(2px)}
+@media(max-width:365px){
+ .story-heading [data-era-title]{letter-spacing:.35px;font-size:10px}
+ .story-seal{font-size:13px}
+ .is-story nav{padding-inline:12px;gap:8px}
+ .is-story [data-return]{font-size:15px}
+}
+@media(max-height:690px){
+ .story-scene{min-height:164px}
+ .story-heading{padding-block:54px 32px}
+ .story-heading #story-name{font-size:24px}
+ .story-paper{padding-top:22px}
+ .story-paper>h4 img{width:34px;height:34px}
+ .story-paper [data-narrative]{margin:5px auto 9px;line-height:1.36}
+ .story-reference{padding-bottom:5px;font-size:13px}
+ .story-goal{padding:7px 12px}
+}
+@media(prefers-reduced-motion:no-preference){
+ .story-seal{animation:companion-enter .27s .12s both}
+ .companion-reveal .tier-emblem{animation:crest-arrive .37s ease-out both}
+}
+@keyframes crest-arrive{from{transform:scale(.65) rotate(-12deg)}70%{transform:scale(1.12) rotate(4deg)}to{transform:none}}
+.collection-fan{position:relative;width:36px;height:29px;flex:none}
+.collection-fan img{position:absolute;inset:0 auto auto 1px;background:#ffdf97;object-fit:cover;border:1.5px solid #fff4c2;box-shadow:0 2px #0a436a;border-radius:7px;transform:rotate(-13deg)}
+.collection-fan img+img{left:12px;top:1px;transform:rotate(11deg);background:#fedbad}
+#studio-character~.companion-reveal{top:55%}
+@media(max-width:350px){
+ .companion-tools button{font-size:13px;gap:4px}
+ .story-figure .idle-character{height:138%;top:4%}
+}
+@media(prefers-reduced-motion:reduce){
+ .is-story .idle-character,.character-select .idle-character{animation:none!important}
+}

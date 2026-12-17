@@ -1,0 +1,20 @@
+{
+  "id": "./index.php",
+  "name": "Camino al Reino",
+  "short_name": "Camino al Reino",
+  "description": "Aprende las Escrituras mientras avanzas por una aventura de preguntas y descubrimientos.",
+  "lang": "es",
+  "categories": ["games", "education"],
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#08548d",
+  "theme_color": "#08548d",
+  "icons": [
+    { "src": "imgs/app-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "imgs/app-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "imgs/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
+

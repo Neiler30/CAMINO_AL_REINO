@@ -1,0 +1,92 @@
+/* Avisos de salida de Aventura. Acciones fijas y lectura desplazable con textos largos. */
+.game-action-sheet.ds-sheet{max-height:96dvh;color:#184569;--safe:env(safe-area-inset-bottom,0px)}
+.ds-sheet::backdrop{background:#051d38b5;backdrop-filter:blur(5px)}
+.ds-sheet .ds-warning{
+ --tone:#0d588d;--end:#082e62;--gold:#ffe18a;--pad:clamp(13px,4.5vw,22px);
+ background:linear-gradient(#fffdf3,#ffedc7);padding:0;display:flex;flex-direction:column;
+ border:3px solid #ffdf8b;border-bottom:0;max-height:95dvh;overflow:hidden;
+ text-align:left;font:700 14px/1.35 "Trebuchet MS",sans-serif;box-shadow:0 -7px 30px #00122d59;
+}
+.ds-sheet .ds-last{--tone:#973d0d;--end:#681e19}
+.ds-sheet .ds-stop{--tone:#813441;--end:#3d1a49}
+.ds-sheet .ds-exit{--tone:#216e71;--end:#103c5f}
+.ds-sheet .ds-warning *{box-sizing:border-box;min-width:0}
+.ds-warning .ds-head{
+ position:relative;display:flex;align-items:center;gap:13px;padding:14px var(--pad);
+ background:linear-gradient(98deg,transparent,var(--end) 81%),linear-gradient(#0712221a,var(--tone)),url('../imgs/mobile/world/v4/genesis-dawn-v1.webp') center 49%/cover;
+ border-bottom:3px solid #efbb4d;isolation:isolate;
+}
+.ds-warning .ds-head:after{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse at 12% 50%,#fff1b24d,transparent 34%),linear-gradient(90deg,transparent 10%,var(--tone) 55%,transparent)}
+.ds-warning .game-action-art{display:block;flex:none;width:clamp(76px,22vw,102px);height:auto;margin:0;filter:drop-shadow(0 4px 2px #34130780)}
+.ds-warning .ds-level{display:inline-block;background:#09264da8;border-radius:20px;padding:4px 12px;font-size:12px;letter-spacing:1px;text-transform:uppercase;color:var(--gold)}
+.ds-warning .ds-head h2{font:900 clamp(22px,6vw,28px)/1.08 "Trebuchet MS",sans-serif;margin:6px 0 0;color:#fff9e9;text-shadow:0 2px #2d1e2b87;letter-spacing:-.5px;overflow-wrap:anywhere}
+.ds-warning .ds-body{padding:0 var(--pad);overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin}
+.ds-warning .ds-progress,.ds-warning .ds-count,.ds-warning .ds-meter,.ds-warning .ds-note,.ds-warning .ds-effect{display:flex;align-items:center;gap:8px}
+.ds-warning .ds-progress{justify-content:center;gap:12px;color:#406281;font-size:13px;margin:12px 0 15px}
+.ds-warning .ds-progress span+span{border-left:1px solid #bd9c66;padding-left:12px;color:#237154}
+.ds-warning .ds-count{color:var(--tone);font-size:14px}
+.ds-warning .ds-count b{font-weight:900;overflow-wrap:anywhere}
+.ds-warning .ds-meter{flex:1;gap:3px;max-width:42%;margin-left:auto}
+.ds-warning .ds-meter i{flex:1;min-width:1px;height:9px;background:#e8d6b1;box-shadow:inset 0 1px 2px #73491040;border-radius:8px}
+.ds-warning .ds-meter .past{background:var(--tone)}
+.ds-warning .ds-meter .here{background:linear-gradient(#ffda51,#ffad09);box-shadow:0 0 0 1px #cb8015}
+.ds-warning #game-action-copy{margin:9px 0 14px;color:#384e62;font-size:15px;line-height:1.4;max-width:none;overflow-wrap:anywhere}
+.ds-warning .ds-effects{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.ds-warning .ds-effect{padding:9px 7px;border-radius:16px;background:#fffaf0;box-shadow:inset 0 0 0 1px #e3c68c,0 2px #d6b579}
+.ds-warning .ds-effect img{width:clamp(30px,9.2vw,41px);height:auto;aspect-ratio:1;object-fit:contain;flex:none;filter:drop-shadow(0 2px 1px #6d321c38)}
+.ds-warning .ds-effect small,.ds-warning .ds-effect strong{display:block;font-weight:900;line-height:1.16}
+.ds-warning .ds-effect small{color:#675438;font-size:12px;margin-bottom:3px}
+.ds-warning .ds-effect strong{color:#9f3828;font-size:clamp(14px,3.7vw,17px);overflow-wrap:anywhere}
+.ds-warning .ds-effect:first-child strong{font-size:19px}
+.ds-warning .ds-effect.safe strong{color:#217450;font-size:14px}
+.ds-warning .ds-effect.rest{grid-column:1/-1;background:#431e49;box-shadow:0 2px #2c102a;gap:10px;padding:6px 10px}
+.ds-warning .rest div{flex:1;display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap}
+.ds-warning .rest small{color:white;font-size:13px;margin:0}
+.ds-warning .rest strong{font:bold 19px monospace;color:#ffdf84}
+.ds-warning .ds-note{font-size:13px;color:#705333;margin:14px 0 4px;line-height:1.3}
+.ds-warning .ds-note img{width:44px;height:44px;border-radius:50%;background:#ffe098;flex:none}
+.ds-warning .game-action-buttons{padding:13px var(--pad) calc(18px + var(--safe));gap:9px;flex:none}
+.ds-warning .game-action-buttons button{display:flex;align-items:center;justify-content:center;gap:5px;min-height:52px;padding:7px 5px;font-size:clamp(13px,3.55vw,16px);line-height:1.1;transition:transform .14s}
+.ds-warning .game-action-buttons img{width:clamp(23px,7vw,33px);height:auto;flex:none;filter:drop-shadow(0 2px 1px #70431844)}
+.ds-warning .game-action-buttons .game-action-cancel{flex:1.34;color:white;border:2px solid #d3fa93;text-shadow:0 2px #1a4b38;background:linear-gradient(#88ce35,#368326);box-shadow:0 4px #235a32,inset 0 2px #c9ed79}
+.ds-warning .game-action-buttons .is-danger{color:#8d3024;background:linear-gradient(#fffaf2,#ffdac0);border-color:#edac82;box-shadow:0 4px #b56e47,inset 0 2px #fff}
+.ds-warning .game-action-buttons button:active{transform:translateY(3px)}
+.ds-warning .game-action-buttons button:focus:not(:focus-visible){outline:none}
+.game-feedback.ds-notice{display:flex;align-items:center;background:linear-gradient(110deg,#0e6095,#0c3969);border-color:#ffd889;max-width:min(94vw,429px);gap:11px;text-align:left;padding:9px 14px;bottom:calc(94px + env(safe-area-inset-bottom))}
+.ds-notice img{width:52px;height:52px;object-fit:contain;flex:none}
+.ds-notice-copy{font:700 13px/1.3 "Trebuchet MS",sans-serif;color:white;overflow-wrap:anywhere}
+.ds-notice-copy strong{display:block;color:#ffe48d;font-size:16px;margin-bottom:2px}
+#level-preview .ds-block:not([hidden]){display:flex;gap:12px;align-items:center;text-align:left;border:2px solid #ffdd91;border-radius:20px;padding:12px;margin:10px 0 14px;color:white;background:linear-gradient(130deg,#213661,#361e49);box-shadow:0 3px #886841}
+#level-preview .ds-block img{width:27%;max-width:80px;height:auto;flex:none;filter:drop-shadow(0 3px 2px #140d2c70)}
+#level-preview .ds-block-copy{flex:1;min-width:0}
+#level-preview .ds-block strong{color:#ffe492;font:bold 17px/1.15 "Trebuchet MS",sans-serif}
+#level-preview .ds-block p{color:#fff;font:600 13px/1.32 "Trebuchet MS",sans-serif;margin:6px 0;overflow-wrap:anywhere}
+#level-preview .ds-clock{display:block;font:bold 23px/1.2 monospace;color:#fff}
+#level-preview .ds-block progress{height:12px;width:100%;accent-color:#ffca44}
+#level-preview.ds-suspended :is(.journey-preview-art,.journey-preview-stars){filter:saturate(.55)}
+#level-preview.ds-suspended :is(#level-preview-record,#level-preview-description,#level-preview-rewards,#wisdom-preview){display:none!important}
+#level-preview-play[aria-disabled=true]{filter:grayscale(.82);opacity:.77;pointer-events:none}
+#level-preview.ds-suspended{max-height:92dvh;overflow:auto}
+@media(max-height:655px){
+ .ds-warning .ds-head{padding-block:9px}.ds-warning .game-action-art{width:66px}
+ .ds-warning .ds-progress{margin:9px 0}.ds-warning .ds-note{margin:9px 0 3px}
+ .ds-warning #game-action-copy{margin:6px 0 10px;font-size:14px}
+ .ds-warning .ds-effect{padding-block:6px}.ds-warning .game-action-buttons button{min-height:47px}
+ #level-preview.ds-suspended #level-preview-stars{display:none}
+}
+@media(max-height:440px){.ds-warning .game-action-art{width:46px}.ds-warning .ds-head h2{font-size:18px}.ds-warning .ds-level{font-size:10px;padding:1px 8px}.ds-warning .game-action-buttons{padding-block:8px 12px}}
+@media(prefers-reduced-motion:no-preference){
+ .ds-warning .game-action-art{animation:ds-arrive .42s cubic-bezier(.17,.67,.28,1.3) both}
+ .ds-warning .ds-meter .here{animation:ds-stage .5s .12s ease-out both}
+ @keyframes ds-arrive{from{transform:translateY(9px) scale(.8) rotate(-7deg);opacity:.25}}
+ @keyframes ds-stage{from{transform:scaleX(.2);opacity:.2}}
+}
+@media(prefers-reduced-motion:reduce){.ds-warning .game-action-buttons button{transition:none}}
+.ds-debt{--metal:#707b86}.ds-debt.slate{--metal:#425469}
+.ds-debt :is(.hall-row-avatar,.hall-body){filter:saturate(.48);background:#d9e0e794;border:3px solid var(--metal);border-radius:42%}
+.ds-label{display:inline-flex;align-items:center;justify-content:center;gap:3px;border-radius:12px;padding:4px 6px;background:#e7edf0;color:#334351;border:1px solid var(--metal,#85939e);font:bold 11px/1.2 "Trebuchet MS",sans-serif;white-space:normal;letter-spacing:normal;text-shadow:none}
+.ds-label img{width:20px;height:20px;object-fit:contain}
+.ds-wallet{margin:10px 12px;padding:12px;border:2px solid #fffbeb;border-radius:18px;background:#fff3d4;color:#20465e;font:14px/1.45 "Trebuchet MS",sans-serif;box-shadow:0 3px 0 #bb955e}
+.ds-wallet summary{cursor:pointer;font-weight:bold;min-height:44px;align-content:center}
+.ds-wallet li{list-style:none;display:flex;justify-content:space-between;padding:6px 0;border-top:1px solid #cfb384}
+.ds-wallet ul{padding:0}

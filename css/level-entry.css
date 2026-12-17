@@ -1,0 +1,125 @@
+/* Entrada de aventura. El mismo encuadre se mantiene durante la navegación. */
+dialog.level-portal {
+  position: fixed;
+  inset: 0;
+  width: min(100%, 480px);
+  max-width: none;
+  height: 100%;
+  max-height: none;
+  margin: auto;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  background: transparent;
+  overflow: hidden;
+  isolation: isolate;
+  pointer-events: auto;
+  animation: none;
+}
+.level-portal::backdrop {background: #0c314f;}
+.level-portal .lp-land {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  background: #229ddf;
+}
+.lp-land .lp-sky {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.lp-land::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(transparent 68%, #10366270);
+}
+.lp-sun {
+  position: absolute;
+  left: 50%;
+  top: 39%;
+  width: min(130vw, 620px);
+  aspect-ratio: 1;
+  transform: translate(-50%,-50%);
+  background: radial-gradient(circle, #fffed3 6%, #ffde7d99 22%, transparent 56%),
+    repeating-conic-gradient(#fff9cd55 0deg, transparent 8deg 16deg);
+  mask-image: radial-gradient(circle, black 20%, transparent 69%);
+}
+.lp-cloud {
+  position: absolute;
+  width: 100%;
+  aspect-ratio: 3;
+  object-fit: contain;
+}
+.lp-cloud-left { right: 65%; top: 40%; }
+.lp-cloud-right { left: 63%; top: 29%; }
+.lp-seal {
+  position: absolute;
+  z-index: 1;
+  left: 50%;
+  top: 39%;
+  width: min(34vw, 22vh, 148px);
+  aspect-ratio: 1;
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+.lp-seal img {
+  width: 100%;
+  height: 100%;
+  filter: drop-shadow(0 7px 4px #722f2755);
+}
+.lp-seal strong {
+  position: absolute;
+  inset: 103% -65% auto;
+  color: #fff9df;
+  font: 1000 min(10vw, 6vh, 42px)/1.15 system-ui, sans-serif;
+  letter-spacing: -.04em;
+  -webkit-text-stroke: .16em #133775;
+  paint-order: stroke fill;
+  text-shadow: 0 .1em #133775, 0 .18em .22em #50270770;
+}
+.lp-seal i {
+  position: absolute;
+  background: #fffad2;
+  width: 15%;
+  aspect-ratio: 3/4;
+  clip-path: polygon(50% 0,62% 36%,100% 50%,62% 63%,50% 100%,38% 63%,0 50%,38% 36%);
+}
+.lp-seal i:nth-of-type(1) {left:-11%;top:10%}
+.lp-seal i:nth-of-type(2) {right:-15%;top:57%;width:21%}
+.lp-seal i:nth-of-type(3) {left:-20%;top:77%;width:10%}
+.lp-seal i:nth-of-type(4) {right:0;top:-12%;width:9%}
+
+@media (prefers-reduced-motion: no-preference) {
+  .lp-enter::backdrop {animation: lp-dim .42s ease both}
+  .lp-enter .lp-land {animation: lp-iris .53s cubic-bezier(.26,.72,.34,1) both}
+  .lp-enter .lp-cloud-left {animation: lp-gather .58s ease-out both; --drift:-40%}
+  .lp-enter .lp-cloud-right {animation: lp-gather .58s ease-out both; --drift:40%}
+  .lp-enter .lp-seal img {animation: lp-book .55s cubic-bezier(.2,.79,.29,1) both}
+  .lp-enter .lp-seal strong {animation: lp-title .32s .21s ease-out both}
+  .lp-enter .lp-seal i {animation: lp-glint .34s .21s ease-out both}
+  .lp-reveal::backdrop {animation: lp-dim .42s ease reverse both}
+  .lp-reveal .lp-land {animation: lp-dive .43s ease-in both}
+  .lp-reveal .lp-cloud {animation: lp-lift .4s ease-in both}
+}
+@keyframes lp-iris {
+  from {clip-path: circle(0 at 50% 39%)}
+  to {clip-path: circle(80% at 50% 39%)}
+}
+@keyframes lp-dim {from {opacity:0} to {opacity:1}}
+@keyframes lp-gather {from {transform:translate(var(--drift), 30%)}}
+@keyframes lp-book {
+  from {opacity:0;transform:perspective(600px) translateY(30%) rotateY(-65deg) rotate(-18deg) scale(.45)}
+  69% {opacity:1;transform:perspective(600px) translateY(-4%) rotateY(7deg) rotate(4deg) scale(1.07)}
+  to {transform:perspective(600px) rotateY(0)}
+}
+@keyframes lp-glint {from {transform:scale(0) rotate(-60deg)} 60% {transform:scale(1.35)}}
+@keyframes lp-title {from {opacity:0;transform:translateY(35%) scale(.83)}}
+@keyframes lp-lift {to {transform:translateY(-55%)}}
+@keyframes lp-dive {
+  from {opacity:1;transform:scale(1)}
+  to {opacity:0;transform:scale(1.36)}
+}

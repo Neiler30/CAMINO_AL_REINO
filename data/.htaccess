@@ -1,0 +1,4 @@
+# Server-owned achievement definitions include unrevealed mysteries.
+<FilesMatch "^(achievements\.seed|achievement-assets)\.json$">
+  Require all denied
+</FilesMatch>

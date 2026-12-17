@@ -1,0 +1,53 @@
+(() => {
+  const data=document.getElementById('room-presentation');
+  let state=data?JSON.parse(data.textContent):null,lastRoster='';
+  const ids={includes:id=>/^[a-z][a-z0-9_-]{1,39}$/.test(id)};
+  const asset=(id,type='still')=>`imgs/mobile/characters/${ids.includes(id)?id:'peregrino'}-${type}-v1.webp`;
+  const labels={puntuacion:'Clásico',duelo:'Duelo',eliminacion:'Eliminación',rapido:'Rápida',cooperativo:'En equipo',completa:'Toda la Biblia',antiguo:'Antiguo Testamento',nuevo:'Nuevo Testamento',facil:'Fácil',media:'Media',dificil:'Difícil'};
+  function renderRules(config){
+    const el=document.getElementById('roomRules');if(!el)return;
+    const mode=config.mode||config.modo||'puntuacion';
+    const rules=[labels[mode]||mode,labels[config.tematica||config.testament]||'Toda la Biblia',`${mode==='duelo'?(config.num_rondas||5):(config.num_preguntas||10)} ${mode==='duelo'?'rondas':'preguntas'}`,`${config.tiempo_por_pregunta||30} s por pregunta`,`Dificultad ${labels[config.dificultad]?.toLowerCase()||'media'}`];
+    el.replaceChildren(...rules.map(text=>{const item=document.createElement('span');item.textContent=text;return item;}));
+  }
+  function roster(players){
+    if(!state)return;
+    const max=Math.max(2,Math.min(10,Number(state.room.config?.max_jugadores)||2));
+    const signature=JSON.stringify([players,max]);
+    const button=document.getElementById('startBtn');
+    if(button&&!button.dataset.starting)button.disabled=players.length<2;
+    const hint=document.getElementById('roomReadyHint');
+    if(hint)hint.textContent=state.room.is_host?(players.length<2?'Invita a alguien para empezar.':`${players.length} compañeros reunidos. ¡Todo listo para comenzar!`):'El anfitrión iniciará la partida cuando el equipo esté preparado.';
+    if(signature===lastRoster)return;lastRoster=signature;
+    const grid=document.querySelector('.players-grid');if(!grid)return;grid.replaceChildren();
+    players.forEach((player,index)=>{
+      const card=document.createElement('article');card.className='room-player';
+      const role=document.createElement('span');role.className='room-player-role';role.textContent=index===0?'ANFITRIÓN':player.player_id===state.playerId?'TÚ':'COMPAÑERO';
+      const img=new Image();img.src=asset(player.avatar);img.alt='';img.className='room-player-art';img.width=160;img.height=220;img.decoding='async';
+      const name=document.createElement('strong');name.className='room-player-name';name.textContent=player.name;
+      const status=document.createElement('small');status.textContent='ID '+player.player_id;
+      card.append(role,img,name,status);role.dataset.look=player.player_id;role.dataset.mini='1';
+      if(state.room.is_host&&index>0){const kick=document.createElement('button');kick.type='button';kick.className='room-kick';kick.textContent='×';kick.setAttribute('aria-label',`Expulsar a ${player.name}`);kick.onclick=()=>expulsarJugador(player.player_id,player.name);card.append(kick);}
+      grid.append(card);
+    });
+    if(players.length<max){
+      const empty=document.createElement(state.room.is_host?'button':'div');if(state.room.is_host){empty.type='button';empty.onclick=()=>openInviteFriendsModal();}empty.className='room-player room-player-empty';
+      const art=new Image();art.src='imgs/mobile/icons/clan-v1.webp';art.alt='';
+      const text=document.createElement('strong');text.textContent=state.room.is_host?'Invita a un amigo':'Un lugar para tu equipo';
+      const detail=document.createElement('small');detail.textContent=`${max-players.length} ${max-players.length===1?'lugar disponible':'lugares disponibles'}`;empty.append(art,text,detail);grid.append(empty);
+    }
+    const title=document.querySelector('.players-list h3');if(title)title.textContent=`COMPAÑEROS · ${players.length} / ${max}`;
+  }
+  window.RoomPresentation={
+    config:()=>state?.room.config||null,
+    update(room){if(!state)return;state.room=room;renderRules(room.config||{});roster(room.players||[]);},
+    players:roster
+  };
+  if(state)RoomPresentation.update(state.room);
+  document.querySelectorAll('.room-config-sheet').forEach(dialog=>{
+    dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close();});
+    dialog.addEventListener('close',()=>document.body.classList.remove('room-sheet-open'));
+  });
+  const form=document.getElementById('configForm');
+  if(form)form.querySelectorAll('.config-group').forEach((group,index)=>{const label=group.querySelector('label'),input=group.querySelector('select,input:not([type=checkbox])');if(label&&input){input.id||=`room-option-${index}`;label.htmlFor=input.id;}});
+})();

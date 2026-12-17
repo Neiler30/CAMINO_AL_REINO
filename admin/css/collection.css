@@ -1,0 +1,25 @@
+.cast-counts,.cast-filter{display:flex;align-items:center;flex-wrap:wrap;gap:9px;margin-block:14px}
+.cast-counts b,.cast-filter :is(select,input){background:#fff7e5;color:#184e64;border:1px solid #e5cb9f;padding:10px;border-radius:12px}
+.cast-filter :is(select,input){flex:1 1 140px;min-width:0;max-width:100%;min-height:44px}
+.cast-counts a,.cast-list a{text-decoration:none}
+.cast-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(275px,100%),1fr));gap:12px}
+.cast-list>a{display:flex;align-items:center;gap:11px;padding:12px;border:1px solid #ecd8b2;border-left:5px solid var(--edge);border-radius:20px;background:linear-gradient(120deg,#fffdf4,#fff0d5);box-shadow:0 3px 0 #68462429;color:#184e64;transition:box-shadow .18s}
+.cast-list>a:hover,.cast-list>a:focus-visible{box-shadow:0 0 0 3px var(--ink)}
+.cast-list img{border:3px solid var(--edge);border-radius:20px;background:linear-gradient(#fff,var(--edge));flex:none}
+.cast-list span{display:grid;gap:4px;overflow-wrap:anywhere}
+.cast-list small{font-size:12px;line-height:1.35}
+.cast-list strong{font-size:18px}.cast-list b{color:var(--ink);font-size:13px}
+#cast-preview{text-align:center;background:linear-gradient(#ceeeff,#fff2d1);border-radius:20px}
+#cast-preview :is(canvas,img){width:160px;height:220px}
+#cast-preview [hidden]{display:none!important}
+.studio .studio-form>*{min-width:0;overflow-wrap:anywhere}
+@media(max-width:600px){.studio .studio-form{grid-template-columns:minmax(0,1fr)}.studio .studio-form .wide{grid-column:auto}}
+#admin-workspace.studio .studio-intro{padding:14px 18px;gap:12px}
+#admin-workspace.studio .studio-intro img{width:60px}
+#admin-workspace.studio .studio-intro h1{margin:0;line-height:1.1;font-size:25px}
+#admin-workspace.studio .studio-intro p{margin:4px 0}
+#admin-workspace.studio .cast-grant{padding:3px 12px}
+#admin-workspace.studio .cast-editor{margin-top:10px}
+#admin-workspace.studio .cast-editor h2{margin:0 0 12px}
+#admin-workspace.studio .cast-filter button{background:#145c96;color:white;border:0;border-radius:12px;padding:12px 20px;font-weight:800;cursor:pointer}
+@media(max-width:540px){.cast-counts{font-size:12px;gap:6px}.cast-counts b{padding:6px}.cast-filter{gap:6px}.cast-filter :is(select,input){flex-basis:120px}.cast-list img{width:60px;height:60px}}

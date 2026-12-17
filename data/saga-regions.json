@@ -1,0 +1,369 @@
+{
+  "version": 1,
+  "levelsPerRegion": 10,
+  "themes": {
+    "garden": {
+      "color": "#b4cb91",
+      "edge": "#7eab72",
+      "asset": "eden",
+      "detail": "grove",
+      "water": true,
+      "world": "garden"
+    },
+    "flood": {
+      "color": "#b7cfb2",
+      "edge": "#7baa98",
+      "asset": "ark",
+      "detail": "grove",
+      "water": true,
+      "world": "ark"
+    },
+    "desert": {
+      "color": "#e8ce9d",
+      "edge": "#c5a879",
+      "asset": "sinai",
+      "detail": "rocks",
+      "water": false,
+      "world": "desert"
+    },
+    "sea": {
+      "color": "#cbd5b7",
+      "edge": "#82b9b0",
+      "asset": "exodus",
+      "detail": "palms",
+      "water": true,
+      "world": "sea"
+    },
+    "hills": {
+      "color": "#ccd29b",
+      "edge": "#97ac71",
+      "asset": "highlands",
+      "detail": "grove",
+      "water": false,
+      "world": "village"
+    },
+    "kingdom": {
+      "color": "#ded0ac",
+      "edge": "#bba884",
+      "asset": "temple",
+      "detail": "grove",
+      "water": false,
+      "world": "temple"
+    },
+    "exile": {
+      "color": "#c2c5b7",
+      "edge": "#959da8",
+      "asset": "rivers",
+      "detail": "rocks",
+      "water": true,
+      "world": "temple"
+    },
+    "galilee": {
+      "color": "#b8d2b5",
+      "edge": "#83b6a4",
+      "asset": "galilee",
+      "detail": "grove",
+      "water": true,
+      "world": "lake"
+    },
+    "coast": {
+      "color": "#d1d8bc",
+      "edge": "#91b8b2",
+      "asset": "harbor",
+      "detail": "palms",
+      "water": true,
+      "world": "lake"
+    },
+    "promise": {
+      "color": "#d1d2c5",
+      "edge": "#adb5c4",
+      "asset": "city",
+      "detail": "grove",
+      "water": true,
+      "world": "city"
+    },
+    "egypt": {
+      "color": "#e8ce9d",
+      "edge": "#c5a879",
+      "asset": "sinai",
+      "detail": "rocks",
+      "water": false,
+      "world": "egypt"
+    },
+    "sinai": {
+      "color": "#e8ce9d",
+      "edge": "#c5a879",
+      "asset": "sinai",
+      "detail": "rocks",
+      "water": false,
+      "world": "sinai"
+    }
+  },
+  "groups": [
+    {
+      "through": 5,
+      "themes": [
+        "desert",
+        "desert",
+        "hills"
+      ],
+      "labels": [
+        "Tierra de encuentro",
+        "Por el desierto",
+        "Horizontes de promesa"
+      ]
+    },
+    {
+      "through": 17,
+      "themes": [
+        "hills",
+        "kingdom",
+        "hills"
+      ],
+      "labels": [
+        "Colinas de la historia",
+        "Puertas del reino",
+        "Un pueblo en camino"
+      ]
+    },
+    {
+      "through": 22,
+      "themes": [
+        "garden",
+        "hills",
+        "garden"
+      ],
+      "labels": [
+        "Jardines de sabiduría",
+        "Entre montañas y cantos",
+        "Un lugar para escuchar"
+      ]
+    },
+    {
+      "through": 39,
+      "themes": [
+        "hills",
+        "exile",
+        "kingdom"
+      ],
+      "labels": [
+        "La voz de los profetas",
+        "Ríos de esperanza",
+        "La promesa permanece"
+      ]
+    },
+    {
+      "through": 43,
+      "themes": [
+        "galilee",
+        "hills",
+        "kingdom"
+      ],
+      "labels": [
+        "A orillas del lago",
+        "Por aldeas y colinas",
+        "Camino a Jerusalén"
+      ]
+    },
+    {
+      "through": 65,
+      "themes": [
+        "coast",
+        "kingdom",
+        "coast"
+      ],
+      "labels": [
+        "Buenas nuevas en camino",
+        "Ciudades de encuentro",
+        "Hacia nuevos horizontes"
+      ]
+    },
+    {
+      "through": 66,
+      "themes": [
+        "coast",
+        "promise",
+        "promise"
+      ],
+      "labels": [
+        "La isla y la esperanza",
+        "Un cielo nuevo",
+        "La ciudad de la promesa"
+      ]
+    }
+  ],
+  "books": {
+    "genesis": {
+      "themes": [
+        "garden",
+        "flood",
+        "desert"
+      ],
+      "labels": [
+        "El jardín de los comienzos",
+        "Un nuevo comienzo",
+        "La tierra de la promesa"
+      ],
+      "segments": [
+        {
+          "count": 3,
+          "theme": "garden",
+          "title": "La creación y el jardín"
+        },
+        {
+          "count": 1,
+          "theme": "flood",
+          "title": "El arca y el nuevo comienzo"
+        },
+        {
+          "count": 5,
+          "theme": "desert",
+          "title": "Los patriarcas y la promesa"
+        },
+        {
+          "count": 1,
+          "theme": "egypt",
+          "title": "José en Egipto"
+        },
+        {
+          "count": 8,
+          "theme": "desert",
+          "title": "El pacto y la familia de Abraham"
+        },
+        {
+          "count": 8,
+          "theme": "hills",
+          "title": "Jacob y sus hijos"
+        },
+        {
+          "count": 4,
+          "theme": "egypt",
+          "title": "José y sus hermanos"
+        }
+      ]
+    },
+    "exodus": {
+      "themes": [
+        "egypt",
+        "sea",
+        "sinai"
+      ],
+      "labels": [
+        "De Egipto a la libertad",
+        "Un camino entre las aguas",
+        "Al pie del Sinaí"
+      ],
+      "segments": [
+        {
+          "count": 7,
+          "theme": "egypt",
+          "title": "Israel en Egipto"
+        },
+        {
+          "count": 1,
+          "theme": "sea",
+          "title": "Un camino entre las aguas"
+        },
+        {
+          "count": 6,
+          "theme": "sinai",
+          "title": "El desierto y el pacto"
+        },
+        {
+          "count": 8,
+          "theme": "sinai",
+          "title": "La tienda del encuentro"
+        },
+        {
+          "count": 8,
+          "theme": "sinai",
+          "title": "La presencia y la promesa"
+        }
+      ]
+    },
+    "leviticus": {
+      "themes": [
+        "sinai",
+        "sinai",
+        "sinai"
+      ],
+      "labels": [
+        "La tienda del encuentro",
+        "En medio del campamento",
+        "Un pueblo apartado"
+      ]
+    },
+    "joshua": {
+      "themes": [
+        "hills",
+        "kingdom",
+        "hills"
+      ],
+      "labels": [
+        "Al otro lado del Jordán",
+        "Ante las murallas",
+        "La tierra prometida"
+      ]
+    },
+    "ruth": {
+      "themes": [
+        "hills",
+        "hills",
+        "kingdom"
+      ],
+      "labels": [
+        "Entre campos de cebada",
+        "Bajo un mismo cielo",
+        "El camino a Belén"
+      ]
+    },
+    "psalms": {
+      "themes": [
+        "garden",
+        "hills",
+        "kingdom"
+      ],
+      "labels": [
+        "Jardines de alabanza",
+        "Montañas y cantos",
+        "Cantos de esperanza"
+      ]
+    },
+    "jonah": {
+      "themes": [
+        "coast",
+        "sea",
+        "kingdom"
+      ],
+      "labels": [
+        "Más allá del puerto",
+        "En la inmensidad del mar",
+        "Las puertas de Nínive"
+      ]
+    },
+    "daniel": {
+      "themes": [
+        "exile",
+        "kingdom",
+        "promise"
+      ],
+      "labels": [
+        "Lejos de casa",
+        "Fidelidad en Babilonia",
+        "Visiones de esperanza"
+      ]
+    },
+    "acts": {
+      "themes": [
+        "kingdom",
+        "coast",
+        "coast"
+      ],
+      "labels": [
+        "Desde Jerusalén",
+        "El viaje comienza",
+        "Hasta los confines"
+      ]
+    }
+  }
+}

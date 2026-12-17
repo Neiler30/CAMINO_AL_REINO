@@ -1,0 +1,155 @@
+/* El escenario se desplaza entre los HUD. La fila de juego siempre queda al alcance. */
+.victory-results {
+  position:fixed; inset:0; width:100%; max-width:480px; height:100dvh; max-height:100dvh;
+  margin:0 auto; padding:0; border:0; overflow:hidden; overscroll-behavior:contain;
+  container-type:size; color:#214b61; font-family:'Trebuchet MS',sans-serif;
+  background:linear-gradient(#d7efea91,#e0f1d924 31%,#fff2d9 64%),url('../imgs/mobile/characters/garden-v1.webp') center 34%/cover;
+}
+.victory-results.with-hud {z-index:90;max-height:none}
+.victory-results[open] {display:grid;grid-template-rows:minmax(0,1fr) auto}
+.victory-results::backdrop {background:#102f42ed}
+.victory-results * {box-sizing:border-box}
+.victory-results [hidden] {display:none!important}
+.victory-page {
+  position:relative; min-width:0; overflow-y:auto; overflow-x:hidden; overscroll-behavior:contain;
+  display:flex;flex-direction:column;
+  --gutter:clamp(12px,4cqw,18px);
+  padding:12px var(--gutter) 4px; scrollbar-width:thin;
+}
+.victory-page>* {flex-shrink:0}
+.victory-content {
+  margin-inline:calc(-1 * var(--gutter));padding-inline:var(--gutter);
+  background:linear-gradient(transparent,#fff2da 86px);
+}
+.victory-intro {text-align:center}
+.victory-intro small {display:block;font-size:10px;letter-spacing:1px;font-weight:900;color:#245b69}
+.victory-skip {
+  position:absolute;z-index:3;top:0;right:4px;cursor:pointer;border:0;
+  padding:9px 8px;background:transparent;color:#225379;font:800 10px 'Trebuchet MS',sans-serif;
+}
+.victory-results .victory-intro h1 {
+  margin:0 auto; width:min(100%,53cqh); min-width:232px;
+  background:url('../imgs/mobile/victory/ribbon-v1.webp') center/100% 100% no-repeat;
+  text-shadow:0 3px #143d6b; color:#fff5d5!important; font-size:23px;
+}
+.victory-results .victory-intro h1,#level-preview h2 {padding:0!important;aspect-ratio:4/1;min-height:0!important;display:block!important}
+.realm-ribbon-text {display:block;width:100%;height:auto;overflow:visible;fill:#fff5d5;font-family:'Trebuchet MS',sans-serif;font-weight:900;letter-spacing:-.5px;filter:drop-shadow(0 2px 0 #123c64)}
+
+/* Las estrellas y la cinta se comparten con la ficha del Camino. */
+.victory-stars {display:flex;align-items:center;justify-content:center;gap:2px;height:clamp(50px,12cqh,99px);margin:-3px 0 3px;position:relative}
+.victory-star {display:inline-block;position:relative;flex-shrink:0;aspect-ratio:1;height:89%;transform:rotate(-8deg)}
+.victory-star:nth-child(2) {height:108%;transform:translateY(-6%)}
+.victory-star:nth-child(3) {transform:rotate(8deg)}
+.victory-star img {position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.star-empty {filter:grayscale(1) brightness(.85);opacity:.45}
+.victory-results .star-empty {opacity:.72}
+.star-fill {clip-path:inset(0 100% 0 0);filter:drop-shadow(0 4px 0 #80522744)}
+.show-stars .star-fill {animation:victory-fill .48s cubic-bezier(.2,.8,.3,1) var(--delay) both}
+.is-revealed .star-fill {animation:none;clip-path:inset(0 calc(100% - var(--fill)) 0 0)}
+@keyframes victory-fill {
+  from {clip-path:inset(0 100% 0 0);transform:scale(.75)}
+  65% {transform:scale(1.08)}
+  to {clip-path:inset(0 calc(100% - var(--fill)) 0 0);transform:scale(1)}
+}
+.is-perfect .victory-stars {filter:drop-shadow(0 4px 6px #f9cf4e60)}
+.victory-scene {position:relative;display:flex;align-items:center;justify-content:flex-end;min-height:clamp(80px,20cqh,170px);flex-grow:1;max-height:192px}
+.victory-results .victory-character {left:19%;bottom:0;height:min(100%,47cqw);width:auto;aspect-ratio:320/440}
+.victory-scene::before {content:'';position:absolute;left:3%;width:32%;bottom:-2px;height:14px;background:radial-gradient(ellipse,#66513966,transparent 70%)}
+.victory-speech {
+  width:61%;position:relative;padding:clamp(9px,1.9cqh,16px) 12px;
+  border-radius:19px 19px 19px 4px;background:#fff9eb;border:2px solid #fffef2;
+  box-shadow:0 3px #916c3940;font-size:clamp(11px,3.35cqw,14px);line-height:1.4;
+}
+.victory-speech::before {content:'';position:absolute;left:-8px;bottom:16px;width:14px;height:14px;transform:rotate(45deg);background:#fff9eb}
+.victory-summary,.victory-replay-note {text-align:center;line-height:1.3;margin:6px 0;font-weight:bold;font-size:11px;color:#475c52}
+.victory-summary {text-shadow:0 1px #fff7df,0 0 5px #fff7df}
+.victory-replay-note {font-size:10px;color:#765b38;margin:7px 0 0}
+.victory-rewards {
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding:7px 2px;
+  border-radius:20px;background:linear-gradient(#fffbed,#f6e4bc);
+  border:2px solid #fffbea;box-shadow:0 3px #c59b60,0 5px 9px #774f3222;
+  opacity:0;transform:translateY(6px);
+}
+.show-rewards .victory-rewards,.is-revealed .victory-rewards {opacity:1;transform:none;transition:.3s}
+.victory-reward {display:grid;grid-template-columns:auto auto;justify-content:center;align-items:center;column-gap:4px}
+.victory-reward+.victory-reward {border-left:1px solid #d8bc8c}
+.victory-reward img {width:clamp(24px,7.6cqw,34px);height:auto;aspect-ratio:1;object-fit:contain}
+.victory-reward strong {color:#7b4e1c;font-size:clamp(16px,4.9cqw,23px);font-variant-numeric:tabular-nums}
+.victory-reward span {grid-column:1/-1;text-align:center;color:#705433;font-size:11px;font-weight:700}
+
+/* Fila única desplazable. Al desbordar, asoma el siguiente emblema. */
+.victory-page:not(.is-revealed) :is(.victory-tools,.victory-achievements),
+.victory-page:not(.is-revealed)+.victory-actions {visibility:hidden}
+.victory-strip-title {display:flex;align-items:center;justify-content:center;position:relative;min-height:29px}
+.victory-strip-title h2 {margin:0;font-size:14px;font-weight:900;color:#80491c}
+.victory-strip-title h2::before,.victory-strip-title h2::after {content:'◆';font-size:8px;color:#d69329;margin:0 6px;vertical-align:middle}
+.victory-results .victory-claim {position:absolute;right:0;display:flex;align-items:center;min-height:40px;color:#176496;text-decoration:none;font-weight:900;font-size:12px}
+.victory-track {display:flex;align-items:center}
+.victory-arrow {
+  flex:0 0 clamp(26px,8cqw,38px);height:52px;cursor:pointer;border:none;background:none;
+  font:900 32px/1 'Trebuchet MS',sans-serif;padding:0;color:#1365ae;text-shadow:0 2px #fff;
+}
+.victory-arrow:disabled {opacity:.22;cursor:default}
+.victory-strip {
+  flex:1;min-width:0;
+  margin:0;list-style:none;padding:0 0 3px;display:flex;gap:4px;
+  overflow-x:auto;scroll-snap-type:x proximity;overscroll-behavior-inline:contain;
+  scrollbar-width:none;
+}
+.victory-strip::-webkit-scrollbar {display:none}
+.victory-strip li {scroll-snap-align:start;flex:1 0 calc((100% - 8px)/3);min-width:0}
+.victory-badge {
+  display:flex;flex-direction:column;align-items:center;text-align:center;
+  text-decoration:none;color:#67411f;font-size:11px;font-weight:800;line-height:1.13;
+  overflow-wrap:anywhere;text-wrap:balance;
+}
+.victory-badge img {width:clamp(32px,6.8cqh,55px);height:auto;aspect-ratio:1;object-fit:contain;filter:drop-shadow(0 2px 1px #70401747);margin-bottom:3px}
+.victory-strip li:only-child .victory-badge {flex-direction:row;justify-content:center;gap:8px;font-size:13px}
+.victory-results a.victory-badge:active {transform:scale(.96)}
+.is-revealed .victory-achievements {animation:victory-rise .32s ease-out}
+@keyframes victory-rise {from {opacity:0;transform:translateY(6px)}}
+
+.victory-tools {position:relative;text-align:center;font-size:12px;font-weight:bold;color:#2a657d}
+.victory-repeat,.victory-review summary {min-height:44px;padding:12px 0;text-decoration:none;color:inherit;cursor:pointer}
+.victory-repeat {display:inline-block}
+.victory-repeat:not(:only-child) {position:absolute;left:0;width:41%}
+.victory-repeat+.victory-review summary {margin-left:41%}
+.victory-review article {text-align:left;background:#fffaf0;padding:12px;margin:8px 0;border-radius:12px;line-height:1.55;font-weight:normal}
+.victory-review article p {margin:5px 0}
+.victory-actions {display:flex;gap:10px;padding:7px clamp(10px,3.5cqw,18px) 14px;background:linear-gradient(transparent,#fff2da 24%)}
+.victory-actions>* {
+  display:flex;align-items:center;justify-content:center;gap:6px;flex:1 1 0;min-width:0;
+  padding:6px 4px;border-radius:17px;border:2px solid #fff2b1;cursor:pointer;
+  min-height:clamp(47px,8cqh,59px);font:900 clamp(15px,4.4cqw,20px)/1.05 'Trebuchet MS',sans-serif;
+  text-align:center;text-decoration:none;box-shadow:0 4px var(--base),inset 0 2px 0 #fff6,0 6px 6px #5532152b;
+}
+.victory-actions .victory-back {
+  --base:#093d81;color:white;background:linear-gradient(#47c6ff,#197bcf 54%,#1261bc);
+  border-color:#e2faff;text-shadow:0 2px #10498c;font-size:clamp(14px,3.9cqw,18px);text-wrap:balance;
+}
+.victory-back::before {content:'';width:clamp(29px,8.8cqw,40px);flex:none;aspect-ratio:1;background:url('../imgs/mobile/icons/path-v1.webp') center/contain no-repeat}
+.victory-actions .victory-primary {--base:#b66110;background:linear-gradient(#ffe785,#ffc033 58%,#ffa81b);color:#693707;text-shadow:0 1px #fff4a3}
+.victory-actions a.victory-primary::after {content:'';border-block:7px solid transparent;border-left:11px solid #87450b;filter:drop-shadow(0 1px #fff3b1)}
+.victory-actions>*:active {transform:translateY(3px);box-shadow:0 1px var(--base)}
+@container (height < 550px) {
+  .victory-page {padding-top:8px}
+  .victory-speech {font-size:11px;padding:7px 9px}
+  .victory-summary {margin:3px 0}
+  .victory-rewards {padding-block:4px}
+  .victory-strip-title {min-height:24px}
+  .victory-tools {font-size:11px}
+}
+@container (height < 490px) {
+  .victory-page {padding-top:5px}
+  .victory-scene {min-height:74px}
+  .victory-rewards {padding-block:3px}
+  .victory-replay-note.first-win {display:none}
+  .victory-achievements {margin-top:4px}
+  .victory-badge {font-size:10px}
+  .victory-strip-title h2 {font-size:12px}
+  .victory-actions {padding-block:4px 10px}
+}
+@media(prefers-reduced-motion:reduce) {
+  .victory-results * {animation:none!important;transition:none!important}
+}
+.victory-results.reduce-motion * {animation:none!important;transition:none!important}

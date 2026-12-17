@@ -1,0 +1,1 @@
+<button type="button" class="game-hud-action" onclick="openGameSettings()" aria-label="Ajustes" aria-haspopup="dialog" aria-controls="gameHudSettings"><svg class="ui-icon" aria-hidden="true"><use href="#ui-settings"></use></svg></button>

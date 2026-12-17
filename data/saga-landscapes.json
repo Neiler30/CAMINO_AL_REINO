@@ -1,0 +1,2679 @@
+{
+  "version": 4,
+  "width": 724,
+  "profiles": {
+    "genesis": {
+      "height": 6011,
+      "joins": [
+        2082,
+        3929
+      ],
+      "strips": [
+        {
+          "src": "imgs/mobile/world/v3/genesis-00.webp",
+          "top": 0,
+          "height": 724,
+          "bytes": 138796
+        },
+        {
+          "src": "imgs/mobile/world/v3/genesis-01.webp",
+          "top": 724,
+          "height": 724,
+          "bytes": 122100
+        },
+        {
+          "src": "imgs/mobile/world/v3/genesis-02.webp",
+          "top": 1448,
+          "height": 724,
+          "bytes": 113176
+        },
+        {
+          "src": "imgs/mobile/world/v3/genesis-03.webp",
+          "top": 2172,
+          "height": 724,
+          "bytes": 117840
+        },
+        {
+          "src": "imgs/mobile/world/v3/genesis-04.webp",
+          "top": 2896,
+          "height": 724,
+          "bytes": 106982
+        },
+        {
+          "src": "imgs/mobile/world/v3/genesis-05.webp",
+          "top": 3620,
+          "height": 724,
+          "bytes": 105720
+        },
+        {
+          "src": "imgs/mobile/world/v3/genesis-06.webp",
+          "top": 4344,
+          "height": 724,
+          "bytes": 85408
+        },
+        {
+          "src": "imgs/mobile/world/v3/genesis-07.webp",
+          "top": 5068,
+          "height": 724,
+          "bytes": 92762
+        },
+        {
+          "src": "imgs/mobile/world/v3/genesis-08.webp",
+          "top": 5792,
+          "height": 219,
+          "bytes": 21828
+        }
+      ],
+      "sources": [
+        "egypt",
+        "patriarchs",
+        "genesis"
+      ]
+    },
+    "exodus": {
+      "height": 8465,
+      "joins": [
+        627,
+        2606,
+        6335,
+        8314
+      ],
+      "strips": [
+        {
+          "src": "imgs/mobile/world/v4/exodus-00.webp",
+          "top": 0,
+          "height": 769,
+          "bytes": 43338
+        },
+        {
+          "src": "imgs/mobile/world/v4/exodus-01.webp",
+          "top": 769,
+          "height": 770,
+          "bytes": 53886
+        },
+        {
+          "src": "imgs/mobile/world/v4/exodus-02.webp",
+          "top": 1539,
+          "height": 770,
+          "bytes": 34654
+        },
+        {
+          "src": "imgs/mobile/world/v4/exodus-03.webp",
+          "top": 2309,
+          "height": 770,
+          "bytes": 49948
+        },
+        {
+          "src": "imgs/mobile/world/v4/exodus-04.webp",
+          "top": 3079,
+          "height": 769,
+          "bytes": 56088
+        },
+        {
+          "src": "imgs/mobile/world/v4/exodus-05.webp",
+          "top": 3848,
+          "height": 769,
+          "bytes": 54594
+        },
+        {
+          "src": "imgs/mobile/world/v4/exodus-06.webp",
+          "top": 4617,
+          "height": 769,
+          "bytes": 46216
+        },
+        {
+          "src": "imgs/mobile/world/v4/exodus-07.webp",
+          "top": 5386,
+          "height": 770,
+          "bytes": 39472
+        },
+        {
+          "src": "imgs/mobile/world/v4/exodus-08.webp",
+          "top": 6156,
+          "height": 770,
+          "bytes": 38756
+        },
+        {
+          "src": "imgs/mobile/world/v4/exodus-09.webp",
+          "top": 6926,
+          "height": 770,
+          "bytes": 30882
+        },
+        {
+          "src": "imgs/mobile/world/v4/exodus-10.webp",
+          "top": 7696,
+          "height": 769,
+          "bytes": 46014
+        }
+      ],
+      "sources": [
+        "terrain-1-1-1",
+        "sinai",
+        "scroll-01-1",
+        "exodus",
+        "genesis-edge"
+      ]
+    },
+    "wilderness": {
+      "height": 6156,
+      "joins": [
+        2082,
+        4074
+      ],
+      "strips": [
+        {
+          "src": "imgs/mobile/world/v3/wilderness-00.webp",
+          "top": 0,
+          "height": 724,
+          "bytes": 109708
+        },
+        {
+          "src": "imgs/mobile/world/v3/wilderness-01.webp",
+          "top": 724,
+          "height": 724,
+          "bytes": 60492
+        },
+        {
+          "src": "imgs/mobile/world/v3/wilderness-02.webp",
+          "top": 1448,
+          "height": 724,
+          "bytes": 63926
+        },
+        {
+          "src": "imgs/mobile/world/v3/wilderness-03.webp",
+          "top": 2172,
+          "height": 724,
+          "bytes": 102910
+        },
+        {
+          "src": "imgs/mobile/world/v3/wilderness-04.webp",
+          "top": 2896,
+          "height": 724,
+          "bytes": 58714
+        },
+        {
+          "src": "imgs/mobile/world/v3/wilderness-05.webp",
+          "top": 3620,
+          "height": 724,
+          "bytes": 79992
+        },
+        {
+          "src": "imgs/mobile/world/v3/wilderness-06.webp",
+          "top": 4344,
+          "height": 724,
+          "bytes": 80706
+        },
+        {
+          "src": "imgs/mobile/world/v3/wilderness-07.webp",
+          "top": 5068,
+          "height": 724,
+          "bytes": 61806
+        },
+        {
+          "src": "imgs/mobile/world/v3/wilderness-08.webp",
+          "top": 5792,
+          "height": 364,
+          "bytes": 25488
+        }
+      ],
+      "sources": [
+        "sinai",
+        "sinai",
+        "sinai"
+      ]
+    },
+    "canaan": {
+      "height": 5721,
+      "joins": [
+        1937,
+        3784
+      ],
+      "strips": [
+        {
+          "src": "imgs/mobile/world/v3/canaan-00.webp",
+          "top": 0,
+          "height": 724,
+          "bytes": 122484
+        },
+        {
+          "src": "imgs/mobile/world/v3/canaan-01.webp",
+          "top": 724,
+          "height": 724,
+          "bytes": 115398
+        },
+        {
+          "src": "imgs/mobile/world/v3/canaan-02.webp",
+          "top": 1448,
+          "height": 724,
+          "bytes": 101350
+        },
+        {
+          "src": "imgs/mobile/world/v3/canaan-03.webp",
+          "top": 2172,
+          "height": 724,
+          "bytes": 120880
+        },
+        {
+          "src": "imgs/mobile/world/v3/canaan-04.webp",
+          "top": 2896,
+          "height": 724,
+          "bytes": 105202
+        },
+        {
+          "src": "imgs/mobile/world/v3/canaan-05.webp",
+          "top": 3620,
+          "height": 724,
+          "bytes": 114800
+        },
+        {
+          "src": "imgs/mobile/world/v3/canaan-06.webp",
+          "top": 4344,
+          "height": 724,
+          "bytes": 118482
+        },
+        {
+          "src": "imgs/mobile/world/v3/canaan-07.webp",
+          "top": 5068,
+          "height": 653,
+          "bytes": 92674
+        }
+      ],
+      "sources": [
+        "patriarchs",
+        "patriarchs",
+        "patriarchs"
+      ]
+    },
+    "leviticus": {
+      "height": 6009,
+      "joins": [
+        627,
+        5382
+      ],
+      "strips": [
+        {
+          "src": "imgs/mobile/world/v4/leviticus-00.webp",
+          "top": 0,
+          "height": 751,
+          "bytes": 37996
+        },
+        {
+          "src": "imgs/mobile/world/v4/leviticus-01.webp",
+          "top": 751,
+          "height": 751,
+          "bytes": 55488
+        },
+        {
+          "src": "imgs/mobile/world/v4/leviticus-02.webp",
+          "top": 1502,
+          "height": 751,
+          "bytes": 45130
+        },
+        {
+          "src": "imgs/mobile/world/v4/leviticus-03.webp",
+          "top": 2253,
+          "height": 752,
+          "bytes": 40290
+        },
+        {
+          "src": "imgs/mobile/world/v4/leviticus-04.webp",
+          "top": 3005,
+          "height": 751,
+          "bytes": 38426
+        },
+        {
+          "src": "imgs/mobile/world/v4/leviticus-05.webp",
+          "top": 3756,
+          "height": 751,
+          "bytes": 37264
+        },
+        {
+          "src": "imgs/mobile/world/v4/leviticus-06.webp",
+          "top": 4507,
+          "height": 751,
+          "bytes": 38774
+        },
+        {
+          "src": "imgs/mobile/world/v4/leviticus-07.webp",
+          "top": 5258,
+          "height": 751,
+          "bytes": 31976
+        }
+      ],
+      "sources": [
+        "terrain-1-1-2",
+        "scroll-01-2",
+        "terrain-1-1-1"
+      ]
+    },
+    "numbers": {
+      "height": 6009,
+      "joins": [
+        627,
+        5382
+      ],
+      "strips": [
+        {
+          "src": "imgs/mobile/world/v4/numbers-00.webp",
+          "top": 0,
+          "height": 751,
+          "bytes": 48460
+        },
+        {
+          "src": "imgs/mobile/world/v4/numbers-01.webp",
+          "top": 751,
+          "height": 751,
+          "bytes": 63202
+        },
+        {
+          "src": "imgs/mobile/world/v4/numbers-02.webp",
+          "top": 1502,
+          "height": 751,
+          "bytes": 50592
+        },
+        {
+          "src": "imgs/mobile/world/v4/numbers-03.webp",
+          "top": 2253,
+          "height": 752,
+          "bytes": 50652
+        },
+        {
+          "src": "imgs/mobile/world/v4/numbers-04.webp",
+          "top": 3005,
+          "height": 751,
+          "bytes": 40762
+        },
+        {
+          "src": "imgs/mobile/world/v4/numbers-05.webp",
+          "top": 3756,
+          "height": 751,
+          "bytes": 36150
+        },
+        {
+          "src": "imgs/mobile/world/v4/numbers-06.webp",
+          "top": 4507,
+          "height": 751,
+          "bytes": 38504
+        },
+        {
+          "src": "imgs/mobile/world/v4/numbers-07.webp",
+          "top": 5258,
+          "height": 751,
+          "bytes": 31450
+        }
+      ],
+      "sources": [
+        "terrain-1-2-1",
+        "scroll-01-3",
+        "terrain-1-1-2"
+      ]
+    },
+    "deuteronomy": {
+      "height": 6009,
+      "joins": [
+        627,
+        5382
+      ],
+      "strips": [
+        {
+          "src": "imgs/mobile/world/v4/deuteronomy-00.webp",
+          "top": 0,
+          "height": 751,
+          "bytes": 43354
+        },
+        {
+          "src": "imgs/mobile/world/v4/deuteronomy-01.webp",
+          "top": 751,
+          "height": 751,
+          "bytes": 51352
+        },
+        {
+          "src": "imgs/mobile/world/v4/deuteronomy-02.webp",
+          "top": 1502,
+          "height": 751,
+          "bytes": 45840
+        },
+        {
+          "src": "imgs/mobile/world/v4/deuteronomy-03.webp",
+          "top": 2253,
+          "height": 752,
+          "bytes": 42020
+        },
+        {
+          "src": "imgs/mobile/world/v4/deuteronomy-04.webp",
+          "top": 3005,
+          "height": 751,
+          "bytes": 36120
+        },
+        {
+          "src": "imgs/mobile/world/v4/deuteronomy-05.webp",
+          "top": 3756,
+          "height": 751,
+          "bytes": 36248
+        },
+        {
+          "src": "imgs/mobile/world/v4/deuteronomy-06.webp",
+          "top": 4507,
+          "height": 751,
+          "bytes": 43910
+        },
+        {
+          "src": "imgs/mobile/world/v4/deuteronomy-07.webp",
+          "top": 5258,
+          "height": 751,
+          "bytes": 47524
+        }
+      ],
+      "sources": [
+        "terrain-2-1-1",
+        "scroll-02-1",
+        "terrain-1-2-1"
+      ]
+    },
+    "joshua": {
+      "height": 6009,
+      "joins": [
+        627,
+        5382
+      ],
+      "strips": [
+        {
+          "src": "imgs/mobile/world/v4/joshua-00.webp",
+          "top": 0,
+          "height": 751,
+          "bytes": 38506
+        },
+        {
+          "src": "imgs/mobile/world/v4/joshua-01.webp",
+          "top": 751,
+          "height": 751,
+          "bytes": 55972
+        },
+        {
+          "src": "imgs/mobile/world/v4/joshua-02.webp",
+          "top": 1502,
+          "height": 751,
+          "bytes": 42716
+        },
+        {
+          "src": "imgs/mobile/world/v4/joshua-03.webp",
+          "top": 2253,
+          "height": 752,
+          "bytes": 40736
+        },
+        {
+          "src": "imgs/mobile/world/v4/joshua-04.webp",
+          "top": 3005,
+          "height": 751,
+          "bytes": 35204
+        },
+        {
+          "src": "imgs/mobile/world/v4/joshua-05.webp",
+          "top": 3756,
+          "height": 751,
+          "bytes": 53678
+        },
+        {
+          "src": "imgs/mobile/world/v4/joshua-06.webp",
+          "top": 4507,
+          "height": 751,
+          "bytes": 50784
+        },
+        {
+          "src": "imgs/mobile/world/v4/joshua-07.webp",
+          "top": 5258,
+          "height": 751,
+          "bytes": 44644
+        }
+      ],
+      "sources": [
+        "terrain-2-2-1",
+        "scroll-02-2",
+        "terrain-2-1-1"
+      ]
+    },
+    "judges": {
+      "height": 6009,
+      "joins": [
+        627,
+        5382
+      ],
+      "strips": [
+        {
+          "src": "imgs/mobile/world/v4/judges-00.webp",
+          "top": 0,
+          "height": 751,
+          "bytes": 49710
+        },
+        {
+          "src": "imgs/mobile/world/v4/judges-01.webp",
+          "top": 751,
+          "height": 751,
+          "bytes": 54298
+        },
+        {
+          "src": "imgs/mobile/world/v4/judges-02.webp",
+          "top": 1502,
+          "height": 751,
+          "bytes": 51280
+        },
+        {
+          "src": "imgs/mobile/world/v4/judges-03.webp",
+          "top": 2253,
+          "height": 752,
+          "bytes": 47034
+        },
+        {
+          "src": "imgs/mobile/world/v4/judges-04.webp",
+          "top": 3005,
+          "height": 751,
+          "bytes": 50854
+        },
+        {
+          "src": "imgs/mobile/world/v4/judges-05.webp",
+          "top": 3756,
+          "height": 751,
+          "bytes": 44968
+        },
+        {
+          "src": "imgs/mobile/world/v4/judges-06.webp",
+          "top": 4507,
+          "height": 751,
+          "bytes": 46158
+        },
+        {
+          "src": "imgs/mobile/world/v4/judges-07.webp",
+          "top": 5258,
+          "height": 751,
+          "bytes": 35828
+        }
+      ],
+      "sources": [
+        "terrain-1-3-1",
+        "scroll-02-3",
+        "terrain-2-2-1"
+      ]
+    },
+    "ruth": {
+      "height": 6009,
+      "joins": [
+        627,
+        5382
+      ],
+      "strips": [
+        {
+          "src": "imgs/mobile/world/v4/ruth-00.webp",
+          "top": 0,
+          "height": 751,
+          "bytes": 35758
+        },
+        {
+          "src": "imgs/mobile/world/v4/ruth-01.webp",
+          "top": 751,
+          "height": 751,
+          "bytes": 53294
+        },
+        {
+          "src": "imgs/mobile/world/v4/ruth-02.webp",
+          "top": 1502,
+          "height": 751,
+          "bytes": 49300
+        },
+        {
+          "src": "imgs/mobile/world/v4/ruth-03.webp",
+          "top": 2253,
+          "height": 752,
+          "bytes": 49328
+        },
+        {
+          "src": "imgs/mobile/world/v4/ruth-04.webp",
+          "top": 3005,
+          "height": 751,
+          "bytes": 46540
+        },
+        {
+          "src": "imgs/mobile/world/v4/ruth-05.webp",
+          "top": 3756,
+          "height": 751,
+          "bytes": 44514
+        },
+        {
+          "src": "imgs/mobile/world/v4/ruth-06.webp",
+          "top": 4507,
+          "height": 751,
+          "bytes": 46734
+        },
+        {
+          "src": "imgs/mobile/world/v4/ruth-07.webp",
+          "top": 5258,
+          "height": 751,
+          "bytes": 46210
+        }
+      ],
+      "sources": [
+        "terrain-2-2-2",
+        "scroll-03-1",
+        "terrain-1-3-1"
+      ]
+    },
+    "1_samuel": {
+      "height": 6009,
+      "joins": [
+        627,
+        5382
+      ],
+      "strips": [
+        {
+          "src": "imgs/mobile/world/v4/1_samuel-00.webp",
+          "top": 0,
+          "height": 751,
+          "bytes": 38924
+        },
+        {
+          "src": "imgs/mobile/world/v4/1_samuel-01.webp",
+          "top": 751,
+          "height": 751,
+          "bytes": 47778
+        },
+        {
+          "src": "imgs/mobile/world/v4/1_samuel-02.webp",
+          "top": 1502,
+          "height": 751,
+          "bytes": 46922
+        },
+        {
+          "src": "imgs/mobile/world/v4/1_samuel-03.webp",
+          "top": 2253,
+          "height": 752,
+          "bytes": 49624
+        },
+        {
+          "src": "imgs/mobile/world/v4/1_samuel-04.webp",
+          "top": 3005,
+          "height": 751,
+          "bytes": 49958
+        },
+        {
+          "src": "imgs/mobile/world/v4/1_samuel-05.webp",
+          "top": 3756,
+          "height": 751,
+          "bytes": 46230
+        },
+        {
+          "src": "imgs/mobile/world/v4/1_samuel-06.webp",
+          "top": 4507,
+          "height": 751,
+          "bytes": 49410
+        },
+        {
+          "src": "imgs/mobile/world/v4/1_samuel-07.webp",
+          "top": 5258,
+          "height": 751,
+          "bytes": 34122
+        }
+      ],
+      "sources": [
+        "terrain-2-1-2",
+        "scroll-03-2",
+        "terrain-2-2-2"
+      ]
+    },
+    "2_samuel": {
+      "height": 5864,
+      "joins": [
+        483,
+        5237
+      ],
+      "strips": [
+        {
+          "src": "imgs/mobile/world/v4/2_samuel-00.webp",
+          "top": 0,
+          "height": 733,
+          "bytes": 42118
+        },
+        {
+          "src": "imgs/mobile/world/v4/2_samuel-01.webp",
+          "top": 733,
+          "height": 733,
+          "bytes": 50314
+        },
+        {
+          "src": "imgs/mobile/world/v4/2_samuel-02.webp",
+          "top": 1466,
+          "height": 733,
+          "bytes": 52924
+        },
+        {
+          "src": "imgs/mobile/world/v4/2_samuel-03.webp",
+          "top": 2199,
+          "height": 733,
+          "bytes": 48456
+        },
+        {
+          "src": "imgs/mobile/world/v4/2_samuel-04.webp",
+          "top": 2932,
+          "height": 733,
+          "bytes": 53712
+        },
+        {
+          "src": "imgs/mobile/world/v4/2_samuel-05.webp",
+          "top": 3665,
+          "height": 733,
+          "bytes": 47694
+        },
+        {
+          "src": "imgs/mobile/world/v4/2_samuel-06.webp",
+          "top": 4398,
+          "height": 733,
+          "bytes": 47284
+        },
+        {
+          "src": "imgs/mobile/world/v4/2_samuel-07.webp",
+          "top": 5131,
+          "height": 733,
+          "bytes": 38560
+        }
+      ],
+      "sources": [
+        "terrain-2-3-1",
+        "scroll-03-3",
+        "terrain-2-1-2"
+      ]
+    },
+    "1_kings": {
+      "height": 5720,
+      "joins": [
+        483,
+        5237
+      ],
+      "strips": [
+        {
+          "src": "imgs/mobile/world/v4/1_kings-00.webp",
+          "top": 0,
+          "height": 715,
+          "bytes": 35836
+        },
+        {
+          "src": "imgs/mobile/world/v4/1_kings-01.webp",
+          "top": 715,
+          "height": 715,
+          "bytes": 48464
+        },
+        {
+          "src": "imgs/mobile/world/v4/1_kings-02.webp",
+          "top": 1430,
+          "height": 715,
+          "bytes": 50742
+        },
+        {
+          "src": "imgs/mobile/world/v4/1_kings-03.webp",
+          "top": 2145,
+          "height": 715,
+          "bytes": 40426
+        },
+        {
+          "src": "imgs/mobile/world/v4/1_kings-04.webp",
+          "top": 2860,
+          "height": 715,
+          "bytes": 40156
+        },
+        {
+          "src": "imgs/mobile/world/v4/1_kings-05.webp",
+          "top": 3575,
+          "height": 715,
+          "bytes": 40620
+        },
+        {
+          "src": "imgs/mobile/world/v4/1_kings-06.webp",
+          "top": 4290,
+          "height": 715,
+          "bytes": 42276
+        },
+        {
+          "src": "imgs/mobile/world/v4/1_kings-07.webp",
+          "top": 5005,
+          "height": 715,
+          "bytes": 38660
+        }
+      ],
+      "sources": [
+        "terrain-2-3-2",
+        "scroll-04-1",
+        "terrain-2-3-1"
+      ]
+    },
+    "2_kings": {
+      "height": 5864,
+      "joins": [
+        627,
+        5382
+      ],
+      "strips": [
+        {
+          "src": "imgs/mobile/world/v4/2_kings-00.webp",
+          "top": 0,
+          "height": 733,
+          "bytes": 41980
+        },
+        {
+          "src": "imgs/mobile/world/v4/2_kings-01.webp",
+          "top": 733,
+          "height": 733,
+          "bytes": 56166
+        },
+        {
+          "src": "imgs/mobile/world/v4/2_kings-02.webp",
+          "top": 1466,
+          "height": 733,
+          "bytes": 45366
+        },
+        {
+          "src": "imgs/mobile/world/v4/2_kings-03.webp",
+          "top": 2199,
+          "height": 733,
+          "bytes": 49136
+        },
+        {
+          "src": "imgs/mobile/world/v4/2_kings-04.webp",
+          "top": 2932,
+          "height": 733,
+          "bytes": 44062
+        },
+        {
+          "src": "imgs/mobile/world/v4/2_kings-05.webp",
+          "top": 3665,
+          "height": 733,
+          "bytes": 39946
+        },
+        {
+          "src": "imgs/mobile/world/v4/2_kings-06.webp",
+          "top": 4398,
+          "height": 733,
+          "bytes": 40848
+        },
+        {
+          "src": "imgs/mobile/world/v4/2_kings-07.webp",
+          "top": 5131,
+          "height": 733,
+          "bytes": 37282
+        }
+      ],
+      "sources": [
+        "terrain-1-2-2",
+        "scroll-04-2",
+        "terrain-2-3-2"
+      ]
+    },
+    "1_chronicles": {
+      "height": 5864,
+      "joins": [
+        483,
+        5237
+      ],
+      "strips": [
+        {
+          "src": "imgs/mobile/world/v4/1_chronicles-00.webp",
+          "top": 0,
+          "height": 733,
+          "bytes": 48794
+        },
+        {
+          "src": "imgs/mobile/world/v4/1_chronicles-01.webp",
+          "top": 733,
+          "height": 733,
+          "bytes": 44628
+        },
+        {
+          "src": "imgs/mobile/world/v4/1_chronicles-02.webp",
+          "top": 1466,
+          "height": 733,
+          "bytes": 43684
+        },
+        {
+          "src": "imgs/mobile/world/v4/1_chronicles-03.webp",
+          "top": 2199,
+          "height": 733,
+          "bytes": 40556
+        },
+        {
+          "src": "imgs/mobile/world/v4/1_chronicles-04.webp",
+          "top": 2932,
+          "height": 733,
+          "bytes": 39224
+        },
+        {
+          "src": "imgs/mobile/world/v4/1_chronicles-05.webp",
+          "top": 3665,
+          "height": 733,
+          "bytes": 41296
+        },
+        {
+          "src": "imgs/mobile/world/v4/1_chronicles-06.webp",
+          "top": 4398,
+          "height": 733,
+          "bytes": 43230
+        },
+        {
+          "src": "imgs/mobile/world/v4/1_chronicles-07.webp",
+          "top": 5131,
+          "height": 733,
+          "bytes": 44224
+        }
+      ],
+      "sources": [
+        "terrain-4-3-1",
+        "scroll-04-3",
+        "terrain-1-2-2"
+      ]
+    },
+    "2_chronicles": {
+      "height": 5864,
+      "joins": [
+        627,
+        5382
+      ],
+      "strips": [
+        {
+          "src": "imgs/mobile/world/v4/2_chronicles-00.webp",
+          "top": 0,
+          "height": 733,
+          "bytes": 49520
+        },
+        {
+          "src": "imgs/mobile/world/v4/2_chronicles-01.webp",
+          "top": 733,
+          "height": 733,
+          "bytes": 58596
+        },
+        {
+          "src": "imgs/mobile/world/v4/2_chronicles-02.webp",
+          "top": 1466,
+          "height": 733,
+          "bytes": 51270
+        },
+        {
+          "src": "imgs/mobile/world/v4/2_chronicles-03.webp",
+          "top": 2199,
+          "height": 733,
+          "bytes": 50730
+        },
+        {
+          "src": "imgs/mobile/world/v4/2_chronicles-04.webp",
+          "top": 2932,
+          "height": 733,
+          "bytes": 47384
+        },
+        {
+          "src": "imgs/mobile/world/v4/2_chronicles-05.webp",
+          "top": 3665,
+          "height": 733,
+          "bytes": 47492
+        },
+        {
+          "src": "imgs/mobile/world/v4/2_chronicles-06.webp",
+          "top": 4398,
+          "height": 733,
+          "bytes": 44594
+        },
+        {
+          "src": "imgs/mobile/world/v4/2_chronicles-07.webp",
+          "top": 5131,
+          "height": 733,
+          "bytes": 47116
+        }
+      ],
+      "sources": [
+        "terrain-3-2-1",
+        "scroll-05-1",
+        "terrain-4-3-1"
+      ]
+    },
+    "ezra": {
+      "height": 5864,
+      "joins": [
+        483,
+        5237
+      ],
+      "strips": [
+        {
+          "src": "imgs/mobile/world/v4/ezra-00.webp",
+          "top": 0,
+          "height": 733,
+          "bytes": 51996
+        },
+        {
+          "src": "imgs/mobile/world/v4/ezra-01.webp",
+          "top": 733,
+          "height": 733,
+          "bytes": 55882
+        },
+        {
+          "src": "imgs/mobile/world/v4/ezra-02.webp",
+          "top": 1466,
+          "height": 733,
+          "bytes": 50624
+        },
+        {
+          "src": "imgs/mobile/world/v4/ezra-03.webp",
+          "top": 2199,
+          "height": 733,
+          "bytes": 50120
+        },
+        {
+          "src": "imgs/mobile/world/v4/ezra-04.webp",
+          "top": 2932,
+          "height": 733,
+          "bytes": 44034
+        },
+        {
+          "src": "imgs/mobile/world/v4/ezra-05.webp",
+          "top": 3665,
+          "height": 733,
+          "bytes": 45166
+        },
+        {
+          "src": "imgs/mobile/world/v4/ezra-06.webp",
+          "top": 4398,
+          "height": 733,
+          "bytes": 39704
+        },
+        {
+          "src": "imgs/mobile/world/v4/ezra-07.webp",
+          "top": 5131,
+          "height": 733,
+          "bytes": 50216
+        }
+      ],
+      "sources": [
+        "terrain-4-3-2",
+        "scroll-05-2",
+        "terrain-3-2-1"
+      ]
+    },
+    "nehemiah": {
+      "height": 5864,
+      "joins": [
+        627,
+        5382
+      ],
+      "strips": [
+        {
+          "src": "imgs/mobile/world/v4/nehemiah-00.webp",
+          "top": 0,
+          "height": 733,
+          "bytes": 51042
+        },
+        {
+          "src": "imgs/mobile/world/v4/nehemiah-01.webp",
+          "top": 733,
+          "height": 733,
+          "bytes": 56056
+        },
+        {
+          "src": "imgs/mobile/world/v4/nehemiah-02.webp",
+          "top": 1466,
+          "height": 733,
+          "bytes": 53752
+        },
+        {
+          "src": "imgs/mobile/world/v4/nehemiah-03.webp",
+          "top": 2199,
+          "height": 733,
+          "bytes": 57238
+        },
+        {
+          "src": "imgs/mobile/world/v4/nehemiah-04.webp",
+          "top": 2932,
+          "height": 733,
+          "bytes": 50468
+        },
+        {
+          "src": "imgs/mobile/world/v4/nehemiah-05.webp",
+          "top": 3665,
+          "height": 733,
+          "bytes": 53066
+        },
+        {
+          "src": "imgs/mobile/world/v4/nehemiah-06.webp",
+          "top": 4398,
+          "height": 733,
+          "bytes": 48336
+        },
+        {
+          "src": "imgs/mobile/world/v4/nehemiah-07.webp",
+          "top": 5131,
+          "height": 733,
+          "bytes": 45388
+        }
+      ],
+      "sources": [
+        "terrain-3-3-1",
+        "scroll-05-3",
+        "terrain-4-3-2"
+      ]
+    },
+    "esther": {
+      "height": 6009,
+      "joins": [
+        627,
+        5382
+      ],
+      "strips": [
+        {
+          "src": "imgs/mobile/world/v4/esther-00.webp",
+          "top": 0,
+          "height": 751,
+          "bytes": 49330
+        },
+        {
+          "src": "imgs/mobile/world/v4/esther-01.webp",
+          "top": 751,
+          "height": 751,
+          "bytes": 64324
+        },
+        {
+          "src": "imgs/mobile/world/v4/esther-02.webp",
+          "top": 1502,
+          "height": 751,
+          "bytes": 49766
+        },
+        {
+          "src": "imgs/mobile/world/v4/esther-03.webp",
+          "top": 2253,
+          "height": 752,
+          "bytes": 51598
+        },
+        {
+          "src": "imgs/mobile/world/v4/esther-04.webp",
+          "top": 3005,
+          "height": 751,
+          "bytes": 49940
+        },
+        {
+          "src": "imgs/mobile/world/v4/esther-05.webp",
+          "top": 3756,
+          "height": 751,
+          "bytes": 44548
+        },
+        {
+          "src": "imgs/mobile/world/v4/esther-06.webp",
+          "top": 4507,
+          "height": 751,
+          "bytes": 46698
+        },
+        {
+          "src": "imgs/mobile/world/v4/esther-07.webp",
+          "top": 5258,
+          "height": 751,
+          "bytes": 51532
+        }
+      ],
+      "sources": [
+        "terrain-3-1-1",
+        "scroll-06-1",
+        "terrain-3-3-1"
+      ]
+    },
+    "job": {
+      "height": 6009,
+      "joins": [
+        627,
+        5382
+      ],
+      "strips": [
+        {
+          "src": "imgs/mobile/world/v4/job-00.webp",
+          "top": 0,
+          "height": 751,
+          "bytes": 39330
+        },
+        {
+          "src": "imgs/mobile/world/v4/job-01.webp",
+          "top": 751,
+          "height": 751,
+          "bytes": 61102
+        },
+        {
+          "src": "imgs/mobile/world/v4/job-02.webp",
+          "top": 1502,
+          "height": 751,
+          "bytes": 59794
+        },
+        {
+          "src": "imgs/mobile/world/v4/job-03.webp",
+          "top": 2253,
+          "height": 752,
+          "bytes": 46752
+        },
+        {
+          "src": "imgs/mobile/world/v4/job-04.webp",
+          "top": 3005,
+          "height": 751,
+          "bytes": 48212
+        },
+        {
+          "src": "imgs/mobile/world/v4/job-05.webp",
+          "top": 3756,
+          "height": 751,
+          "bytes": 38770
+        },
+        {
+          "src": "imgs/mobile/world/v4/job-06.webp",
+          "top": 4507,
+          "height": 751,
+          "bytes": 46544
+        },
+        {
+          "src": "imgs/mobile/world/v4/job-07.webp",
+          "top": 5258,
+          "height": 751,
+          "bytes": 47960
+        }
+      ],
+      "sources": [
+        "terrain-2-1-3",
+        "scroll-06-2",
+        "terrain-3-1-1"
+      ]
+    },
+    "psalms": {
+      "height": 6009,
+      "joins": [
+        627,
+        5382
+      ],
+      "strips": [
+        {
+          "src": "imgs/mobile/world/v4/psalms-00.webp",
+          "top": 0,
+          "height": 751,
+          "bytes": 39718
+        },
+        {
+          "src": "imgs/mobile/world/v4/psalms-01.webp",
+          "top": 751,
+          "height": 751,
+          "bytes": 64116
+        },
+        {
+          "src": "imgs/mobile/world/v4/psalms-02.webp",
+          "top": 1502,
+          "height": 751,
+          "bytes": 45378
+        },
+        {
+          "src": "imgs/mobile/world/v4/psalms-03.webp",
+          "top": 2253,
+          "height": 752,
+          "bytes": 49382
+        },
+        {
+          "src": "imgs/mobile/world/v4/psalms-04.webp",
+          "top": 3005,
+          "height": 751,
+          "bytes": 52174
+        },
+        {
+          "src": "imgs/mobile/world/v4/psalms-05.webp",
+          "top": 3756,
+          "height": 751,
+          "bytes": 54164
+        },
+        {
+          "src": "imgs/mobile/world/v4/psalms-06.webp",
+          "top": 4507,
+          "height": 751,
+          "bytes": 51358
+        },
+        {
+          "src": "imgs/mobile/world/v4/psalms-07.webp",
+          "top": 5258,
+          "height": 751,
+          "bytes": 33056
+        }
+      ],
+      "sources": [
+        "terrain-2-2-3",
+        "scroll-06-3",
+        "terrain-2-1-3"
+      ]
+    },
+    "proverbs": {
+      "height": 5864,
+      "joins": [
+        483,
+        5237
+      ],
+      "strips": [
+        {
+          "src": "imgs/mobile/world/v4/proverbs-00.webp",
+          "top": 0,
+          "height": 733,
+          "bytes": 38442
+        },
+        {
+          "src": "imgs/mobile/world/v4/proverbs-01.webp",
+          "top": 733,
+          "height": 733,
+          "bytes": 49880
+        },
+        {
+          "src": "imgs/mobile/world/v4/proverbs-02.webp",
+          "top": 1466,
+          "height": 733,
+          "bytes": 46624
+        },
+        {
+          "src": "imgs/mobile/world/v4/proverbs-03.webp",
+          "top": 2199,
+          "height": 733,
+          "bytes": 44942
+        },
+        {
+          "src": "imgs/mobile/world/v4/proverbs-04.webp",
+          "top": 2932,
+          "height": 733,
+          "bytes": 40346
+        },
+        {
+          "src": "imgs/mobile/world/v4/proverbs-05.webp",
+          "top": 3665,
+          "height": 733,
+          "bytes": 45102
+        },
+        {
+          "src": "imgs/mobile/world/v4/proverbs-06.webp",
+          "top": 4398,
+          "height": 733,
+          "bytes": 35244
+        },
+        {
+          "src": "imgs/mobile/world/v4/proverbs-07.webp",
+          "top": 5131,
+          "height": 733,
+          "bytes": 31828
+        }
+      ],
+      "sources": [
+        "terrain-2-3-3",
+        "scroll-07-1",
+        "terrain-2-2-3"
+      ]
+    },
+    "ecclesiastes": {
+      "height": 5864,
+      "joins": [
+        627,
+        5382
+      ],
+      "strips": [
+        {
+          "src": "imgs/mobile/world/v4/ecclesiastes-00.webp",
+          "top": 0,
+          "height": 733,
+          "bytes": 52924
+        },
+        {
+          "src": "imgs/mobile/world/v4/ecclesiastes-01.webp",
+          "top": 733,
+          "height": 733,
+          "bytes": 48854
+        },
+        {
+          "src": "imgs/mobile/world/v4/ecclesiastes-02.webp",
+          "top": 1466,
+          "height": 733,
+          "bytes": 46920
+        },
+        {
+          "src": "imgs/mobile/world/v4/ecclesiastes-03.webp",
+          "top": 2199,
+          "height": 733,
+          "bytes": 49382
+        },
+        {
+          "src": "imgs/mobile/world/v4/ecclesiastes-04.webp",
+          "top": 2932,
+          "height": 733,
+          "bytes": 46784
+        },
+        {
+          "src": "imgs/mobile/world/v4/ecclesiastes-05.webp",
+          "top": 3665,
+          "height": 733,
+          "bytes": 51408
+        },
+        {
+          "src": "imgs/mobile/world/v4/ecclesiastes-06.webp",
+          "top": 4398,
+          "height": 733,
+          "bytes": 52780
+        },
+        {
+          "src": "imgs/mobile/world/v4/ecclesiastes-07.webp",
+          "top": 5131,
+          "height": 733,
+          "bytes": 38192
+        }
+      ],
+      "sources": [
+        "terrain-4-1-1",
+        "scroll-07-2",
+        "terrain-2-3-3"
+      ]
+    },
+    "song_of_songs": {
+      "height": 6009,
+      "joins": [
+        627,
+        5382
+      ],
+      "strips": [
+        {
+          "src": "imgs/mobile/world/v4/song_of_songs-00.webp",
+          "top": 0,
+          "height": 751,
+          "bytes": 50612
+        },
+        {
+          "src": "imgs/mobile/world/v4/song_of_songs-01.webp",
+          "top": 751,
+          "height": 751,
+          "bytes": 58920
+        },
+        {
+          "src": "imgs/mobile/world/v4/song_of_songs-02.webp",
+          "top": 1502,
+          "height": 751,
+          "bytes": 53882
+        },
+        {
+          "src": "imgs/mobile/world/v4/song_of_songs-03.webp",
+          "top": 2253,
+          "height": 752,
+          "bytes": 50572
+        },
+        {
+          "src": "imgs/mobile/world/v4/song_of_songs-04.webp",
+          "top": 3005,
+          "height": 751,
+          "bytes": 43732
+        },
+        {
+          "src": "imgs/mobile/world/v4/song_of_songs-05.webp",
+          "top": 3756,
+          "height": 751,
+          "bytes": 43374
+        },
+        {
+          "src": "imgs/mobile/world/v4/song_of_songs-06.webp",
+          "top": 4507,
+          "height": 751,
+          "bytes": 41792
+        },
+        {
+          "src": "imgs/mobile/world/v4/song_of_songs-07.webp",
+          "top": 5258,
+          "height": 751,
+          "bytes": 50166
+        }
+      ],
+      "sources": [
+        "terrain-4-1-2",
+        "scroll-07-3",
+        "terrain-4-1-1"
+      ]
+    },
+    "isaiah": {
+      "height": 5864,
+      "joins": [
+        483,
+        5237
+      ],
+      "strips": [
+        {
+          "src": "imgs/mobile/world/v4/isaiah-00.webp",
+          "top": 0,
+          "height": 733,
+          "bytes": 46738
+        },
+        {
+          "src": "imgs/mobile/world/v4/isaiah-01.webp",
+          "top": 733,
+          "height": 733,
+          "bytes": 47234
+        },
+        {
+          "src": "imgs/mobile/world/v4/isaiah-02.webp",
+          "top": 1466,
+          "height": 733,
+          "bytes": 41702
+        },
+        {
+          "src": "imgs/mobile/world/v4/isaiah-03.webp",
+          "top": 2199,
+          "height": 733,
+          "bytes": 43868
+        },
+        {
+          "src": "imgs/mobile/world/v4/isaiah-04.webp",
+          "top": 2932,
+          "height": 733,
+          "bytes": 41576
+        },
+        {
+          "src": "imgs/mobile/world/v4/isaiah-05.webp",
+          "top": 3665,
+          "height": 733,
+          "bytes": 40334
+        },
+        {
+          "src": "imgs/mobile/world/v4/isaiah-06.webp",
+          "top": 4398,
+          "height": 733,
+          "bytes": 31022
+        },
+        {
+          "src": "imgs/mobile/world/v4/isaiah-07.webp",
+          "top": 5131,
+          "height": 733,
+          "bytes": 44878
+        }
+      ],
+      "sources": [
+        "terrain-4-3-3",
+        "scroll-08-1",
+        "terrain-4-1-2"
+      ]
+    },
+    "jeremiah": {
+      "height": 5864,
+      "joins": [
+        627,
+        5382
+      ],
+      "strips": [
+        {
+          "src": "imgs/mobile/world/v4/jeremiah-00.webp",
+          "top": 0,
+          "height": 733,
+          "bytes": 50840
+        },
+        {
+          "src": "imgs/mobile/world/v4/jeremiah-01.webp",
+          "top": 733,
+          "height": 733,
+          "bytes": 43246
+        },
+        {
+          "src": "imgs/mobile/world/v4/jeremiah-02.webp",
+          "top": 1466,
+          "height": 733,
+          "bytes": 37940
+        },
+        {
+          "src": "imgs/mobile/world/v4/jeremiah-03.webp",
+          "top": 2199,
+          "height": 733,
+          "bytes": 37260
+        },
+        {
+          "src": "imgs/mobile/world/v4/jeremiah-04.webp",
+          "top": 2932,
+          "height": 733,
+          "bytes": 44694
+        },
+        {
+          "src": "imgs/mobile/world/v4/jeremiah-05.webp",
+          "top": 3665,
+          "height": 733,
+          "bytes": 45776
+        },
+        {
+          "src": "imgs/mobile/world/v4/jeremiah-06.webp",
+          "top": 4398,
+          "height": 733,
+          "bytes": 31808
+        },
+        {
+          "src": "imgs/mobile/world/v4/jeremiah-07.webp",
+          "top": 5131,
+          "height": 733,
+          "bytes": 40244
+        }
+      ],
+      "sources": [
+        "terrain-3-2-2",
+        "scroll-08-2",
+        "terrain-4-3-3"
+      ]
+    },
+    "lamentations": {
+      "height": 6009,
+      "joins": [
+        627,
+        5382
+      ],
+      "strips": [
+        {
+          "src": "imgs/mobile/world/v4/lamentations-00.webp",
+          "top": 0,
+          "height": 751,
+          "bytes": 47826
+        },
+        {
+          "src": "imgs/mobile/world/v4/lamentations-01.webp",
+          "top": 751,
+          "height": 751,
+          "bytes": 39216
+        },
+        {
+          "src": "imgs/mobile/world/v4/lamentations-02.webp",
+          "top": 1502,
+          "height": 751,
+          "bytes": 37674
+        },
+        {
+          "src": "imgs/mobile/world/v4/lamentations-03.webp",
+          "top": 2253,
+          "height": 752,
+          "bytes": 41482
+        },
+        {
+          "src": "imgs/mobile/world/v4/lamentations-04.webp",
+          "top": 3005,
+          "height": 751,
+          "bytes": 38334
+        },
+        {
+          "src": "imgs/mobile/world/v4/lamentations-05.webp",
+          "top": 3756,
+          "height": 751,
+          "bytes": 48060
+        },
+        {
+          "src": "imgs/mobile/world/v4/lamentations-06.webp",
+          "top": 4507,
+          "height": 751,
+          "bytes": 29046
+        },
+        {
+          "src": "imgs/mobile/world/v4/lamentations-07.webp",
+          "top": 5258,
+          "height": 751,
+          "bytes": 44382
+        }
+      ],
+      "sources": [
+        "terrain-4-2-1",
+        "scroll-08-3",
+        "terrain-3-2-2"
+      ]
+    },
+    "ezekiel": {
+      "height": 6009,
+      "joins": [
+        627,
+        5382
+      ],
+      "strips": [
+        {
+          "src": "imgs/mobile/world/v4/ezekiel-00.webp",
+          "top": 0,
+          "height": 751,
+          "bytes": 52976
+        },
+        {
+          "src": "imgs/mobile/world/v4/ezekiel-01.webp",
+          "top": 751,
+          "height": 751,
+          "bytes": 66794
+        },
+        {
+          "src": "imgs/mobile/world/v4/ezekiel-02.webp",
+          "top": 1502,
+          "height": 751,
+          "bytes": 43718
+        },
+        {
+          "src": "imgs/mobile/world/v4/ezekiel-03.webp",
+          "top": 2253,
+          "height": 752,
+          "bytes": 38748
+        },
+        {
+          "src": "imgs/mobile/world/v4/ezekiel-04.webp",
+          "top": 3005,
+          "height": 751,
+          "bytes": 39310
+        },
+        {
+          "src": "imgs/mobile/world/v4/ezekiel-05.webp",
+          "top": 3756,
+          "height": 751,
+          "bytes": 47162
+        },
+        {
+          "src": "imgs/mobile/world/v4/ezekiel-06.webp",
+          "top": 4507,
+          "height": 751,
+          "bytes": 54484
+        },
+        {
+          "src": "imgs/mobile/world/v4/ezekiel-07.webp",
+          "top": 5258,
+          "height": 751,
+          "bytes": 49498
+        }
+      ],
+      "sources": [
+        "terrain-3-3-2",
+        "scroll-09-1",
+        "terrain-4-2-1"
+      ]
+    },
+    "daniel": {
+      "height": 6009,
+      "joins": [
+        627,
+        5382
+      ],
+      "strips": [
+        {
+          "src": "imgs/mobile/world/v4/daniel-00.webp",
+          "top": 0,
+          "height": 751,
+          "bytes": 49524
+        },
+        {
+          "src": "imgs/mobile/world/v4/daniel-01.webp",
+          "top": 751,
+          "height": 751,
+          "bytes": 51090
+        },
+        {
+          "src": "imgs/mobile/world/v4/daniel-02.webp",
+          "top": 1502,
+          "height": 751,
+          "bytes": 49794
+        },
+        {
+          "src": "imgs/mobile/world/v4/daniel-03.webp",
+          "top": 2253,
+          "height": 752,
+          "bytes": 48694
+        },
+        {
+          "src": "imgs/mobile/world/v4/daniel-04.webp",
+          "top": 3005,
+          "height": 751,
+          "bytes": 50714
+        },
+        {
+          "src": "imgs/mobile/world/v4/daniel-05.webp",
+          "top": 3756,
+          "height": 751,
+          "bytes": 45800
+        },
+        {
+          "src": "imgs/mobile/world/v4/daniel-06.webp",
+          "top": 4507,
+          "height": 751,
+          "bytes": 58386
+        },
+        {
+          "src": "imgs/mobile/world/v4/daniel-07.webp",
+          "top": 5258,
+          "height": 751,
+          "bytes": 53034
+        }
+      ],
+      "sources": [
+        "terrain-3-1-2",
+        "scroll-09-2",
+        "terrain-3-3-2"
+      ]
+    },
+    "hosea": {
+      "height": 6009,
+      "joins": [
+        627,
+        5382
+      ],
+      "strips": [
+        {
+          "src": "imgs/mobile/world/v4/hosea-00.webp",
+          "top": 0,
+          "height": 751,
+          "bytes": 50202
+        },
+        {
+          "src": "imgs/mobile/world/v4/hosea-01.webp",
+          "top": 751,
+          "height": 751,
+          "bytes": 62104
+        },
+        {
+          "src": "imgs/mobile/world/v4/hosea-02.webp",
+          "top": 1502,
+          "height": 751,
+          "bytes": 59180
+        },
+        {
+          "src": "imgs/mobile/world/v4/hosea-03.webp",
+          "top": 2253,
+          "height": 752,
+          "bytes": 53380
+        },
+        {
+          "src": "imgs/mobile/world/v4/hosea-04.webp",
+          "top": 3005,
+          "height": 751,
+          "bytes": 51750
+        },
+        {
+          "src": "imgs/mobile/world/v4/hosea-05.webp",
+          "top": 3756,
+          "height": 751,
+          "bytes": 50916
+        },
+        {
+          "src": "imgs/mobile/world/v4/hosea-06.webp",
+          "top": 4507,
+          "height": 751,
+          "bytes": 58098
+        },
+        {
+          "src": "imgs/mobile/world/v4/hosea-07.webp",
+          "top": 5258,
+          "height": 751,
+          "bytes": 48480
+        }
+      ],
+      "sources": [
+        "terrain-1-3-2",
+        "scroll-09-3",
+        "terrain-3-1-2"
+      ]
+    },
+    "joel": {
+      "height": 6009,
+      "joins": [
+        627,
+        5382
+      ],
+      "strips": [
+        {
+          "src": "imgs/mobile/world/v4/joel-00.webp",
+          "top": 0,
+          "height": 751,
+          "bytes": 40884
+        },
+        {
+          "src": "imgs/mobile/world/v4/joel-01.webp",
+          "top": 751,
+          "height": 751,
+          "bytes": 51968
+        },
+        {
+          "src": "imgs/mobile/world/v4/joel-02.webp",
+          "top": 1502,
+          "height": 751,
+          "bytes": 48380
+        },
+        {
+          "src": "imgs/mobile/world/v4/joel-03.webp",
+          "top": 2253,
+          "height": 752,
+          "bytes": 43862
+        },
+        {
+          "src": "imgs/mobile/world/v4/joel-04.webp",
+          "top": 3005,
+          "height": 751,
+          "bytes": 47398
+        },
+        {
+          "src": "imgs/mobile/world/v4/joel-05.webp",
+          "top": 3756,
+          "height": 751,
+          "bytes": 42350
+        },
+        {
+          "src": "imgs/mobile/world/v4/joel-06.webp",
+          "top": 4507,
+          "height": 751,
+          "bytes": 48676
+        },
+        {
+          "src": "imgs/mobile/world/v4/joel-07.webp",
+          "top": 5258,
+          "height": 751,
+          "bytes": 52484
+        }
+      ],
+      "sources": [
+        "terrain-1-2-3",
+        "scroll-10-1",
+        "terrain-1-3-2"
+      ]
+    },
+    "amos": {
+      "height": 6009,
+      "joins": [
+        627,
+        5382
+      ],
+      "strips": [
+        {
+          "src": "imgs/mobile/world/v4/amos-00.webp",
+          "top": 0,
+          "height": 751,
+          "bytes": 47998
+        },
+        {
+          "src": "imgs/mobile/world/v4/amos-01.webp",
+          "top": 751,
+          "height": 751,
+          "bytes": 51538
+        },
+        {
+          "src": "imgs/mobile/world/v4/amos-02.webp",
+          "top": 1502,
+          "height": 751,
+          "bytes": 34718
+        },
+        {
+          "src": "imgs/mobile/world/v4/amos-03.webp",
+          "top": 2253,
+          "height": 752,
+          "bytes": 37762
+        },
+        {
+          "src": "imgs/mobile/world/v4/amos-04.webp",
+          "top": 3005,
+          "height": 751,
+          "bytes": 41702
+        },
+        {
+          "src": "imgs/mobile/world/v4/amos-05.webp",
+          "top": 3756,
+          "height": 751,
+          "bytes": 35772
+        },
+        {
+          "src": "imgs/mobile/world/v4/amos-06.webp",
+          "top": 4507,
+          "height": 751,
+          "bytes": 37464
+        },
+        {
+          "src": "imgs/mobile/world/v4/amos-07.webp",
+          "top": 5258,
+          "height": 751,
+          "bytes": 40968
+        }
+      ],
+      "sources": [
+        "terrain-4-2-2",
+        "scroll-10-2",
+        "terrain-1-2-3"
+      ]
+    },
+    "obadiah": {
+      "height": 6009,
+      "joins": [
+        627,
+        5382
+      ],
+      "strips": [
+        {
+          "src": "imgs/mobile/world/v4/obadiah-00.webp",
+          "top": 0,
+          "height": 751,
+          "bytes": 32582
+        },
+        {
+          "src": "imgs/mobile/world/v4/obadiah-01.webp",
+          "top": 751,
+          "height": 751,
+          "bytes": 44230
+        },
+        {
+          "src": "imgs/mobile/world/v4/obadiah-02.webp",
+          "top": 1502,
+          "height": 751,
+          "bytes": 40278
+        },
+        {
+          "src": "imgs/mobile/world/v4/obadiah-03.webp",
+          "top": 2253,
+          "height": 752,
+          "bytes": 41036
+        },
+        {
+          "src": "imgs/mobile/world/v4/obadiah-04.webp",
+          "top": 3005,
+          "height": 751,
+          "bytes": 38556
+        },
+        {
+          "src": "imgs/mobile/world/v4/obadiah-05.webp",
+          "top": 3756,
+          "height": 751,
+          "bytes": 37930
+        },
+        {
+          "src": "imgs/mobile/world/v4/obadiah-06.webp",
+          "top": 4507,
+          "height": 751,
+          "bytes": 39810
+        },
+        {
+          "src": "imgs/mobile/world/v4/obadiah-07.webp",
+          "top": 5258,
+          "height": 751,
+          "bytes": 48798
+        }
+      ],
+      "sources": [
+        "terrain-1-1-3",
+        "scroll-10-3",
+        "terrain-4-2-2"
+      ]
+    },
+    "jonah": {
+      "height": 6009,
+      "joins": [
+        627,
+        5382
+      ],
+      "strips": [
+        {
+          "src": "imgs/mobile/world/v4/jonah-00.webp",
+          "top": 0,
+          "height": 751,
+          "bytes": 51802
+        },
+        {
+          "src": "imgs/mobile/world/v4/jonah-01.webp",
+          "top": 751,
+          "height": 751,
+          "bytes": 59956
+        },
+        {
+          "src": "imgs/mobile/world/v4/jonah-02.webp",
+          "top": 1502,
+          "height": 751,
+          "bytes": 45854
+        },
+        {
+          "src": "imgs/mobile/world/v4/jonah-03.webp",
+          "top": 2253,
+          "height": 752,
+          "bytes": 41922
+        },
+        {
+          "src": "imgs/mobile/world/v4/jonah-04.webp",
+          "top": 3005,
+          "height": 751,
+          "bytes": 42852
+        },
+        {
+          "src": "imgs/mobile/world/v4/jonah-05.webp",
+          "top": 3756,
+          "height": 751,
+          "bytes": 47018
+        },
+        {
+          "src": "imgs/mobile/world/v4/jonah-06.webp",
+          "top": 4507,
+          "height": 751,
+          "bytes": 49798
+        },
+        {
+          "src": "imgs/mobile/world/v4/jonah-07.webp",
+          "top": 5258,
+          "height": 751,
+          "bytes": 34314
+        }
+      ],
+      "sources": [
+        "terrain-4-1-3",
+        "scroll-11-1",
+        "terrain-1-1-3"
+      ]
+    },
+    "micah": {
+      "height": 6009,
+      "joins": [
+        627,
+        5382
+      ],
+      "strips": [
+        {
+          "src": "imgs/mobile/world/v4/micah-00.webp",
+          "top": 0,
+          "height": 751,
+          "bytes": 54478
+        },
+        {
+          "src": "imgs/mobile/world/v4/micah-01.webp",
+          "top": 751,
+          "height": 751,
+          "bytes": 65676
+        },
+        {
+          "src": "imgs/mobile/world/v4/micah-02.webp",
+          "top": 1502,
+          "height": 751,
+          "bytes": 55086
+        },
+        {
+          "src": "imgs/mobile/world/v4/micah-03.webp",
+          "top": 2253,
+          "height": 752,
+          "bytes": 52704
+        },
+        {
+          "src": "imgs/mobile/world/v4/micah-04.webp",
+          "top": 3005,
+          "height": 751,
+          "bytes": 47864
+        },
+        {
+          "src": "imgs/mobile/world/v4/micah-05.webp",
+          "top": 3756,
+          "height": 751,
+          "bytes": 57080
+        },
+        {
+          "src": "imgs/mobile/world/v4/micah-06.webp",
+          "top": 4507,
+          "height": 751,
+          "bytes": 43308
+        },
+        {
+          "src": "imgs/mobile/world/v4/micah-07.webp",
+          "top": 5258,
+          "height": 751,
+          "bytes": 44236
+        }
+      ],
+      "sources": [
+        "terrain-3-3-3",
+        "scroll-11-2",
+        "terrain-4-1-3"
+      ]
+    },
+    "nahum": {
+      "height": 6009,
+      "joins": [
+        627,
+        5382
+      ],
+      "strips": [
+        {
+          "src": "imgs/mobile/world/v4/nahum-00.webp",
+          "top": 0,
+          "height": 751,
+          "bytes": 51862
+        },
+        {
+          "src": "imgs/mobile/world/v4/nahum-01.webp",
+          "top": 751,
+          "height": 751,
+          "bytes": 62510
+        },
+        {
+          "src": "imgs/mobile/world/v4/nahum-02.webp",
+          "top": 1502,
+          "height": 751,
+          "bytes": 60370
+        },
+        {
+          "src": "imgs/mobile/world/v4/nahum-03.webp",
+          "top": 2253,
+          "height": 752,
+          "bytes": 55948
+        },
+        {
+          "src": "imgs/mobile/world/v4/nahum-04.webp",
+          "top": 3005,
+          "height": 751,
+          "bytes": 55712
+        },
+        {
+          "src": "imgs/mobile/world/v4/nahum-05.webp",
+          "top": 3756,
+          "height": 751,
+          "bytes": 54808
+        },
+        {
+          "src": "imgs/mobile/world/v4/nahum-06.webp",
+          "top": 4507,
+          "height": 751,
+          "bytes": 56312
+        },
+        {
+          "src": "imgs/mobile/world/v4/nahum-07.webp",
+          "top": 5258,
+          "height": 751,
+          "bytes": 52024
+        }
+      ],
+      "sources": [
+        "terrain-4-2-3",
+        "scroll-11-3",
+        "terrain-3-3-3"
+      ]
+    },
+    "habakkuk": {
+      "height": 6009,
+      "joins": [
+        627,
+        5382
+      ],
+      "strips": [
+        {
+          "src": "imgs/mobile/world/v4/habakkuk-00.webp",
+          "top": 0,
+          "height": 751,
+          "bytes": 43898
+        },
+        {
+          "src": "imgs/mobile/world/v4/habakkuk-01.webp",
+          "top": 751,
+          "height": 751,
+          "bytes": 43236
+        },
+        {
+          "src": "imgs/mobile/world/v4/habakkuk-02.webp",
+          "top": 1502,
+          "height": 751,
+          "bytes": 37210
+        },
+        {
+          "src": "imgs/mobile/world/v4/habakkuk-03.webp",
+          "top": 2253,
+          "height": 752,
+          "bytes": 35544
+        },
+        {
+          "src": "imgs/mobile/world/v4/habakkuk-04.webp",
+          "top": 3005,
+          "height": 751,
+          "bytes": 34300
+        },
+        {
+          "src": "imgs/mobile/world/v4/habakkuk-05.webp",
+          "top": 3756,
+          "height": 751,
+          "bytes": 36916
+        },
+        {
+          "src": "imgs/mobile/world/v4/habakkuk-06.webp",
+          "top": 4507,
+          "height": 751,
+          "bytes": 31164
+        },
+        {
+          "src": "imgs/mobile/world/v4/habakkuk-07.webp",
+          "top": 5258,
+          "height": 751,
+          "bytes": 44136
+        }
+      ],
+      "sources": [
+        "terrain-1-3-3",
+        "scroll-12-1",
+        "terrain-4-2-3"
+      ]
+    },
+    "zephaniah": {
+      "height": 6009,
+      "joins": [
+        627,
+        5382
+      ],
+      "strips": [
+        {
+          "src": "imgs/mobile/world/v4/zephaniah-00.webp",
+          "top": 0,
+          "height": 751,
+          "bytes": 51804
+        },
+        {
+          "src": "imgs/mobile/world/v4/zephaniah-01.webp",
+          "top": 751,
+          "height": 751,
+          "bytes": 44460
+        },
+        {
+          "src": "imgs/mobile/world/v4/zephaniah-02.webp",
+          "top": 1502,
+          "height": 751,
+          "bytes": 41170
+        },
+        {
+          "src": "imgs/mobile/world/v4/zephaniah-03.webp",
+          "top": 2253,
+          "height": 752,
+          "bytes": 34028
+        },
+        {
+          "src": "imgs/mobile/world/v4/zephaniah-04.webp",
+          "top": 3005,
+          "height": 751,
+          "bytes": 33732
+        },
+        {
+          "src": "imgs/mobile/world/v4/zephaniah-05.webp",
+          "top": 3756,
+          "height": 751,
+          "bytes": 32376
+        },
+        {
+          "src": "imgs/mobile/world/v4/zephaniah-06.webp",
+          "top": 4507,
+          "height": 751,
+          "bytes": 38456
+        },
+        {
+          "src": "imgs/mobile/world/v4/zephaniah-07.webp",
+          "top": 5258,
+          "height": 751,
+          "bytes": 45438
+        }
+      ],
+      "sources": [
+        "terrain-3-2-3",
+        "scroll-12-2",
+        "terrain-1-3-3"
+      ]
+    },
+    "haggai": {
+      "height": 5864,
+      "joins": [
+        483,
+        5237
+      ],
+      "strips": [
+        {
+          "src": "imgs/mobile/world/v4/haggai-00.webp",
+          "top": 0,
+          "height": 733,
+          "bytes": 53804
+        },
+        {
+          "src": "imgs/mobile/world/v4/haggai-01.webp",
+          "top": 733,
+          "height": 733,
+          "bytes": 45622
+        },
+        {
+          "src": "imgs/mobile/world/v4/haggai-02.webp",
+          "top": 1466,
+          "height": 733,
+          "bytes": 42178
+        },
+        {
+          "src": "imgs/mobile/world/v4/haggai-03.webp",
+          "top": 2199,
+          "height": 733,
+          "bytes": 35826
+        },
+        {
+          "src": "imgs/mobile/world/v4/haggai-04.webp",
+          "top": 2932,
+          "height": 733,
+          "bytes": 33988
+        },
+        {
+          "src": "imgs/mobile/world/v4/haggai-05.webp",
+          "top": 3665,
+          "height": 733,
+          "bytes": 35902
+        },
+        {
+          "src": "imgs/mobile/world/v4/haggai-06.webp",
+          "top": 4398,
+          "height": 733,
+          "bytes": 32112
+        },
+        {
+          "src": "imgs/mobile/world/v4/haggai-07.webp",
+          "top": 5131,
+          "height": 733,
+          "bytes": 48112
+        }
+      ],
+      "sources": [
+        "terrain-4-3-4",
+        "scroll-12-3",
+        "terrain-3-2-3"
+      ]
+    },
+    "zechariah": {
+      "height": 5720,
+      "joins": [
+        483,
+        5237
+      ],
+      "strips": [
+        {
+          "src": "imgs/mobile/world/v4/zechariah-00.webp",
+          "top": 0,
+          "height": 715,
+          "bytes": 39050
+        },
+        {
+          "src": "imgs/mobile/world/v4/zechariah-01.webp",
+          "top": 715,
+          "height": 715,
+          "bytes": 51840
+        },
+        {
+          "src": "imgs/mobile/world/v4/zechariah-02.webp",
+          "top": 1430,
+          "height": 715,
+          "bytes": 53534
+        },
+        {
+          "src": "imgs/mobile/world/v4/zechariah-03.webp",
+          "top": 2145,
+          "height": 715,
+          "bytes": 55834
+        },
+        {
+          "src": "imgs/mobile/world/v4/zechariah-04.webp",
+          "top": 2860,
+          "height": 715,
+          "bytes": 48304
+        },
+        {
+          "src": "imgs/mobile/world/v4/zechariah-05.webp",
+          "top": 3575,
+          "height": 715,
+          "bytes": 41648
+        },
+        {
+          "src": "imgs/mobile/world/v4/zechariah-06.webp",
+          "top": 4290,
+          "height": 715,
+          "bytes": 40084
+        },
+        {
+          "src": "imgs/mobile/world/v4/zechariah-07.webp",
+          "top": 5005,
+          "height": 715,
+          "bytes": 39588
+        }
+      ],
+      "sources": [
+        "terrain-2-3-4",
+        "scroll-13-1",
+        "terrain-4-3-4"
+      ]
+    },
+    "malachi": {
+      "height": 5864,
+      "joins": [
+        627,
+        5382
+      ],
+      "strips": [
+        {
+          "src": "imgs/mobile/world/v4/malachi-00.webp",
+          "top": 0,
+          "height": 733,
+          "bytes": 44988
+        },
+        {
+          "src": "imgs/mobile/world/v4/malachi-01.webp",
+          "top": 733,
+          "height": 733,
+          "bytes": 42506
+        },
+        {
+          "src": "imgs/mobile/world/v4/malachi-02.webp",
+          "top": 1466,
+          "height": 733,
+          "bytes": 44028
+        },
+        {
+          "src": "imgs/mobile/world/v4/malachi-03.webp",
+          "top": 2199,
+          "height": 733,
+          "bytes": 45128
+        },
+        {
+          "src": "imgs/mobile/world/v4/malachi-04.webp",
+          "top": 2932,
+          "height": 733,
+          "bytes": 44696
+        },
+        {
+          "src": "imgs/mobile/world/v4/malachi-05.webp",
+          "top": 3665,
+          "height": 733,
+          "bytes": 44812
+        },
+        {
+          "src": "imgs/mobile/world/v4/malachi-06.webp",
+          "top": 4398,
+          "height": 733,
+          "bytes": 39912
+        },
+        {
+          "src": "imgs/mobile/world/v4/malachi-07.webp",
+          "top": 5131,
+          "height": 733,
+          "bytes": 36176
+        }
+      ],
+      "sources": [
+        "terrain-3-1-3",
+        "scroll-13-2",
+        "terrain-2-3-4"
+      ]
+    },
+    "matthew": {
+      "height": 5478,
+      "joins": [
+        4851
+      ],
+      "strips": [
+        {
+          "src": "imgs/mobile/world/v4/matthew-00.webp",
+          "top": 0,
+          "height": 783,
+          "bytes": 56596
+        },
+        {
+          "src": "imgs/mobile/world/v4/matthew-01.webp",
+          "top": 783,
+          "height": 783,
+          "bytes": 53036
+        },
+        {
+          "src": "imgs/mobile/world/v4/matthew-02.webp",
+          "top": 1566,
+          "height": 782,
+          "bytes": 59798
+        },
+        {
+          "src": "imgs/mobile/world/v4/matthew-03.webp",
+          "top": 2348,
+          "height": 782,
+          "bytes": 58624
+        },
+        {
+          "src": "imgs/mobile/world/v4/matthew-04.webp",
+          "top": 3130,
+          "height": 783,
+          "bytes": 65292
+        },
+        {
+          "src": "imgs/mobile/world/v4/matthew-05.webp",
+          "top": 3913,
+          "height": 782,
+          "bytes": 58724
+        },
+        {
+          "src": "imgs/mobile/world/v4/matthew-06.webp",
+          "top": 4695,
+          "height": 783,
+          "bytes": 49300
+        }
+      ],
+      "sources": [
+        "scroll-13-3",
+        "terrain-3-1-3"
+      ]
+    }
+  },
+  "books": {
+    "genesis": "genesis",
+    "exodus": "exodus",
+    "leviticus": "leviticus",
+    "numbers": "numbers",
+    "deuteronomy": "deuteronomy",
+    "joshua": "joshua",
+    "judges": "judges",
+    "ruth": "ruth",
+    "1_samuel": "1_samuel",
+    "2_samuel": "2_samuel",
+    "1_kings": "1_kings",
+    "2_kings": "2_kings",
+    "1_chronicles": "1_chronicles",
+    "2_chronicles": "2_chronicles",
+    "ezra": "ezra",
+    "nehemiah": "nehemiah",
+    "esther": "esther",
+    "job": "job",
+    "psalms": "psalms",
+    "proverbs": "proverbs",
+    "ecclesiastes": "ecclesiastes",
+    "song_of_songs": "song_of_songs",
+    "isaiah": "isaiah",
+    "jeremiah": "jeremiah",
+    "lamentations": "lamentations",
+    "ezekiel": "ezekiel",
+    "daniel": "daniel",
+    "hosea": "hosea",
+    "joel": "joel",
+    "amos": "amos",
+    "obadiah": "obadiah",
+    "jonah": "jonah",
+    "micah": "micah",
+    "nahum": "nahum",
+    "habakkuk": "habakkuk",
+    "zephaniah": "zephaniah",
+    "haggai": "haggai",
+    "zechariah": "zechariah",
+    "malachi": "malachi",
+    "matthew": "matthew"
+  },
+  "fallback": "canaan"
+}

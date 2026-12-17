@@ -1,0 +1,52 @@
+{
+  "encounters": true,
+  "stories": true,
+  "aids": true,
+  "guides": {
+    "meeting": true,
+    "found": true,
+    "bag": true
+  },
+  "gap": 8,
+  "perLevel": 2,
+  "perQuestion": 1,
+  "protectSpecial": true,
+  "items": {
+    "half": {
+      "name": "50/50",
+      "description": "Descarta dos opciones incorrectas sin mover las demás.",
+      "icon": "imgs/mobile/stories/half-v1.webp",
+      "enabled": true,
+      "sources": ["encounter"],
+      "special": false,
+      "normal": true
+    },
+    "hint": {
+      "name": "Pergamino de Sabiduría",
+      "description": "Abre una pista preparada para esta pregunta.",
+      "icon": "imgs/mobile/stories/hint-v1.webp",
+      "enabled": true,
+      "sources": ["encounter"],
+      "special": false,
+      "normal": true
+    },
+    "heart": {
+      "name": "Segunda oportunidad",
+      "description": "Recupera una vida perdida antes de terminar el nivel.",
+      "icon": "imgs/mobile/stories/heart-v1.webp",
+      "enabled": true,
+      "sources": ["encounter"],
+      "special": true,
+      "normal": true
+    },
+    "shield": {
+      "name": "Escudo protector",
+      "description": "Absorbe la pérdida de una vida en el próximo error permitido. Termina con el intento.",
+      "icon": "imgs/mobile/stories/shield-v1.webp",
+      "enabled": true,
+      "sources": ["encounter"],
+      "special": true,
+      "normal": true
+    }
+  }
+}

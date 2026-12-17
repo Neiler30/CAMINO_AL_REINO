@@ -1,0 +1,186 @@
+{
+    "book":  "rut",
+    "testament":  "antiguo",
+    "levels":  {
+                   "1":  {
+                             "topic":  "Nivel 1",
+                             "questions":  [
+
+                                           ]
+                         },
+                   "2":  {
+                             "topic":  "Nivel 2",
+                             "questions":  [
+
+                                           ]
+                         },
+                   "3":  {
+                             "topic":  "Nivel 3",
+                             "questions":  [
+
+                                           ]
+                         },
+                   "4":  {
+                             "topic":  "Nivel 4",
+                             "questions":  [
+
+                                           ]
+                         },
+                   "5":  {
+                             "topic":  "Nivel 5",
+                             "questions":  [
+
+                                           ]
+                         },
+                   "6":  {
+                             "topic":  "Nivel 6",
+                             "questions":  [
+
+                                           ]
+                         },
+                   "7":  {
+                             "topic":  "Nivel 7",
+                             "questions":  [
+
+                                           ]
+                         },
+                   "8":  {
+                             "topic":  "Nivel 8",
+                             "questions":  [
+
+                                           ]
+                         },
+                   "9":  {
+                             "topic":  "Nivel 9",
+                             "questions":  [
+
+                                           ]
+                         },
+                   "10":  {
+                              "topic":  "Nivel 10",
+                              "questions":  [
+
+                                            ]
+                          },
+                   "11":  {
+                              "topic":  "Nivel 11",
+                              "questions":  [
+
+                                            ]
+                          },
+                   "12":  {
+                              "topic":  "Nivel 12",
+                              "questions":  [
+
+                                            ]
+                          },
+                   "13":  {
+                              "topic":  "Nivel 13",
+                              "questions":  [
+
+                                            ]
+                          },
+                   "14":  {
+                              "topic":  "Nivel 14",
+                              "questions":  [
+
+                                            ]
+                          },
+                   "15":  {
+                              "topic":  "Nivel 15",
+                              "questions":  [
+
+                                            ]
+                          },
+                   "16":  {
+                              "topic":  "Nivel 16",
+                              "questions":  [
+
+                                            ]
+                          },
+                   "17":  {
+                              "topic":  "Nivel 17",
+                              "questions":  [
+
+                                            ]
+                          },
+                   "18":  {
+                              "topic":  "Nivel 18",
+                              "questions":  [
+
+                                            ]
+                          },
+                   "19":  {
+                              "topic":  "Nivel 19",
+                              "questions":  [
+
+                                            ]
+                          },
+                   "20":  {
+                              "topic":  "Nivel 20",
+                              "questions":  [
+
+                                            ]
+                          },
+                   "21":  {
+                              "topic":  "Nivel 21",
+                              "questions":  [
+
+                                            ]
+                          },
+                   "22":  {
+                              "topic":  "Nivel 22",
+                              "questions":  [
+
+                                            ]
+                          },
+                   "23":  {
+                              "topic":  "Nivel 23",
+                              "questions":  [
+
+                                            ]
+                          },
+                   "24":  {
+                              "topic":  "Nivel 24",
+                              "questions":  [
+
+                                            ]
+                          },
+                   "25":  {
+                              "topic":  "Nivel 25",
+                              "questions":  [
+
+                                            ]
+                          },
+                   "26":  {
+                              "topic":  "Nivel 26",
+                              "questions":  [
+
+                                            ]
+                          },
+                   "27":  {
+                              "topic":  "Nivel 27",
+                              "questions":  [
+
+                                            ]
+                          },
+                   "28":  {
+                              "topic":  "Nivel 28",
+                              "questions":  [
+
+                                            ]
+                          },
+                   "29":  {
+                              "topic":  "Nivel 29",
+                              "questions":  [
+
+                                            ]
+                          },
+                   "30":  {
+                              "topic":  "Nivel 30",
+                              "questions":  [
+
+                                            ]
+                          }
+               }
+}

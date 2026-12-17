@@ -1,0 +1,29 @@
+#wisdom-editor{display:block;margin-bottom:20px;padding:16px;color:#183d5b;background:white;overflow-wrap:anywhere;scroll-margin-top:100px}
+#wisdom-editor>summary{cursor:pointer;font-size:18px;font-weight:800}
+#wisdom-editor>summary img{vertical-align:middle}
+#wisdom-editor :is(button,select){background:#edf5fb;border:1px solid #bcd4e4;color:#194b72;border-radius:10px;min-height:38px;padding:5px 10px;cursor:pointer;font-size:14px;font-weight:bold;max-width:100%}
+#wisdom-editor button:disabled{opacity:.54;cursor:default}
+#wisdom-editor button:not(:disabled):hover{border-color:#0867af}
+#wisdom-editor #wc-save,#wc-levels button[aria-pressed=true]{background:#12578e;color:white}
+.wc-tools,#wc-list article{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:14px 0}
+#wc-message{color:#11664a;font-weight:bold}
+#wc-message.wc-warning{color:#a3351a}
+#wc-levels{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:5px}
+#wc-levels button{position:relative;padding:3px}
+#wc-levels .wc-special{background:#ffe4a1;color:#793509;border-color:#ffa632}
+#wc-levels .wc-special:after{content:'';position:absolute;top:-6px;right:-4px;width:17px;height:20px;background:url(../../imgs/mobile/icons/wisdom-bolt-v1.svg) center/contain no-repeat}
+#wc-heading{font-size:17px;margin:18px 0 10px}
+#wc-list{max-height:60dvh;overflow:auto;scrollbar-gutter:stable}
+#wc-list article{background:#f5f9fd;margin:0 0 9px;padding:13px;border-radius:14px}
+#wc-list .wc-selected{background:#fff2d0;box-shadow:inset 4px 0 #ff9c1b}
+#wc-list article>p,#wc-list details{width:100%;margin:0}
+#wc-list summary{font-size:14px;color:#105b91;cursor:pointer}
+#wc-list details ol{padding-left:23px}
+#wc-list details strong{color:#176042}
+#wc-preview{margin:auto;padding:15px;border:0;border-radius:22px;width:min(440px,95vw);max-height:92dvh;background:#16446c;color:white}
+#wc-preview::backdrop{background:#04223db5}
+#wc-preview form{text-align:right}
+#wc-scene{padding:8px;font:700 16px/1.4 'Trebuchet MS',sans-serif}
+#wc-scene .adventure-question-card,#wc-scene .adventure-answers-grid>div{background:#fff7df;border-radius:18px;color:#16446c;padding:14px;margin-top:12px}
+#wc-scene .adventure-answers-grid>div{font-size:14px}
+@media(max-width:630px){#wc-levels{grid-template-columns:repeat(5,minmax(0,1fr))}#wisdom-editor{padding:10px}#wisdom-editor>summary{font-size:16px}}

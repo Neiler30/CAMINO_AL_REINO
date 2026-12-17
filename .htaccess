@@ -1,0 +1,34 @@
+Options -Indexes -MultiViews
+DirectoryIndex index.php
+AddType application/manifest+json .webmanifest
+<IfModule mod_headers.c>
+    <FilesMatch "^(service-worker\.js|manifest\.webmanifest)$">
+        Header set Cache-Control "no-cache"
+    </FilesMatch>
+</IfModule>
+
+RewriteEngine On
+
+# Private implementation, local configuration, source art and development tools.
+RewriteRule "(^|/)\.(?!well-known/)" - [F,NC]
+RewriteRule ^(?:app|data|includes|admin/includes|php/(?:includes|migrations|api/questions)|tools|tests?|sql|output)(?:/|$) - [F,NC]
+RewriteRule \.(?:sql|ini|log|bak|env|zip|sqlite|ps1|cmd|bat)$ - [F,NC]
+
+# Keep endpoint POST bodies intact. Some previous clients used the root paths.
+RewriteRule ^(get_group_requests|join_group|respond_join_request)\.php$ php/api/$1.php [END]
+RewriteRule ^api/([A-Za-z0-9_-]+)$ php/api/$1.php [END]
+RewriteRule ^eventos/(?:detalle|evento_detalle\.php)$ index.php [END]
+
+# Page URLs in the admin panel. API and form handlers keep their own methods.
+RewriteRule ^admin/_evento_form\.php$ - [F,NC]
+RewriteCond %{REQUEST_METHOD} ^(?:GET|HEAD)$
+RewriteCond %{THE_REQUEST} "\s/+[^?\s]*admin/[a-z0-9_-]+\.php[?\s]" [NC]
+RewriteCond %{REQUEST_URI} ^(.*)/admin/[^/]+$ [NC]
+RewriteRule ^admin/((?!.*-api\.php|.*-report\.php|guardar_evento\.php|actualizar_evento\.php)[a-z0-9_-]+)\.php$ %1/admin/$1 [R=302,L]
+RewriteCond %{REQUEST_FILENAME}.php -f
+RewriteRule ^admin/([a-z][a-z0-9_-]*)$ admin/$1.php [END]
+
+# Public pages live behind the allowlist in app/routes.php.
+RewriteRule ^([a-z][a-z0-9_-]*)\.php$ index.php [END]
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^[a-z][a-z0-9_-]*$ index.php [END]

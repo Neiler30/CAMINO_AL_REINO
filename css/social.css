@@ -1,0 +1,495 @@
+/* ==========================================
+   SISTEMA SOCIAL - ESTILOS
+   ========================================== */
+
+/* Secciones Sociales */
+.social-section {
+    background: rgba(0, 0, 0, 0.3);
+    border: 2px solid #667eea;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px 0;
+    color: white;
+}
+
+.social-section h3 {
+    color: #667eea;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.social-section h3 i {
+    font-size: 1.2em;
+}
+
+/* Listados Sociales */
+.social-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.social-item {
+    background: rgba(102, 126, 234, 0.1);
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    border-left: 3px solid #667eea;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.social-item:hover {
+    background: rgba(102, 126, 234, 0.2);
+    transform: translateX(5px);
+    transition: all 0.3s ease;
+}
+
+.social-item-info {
+    flex: 1;
+}
+
+.social-item-name {
+    font-weight: bold;
+    color: #fff;
+    margin-bottom: 3px;
+}
+
+.social-item-meta {
+    font-size: 0.85em;
+    color: #aaa;
+}
+
+.social-item-level {
+    background: #667eea;
+    padding: 4px 8px;
+    border-radius: 3px;
+    font-size: 0.8em;
+    font-weight: bold;
+    margin-left: 10px;
+}
+
+.social-item-actions {
+    display: flex;
+    gap: 5px;
+    margin-left: 10px;
+}
+
+.social-btn {
+    padding: 6px 12px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.85em;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.btn-accept {
+    background: #28a745;
+    color: white;
+}
+
+.btn-accept:hover {
+    background: #218838;
+}
+
+.btn-reject {
+    background: #dc3545;
+    color: white;
+}
+
+.btn-reject:hover {
+    background: #c82333;
+}
+
+.btn-kick {
+    background: #ffc107;
+    color: #000;
+    font-size: 0.75em;
+}
+
+.btn-kick:hover {
+    background: #e0a800;
+}
+
+.btn-remove {
+    background: #6c757d;
+    color: white;
+    font-size: 0.75em;
+}
+
+.btn-remove:hover {
+    background: #5a6268;
+}
+
+.btn-add {
+    background: #667eea;
+    color: white;
+    padding: 8px 15px;
+}
+
+.btn-add:hover {
+    background: #5568d3;
+}
+
+/* Grupos Específico */
+.group-card {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    color: white;
+}
+
+.group-card h4 {
+    margin: 0 0 5px 0;
+    font-size: 1.1em;
+}
+
+.group-card-meta {
+    font-size: 0.9em;
+    opacity: 0.9;
+    margin: 5px 0;
+}
+
+.group-card-desc {
+    font-size: 0.9em;
+    margin: 10px 0;
+    font-style: italic;
+}
+
+.group-card-actions {
+    margin-top: 10px;
+    display: flex;
+    gap: 5px;
+}
+
+.group-card-actions button {
+    padding: 6px 12px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.85em;
+}
+
+/* Invitaciones */
+.invitation-card {
+    background: rgba(255, 193, 7, 0.1);
+    border-left: 4px solid #ffc107;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 4px;
+}
+
+.invitation-card strong {
+    color: #ffc107;
+}
+
+.invitation-actions {
+    margin-top: 10px;
+    display: flex;
+    gap: 5px;
+}
+
+/* Notificaciones */
+.notification {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    padding: 15px 20px;
+    border-radius: 5px;
+    color: white;
+    font-weight: bold;
+    z-index: 9999;
+    animation: slideIn 0.3s ease;
+    max-width: 300px;
+}
+
+@keyframes slideIn {
+    from {
+        transform: translateX(400px);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+.notification-success {
+    background: #28a745;
+}
+
+.notification-error {
+    background: #dc3545;
+}
+
+.notification-info {
+    background: #667eea;
+}
+
+.notification-warning {
+    background: #ffc107;
+    color: #000;
+}
+
+.notification button {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+    padding: 0 5px;
+    margin-left: 10px;
+}
+
+/* Modal */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.7);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 10000;
+}
+
+.modal {
+    background: #1a1a2e;
+    border: 2px solid #667eea;
+    border-radius: 10px;
+    width: 90%;
+    max-width: 500px;
+    color: white;
+}
+
+.modal-header {
+    background: #667eea;
+    padding: 15px 20px;
+    border-radius: 8px 8px 0 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.modal-header h3 {
+    margin: 0;
+}
+
+.modal-close {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.modal-body {
+    padding: 20px;
+}
+
+.modal-footer {
+    padding: 15px 20px;
+    border-top: 1px solid #667eea;
+    display: flex;
+    gap: 10px;
+    justify-content: flex-end;
+}
+
+.modal-footer button {
+    padding: 8px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.btn-primary {
+    background: #667eea;
+    color: white;
+}
+
+.btn-primary:hover {
+    background: #5568d3;
+}
+
+.btn-secondary {
+    background: #6c757d;
+    color: white;
+}
+
+.btn-secondary:hover {
+    background: #5a6268;
+}
+
+/* Formulario */
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    color: #667eea;
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 8px 12px;
+    border: 1px solid #667eea;
+    border-radius: 4px;
+    background: rgba(0, 0, 0, 0.3);
+    color: white;
+    font-family: inherit;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: #999;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #764ba2;
+    box-shadow: 0 0 5px rgba(102, 126, 234, 0.5);
+}
+
+/* Tabs para secciones */
+.social-tabs {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #667eea;
+}
+
+.social-tab {
+    padding: 10px 15px;
+    background: none;
+    border: none;
+    color: #aaa;
+    cursor: pointer;
+    font-weight: bold;
+    border-bottom: 3px solid transparent;
+    transition: all 0.3s ease;
+}
+
+.social-tab:hover {
+    color: #667eea;
+}
+
+.social-tab.active {
+    color: #667eea;
+    border-bottom-color: #667eea;
+}
+
+.social-tab-content {
+    display: none;
+}
+
+.social-tab-content.active {
+    display: block;
+}
+
+/* Empty State */
+.empty-state {
+    text-align: center;
+    padding: 30px;
+    color: #aaa;
+}
+
+.empty-state i {
+    font-size: 2em;
+    margin-bottom: 10px;
+    color: #667eea;
+}
+
+.empty-state p {
+    margin: 10px 0;
+}
+
+/* Badge */
+.badge {
+    display: inline-block;
+    padding: 4px 8px;
+    border-radius: 12px;
+    font-size: 0.75em;
+    font-weight: bold;
+    margin-left: 5px;
+}
+
+.badge-pending {
+    background: #ffc107;
+    color: #000;
+}
+
+.badge-accepted {
+    background: #28a745;
+    color: white;
+}
+
+.badge-rejected {
+    background: #dc3545;
+    color: white;
+}
+
+.badge-expired {
+    background: #6c757d;
+    color: white;
+}
+
+.badge-leader {
+    background: #667eea;
+    color: white;
+}
+
+/* Loading */
+.loading {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    border: 3px solid rgba(102, 126, 234, 0.3);
+    border-radius: 50%;
+    border-top-color: #667eea;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+    .social-item {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .social-item-actions {
+        margin-left: 0;
+        margin-top: 10px;
+        width: 100%;
+    }
+
+    .social-item-actions button {
+        flex: 1;
+    }
+
+    .modal {
+        width: 95%;
+    }
+
+    .notification {
+        width: 90%;
+        right: 5%;
+    }
+}

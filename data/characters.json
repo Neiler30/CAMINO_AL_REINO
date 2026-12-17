@@ -1,0 +1,4694 @@
+[
+  {
+    "id": "peregrino",
+    "name": "Peregrino",
+    "title": "Curiosidad",
+    "bio": "Cada paso es una oportunidad para descubrir y aprender.",
+    "order": 0,
+    "initial": true,
+    "published": true,
+    "special": false,
+    "requirement": {
+      "type": "level",
+      "value": 1,
+      "label": "Disponible al comenzar"
+    },
+    "assets": {
+      "still": "imgs/mobile/characters/peregrino-still-v1.webp",
+      "portrait": "imgs/mobile/characters/peregrino-portrait-v1.webp",
+      "idle": "imgs/mobile/characters/peregrino-idle-v1.webp",
+      "walk": "imgs/mobile/characters/peregrino-walk-v1.webp",
+      "thumbnail": "imgs/mobile/characters/peregrino-portrait-v1.webp"
+    },
+    "period": 3600,
+    "breath": 0.004,
+    "times": [
+      2200,
+      550,
+      110,
+      700,
+      600,
+      350,
+      400,
+      1400
+    ],
+    "rarity": "common",
+    "pack": "Original",
+    "testament": "guia",
+    "category": "Guía",
+    "story": "Guía original del juego. Acompaña tus primeros pasos y te enseña a recorrer el mapa.",
+    "references": [],
+    "personality": "Entusiasta y curioso",
+    "voice": {
+      "status": "guía",
+      "key": "peregrino"
+    },
+    "roles": [
+      "playable"
+    ],
+    "production": "ready"
+  },
+  {
+    "id": "peregrina",
+    "name": "Peregrina",
+    "title": "Alegría",
+    "bio": "Con fe y curiosidad, siempre hay un nuevo camino.",
+    "order": 1,
+    "initial": true,
+    "published": true,
+    "special": false,
+    "requirement": {
+      "type": "level",
+      "value": 1,
+      "label": "Disponible al comenzar"
+    },
+    "assets": {
+      "still": "imgs/mobile/characters/peregrina-still-v1.webp",
+      "portrait": "imgs/mobile/characters/peregrina-portrait-v1.webp",
+      "idle": "imgs/mobile/characters/peregrina-idle-v1.webp",
+      "walk": "imgs/mobile/characters/peregrina-walk-v1.webp",
+      "thumbnail": "imgs/mobile/characters/peregrina-portrait-v1.webp"
+    },
+    "period": 3690,
+    "breath": 0.004,
+    "times": [
+      2230,
+      550,
+      110,
+      700,
+      600,
+      350,
+      400,
+      1400
+    ],
+    "rarity": "common",
+    "pack": "Original",
+    "testament": "guia",
+    "category": "Guía",
+    "story": "Guía original del juego. Presenta los primeros retos y te orienta al comenzar la aventura.",
+    "references": [],
+    "personality": "Cercana y observadora",
+    "voice": {
+      "status": "guía",
+      "key": "peregrina"
+    },
+    "roles": [
+      "playable"
+    ],
+    "production": "ready"
+  },
+  {
+    "id": "noe",
+    "name": "Noé",
+    "title": "Constancia",
+    "bio": "Construyó el arca con paciencia y confianza en Dios.",
+    "order": 2,
+    "initial": false,
+    "published": true,
+    "special": false,
+    "requirement": {
+      "type": "level",
+      "value": 12,
+      "label": "Alcanza el nivel 12 del Camino"
+    },
+    "assets": {
+      "still": "imgs/mobile/characters/noe-still-v1.webp",
+      "portrait": "imgs/mobile/characters/noe-portrait-v1.webp",
+      "idle": "imgs/mobile/characters/noe-idle-v1.webp",
+      "walk": "imgs/mobile/characters/noe-walk-v1.webp",
+      "thumbnail": "imgs/mobile/characters/noe-portrait-v1.webp"
+    },
+    "period": 3780,
+    "breath": 0.004,
+    "times": [
+      2260,
+      550,
+      110,
+      700,
+      600,
+      350,
+      400,
+      1400
+    ],
+    "rarity": "uncommon",
+    "pack": "Original",
+    "testament": "antiguo",
+    "category": "Patriarca",
+    "story": "Construyó el arca para salvar a su familia y a los animales. Después del diluvio, el arco en las nubes señaló el pacto de Dios con los seres vivos.",
+    "references": [
+      "Génesis 6–9"
+    ],
+    "personality": "Paciente y constante",
+    "voice": {
+      "status": "sin grabar"
+    },
+    "roles": [
+      "playable"
+    ],
+    "production": "ready"
+  },
+  {
+    "id": "abraham",
+    "name": "Abraham",
+    "title": "Fe",
+    "bio": "Siguió una promesa hacia una tierra desconocida.",
+    "order": 3,
+    "initial": false,
+    "published": true,
+    "special": false,
+    "requirement": {
+      "type": "level",
+      "value": 18,
+      "label": "Alcanza el nivel 18 del Camino"
+    },
+    "assets": {
+      "still": "imgs/mobile/characters/abraham-still-v1.webp",
+      "portrait": "imgs/mobile/characters/abraham-portrait-v1.webp",
+      "idle": "imgs/mobile/characters/abraham-idle-v1.webp",
+      "walk": "imgs/mobile/characters/abraham-walk-v1.webp",
+      "thumbnail": "imgs/mobile/characters/abraham-portrait-v1.webp"
+    },
+    "period": 3870,
+    "breath": 0.004,
+    "times": [
+      2290,
+      550,
+      110,
+      700,
+      600,
+      350,
+      400,
+      1400
+    ],
+    "rarity": "rare",
+    "pack": "Original",
+    "testament": "antiguo",
+    "category": "Patriarca",
+    "story": "Salió de su tierra hacia Canaán. Dios hizo un pacto con él y prometió que todas las familias de la tierra serían bendecidas por medio de él.",
+    "references": [
+      "Génesis 12, 15 y 17"
+    ],
+    "personality": "Acogedor y reflexivo",
+    "voice": {
+      "status": "sin grabar"
+    },
+    "roles": [
+      "playable"
+    ],
+    "production": "ready"
+  },
+  {
+    "id": "sara",
+    "name": "Sara",
+    "title": "Esperanza",
+    "bio": "La esperanza florece incluso cuando parece imposible.",
+    "order": 4,
+    "initial": false,
+    "published": true,
+    "special": false,
+    "requirement": {
+      "type": "level",
+      "value": 22,
+      "label": "Alcanza el nivel 22 del Camino"
+    },
+    "assets": {
+      "still": "imgs/mobile/characters/sara-still-v1.webp",
+      "portrait": "imgs/mobile/characters/sara-portrait-v1.webp",
+      "idle": "imgs/mobile/characters/sara-idle-v1.webp",
+      "walk": "imgs/mobile/characters/sara-walk-v1.webp",
+      "thumbnail": "imgs/mobile/characters/sara-portrait-v1.webp"
+    },
+    "period": 3960,
+    "breath": 0.004,
+    "times": [
+      2320,
+      550,
+      110,
+      700,
+      600,
+      350,
+      400,
+      1400
+    ],
+    "rarity": "rare",
+    "pack": "Original",
+    "testament": "antiguo",
+    "category": "Matriarca",
+    "story": "Cuando oyó que tendría un hijo en su vejez, se rio. Al nacer Isaac habló de la alegría que otros compartirían con ella.",
+    "references": [
+      "Génesis 18 y 21"
+    ],
+    "personality": "Espontánea y cálida",
+    "voice": {
+      "status": "sin grabar"
+    },
+    "roles": [
+      "playable"
+    ],
+    "production": "ready"
+  },
+  {
+    "id": "jose",
+    "name": "José, hijo de Jacob",
+    "title": "Perdón",
+    "bio": "Perdonó a sus hermanos y ayudó a su pueblo en tiempos difíciles.",
+    "order": 5,
+    "initial": false,
+    "published": true,
+    "special": false,
+    "requirement": {
+      "type": "level",
+      "value": 31,
+      "label": "Alcanza el nivel 31 del Camino"
+    },
+    "assets": {
+      "still": "imgs/mobile/characters/jose-still-v1.webp",
+      "portrait": "imgs/mobile/characters/jose-portrait-v1.webp",
+      "idle": "imgs/mobile/characters/jose-idle-v1.webp",
+      "walk": "imgs/mobile/characters/jose-walk-v1.webp",
+      "thumbnail": "imgs/mobile/characters/jose-portrait-v1.webp"
+    },
+    "period": 4050,
+    "breath": 0.004,
+    "times": [
+      2350,
+      550,
+      110,
+      700,
+      600,
+      350,
+      400,
+      1400
+    ],
+    "rarity": "rare",
+    "pack": "Original",
+    "testament": "antiguo",
+    "category": "Patriarca",
+    "story": "Vendido por sus hermanos, llegó a administrar las reservas de Egipto. En medio del hambre se dio a conocer a su familia y dispuso su sustento.",
+    "references": [
+      "Génesis 37, 41 y 45"
+    ],
+    "personality": "Previsor y conciliador",
+    "voice": {
+      "status": "sin grabar"
+    },
+    "roles": [
+      "playable"
+    ],
+    "production": "ready"
+  },
+  {
+    "id": "moises",
+    "name": "Moisés",
+    "title": "Liderazgo",
+    "bio": "Guio a su pueblo por el desierto con fe y valentía.",
+    "order": 6,
+    "initial": false,
+    "published": true,
+    "special": false,
+    "requirement": {
+      "type": "level",
+      "value": 61,
+      "label": "Alcanza el nivel 61 del Camino"
+    },
+    "assets": {
+      "still": "imgs/mobile/characters/moises-still-v1.webp",
+      "portrait": "imgs/mobile/characters/moises-portrait-v1.webp",
+      "idle": "imgs/mobile/characters/moises-idle-v1.webp",
+      "walk": "imgs/mobile/characters/moises-walk-v1.webp",
+      "thumbnail": "imgs/mobile/characters/moises-portrait-v1.webp"
+    },
+    "period": 4140,
+    "breath": 0.004,
+    "times": [
+      2380,
+      550,
+      110,
+      700,
+      600,
+      350,
+      400,
+      1400
+    ],
+    "rarity": "uncommon",
+    "pack": "Original",
+    "testament": "antiguo",
+    "category": "Profeta",
+    "story": "Dios lo llamó desde la zarza para sacar a Israel de Egipto. En el Sinaí comunicó al pueblo las palabras del pacto.",
+    "references": [
+      "Éxodo 3, 14 y 19"
+    ],
+    "personality": "Sereno y firme",
+    "voice": {
+      "status": "sin grabar"
+    },
+    "roles": [
+      "playable"
+    ],
+    "production": "ready"
+  },
+  {
+    "id": "josue",
+    "name": "Josué",
+    "title": "Valentía",
+    "bio": "Animó al pueblo a avanzar hacia la tierra prometida.",
+    "order": 7,
+    "initial": false,
+    "published": true,
+    "special": false,
+    "requirement": {
+      "type": "level",
+      "value": 181,
+      "label": "Alcanza el nivel 181 del Camino"
+    },
+    "assets": {
+      "still": "imgs/mobile/characters/josue-still-v1.webp",
+      "portrait": "imgs/mobile/characters/josue-portrait-v1.webp",
+      "idle": "imgs/mobile/characters/josue-idle-v1.webp",
+      "walk": "imgs/mobile/characters/josue-walk-v1.webp",
+      "thumbnail": "imgs/mobile/characters/josue-portrait-v1.webp"
+    },
+    "period": 4230,
+    "breath": 0.004,
+    "times": [
+      2410,
+      550,
+      110,
+      700,
+      600,
+      350,
+      400,
+      1400
+    ],
+    "rarity": "rare",
+    "pack": "Original",
+    "testament": "antiguo",
+    "category": "Líder de Israel",
+    "story": "Sucedió a Moisés y dirigió el cruce del Jordán. Al final de su vida reunió al pueblo en Siquem para renovar el pacto.",
+    "references": [
+      "Josué 1–4 y 24"
+    ],
+    "personality": "Decidido y alentador",
+    "voice": {
+      "status": "sin grabar"
+    },
+    "roles": [
+      "playable"
+    ],
+    "production": "ready"
+  },
+  {
+    "id": "rut",
+    "name": "Rut",
+    "title": "Lealtad",
+    "bio": "Acompañó a Noemí con lealtad y un corazón generoso.",
+    "order": 8,
+    "initial": false,
+    "published": true,
+    "special": false,
+    "requirement": {
+      "type": "level",
+      "value": 241,
+      "label": "Alcanza el nivel 241 del Camino"
+    },
+    "assets": {
+      "still": "imgs/mobile/characters/rut-still-v1.webp",
+      "portrait": "imgs/mobile/characters/rut-portrait-v1.webp",
+      "idle": "imgs/mobile/characters/rut-idle-v1.webp",
+      "walk": "imgs/mobile/characters/rut-walk-v1.webp",
+      "thumbnail": "imgs/mobile/characters/rut-portrait-v1.webp"
+    },
+    "period": 4320,
+    "breath": 0.004,
+    "times": [
+      2440,
+      550,
+      110,
+      700,
+      600,
+      350,
+      400,
+      1400
+    ],
+    "rarity": "uncommon",
+    "pack": "Original",
+    "testament": "antiguo",
+    "category": "Familia de David",
+    "story": "Dejó Moab para acompañar a Noemí hasta Belén. Recogió espigas en los campos de Booz y fue bisabuela de David.",
+    "references": [
+      "Rut 1–4"
+    ],
+    "personality": "Leal y trabajadora",
+    "voice": {
+      "status": "sin grabar"
+    },
+    "roles": [
+      "playable"
+    ],
+    "production": "ready"
+  },
+  {
+    "id": "david",
+    "name": "David",
+    "title": "Coraje",
+    "bio": "De pastor a rey: el valor también nace en los pequeños.",
+    "order": 9,
+    "initial": false,
+    "published": true,
+    "special": false,
+    "requirement": {
+      "type": "level",
+      "value": 271,
+      "label": "Alcanza el nivel 271 del Camino"
+    },
+    "assets": {
+      "still": "imgs/mobile/characters/david-still-v1.webp",
+      "portrait": "imgs/mobile/characters/david-portrait-v1.webp",
+      "idle": "imgs/mobile/characters/david-idle-v1.webp",
+      "walk": "imgs/mobile/characters/david-walk-v1.webp",
+      "thumbnail": "imgs/mobile/characters/david-portrait-v1.webp"
+    },
+    "period": 4410,
+    "breath": 0.004,
+    "times": [
+      2470,
+      550,
+      110,
+      700,
+      600,
+      350,
+      400,
+      1400
+    ],
+    "rarity": "epic",
+    "pack": "Original",
+    "testament": "antiguo",
+    "category": "Rey",
+    "story": "Samuel lo ungió cuando aún cuidaba ovejas. Llegó a reinar sobre todo Israel y estableció su capital en Jerusalén.",
+    "references": [
+      "1 Samuel 16 y 2 Samuel 5–7"
+    ],
+    "personality": "Expresivo y musical",
+    "voice": {
+      "status": "sin grabar"
+    },
+    "roles": [
+      "playable"
+    ],
+    "production": "ready"
+  },
+  {
+    "id": "salomon",
+    "name": "Salomón",
+    "title": "Sabiduría",
+    "bio": "Pidió sabiduría para gobernar con justicia.",
+    "order": 10,
+    "initial": false,
+    "published": true,
+    "special": false,
+    "requirement": {
+      "type": "level",
+      "value": 331,
+      "label": "Alcanza el nivel 331 del Camino"
+    },
+    "assets": {
+      "still": "imgs/mobile/characters/salomon-still-v1.webp",
+      "portrait": "imgs/mobile/characters/salomon-portrait-v1.webp",
+      "idle": "imgs/mobile/characters/salomon-idle-v1.webp",
+      "walk": "imgs/mobile/characters/salomon-walk-v1.webp",
+      "thumbnail": "imgs/mobile/characters/salomon-portrait-v1.webp"
+    },
+    "period": 4500,
+    "breath": 0.004,
+    "times": [
+      2500,
+      550,
+      110,
+      700,
+      600,
+      350,
+      400,
+      1400
+    ],
+    "rarity": "legendary",
+    "pack": "Original",
+    "testament": "antiguo",
+    "category": "Rey",
+    "story": "Pidió discernimiento para juzgar a su pueblo. Al dedicar el templo de Jerusalén reconoció que ni los cielos podían contener a Dios.",
+    "references": [
+      "1 Reyes 3 y 8"
+    ],
+    "personality": "Analítico y pausado",
+    "voice": {
+      "status": "sin grabar"
+    },
+    "roles": [
+      "playable"
+    ],
+    "production": "ready"
+  },
+  {
+    "id": "ester",
+    "name": "Ester",
+    "title": "Determinación",
+    "bio": "Defendió a su pueblo con una decisión valiente.",
+    "order": 11,
+    "initial": false,
+    "published": true,
+    "special": false,
+    "requirement": {
+      "type": "level",
+      "value": 511,
+      "label": "Alcanza el nivel 511 del Camino"
+    },
+    "assets": {
+      "still": "imgs/mobile/characters/ester-still-v1.webp",
+      "portrait": "imgs/mobile/characters/ester-portrait-v1.webp",
+      "idle": "imgs/mobile/characters/ester-idle-v1.webp",
+      "walk": "imgs/mobile/characters/ester-walk-v1.webp",
+      "thumbnail": "imgs/mobile/characters/ester-portrait-v1.webp"
+    },
+    "period": 4590,
+    "breath": 0.004,
+    "times": [
+      2530,
+      550,
+      110,
+      700,
+      600,
+      350,
+      400,
+      1400
+    ],
+    "rarity": "rare",
+    "pack": "Original",
+    "testament": "antiguo",
+    "category": "Reina",
+    "story": "Pidió a los judíos de Susa que ayunaran. Arriesgó su vida al entrar ante el rey y denunció el plan de Amán contra su pueblo.",
+    "references": [
+      "Ester 4–8"
+    ],
+    "personality": "Prudente y resuelta",
+    "voice": {
+      "status": "sin grabar"
+    },
+    "roles": [
+      "playable"
+    ],
+    "production": "ready"
+  },
+  {
+    "id": "daniel",
+    "name": "Daniel",
+    "title": "Fidelidad",
+    "bio": "Mantuvo su fe incluso en el foso de los leones.",
+    "order": 12,
+    "initial": false,
+    "published": true,
+    "special": false,
+    "requirement": {
+      "type": "level",
+      "value": 811,
+      "label": "Alcanza el nivel 811 del Camino"
+    },
+    "assets": {
+      "still": "imgs/mobile/characters/daniel-still-v1.webp",
+      "portrait": "imgs/mobile/characters/daniel-portrait-v1.webp",
+      "idle": "imgs/mobile/characters/daniel-idle-v1.webp",
+      "walk": "imgs/mobile/characters/daniel-walk-v1.webp",
+      "thumbnail": "imgs/mobile/characters/daniel-portrait-v1.webp"
+    },
+    "period": 4680,
+    "breath": 0.004,
+    "times": [
+      2560,
+      550,
+      110,
+      700,
+      600,
+      350,
+      400,
+      1400
+    ],
+    "rarity": "epic",
+    "pack": "Original",
+    "testament": "antiguo",
+    "category": "Exilio",
+    "story": "Sirvió en la corte durante el exilio. Siguió orando incluso cuando un decreto lo prohibió y fue librado del foso de los leones.",
+    "references": [
+      "Daniel 1, 2 y 6"
+    ],
+    "personality": "Disciplinado y atento",
+    "voice": {
+      "status": "sin grabar"
+    },
+    "roles": [
+      "playable"
+    ],
+    "production": "ready"
+  },
+  {
+    "id": "maria",
+    "name": "María, madre de Jesús",
+    "title": "Confianza",
+    "bio": "Respondió con confianza y un corazón dispuesto.",
+    "order": 13,
+    "initial": false,
+    "published": true,
+    "special": false,
+    "requirement": {
+      "type": "level",
+      "value": 1201,
+      "label": "Alcanza el nivel 1201 del Camino"
+    },
+    "assets": {
+      "still": "imgs/mobile/characters/maria-still-v1.webp",
+      "portrait": "imgs/mobile/characters/maria-portrait-v1.webp",
+      "idle": "imgs/mobile/characters/maria-idle-v1.webp",
+      "walk": "imgs/mobile/characters/maria-walk-v1.webp",
+      "thumbnail": "imgs/mobile/characters/maria-portrait-v1.webp"
+    },
+    "period": 4770,
+    "breath": 0.004,
+    "times": [
+      2590,
+      550,
+      110,
+      700,
+      600,
+      350,
+      400,
+      1400
+    ],
+    "rarity": "epic",
+    "pack": "Original",
+    "testament": "nuevo",
+    "category": "Familia de Jesús",
+    "story": "Recibió el anuncio del nacimiento de Jesús y visitó a Elisabet. Tras la ascensión se reunió en oración con los discípulos.",
+    "references": [
+      "Lucas 1–2 y Hechos 1:14"
+    ],
+    "personality": "Contemplativa y cercana",
+    "voice": {
+      "status": "sin grabar"
+    },
+    "roles": [
+      "playable"
+    ],
+    "production": "ready"
+  },
+  {
+    "id": "pedro",
+    "name": "Pedro",
+    "title": "Perseverancia",
+    "bio": "Un pescador que aprendió a perseverar y compartir la fe.",
+    "order": 14,
+    "initial": false,
+    "published": true,
+    "special": false,
+    "requirement": {
+      "type": "level",
+      "value": 1321,
+      "label": "Alcanza el nivel 1321 del Camino"
+    },
+    "assets": {
+      "still": "imgs/mobile/characters/pedro-still-v1.webp",
+      "portrait": "imgs/mobile/characters/pedro-portrait-v1.webp",
+      "idle": "imgs/mobile/characters/pedro-idle-v1.webp",
+      "walk": "imgs/mobile/characters/pedro-walk-v1.webp",
+      "thumbnail": "imgs/mobile/characters/pedro-portrait-v1.webp"
+    },
+    "period": 4860,
+    "breath": 0.004,
+    "times": [
+      2620,
+      550,
+      110,
+      700,
+      600,
+      350,
+      400,
+      1400
+    ],
+    "rarity": "epic",
+    "pack": "Original",
+    "testament": "nuevo",
+    "category": "Apóstol",
+    "story": "Dejó las redes para seguir a Jesús. Después de negarlo, recibió la tarea de cuidar de su rebaño y habló a la multitud en Pentecostés.",
+    "references": [
+      "Lucas 5, Juan 21 y Hechos 2"
+    ],
+    "personality": "Directo y entusiasta",
+    "voice": {
+      "status": "sin grabar"
+    },
+    "roles": [
+      "playable"
+    ],
+    "production": "ready"
+  },
+  {
+    "id": "pablo",
+    "name": "Pablo",
+    "title": "Servicio",
+    "bio": "Recorrió muchos caminos para compartir un mensaje de esperanza.",
+    "order": 15,
+    "initial": false,
+    "published": true,
+    "special": false,
+    "requirement": {
+      "type": "level",
+      "value": 1351,
+      "label": "Alcanza el nivel 1351 del Camino"
+    },
+    "assets": {
+      "still": "imgs/mobile/characters/pablo-still-v1.webp",
+      "portrait": "imgs/mobile/characters/pablo-portrait-v1.webp",
+      "idle": "imgs/mobile/characters/pablo-idle-v1.webp",
+      "walk": "imgs/mobile/characters/pablo-walk-v1.webp",
+      "thumbnail": "imgs/mobile/characters/pablo-portrait-v1.webp"
+    },
+    "period": 4950,
+    "breath": 0.004,
+    "times": [
+      2650,
+      550,
+      110,
+      700,
+      600,
+      350,
+      400,
+      1400
+    ],
+    "rarity": "legendary",
+    "pack": "Original",
+    "testament": "nuevo",
+    "category": "Apóstol",
+    "story": "Perseguía a la iglesia cuando se encontró con Jesús camino a Damasco. Más tarde viajó para anunciar el evangelio y formar comunidades.",
+    "references": [
+      "Hechos 9, 13 y 16"
+    ],
+    "personality": "Enérgico y didáctico",
+    "voice": {
+      "status": "sin grabar"
+    },
+    "roles": [
+      "playable"
+    ],
+    "production": "ready"
+  },
+  {
+    "id": "adan",
+    "name": "Adán",
+    "title": "Cuidado",
+    "bio": "Recibió la tarea de cultivar el jardín.",
+    "order": 16,
+    "initial": false,
+    "special": false,
+    "published": true,
+    "assets": {
+      "still": "imgs/mobile/characters/adan-still-v1.webp",
+      "portrait": "imgs/mobile/characters/adan-portrait-v1.webp",
+      "idle": "imgs/mobile/characters/adan-idle-v1.webp",
+      "thumbnail": "imgs/mobile/characters/adan-portrait-v1.webp"
+    },
+    "requirement": {
+      "type": "milestone",
+      "label": "Supera 16 niveles de Génesis",
+      "value": 16,
+      "condition": {
+        "metric": "book.genesis.levels",
+        "value": 16
+      }
+    },
+    "period": 3732,
+    "breath": 0.004,
+    "times": [
+      1608,
+      450,
+      115,
+      630,
+      330,
+      670,
+      295,
+      850
+    ],
+    "rarity": "rare",
+    "pack": "Patriarcas y Pentateuco",
+    "testament": "antiguo",
+    "category": "Orígenes",
+    "story": "Dios lo formó del polvo y le dio aliento de vida. En el jardín recibió tanto una responsabilidad como un límite. Después de desobedecer salió del Edén.",
+    "references": [
+      "Génesis 2–3"
+    ],
+    "personality": "Curioso y atento",
+    "voice": {
+      "status": "sin grabar"
+    },
+    "roles": [
+      "playable"
+    ],
+    "production": "ready"
+  },
+  {
+    "id": "eva",
+    "name": "Eva",
+    "title": "Vida",
+    "bio": "Adán la llamó madre de todos los vivientes.",
+    "order": 17,
+    "initial": false,
+    "special": false,
+    "published": true,
+    "assets": {
+      "still": "imgs/mobile/characters/eva-still-v1.webp",
+      "portrait": "imgs/mobile/characters/eva-portrait-v1.webp",
+      "idle": "imgs/mobile/characters/eva-idle-v1.webp",
+      "thumbnail": "imgs/mobile/characters/eva-portrait-v1.webp"
+    },
+    "requirement": {
+      "type": "milestone",
+      "label": "Consigue 45 estrellas en Génesis",
+      "value": 45,
+      "condition": {
+        "metric": "book.genesis.stars",
+        "value": 45
+      }
+    },
+    "period": 3859,
+    "breath": 0.004,
+    "times": [
+      1621,
+      450,
+      115,
+      740,
+      330,
+      745,
+      295,
+      850
+    ],
+    "rarity": "rare",
+    "pack": "Patriarcas y Pentateuco",
+    "testament": "antiguo",
+    "category": "Orígenes",
+    "story": "El relato describe cómo Dios formó a la mujer y la presentó al hombre. Ambos comieron del fruto prohibido. Fuera del jardín, Eva dio a luz a Caín, Abel y Set.",
+    "references": [
+      "Génesis 2–4"
+    ],
+    "personality": "Observadora y expresiva",
+    "voice": {
+      "status": "sin grabar"
+    },
+    "roles": [
+      "playable"
+    ],
+    "production": "ready"
+  },
+  {
+    "id": "abel",
+    "name": "Abel",
+    "title": "Entrega",
+    "bio": "Presentó una ofrenda de su rebaño.",
+    "order": 18,
+    "initial": false,
+    "special": false,
+    "published": true,
+    "assets": {
+      "still": "imgs/mobile/characters/abel-still-v1.webp",
+      "portrait": "imgs/mobile/characters/abel-portrait-v1.webp",
+      "idle": "imgs/mobile/characters/abel-idle-v1.webp",
+      "thumbnail": "imgs/mobile/characters/abel-portrait-v1.webp"
+    },
+    "requirement": {
+      "type": "milestone",
+      "label": "Supera 4 niveles de Génesis",
+      "value": 4,
+      "condition": {
+        "metric": "book.genesis.levels",
+        "value": 4
+      }
+    },
+    "period": 3986,
+    "breath": 0.004,
+    "times": [
+      1634,
+      450,
+      115,
+      850,
+      330,
+      820,
+      295,
+      850
+    ],
+    "rarity": "uncommon",
+    "pack": "Patriarcas y Pentateuco",
+    "testament": "antiguo",
+    "category": "Pastor",
+    "story": "Mientras Caín cultivaba la tierra, Abel pastoreaba ovejas. Hebreos recuerda su ofrenda como un acto de fe y afirma que su testimonio perdura.",
+    "references": [
+      "Génesis 4:1–10 y Hebreos 11:4"
+    ],
+    "personality": "Dulce y servicial",
+    "voice": {
+      "status": "sin grabar"
+    },
+    "roles": [
+      "playable"
+    ],
+    "production": "ready"
+  },
+  {
+    "id": "isaac",
+    "name": "Isaac",
+    "title": "Paz",
+    "bio": "Volvió a abrir los pozos de su padre.",
+    "order": 19,
+    "initial": false,
+    "special": false,
+    "published": true,
+    "assets": {
+      "still": "imgs/mobile/characters/isaac-still-v1.webp",
+      "portrait": "imgs/mobile/characters/isaac-portrait-v1.webp",
+      "idle": "imgs/mobile/characters/isaac-idle-v1.webp",
+      "thumbnail": "imgs/mobile/characters/isaac-portrait-v1.webp"
+    },
+    "requirement": {
+      "type": "milestone",
+      "label": "Supera 24 niveles de Génesis",
+      "value": 24,
+      "condition": {
+        "metric": "book.genesis.levels",
+        "value": 24
+      }
+    },
+    "period": 4113,
+    "breath": 0.004,
+    "times": [
+      1647,
+      450,
+      115,
+      960,
+      330,
+      895,
+      295,
+      850
+    ],
+    "rarity": "rare",
+    "pack": "Patriarcas y Pentateuco",
+    "testament": "antiguo",
+    "category": "Patriarca",
+    "story": "Hijo de Abraham y Sara, afrontó disputas por el agua en Gerar. Tras dejar dos pozos en conflicto, encontró espacio en Rehobot y más tarde pactó con Abimelec.",
+    "references": [
+      "Génesis 21–27"
+    ],
+    "personality": "Tranquilo y conciliador",
+    "voice": {
+      "status": "sin grabar"
+    },
+    "roles": [
+      "playable"
+    ],
+    "production": "ready"
+  },
+  {
+    "id": "rebeca",
+    "name": "Rebeca",
+    "title": "Hospitalidad",
+    "bio": "Ofreció agua al viajero y a sus camellos.",
+    "order": 20,
+    "initial": false,
+    "special": false,
+    "published": true,
+    "assets": {
+      "still": "imgs/mobile/characters/rebeca-still-v1.webp",
+      "portrait": "imgs/mobile/characters/rebeca-portrait-v1.webp",
+      "idle": "imgs/mobile/characters/rebeca-idle-v1.webp",
+      "thumbnail": "imgs/mobile/characters/rebeca-portrait-v1.webp"
+    },
+    "requirement": {
+      "type": "milestone",
+      "label": "Supera 9 niveles de Génesis",
+      "value": 9,
+      "condition": {
+        "metric": "book.genesis.levels",
+        "value": 9
+      }
+    },
+    "period": 4240,
+    "breath": 0.004,
+    "times": [
+      1660,
+      450,
+      115,
+      520,
+      330,
+      970,
+      295,
+      850
+    ],
+    "rarity": "uncommon",
+    "pack": "Patriarcas y Pentateuco",
+    "testament": "antiguo",
+    "category": "Matriarca",
+    "story": "Junto al pozo conoció al siervo de Abraham. Cuando su familia le preguntó si viajaría con él, aceptó. Fue esposa de Isaac y madre de Esaú y Jacob.",
+    "references": [
+      "Génesis 24–27"
+    ],
+    "personality": "Diligente y decidida",
+    "voice": {
+      "status": "sin grabar"
+    },
+    "roles": [
+      "playable"
+    ],
+    "production": "ready"
+  },
+  {
+    "id": "jacob",
+    "name": "Jacob",
+    "title": "Perseverancia",
+    "bio": "Volvió a encontrarse con Esaú tras años lejos de casa.",
+    "order": 21,
+    "initial": false,
+    "special": false,
+    "published": true,
+    "assets": {
+      "still": "imgs/mobile/characters/jacob-still-v1.webp",
+      "portrait": "imgs/mobile/characters/jacob-portrait-v1.webp",
+      "idle": "imgs/mobile/characters/jacob-idle-v1.webp",
+      "thumbnail": "imgs/mobile/characters/jacob-portrait-v1.webp"
+    },
+    "requirement": {
+      "type": "milestone",
+      "label": "Consigue 80 estrellas en Génesis",
+      "value": 80,
+      "condition": {
+        "metric": "book.genesis.stars",
+        "value": 80
+      }
+    },
+    "period": 4367,
+    "breath": 0.004,
+    "times": [
+      1673,
+      450,
+      115,
+      630,
+      330,
+      520,
+      295,
+      850
+    ],
+    "rarity": "epic",
+    "pack": "Patriarcas y Pentateuco",
+    "testament": "antiguo",
+    "category": "Patriarca",
+    "story": "Huyó después de recibir la bendición de su hermano. Al regresar luchó hasta el amanecer y recibió el nombre de Israel. Esaú corrió a abrazarlo.",
+    "references": [
+      "Génesis 25–35"
+    ],
+    "personality": "Intenso y perseverante",
+    "voice": {
+      "status": "sin grabar"
+    },
+    "roles": [
+      "playable"
+    ],
+    "production": "ready"
+  },
+  {
+    "id": "raquel",
+    "name": "Raquel",
+    "title": "Esperanza",
+    "bio": "Cuidaba las ovejas de su padre Labán.",
+    "order": 22,
+    "initial": false,
+    "special": false,
+    "published": true,
+    "assets": {
+      "still": "imgs/mobile/characters/raquel-still-v1.webp",
+      "portrait": "imgs/mobile/characters/raquel-portrait-v1.webp",
+      "idle": "imgs/mobile/characters/raquel-idle-v1.webp",
+      "thumbnail": "imgs/mobile/characters/raquel-portrait-v1.webp"
+    },
+    "requirement": {
+      "type": "milestone",
+      "label": "Supera 12 niveles de Génesis",
+      "value": 12,
+      "condition": {
+        "metric": "book.genesis.levels",
+        "value": 12
+      }
+    },
+    "period": 4494,
+    "breath": 0.004,
+    "times": [
+      1686,
+      450,
+      115,
+      740,
+      330,
+      595,
+      295,
+      850
+    ],
+    "rarity": "uncommon",
+    "pack": "Patriarcas y Pentateuco",
+    "testament": "antiguo",
+    "category": "Matriarca",
+    "story": "Conoció a Jacob al llegar al pozo con el rebaño. El relato sigue la rivalidad entre las hermanas Raquel y Lea y el nacimiento de José y Benjamín.",
+    "references": [
+      "Génesis 29–30 y 35"
+    ],
+    "personality": "Vivaz y afectuosa",
+    "voice": {
+      "status": "sin grabar"
+    },
+    "roles": [
+      "playable"
+    ],
+    "production": "ready"
+  },
+  {
+    "id": "aaron",
+    "name": "Aarón",
+    "title": "Servicio",
+    "bio": "Fue portavoz de Moisés y sacerdote de Israel.",
+    "order": 23,
+    "initial": false,
+    "special": false,
+    "published": true,
+    "assets": {
+      "still": "imgs/mobile/characters/aaron-still-v1.webp",
+      "portrait": "imgs/mobile/characters/aaron-portrait-v1.webp",
+      "idle": "imgs/mobile/characters/aaron-idle-v1.webp",
+      "thumbnail": "imgs/mobile/characters/aaron-portrait-v1.webp"
+    },
+    "requirement": {
+      "type": "milestone",
+      "label": "Completa Levítico",
+      "value": 30,
+      "condition": {
+        "metric": "book.leviticus.levels",
+        "value": 30
+      }
+    },
+    "period": 4621,
+    "breath": 0.004,
+    "times": [
+      1699,
+      450,
+      115,
+      850,
+      330,
+      670,
+      295,
+      850
+    ],
+    "rarity": "rare",
+    "pack": "Patriarcas y Pentateuco",
+    "testament": "antiguo",
+    "category": "Sacerdote",
+    "story": "Acompañó a su hermano ante el faraón. Levítico relata cómo él y sus hijos fueron consagrados para servir a la comunidad en el santuario.",
+    "references": [
+      "Éxodo 4 y 28, Levítico 8–9"
+    ],
+    "personality": "Solemne y acogedor",
+    "voice": {
+      "status": "sin grabar"
+    },
+    "roles": [
+      "playable"
+    ],
+    "production": "ready"
+  },
+  {
+    "id": "miriam",
+    "name": "Miriam",
+    "title": "Alabanza",
+    "bio": "Guio con su pandero el canto de las mujeres.",
+    "order": 24,
+    "initial": false,
+    "special": false,
+    "published": true,
+    "assets": {
+      "still": "imgs/mobile/characters/miriam-still-v1.webp",
+      "portrait": "imgs/mobile/characters/miriam-portrait-v1.webp",
+      "idle": "imgs/mobile/characters/miriam-idle-v1.webp",
+      "thumbnail": "imgs/mobile/characters/miriam-portrait-v1.webp"
+    },
+    "requirement": {
+      "type": "milestone",
+      "label": "Consigue 65 estrellas en Éxodo",
+      "value": 65,
+      "condition": {
+        "metric": "book.exodus.stars",
+        "value": 65
+      }
+    },
+    "period": 4748,
+    "breath": 0.004,
+    "times": [
+      1712,
+      450,
+      115,
+      960,
+      330,
+      745,
+      295,
+      850
+    ],
+    "rarity": "rare",
+    "pack": "Patriarcas y Pentateuco",
+    "testament": "antiguo",
+    "category": "Profetisa",
+    "story": "Tras cruzar el mar, dirigió la celebración de la victoria de Dios. Números también cuenta su conflicto con Moisés y la espera del pueblo hasta su regreso.",
+    "references": [
+      "Éxodo 15:20–21 y Números 12"
+    ],
+    "personality": "Rítmica y expresiva",
+    "voice": {
+      "status": "sin grabar"
+    },
+    "roles": [
+      "playable"
+    ],
+    "production": "ready"
+  },
+  {
+    "id": "debora",
+    "name": "Débora",
+    "title": "Discernimiento",
+    "bio": "Israel acudía a ella para resolver disputas.",
+    "order": 25,
+    "initial": false,
+    "special": false,
+    "published": true,
+    "assets": {
+      "still": "imgs/mobile/characters/debora-still-v1.webp",
+      "portrait": "imgs/mobile/characters/debora-portrait-v1.webp",
+      "idle": "imgs/mobile/characters/debora-idle-v1.webp",
+      "thumbnail": "imgs/mobile/characters/debora-portrait-v1.webp"
+    },
+    "requirement": {
+      "type": "milestone",
+      "label": "Consigue 84 estrellas en Jueces",
+      "value": 84,
+      "condition": {
+        "metric": "book.judges.stars",
+        "value": 84
+      }
+    },
+    "period": 4875,
+    "breath": 0.004,
+    "times": [
+      1725,
+      450,
+      115,
+      520,
+      330,
+      820,
+      295,
+      850
+    ],
+    "rarity": "epic",
+    "pack": "Históricos",
+    "testament": "antiguo",
+    "category": "Jueza y profetisa",
+    "story": "Ejercía como jueza bajo una palmera. Convocó a Barac, lo acompañó y, tras la victoria, ambos cantaron sobre quienes acudieron en ayuda del pueblo.",
+    "references": [
+      "Jueces 4–5"
+    ],
+    "personality": "Firme y elocuente",
+    "voice": {
+      "status": "sin grabar"
+    },
+    "roles": [
+      "playable"
+    ],
+    "production": "ready"
+  },
+  {
+    "id": "gedeon",
+    "name": "Gedeón",
+    "title": "Confianza",
+    "bio": "Fue llamado mientras protegía la cosecha.",
+    "order": 26,
+    "initial": false,
+    "special": false,
+    "published": true,
+    "assets": {
+      "still": "imgs/mobile/characters/gedeon-still-v1.webp",
+      "portrait": "imgs/mobile/characters/gedeon-portrait-v1.webp",
+      "idle": "imgs/mobile/characters/gedeon-idle-v1.webp",
+      "thumbnail": "imgs/mobile/characters/gedeon-portrait-v1.webp"
+    },
+    "requirement": {
+      "type": "milestone",
+      "label": "Supera 20 niveles de Jueces",
+      "value": 20,
+      "condition": {
+        "metric": "book.judges.levels",
+        "value": 20
+      }
+    },
+    "period": 5002,
+    "breath": 0.004,
+    "times": [
+      1738,
+      450,
+      115,
+      630,
+      330,
+      895,
+      295,
+      850
+    ],
+    "rarity": "rare",
+    "pack": "Históricos",
+    "testament": "antiguo",
+    "category": "Juez",
+    "story": "Preguntó cómo podría liberar a Israel. Dios redujo el grupo que lo acompañaba para que el pueblo no atribuyera la victoria a su propia fuerza.",
+    "references": [
+      "Jueces 6–8"
+    ],
+    "personality": "Cauto e inquisitivo",
+    "voice": {
+      "status": "sin grabar"
+    },
+    "roles": [
+      "playable"
+    ],
+    "production": "ready"
+  },
+  {
+    "id": "sanson",
+    "name": "Sansón",
+    "title": "Fuerza",
+    "bio": "Su historia enfrenta su vocación con sus decisiones.",
+    "order": 27,
+    "initial": false,
+    "special": false,
+    "published": true,
+    "assets": {
+      "still": "imgs/mobile/characters/sanson-still-v1.webp",
+      "portrait": "imgs/mobile/characters/sanson-portrait-v1.webp",
+      "idle": "imgs/mobile/characters/sanson-idle-v1.webp",
+      "thumbnail": "imgs/mobile/characters/sanson-portrait-v1.webp"
+    },
+    "requirement": {
+      "type": "milestone",
+      "label": "Completa Jueces · Consigue 75 estrellas en Jueces",
+      "value": 100,
+      "condition": {
+        "all": [
+          {
+            "metric": "book.judges.levels",
+            "value": 30
+          },
+          {
+            "metric": "book.judges.stars",
+            "value": 75
+          }
+        ]
+      }
+    },
+    "period": 3429,
+    "breath": 0.004,
+    "times": [
+      1751,
+      450,
+      115,
+      740,
+      330,
+      970,
+      295,
+      850
+    ],
+    "rarity": "epic",
+    "pack": "Históricos",
+    "testament": "antiguo",
+    "category": "Juez",
+    "story": "Consagrado desde antes de nacer, comenzó a liberar a Israel de los filisteos. Al final, privado de su fuerza, pidió a Dios que lo recordara.",
+    "references": [
+      "Jueces 13–16"
+    ],
+    "personality": "Impulsivo y enérgico",
+    "voice": {
+      "status": "sin grabar"
+    },
+    "roles": [
+      "playable"
+    ],
+    "production": "ready"
+  },
+  {
+    "id": "noemi",
+    "name": "Noemí",
+    "title": "Consuelo",
+    "bio": "Regresó a Belén acompañada por Rut.",
+    "order": 28,
+    "initial": false,
+    "special": false,
+    "published": true,
+    "assets": {
+      "still": "imgs/mobile/characters/noemi-still-v1.webp",
+      "portrait": "imgs/mobile/characters/noemi-portrait-v1.webp",
+      "idle": "imgs/mobile/characters/noemi-idle-v1.webp",
+      "thumbnail": "imgs/mobile/characters/noemi-portrait-v1.webp"
+    },
+    "requirement": {
+      "type": "milestone",
+      "label": "Supera 5 niveles de Rut",
+      "value": 5,
+      "condition": {
+        "metric": "book.ruth.levels",
+        "value": 5
+      }
+    },
+    "period": 3556,
+    "breath": 0.004,
+    "times": [
+      1764,
+      450,
+      115,
+      850,
+      330,
+      520,
+      295,
+      850
+    ],
+    "rarity": "uncommon",
+    "pack": "Históricos",
+    "testament": "antiguo",
+    "category": "Familia de David",
+    "story": "Después de perder a su esposo y a sus hijos, volvió a su tierra expresando su dolor. El libro termina con sus vecinas celebrando el nacimiento de Obed.",
+    "references": [
+      "Rut 1–4"
+    ],
+    "personality": "Franca y maternal",
+    "voice": {
+      "status": "sin grabar"
+    },
+    "roles": [
+      "playable"
+    ],
+    "production": "ready"
+  },
+  {
+    "id": "booz",
+    "name": "Booz",
+    "title": "Generosidad",
+    "bio": "Protegió a Rut durante la cosecha.",
+    "order": 29,
+    "initial": false,
+    "special": false,
+    "published": true,
+    "assets": {
+      "still": "imgs/mobile/characters/booz-still-v1.webp",
+      "portrait": "imgs/mobile/characters/booz-portrait-v1.webp",
+      "idle": "imgs/mobile/characters/booz-idle-v1.webp",
+      "thumbnail": "imgs/mobile/characters/booz-portrait-v1.webp"
+    },
+    "requirement": {
+      "type": "milestone",
+      "label": "Supera 12 niveles de Rut",
+      "value": 12,
+      "condition": {
+        "metric": "book.ruth.levels",
+        "value": 12
+      }
+    },
+    "period": 3683,
+    "breath": 0.004,
+    "times": [
+      1777,
+      450,
+      115,
+      960,
+      330,
+      595,
+      295,
+      850
+    ],
+    "rarity": "uncommon",
+    "pack": "Históricos",
+    "testament": "antiguo",
+    "category": "Pariente redentor",
+    "story": "Permitió que Rut recogiera espigas junto a sus trabajadoras. Ante los ancianos de Belén asumió el compromiso familiar que otro pariente había rechazado.",
+    "references": [
+      "Rut 2–4"
+    ],
+    "personality": "Protector y cortés",
+    "voice": {
+      "status": "sin grabar"
+    },
+    "roles": [
+      "playable"
+    ],
+    "production": "ready"
+  },
+  {
+    "id": "ana",
+    "name": "Ana, madre de Samuel",
+    "title": "Oración",
+    "bio": "Llevó su angustia ante Dios en Siló.",
+    "order": 30,
+    "initial": false,
+    "special": false,
+    "published": true,
+    "assets": {
+      "still": "imgs/mobile/characters/ana-still-v1.webp",
+      "portrait": "imgs/mobile/characters/ana-portrait-v1.webp",
+      "idle": "imgs/mobile/characters/ana-idle-v1.webp",
+      "thumbnail": "imgs/mobile/characters/ana-portrait-v1.webp"
+    },
+    "requirement": {
+      "type": "milestone",
+      "label": "Supera 6 niveles de 1 Samuel",
+      "value": 6,
+      "condition": {
+        "metric": "book.1_samuel.levels",
+        "value": 6
+      }
+    },
+    "period": 3810,
+    "breath": 0.004,
+    "times": [
+      1790,
+      450,
+      115,
+      520,
+      330,
+      670,
+      295,
+      850
+    ],
+    "rarity": "uncommon",
+    "pack": "Históricos",
+    "testament": "antiguo",
+    "category": "Familia de Samuel",
+    "story": "Elí confundió su oración silenciosa con embriaguez. Después del nacimiento de Samuel cumplió su promesa de dedicarlo al servicio de Dios y le llevaba una túnica cada año.",
+    "references": [
+      "1 Samuel 1–2"
+    ],
+    "personality": "Íntima y agradecida",
+    "voice": {
+      "status": "sin grabar"
+    },
+    "roles": [
+      "playable"
+    ],
+    "production": "ready"
+  },
+  {
+    "id": "samuel",
+    "name": "Samuel",
+    "title": "Escucha",
+    "bio": "Aprendió a reconocer el llamado de Dios.",
+    "order": 31,
+    "initial": false,
+    "special": false,
+    "published": true,
+    "assets": {
+      "still": "imgs/mobile/characters/samuel-still-v1.webp",
+      "portrait": "imgs/mobile/characters/samuel-portrait-v1.webp",
+      "idle": "imgs/mobile/characters/samuel-idle-v1.webp",
+      "thumbnail": "imgs/mobile/characters/samuel-portrait-v1.webp"
+    },
+    "requirement": {
+      "type": "milestone",
+      "label": "Consigue 82 estrellas en 1 Samuel",
+      "value": 82,
+      "condition": {
+        "metric": "book.1_samuel.stars",
+        "value": 82
+      }
+    },
+    "period": 3937,
+    "breath": 0.004,
+    "times": [
+      1803,
+      450,
+      115,
+      630,
+      330,
+      745,
+      295,
+      850
+    ],
+    "rarity": "epic",
+    "pack": "Históricos",
+    "testament": "antiguo",
+    "category": "Profeta y juez",
+    "story": "De niño sirvió junto a Elí en Siló. Como profeta y juez acompañó el paso a la monarquía y ungió tanto a Saúl como a David.",
+    "references": [
+      "1 Samuel 3, 7, 10 y 16"
+    ],
+    "personality": "Atento y solemne",
+    "voice": {
+      "status": "sin grabar"
+    },
+    "roles": [
+      "playable"
+    ],
+    "production": "ready"
+  },
+  {
+    "id": "jonatan",
+    "name": "Jonatán",
+    "title": "Amistad",
+    "bio": "Hizo un pacto de amistad con David.",
+    "order": 32,
+    "initial": false,
+    "special": false,
+    "published": true,
+    "assets": {
+      "still": "imgs/mobile/characters/jonatan-still-v1.webp",
+      "portrait": "imgs/mobile/characters/jonatan-portrait-v1.webp",
+      "idle": "imgs/mobile/characters/jonatan-idle-v1.webp",
+      "thumbnail": "imgs/mobile/characters/jonatan-portrait-v1.webp"
+    },
+    "requirement": {
+      "type": "milestone",
+      "label": "Supera 23 niveles de 1 Samuel",
+      "value": 23,
+      "condition": {
+        "metric": "book.1_samuel.levels",
+        "value": 23
+      }
+    },
+    "period": 4064,
+    "breath": 0.004,
+    "times": [
+      1816,
+      450,
+      115,
+      740,
+      330,
+      820,
+      295,
+      850
+    ],
+    "rarity": "rare",
+    "pack": "Históricos",
+    "testament": "antiguo",
+    "category": "Príncipe",
+    "story": "Aunque era hijo de Saúl, advirtió a David del peligro que corría. Más tarde lo buscó en el desierto para animarlo a confiar en Dios.",
+    "references": [
+      "1 Samuel 14 y 18–23"
+    ],
+    "personality": "Leal y animoso",
+    "voice": {
+      "status": "sin grabar"
+    },
+    "roles": [
+      "playable"
+    ],
+    "production": "ready"
+  },
+  {
+    "id": "nehemias",
+    "name": "Nehemías",
+    "title": "Cooperación",
+    "bio": "Organizó la reconstrucción de Jerusalén.",
+    "order": 33,
+    "initial": false,
+    "special": false,
+    "published": true,
+    "assets": {
+      "still": "imgs/mobile/characters/nehemias-still-v1.webp",
+      "portrait": "imgs/mobile/characters/nehemias-portrait-v1.webp",
+      "idle": "imgs/mobile/characters/nehemias-idle-v1.webp",
+      "thumbnail": "imgs/mobile/characters/nehemias-portrait-v1.webp"
+    },
+    "requirement": {
+      "type": "milestone",
+      "label": "Completa Nehemías",
+      "value": 30,
+      "condition": {
+        "metric": "book.nehemiah.levels",
+        "value": 30
+      }
+    },
+    "period": 4191,
+    "breath": 0.004,
+    "times": [
+      1829,
+      450,
+      115,
+      850,
+      330,
+      895,
+      295,
+      850
+    ],
+    "rarity": "rare",
+    "pack": "Históricos",
+    "testament": "antiguo",
+    "category": "Gobernador",
+    "story": "Al conocer el estado de las murallas, pidió permiso al rey para volver. Distribuyó el trabajo entre familias y atendió las quejas de quienes estaban endeudados.",
+    "references": [
+      "Nehemías 1–6 y 8"
+    ],
+    "personality": "Práctico y organizado",
+    "voice": {
+      "status": "sin grabar"
+    },
+    "roles": [
+      "playable"
+    ],
+    "production": "ready"
+  },
+  {
+    "id": "job",
+    "name": "Job",
+    "title": "Integridad",
+    "bio": "Llevó sus preguntas y su dolor ante Dios.",
+    "order": 34,
+    "initial": false,
+    "special": false,
+    "published": true,
+    "assets": {
+      "still": "imgs/mobile/characters/job-still-v1.webp",
+      "portrait": "imgs/mobile/characters/job-portrait-v1.webp",
+      "idle": "imgs/mobile/characters/job-idle-v1.webp",
+      "thumbnail": "imgs/mobile/characters/job-portrait-v1.webp"
+    },
+    "requirement": {
+      "type": "milestone",
+      "label": "Completa Job · Consigue 80 estrellas en Job",
+      "value": 100,
+      "condition": {
+        "all": [
+          {
+            "metric": "book.job.levels",
+            "value": 30
+          },
+          {
+            "metric": "book.job.stars",
+            "value": 80
+          }
+        ]
+      }
+    },
+    "period": 4318,
+    "breath": 0.004,
+    "times": [
+      1842,
+      450,
+      115,
+      960,
+      330,
+      970,
+      295,
+      850
+    ],
+    "rarity": "epic",
+    "pack": "Profetas y sabiduría",
+    "testament": "antiguo",
+    "category": "Sabiduría",
+    "story": "Sus amigos intentaron explicar su sufrimiento a partir de una supuesta culpa. Job cuestionó esa explicación y al final Dios reprendió a los amigos por lo que dijeron de él.",
+    "references": [
+      "Job 1–3, 38–42"
+    ],
+    "personality": "Reflexivo y franco",
+    "voice": {
+      "status": "sin grabar"
+    },
+    "roles": [
+      "playable"
+    ],
+    "production": "ready"
+  },
+  {
+    "id": "elias",
+    "name": "Elías",
+    "title": "Fidelidad",
+    "bio": "Llamó al pueblo a tomar una decisión en el Carmelo.",
+    "order": 35,
+    "initial": false,
+    "special": false,
+    "published": true,
+    "assets": {
+      "still": "imgs/mobile/characters/elias-still-v1.webp",
+      "portrait": "imgs/mobile/characters/elias-portrait-v1.webp",
+      "idle": "imgs/mobile/characters/elias-idle-v1.webp",
+      "thumbnail": "imgs/mobile/characters/elias-portrait-v1.webp"
+    },
+    "requirement": {
+      "type": "milestone",
+      "label": "Consigue 90 estrellas en 1 Reyes",
+      "value": 90,
+      "condition": {
+        "metric": "book.1_kings.stars",
+        "value": 90
+      }
+    },
+    "period": 4445,
+    "breath": 0.004,
+    "times": [
+      1855,
+      450,
+      115,
+      520,
+      330,
+      520,
+      295,
+      850
+    ],
+    "rarity": "legendary",
+    "pack": "Profetas y sabiduría",
+    "testament": "antiguo",
+    "category": "Profeta",
+    "story": "Durante la sequía fue sostenido junto al arroyo de Querit y en casa de una viuda. Después del Carmelo huyó al desierto y recibió una nueva misión en Horeb.",
+    "references": [
+      "1 Reyes 17–19 y 2 Reyes 2"
+    ],
+    "personality": "Apasionado y contemplativo",
+    "voice": {
+      "status": "sin grabar"
+    },
+    "roles": [
+      "playable"
+    ],
+    "production": "ready"
+  },
+  {
+    "id": "eliseo",
+    "name": "Eliseo",
+    "title": "Compasión",
+    "bio": "Continuó la misión profética de Elías.",
+    "order": 36,
+    "initial": false,
+    "special": false,
+    "published": true,
+    "assets": {
+      "still": "imgs/mobile/characters/eliseo-still-v1.webp",
+      "portrait": "imgs/mobile/characters/eliseo-portrait-v1.webp",
+      "idle": "imgs/mobile/characters/eliseo-idle-v1.webp",
+      "thumbnail": "imgs/mobile/characters/eliseo-portrait-v1.webp"
+    },
+    "requirement": {
+      "type": "milestone",
+      "label": "Consigue 82 estrellas en 2 Reyes",
+      "value": 82,
+      "condition": {
+        "metric": "book.2_kings.stars",
+        "value": 82
+      }
+    },
+    "period": 4572,
+    "breath": 0.004,
+    "times": [
+      1868,
+      450,
+      115,
+      630,
+      330,
+      595,
+      295,
+      850
+    ],
+    "rarity": "epic",
+    "pack": "Profetas y sabiduría",
+    "testament": "antiguo",
+    "category": "Profeta",
+    "story": "Recogió el manto de Elías junto al Jordán. Entre los episodios de su ministerio figuran el aceite de la viuda endeudada y la curación de Naamán.",
+    "references": [
+      "2 Reyes 2–5 y 13"
+    ],
+    "personality": "Cercano y resolutivo",
+    "voice": {
+      "status": "sin grabar"
+    },
+    "roles": [
+      "playable"
+    ],
+    "production": "ready"
+  },
+  {
+    "id": "isaias",
+    "name": "Isaías",
+    "title": "Vocación",
+    "bio": "Respondió al llamado de Dios en una visión del templo.",
+    "order": 37,
+    "initial": false,
+    "special": false,
+    "published": true,
+    "assets": {
+      "still": "imgs/mobile/characters/isaias-still-v1.webp",
+      "portrait": "imgs/mobile/characters/isaias-portrait-v1.webp",
+      "idle": "imgs/mobile/characters/isaias-idle-v1.webp",
+      "thumbnail": "imgs/mobile/characters/isaias-portrait-v1.webp"
+    },
+    "requirement": {
+      "type": "milestone",
+      "label": "Consigue 90 estrellas en Isaías",
+      "value": 90,
+      "condition": {
+        "metric": "book.isaiah.stars",
+        "value": 90
+      }
+    },
+    "period": 4699,
+    "breath": 0.004,
+    "times": [
+      1881,
+      450,
+      115,
+      740,
+      330,
+      670,
+      295,
+      850
+    ],
+    "rarity": "legendary",
+    "pack": "Profetas y sabiduría",
+    "testament": "antiguo",
+    "category": "Profeta",
+    "story": "Después de reconocer su propia impureza, se ofreció para llevar un mensaje. Ante la amenaza asiria aconsejó a Ezequías que confiara en Dios.",
+    "references": [
+      "Isaías 6–7 y 36–39"
+    ],
+    "personality": "Poético y solemne",
+    "voice": {
+      "status": "sin grabar"
+    },
+    "roles": [
+      "playable"
+    ],
+    "production": "ready"
+  },
+  {
+    "id": "jeremias",
+    "name": "Jeremías",
+    "title": "Esperanza",
+    "bio": "Compró un campo mientras Jerusalén estaba sitiada.",
+    "order": 38,
+    "initial": false,
+    "special": false,
+    "published": true,
+    "assets": {
+      "still": "imgs/mobile/characters/jeremias-still-v1.webp",
+      "portrait": "imgs/mobile/characters/jeremias-portrait-v1.webp",
+      "idle": "imgs/mobile/characters/jeremias-idle-v1.webp",
+      "thumbnail": "imgs/mobile/characters/jeremias-portrait-v1.webp"
+    },
+    "requirement": {
+      "type": "milestone",
+      "label": "Consigue 81 estrellas en Jeremías",
+      "value": 81,
+      "condition": {
+        "metric": "book.jeremiah.stars",
+        "value": 81
+      }
+    },
+    "period": 4826,
+    "breath": 0.004,
+    "times": [
+      1894,
+      450,
+      115,
+      850,
+      330,
+      745,
+      295,
+      850
+    ],
+    "rarity": "epic",
+    "pack": "Profetas y sabiduría",
+    "testament": "antiguo",
+    "category": "Profeta",
+    "story": "Al recibir su llamado alegó que era muy joven. Años después, su compra de un campo en Anatot anunció que volverían a adquirirse tierras tras la devastación.",
+    "references": [
+      "Jeremías 1, 18–19 y 32"
+    ],
+    "personality": "Sensible y persistente",
+    "voice": {
+      "status": "sin grabar"
+    },
+    "roles": [
+      "playable"
+    ],
+    "production": "ready"
+  },
+  {
+    "id": "ezequiel",
+    "name": "Ezequiel",
+    "title": "Restauración",
+    "bio": "Habló a los desterrados junto al río Quebar.",
+    "order": 39,
+    "initial": false,
+    "special": false,
+    "published": true,
+    "assets": {
+      "still": "imgs/mobile/characters/ezequiel-still-v1.webp",
+      "portrait": "imgs/mobile/characters/ezequiel-portrait-v1.webp",
+      "idle": "imgs/mobile/characters/ezequiel-idle-v1.webp",
+      "thumbnail": "imgs/mobile/characters/ezequiel-portrait-v1.webp"
+    },
+    "requirement": {
+      "type": "milestone",
+      "label": "Consigue 83 estrellas en Ezequiel",
+      "value": 83,
+      "condition": {
+        "metric": "book.ezekiel.stars",
+        "value": 83
+      }
+    },
+    "period": 4953,
+    "breath": 0.004,
+    "times": [
+      1907,
+      450,
+      115,
+      960,
+      330,
+      820,
+      295,
+      850
+    ],
+    "rarity": "epic",
+    "pack": "Profetas y sabiduría",
+    "testament": "antiguo",
+    "category": "Sacerdote y profeta",
+    "story": "En el exilio tuvo una visión de la gloria de Dios. En otra visión, un valle de huesos secos representó la desesperanza de Israel y la promesa de restauración.",
+    "references": [
+      "Ezequiel 1–3 y 37"
+    ],
+    "personality": "Imaginativo y preciso",
+    "voice": {
+      "status": "sin grabar"
+    },
+    "roles": [
+      "playable"
+    ],
+    "production": "ready"
+  },
+  {
+    "id": "jonas",
+    "name": "Jonás",
+    "title": "Misericordia",
+    "bio": "Fue enviado a Nínive y tomó rumbo a Tarsis.",
+    "order": 40,
+    "initial": false,
+    "special": false,
+    "published": true,
+    "assets": {
+      "still": "imgs/mobile/characters/jonas-still-v1.webp",
+      "portrait": "imgs/mobile/characters/jonas-portrait-v1.webp",
+      "idle": "imgs/mobile/characters/jonas-idle-v1.webp",
+      "thumbnail": "imgs/mobile/characters/jonas-portrait-v1.webp"
+    },
+    "requirement": {
+      "type": "milestone",
+      "label": "Completa Jonás",
+      "value": 30,
+      "condition": {
+        "metric": "book.jonah.levels",
+        "value": 30
+      }
+    },
+    "period": 5080,
+    "breath": 0.004,
+    "times": [
+      1920,
+      450,
+      115,
+      520,
+      330,
+      895,
+      295,
+      850
+    ],
+    "rarity": "rare",
+    "pack": "Profetas y sabiduría",
+    "testament": "antiguo",
+    "category": "Profeta",
+    "story": "Tras una tormenta y su oración dentro del gran pez, anunció el juicio a Nínive. El libro termina con una pregunta de Dios sobre la compasión por la ciudad.",
+    "references": [
+      "Jonás 1–4"
+    ],
+    "personality": "Inquieto y directo",
+    "voice": {
+      "status": "sin grabar"
+    },
+    "roles": [
+      "playable"
+    ],
+    "production": "ready"
+  },
+  {
+    "id": "esdras",
+    "name": "Esdras",
+    "title": "Estudio",
+    "bio": "Se dedicó a estudiar, practicar y enseñar la Ley.",
+    "order": 41,
+    "initial": false,
+    "special": false,
+    "published": true,
+    "assets": {
+      "still": "imgs/mobile/characters/esdras-still-v1.webp",
+      "portrait": "imgs/mobile/characters/esdras-portrait-v1.webp",
+      "idle": "imgs/mobile/characters/esdras-idle-v1.webp",
+      "thumbnail": "imgs/mobile/characters/esdras-portrait-v1.webp"
+    },
+    "requirement": {
+      "type": "milestone",
+      "label": "Completa Esdras",
+      "value": 30,
+      "condition": {
+        "metric": "book.ezra.levels",
+        "value": 30
+      }
+    },
+    "period": 3507,
+    "breath": 0.004,
+    "times": [
+      1933,
+      450,
+      115,
+      630,
+      330,
+      970,
+      295,
+      850
+    ],
+    "rarity": "rare",
+    "pack": "Profetas y sabiduría",
+    "testament": "antiguo",
+    "category": "Escriba y sacerdote",
+    "story": "Viajó de Babilonia a Jerusalén con un grupo de familias. En la plaza leyó la Ley ante la asamblea mientras los levitas ayudaban al pueblo a comprenderla.",
+    "references": [
+      "Esdras 7–8 y Nehemías 8"
+    ],
+    "personality": "Metódico y didáctico",
+    "voice": {
+      "status": "sin grabar"
+    },
+    "roles": [
+      "playable"
+    ],
+    "production": "ready"
+  },
+  {
+    "id": "mardoqueo",
+    "name": "Mardoqueo",
+    "title": "Responsabilidad",
+    "bio": "Crió a Ester e hizo llegar a ella el clamor de su pueblo.",
+    "order": 42,
+    "initial": false,
+    "special": false,
+    "published": true,
+    "assets": {
+      "still": "imgs/mobile/characters/mardoqueo-still-v1.webp",
+      "portrait": "imgs/mobile/characters/mardoqueo-portrait-v1.webp",
+      "idle": "imgs/mobile/characters/mardoqueo-idle-v1.webp",
+      "thumbnail": "imgs/mobile/characters/mardoqueo-portrait-v1.webp"
+    },
+    "requirement": {
+      "type": "milestone",
+      "label": "Consigue 62 estrellas en Ester",
+      "value": 62,
+      "condition": {
+        "metric": "book.esther.stars",
+        "value": 62
+      }
+    },
+    "period": 3634,
+    "breath": 0.004,
+    "times": [
+      1946,
+      450,
+      115,
+      740,
+      330,
+      520,
+      295,
+      850
+    ],
+    "rarity": "rare",
+    "pack": "Profetas y sabiduría",
+    "testament": "antiguo",
+    "category": "Exilio",
+    "story": "Descubrió una conspiración contra el rey. Cuando un decreto amenazó a los judíos, pidió a Ester que intercediera y después colaboró en la celebración de Purim.",
+    "references": [
+      "Ester 2, 4 y 6–10"
+    ],
+    "personality": "Perspicaz y protector",
+    "voice": {
+      "status": "sin grabar"
+    },
+    "roles": [
+      "playable"
+    ],
+    "production": "ready"
+  },
+  {
+    "id": "juan_bautista",
+    "name": "Juan el Bautista",
+    "title": "Preparación",
+    "bio": "Llamó al arrepentimiento junto al Jordán.",
+    "order": 43,
+    "initial": false,
+    "special": false,
+    "published": true,
+    "assets": {
+      "still": "imgs/mobile/characters/juan_bautista-still-v1.webp",
+      "portrait": "imgs/mobile/characters/juan_bautista-portrait-v1.webp",
+      "idle": "imgs/mobile/characters/juan_bautista-idle-v1.webp",
+      "thumbnail": "imgs/mobile/characters/juan_bautista-portrait-v1.webp"
+    },
+    "requirement": {
+      "type": "milestone",
+      "label": "Consigue 90 estrellas en Mateo · Consigue 90 estrellas en Lucas",
+      "value": 100,
+      "condition": {
+        "all": [
+          {
+            "metric": "book.matthew.stars",
+            "value": 90
+          },
+          {
+            "metric": "book.luke.stars",
+            "value": 90
+          }
+        ]
+      }
+    },
+    "period": 3761,
+    "breath": 0.004,
+    "times": [
+      1959,
+      450,
+      115,
+      850,
+      330,
+      595,
+      295,
+      850
+    ],
+    "rarity": "legendary",
+    "pack": "Nuevo Testamento",
+    "testament": "nuevo",
+    "category": "Profeta",
+    "story": "Hijo de Zacarías y Elisabet, anunció la llegada de alguien más poderoso que él. Mateo relata que bautizó a Jesús y que el Espíritu descendió sobre él.",
+    "references": [
+      "Lucas 1 y Mateo 3"
+    ],
+    "personality": "Enérgico y directo",
+    "voice": {
+      "status": "sin grabar"
+    },
+    "roles": [
+      "playable"
+    ],
+    "production": "ready"
+  },
+  {
+    "id": "jose_nazaret",
+    "name": "José de Nazaret",
+    "title": "Protección",
+    "bio": "Recibió a María y cuidó de Jesús.",
+    "order": 44,
+    "initial": false,
+    "special": false,
+    "published": true,
+    "assets": {
+      "still": "imgs/mobile/characters/jose_nazaret-still-v1.webp",
+      "portrait": "imgs/mobile/characters/jose_nazaret-portrait-v1.webp",
+      "idle": "imgs/mobile/characters/jose_nazaret-idle-v1.webp",
+      "thumbnail": "imgs/mobile/characters/jose_nazaret-portrait-v1.webp"
+    },
+    "requirement": {
+      "type": "milestone",
+      "label": "Supera 18 niveles de Mateo",
+      "value": 18,
+      "condition": {
+        "metric": "book.matthew.levels",
+        "value": 18
+      }
+    },
+    "period": 3888,
+    "breath": 0.004,
+    "times": [
+      1972,
+      450,
+      115,
+      960,
+      330,
+      670,
+      295,
+      850
+    ],
+    "rarity": "rare",
+    "pack": "Nuevo Testamento",
+    "testament": "nuevo",
+    "category": "Familia de Jesús",
+    "story": "Tras escuchar en sueños el mensaje del ángel, recibió a María y dio al niño el nombre de Jesús. Llevó a su familia a Egipto y más tarde se estableció en Nazaret.",
+    "references": [
+      "Mateo 1–2"
+    ],
+    "personality": "Discreto y atento",
+    "voice": {
+      "status": "sin grabar"
+    },
+    "roles": [
+      "playable"
+    ],
+    "production": "ready"
+  },
+  {
+    "id": "elisabet",
+    "name": "Elisabet",
+    "title": "Alegría",
+    "bio": "Recibió con alegría la visita de María.",
+    "order": 45,
+    "initial": false,
+    "special": false,
+    "published": true,
+    "assets": {
+      "still": "imgs/mobile/characters/elisabet-still-v1.webp",
+      "portrait": "imgs/mobile/characters/elisabet-portrait-v1.webp",
+      "idle": "imgs/mobile/characters/elisabet-idle-v1.webp",
+      "thumbnail": "imgs/mobile/characters/elisabet-portrait-v1.webp"
+    },
+    "requirement": {
+      "type": "milestone",
+      "label": "Supera 5 niveles de Lucas",
+      "value": 5,
+      "condition": {
+        "metric": "book.luke.levels",
+        "value": 5
+      }
+    },
+    "period": 4015,
+    "breath": 0.004,
+    "times": [
+      1985,
+      450,
+      115,
+      520,
+      330,
+      745,
+      295,
+      850
+    ],
+    "rarity": "uncommon",
+    "pack": "Nuevo Testamento",
+    "testament": "nuevo",
+    "category": "Familia de Juan",
+    "story": "Zacarías y Elisabet eran ya mayores cuando se anunció el nacimiento de su hijo. Ella insistió en llamarlo Juan a pesar de la sorpresa de sus familiares.",
+    "references": [
+      "Lucas 1"
+    ],
+    "personality": "Efusiva y acogedora",
+    "voice": {
+      "status": "sin grabar"
+    },
+    "roles": [
+      "playable"
+    ],
+    "production": "ready"
+  },
+  {
+    "id": "juan_apostol",
+    "name": "Juan el apóstol",
+    "title": "Testimonio",
+    "bio": "Dejó las redes junto a su hermano Jacobo.",
+    "order": 46,
+    "initial": false,
+    "special": false,
+    "published": true,
+    "assets": {
+      "still": "imgs/mobile/characters/juan_apostol-still-v1.webp",
+      "portrait": "imgs/mobile/characters/juan_apostol-portrait-v1.webp",
+      "idle": "imgs/mobile/characters/juan_apostol-idle-v1.webp",
+      "thumbnail": "imgs/mobile/characters/juan_apostol-portrait-v1.webp"
+    },
+    "requirement": {
+      "type": "milestone",
+      "label": "Consigue oro en los cuatro Evangelios",
+      "value": 4,
+      "condition": {
+        "metric": "group.evangelios.gold",
+        "value": 4
+      }
+    },
+    "period": 4142,
+    "breath": 0.004,
+    "times": [
+      1998,
+      450,
+      115,
+      630,
+      330,
+      820,
+      295,
+      850
+    ],
+    "rarity": "legendary",
+    "pack": "Nuevo Testamento",
+    "testament": "nuevo",
+    "category": "Apóstol",
+    "story": "Hijo de Zebedeo, siguió a Jesús desde el lago de Galilea. Junto a Pedro dio testimonio ante el consejo de Jerusalén y visitó a los creyentes de Samaria.",
+    "references": [
+      "Marcos 1:16–20 y Hechos 3–4 y 8"
+    ],
+    "personality": "Cercano y decidido",
+    "voice": {
+      "status": "sin grabar"
+    },
+    "roles": [
+      "playable"
+    ],
+    "production": "ready"
+  },
+  {
+    "id": "mateo",
+    "name": "Mateo",
+    "title": "Respuesta",
+    "bio": "Se levantó de su puesto de recaudación para seguir a Jesús.",
+    "order": 47,
+    "initial": false,
+    "special": false,
+    "published": true,
+    "assets": {
+      "still": "imgs/mobile/characters/mateo-still-v1.webp",
+      "portrait": "imgs/mobile/characters/mateo-portrait-v1.webp",
+      "idle": "imgs/mobile/characters/mateo-idle-v1.webp",
+      "thumbnail": "imgs/mobile/characters/mateo-portrait-v1.webp"
+    },
+    "requirement": {
+      "type": "milestone",
+      "label": "Consigue 82 estrellas en Mateo",
+      "value": 82,
+      "condition": {
+        "metric": "book.matthew.stars",
+        "value": 82
+      }
+    },
+    "period": 4269,
+    "breath": 0.004,
+    "times": [
+      2011,
+      450,
+      115,
+      740,
+      330,
+      895,
+      295,
+      850
+    ],
+    "rarity": "epic",
+    "pack": "Nuevo Testamento",
+    "testament": "nuevo",
+    "category": "Apóstol",
+    "story": "Su llamado precede a una comida con recaudadores y pecadores. Al responder a las críticas, Jesús recordó la importancia de la misericordia.",
+    "references": [
+      "Mateo 9:9–13 y 10:1–4"
+    ],
+    "personality": "Observador y preciso",
+    "voice": {
+      "status": "sin grabar"
+    },
+    "roles": [
+      "playable"
+    ],
+    "production": "ready"
+  },
+  {
+    "id": "lucas",
+    "name": "Lucas",
+    "title": "Investigación",
+    "bio": "Pablo lo menciona como médico querido.",
+    "order": 48,
+    "initial": false,
+    "special": false,
+    "published": true,
+    "assets": {
+      "still": "imgs/mobile/characters/lucas-still-v1.webp",
+      "portrait": "imgs/mobile/characters/lucas-portrait-v1.webp",
+      "idle": "imgs/mobile/characters/lucas-idle-v1.webp",
+      "thumbnail": "imgs/mobile/characters/lucas-portrait-v1.webp"
+    },
+    "requirement": {
+      "type": "milestone",
+      "label": "Completa Lucas · Completa Hechos",
+      "value": 100,
+      "condition": {
+        "all": [
+          {
+            "metric": "book.luke.levels",
+            "value": 30
+          },
+          {
+            "metric": "book.acts.levels",
+            "value": 30
+          }
+        ]
+      }
+    },
+    "period": 4396,
+    "breath": 0.004,
+    "times": [
+      2024,
+      450,
+      115,
+      850,
+      330,
+      970,
+      295,
+      850
+    ],
+    "rarity": "epic",
+    "pack": "Nuevo Testamento",
+    "testament": "nuevo",
+    "category": "Colaborador de Pablo",
+    "story": "La tradición le atribuye el Evangelio de Lucas y Hechos. Los dos prólogos se dirigen a Teófilo y enlazan el relato de Jesús con la historia de sus testigos.",
+    "references": [
+      "Colosenses 4:14, Lucas 1:1–4 y Hechos 1:1–2"
+    ],
+    "personality": "Investigador y ordenado",
+    "voice": {
+      "status": "sin grabar"
+    },
+    "roles": [
+      "playable"
+    ],
+    "production": "ready"
+  },
+  {
+    "id": "marcos",
+    "name": "Marcos",
+    "title": "Nueva oportunidad",
+    "bio": "Acompañó a Bernabé y a Saulo en su viaje.",
+    "order": 49,
+    "initial": false,
+    "special": false,
+    "published": true,
+    "assets": {
+      "still": "imgs/mobile/characters/marcos-still-v1.webp",
+      "portrait": "imgs/mobile/characters/marcos-portrait-v1.webp",
+      "idle": "imgs/mobile/characters/marcos-idle-v1.webp",
+      "thumbnail": "imgs/mobile/characters/marcos-portrait-v1.webp"
+    },
+    "requirement": {
+      "type": "milestone",
+      "label": "Supera 24 niveles de Marcos",
+      "value": 24,
+      "condition": {
+        "metric": "book.mark.levels",
+        "value": 24
+      }
+    },
+    "period": 4523,
+    "breath": 0.004,
+    "times": [
+      2037,
+      450,
+      115,
+      960,
+      330,
+      520,
+      295,
+      850
+    ],
+    "rarity": "rare",
+    "pack": "Nuevo Testamento",
+    "testament": "nuevo",
+    "category": "Colaborador misionero",
+    "story": "Juan, llamado Marcos, regresó a Jerusalén durante el viaje. Su participación en otra misión provocó una diferencia entre Pablo y Bernabé. Más tarde Pablo pidió su ayuda.",
+    "references": [
+      "Hechos 12–15 y 2 Timoteo 4:11"
+    ],
+    "personality": "Ágil y curioso",
+    "voice": {
+      "status": "sin grabar"
+    },
+    "roles": [
+      "playable"
+    ],
+    "production": "ready"
+  },
+  {
+    "id": "andres",
+    "name": "Andrés",
+    "title": "Invitación",
+    "bio": "Llevó a su hermano Simón al encuentro de Jesús.",
+    "order": 50,
+    "initial": false,
+    "special": false,
+    "published": true,
+    "assets": {
+      "still": "imgs/mobile/characters/andres-still-v1.webp",
+      "portrait": "imgs/mobile/characters/andres-portrait-v1.webp",
+      "idle": "imgs/mobile/characters/andres-idle-v1.webp",
+      "thumbnail": "imgs/mobile/characters/andres-portrait-v1.webp"
+    },
+    "requirement": {
+      "type": "milestone",
+      "label": "Supera 16 niveles de Juan",
+      "value": 16,
+      "condition": {
+        "metric": "book.john.levels",
+        "value": 16
+      }
+    },
+    "period": 4650,
+    "breath": 0.004,
+    "times": [
+      2050,
+      450,
+      115,
+      520,
+      330,
+      595,
+      295,
+      850
+    ],
+    "rarity": "rare",
+    "pack": "Nuevo Testamento",
+    "testament": "nuevo",
+    "category": "Apóstol",
+    "story": "Era uno de los dos que siguieron a Jesús tras escuchar a Juan el Bautista. Ante una multitud hambrienta señaló al muchacho que tenía panes y peces.",
+    "references": [
+      "Juan 1:35–42 y 6:8–9"
+    ],
+    "personality": "Entusiasta y sociable",
+    "voice": {
+      "status": "sin grabar"
+    },
+    "roles": [
+      "playable"
+    ],
+    "production": "ready"
+  },
+  {
+    "id": "tomas",
+    "name": "Tomás",
+    "title": "Convicción",
+    "bio": "Quiso comprobar el testimonio de los otros discípulos.",
+    "order": 51,
+    "initial": false,
+    "special": false,
+    "published": true,
+    "assets": {
+      "still": "imgs/mobile/characters/tomas-still-v1.webp",
+      "portrait": "imgs/mobile/characters/tomas-portrait-v1.webp",
+      "idle": "imgs/mobile/characters/tomas-idle-v1.webp",
+      "thumbnail": "imgs/mobile/characters/tomas-portrait-v1.webp"
+    },
+    "requirement": {
+      "type": "milestone",
+      "label": "Consigue 65 estrellas en Juan",
+      "value": 65,
+      "condition": {
+        "metric": "book.john.stars",
+        "value": 65
+      }
+    },
+    "period": 4777,
+    "breath": 0.004,
+    "times": [
+      2063,
+      450,
+      115,
+      630,
+      330,
+      670,
+      295,
+      850
+    ],
+    "rarity": "rare",
+    "pack": "Nuevo Testamento",
+    "testament": "nuevo",
+    "category": "Apóstol",
+    "story": "Estaba ausente cuando Jesús resucitado se presentó al grupo. Ocho días después Jesús lo invitó a examinar sus heridas y Tomás lo reconoció como su Señor y su Dios.",
+    "references": [
+      "Juan 11:16 y 20:24–29"
+    ],
+    "personality": "Reflexivo y franco",
+    "voice": {
+      "status": "sin grabar"
+    },
+    "roles": [
+      "playable"
+    ],
+    "production": "ready"
+  },
+  {
+    "id": "maria_magdalena",
+    "name": "María Magdalena",
+    "title": "Testimonio",
+    "bio": "Anunció a los discípulos que había visto al Señor.",
+    "order": 52,
+    "initial": false,
+    "special": false,
+    "published": true,
+    "assets": {
+      "still": "imgs/mobile/characters/maria_magdalena-still-v1.webp",
+      "portrait": "imgs/mobile/characters/maria_magdalena-portrait-v1.webp",
+      "idle": "imgs/mobile/characters/maria_magdalena-idle-v1.webp",
+      "thumbnail": "imgs/mobile/characters/maria_magdalena-portrait-v1.webp"
+    },
+    "requirement": {
+      "type": "milestone",
+      "label": "Consigue 85 estrellas en Juan",
+      "value": 85,
+      "condition": {
+        "metric": "book.john.stars",
+        "value": 85
+      }
+    },
+    "period": 4904,
+    "breath": 0.004,
+    "times": [
+      2076,
+      450,
+      115,
+      740,
+      330,
+      745,
+      295,
+      850
+    ],
+    "rarity": "epic",
+    "pack": "Nuevo Testamento",
+    "testament": "nuevo",
+    "category": "Discípula",
+    "story": "Acompañó a Jesús durante su ministerio. Junto al sepulcro lo confundió con el jardinero hasta que él la llamó por su nombre y le confió un mensaje.",
+    "references": [
+      "Lucas 8:1–3 y Juan 20:1–18"
+    ],
+    "personality": "Resuelta y expresiva",
+    "voice": {
+      "status": "sin grabar"
+    },
+    "roles": [
+      "playable"
+    ],
+    "production": "ready"
+  },
+  {
+    "id": "marta",
+    "name": "Marta",
+    "title": "Hospitalidad",
+    "bio": "Recibió a Jesús en su casa.",
+    "order": 53,
+    "initial": false,
+    "special": false,
+    "published": true,
+    "assets": {
+      "still": "imgs/mobile/characters/marta-still-v1.webp",
+      "portrait": "imgs/mobile/characters/marta-portrait-v1.webp",
+      "idle": "imgs/mobile/characters/marta-idle-v1.webp",
+      "thumbnail": "imgs/mobile/characters/marta-portrait-v1.webp"
+    },
+    "requirement": {
+      "type": "milestone",
+      "label": "Supera 12 niveles de Lucas",
+      "value": 12,
+      "condition": {
+        "metric": "book.luke.levels",
+        "value": 12
+      }
+    },
+    "period": 5031,
+    "breath": 0.004,
+    "times": [
+      2089,
+      450,
+      115,
+      850,
+      330,
+      820,
+      295,
+      850
+    ],
+    "rarity": "uncommon",
+    "pack": "Nuevo Testamento",
+    "testament": "nuevo",
+    "category": "Discípula",
+    "story": "Lucas la presenta ocupada con el servicio. En Juan, después de la muerte de su hermano Lázaro, salió al encuentro de Jesús y confesó su fe en él como el Cristo.",
+    "references": [
+      "Lucas 10:38–42 y Juan 11"
+    ],
+    "personality": "Práctica y franca",
+    "voice": {
+      "status": "sin grabar"
+    },
+    "roles": [
+      "playable"
+    ],
+    "production": "ready"
+  },
+  {
+    "id": "lazaro",
+    "name": "Lázaro",
+    "title": "Vida",
+    "bio": "Salió del sepulcro al oír el llamado de Jesús.",
+    "order": 54,
+    "initial": false,
+    "special": false,
+    "published": true,
+    "assets": {
+      "still": "imgs/mobile/characters/lazaro-still-v1.webp",
+      "portrait": "imgs/mobile/characters/lazaro-portrait-v1.webp",
+      "idle": "imgs/mobile/characters/lazaro-idle-v1.webp",
+      "thumbnail": "imgs/mobile/characters/lazaro-portrait-v1.webp"
+    },
+    "requirement": {
+      "type": "milestone",
+      "label": "Supera 22 niveles de Juan",
+      "value": 22,
+      "condition": {
+        "metric": "book.john.levels",
+        "value": 22
+      }
+    },
+    "period": 3458,
+    "breath": 0.004,
+    "times": [
+      2102,
+      450,
+      115,
+      960,
+      330,
+      895,
+      295,
+      850
+    ],
+    "rarity": "rare",
+    "pack": "Nuevo Testamento",
+    "testament": "nuevo",
+    "category": "Familia de Betania",
+    "story": "Era hermano de Marta y María. Juan relata el dolor de la familia y el llanto de Jesús. Más adelante lo muestra sentado a la mesa con Jesús en Betania.",
+    "references": [
+      "Juan 11–12"
+    ],
+    "personality": "Apacible y cercano",
+    "voice": {
+      "status": "sin grabar"
+    },
+    "roles": [
+      "playable"
+    ],
+    "production": "ready"
+  },
+  {
+    "id": "esteban",
+    "name": "Esteban",
+    "title": "Valentía",
+    "bio": "Fue uno de los siete elegidos para servir a la comunidad.",
+    "order": 55,
+    "initial": false,
+    "special": false,
+    "published": true,
+    "assets": {
+      "still": "imgs/mobile/characters/esteban-still-v1.webp",
+      "portrait": "imgs/mobile/characters/esteban-portrait-v1.webp",
+      "idle": "imgs/mobile/characters/esteban-idle-v1.webp",
+      "thumbnail": "imgs/mobile/characters/esteban-portrait-v1.webp"
+    },
+    "requirement": {
+      "type": "milestone",
+      "label": "Consigue 83 estrellas en Hechos",
+      "value": 83,
+      "condition": {
+        "metric": "book.acts.stars",
+        "value": 83
+      }
+    },
+    "period": 3585,
+    "breath": 0.004,
+    "times": [
+      2115,
+      450,
+      115,
+      520,
+      330,
+      970,
+      295,
+      850
+    ],
+    "rarity": "epic",
+    "pack": "Nuevo Testamento",
+    "testament": "nuevo",
+    "category": "Iglesia de Jerusalén",
+    "story": "Una queja por el reparto diario llevó a la elección de los siete. Ante el consejo, Esteban repasó la historia de Israel y al morir pidió perdón para sus agresores.",
+    "references": [
+      "Hechos 6–7"
+    ],
+    "personality": "Elocuente y compasivo",
+    "voice": {
+      "status": "sin grabar"
+    },
+    "roles": [
+      "playable"
+    ],
+    "production": "ready"
+  },
+  {
+    "id": "bernabe",
+    "name": "Bernabé",
+    "title": "Ánimo",
+    "bio": "Presentó a Saulo ante los apóstoles.",
+    "order": 56,
+    "initial": false,
+    "special": false,
+    "published": true,
+    "assets": {
+      "still": "imgs/mobile/characters/bernabe-still-v1.webp",
+      "portrait": "imgs/mobile/characters/bernabe-portrait-v1.webp",
+      "idle": "imgs/mobile/characters/bernabe-idle-v1.webp",
+      "thumbnail": "imgs/mobile/characters/bernabe-portrait-v1.webp"
+    },
+    "requirement": {
+      "type": "milestone",
+      "label": "Supera 18 niveles de Hechos",
+      "value": 18,
+      "condition": {
+        "metric": "book.acts.levels",
+        "value": 18
+      }
+    },
+    "period": 3712,
+    "breath": 0.004,
+    "times": [
+      2128,
+      450,
+      115,
+      630,
+      330,
+      520,
+      295,
+      850
+    ],
+    "rarity": "rare",
+    "pack": "Nuevo Testamento",
+    "testament": "nuevo",
+    "category": "Misionero",
+    "story": "Era un levita de Chipre que entregó a la comunidad el dinero de un campo. Buscó a Saulo en Tarso para enseñar juntos en Antioquía.",
+    "references": [
+      "Hechos 4:36–37, 9 y 11–15"
+    ],
+    "personality": "Generoso y conciliador",
+    "voice": {
+      "status": "sin grabar"
+    },
+    "roles": [
+      "playable"
+    ],
+    "production": "ready"
+  },
+  {
+    "id": "timoteo",
+    "name": "Timoteo",
+    "title": "Aprendizaje",
+    "bio": "Se incorporó al equipo de Pablo en Listra.",
+    "order": 57,
+    "initial": false,
+    "special": false,
+    "published": true,
+    "assets": {
+      "still": "imgs/mobile/characters/timoteo-still-v1.webp",
+      "portrait": "imgs/mobile/characters/timoteo-portrait-v1.webp",
+      "idle": "imgs/mobile/characters/timoteo-idle-v1.webp",
+      "thumbnail": "imgs/mobile/characters/timoteo-portrait-v1.webp"
+    },
+    "requirement": {
+      "type": "milestone",
+      "label": "Supera 25 niveles de 1 Timoteo",
+      "value": 25,
+      "condition": {
+        "metric": "book.1_timothy.levels",
+        "value": 25
+      }
+    },
+    "period": 3839,
+    "breath": 0.004,
+    "times": [
+      2141,
+      450,
+      115,
+      740,
+      330,
+      595,
+      295,
+      850
+    ],
+    "rarity": "rare",
+    "pack": "Nuevo Testamento",
+    "testament": "nuevo",
+    "category": "Colaborador de Pablo",
+    "story": "Los hermanos de Listra e Iconio hablaban bien de él. La segunda carta a Timoteo recuerda la fe compartida con su abuela Loida y su madre Eunice.",
+    "references": [
+      "Hechos 16, 1 Timoteo 4 y 2 Timoteo 1"
+    ],
+    "personality": "Aplicado y receptivo",
+    "voice": {
+      "status": "sin grabar"
+    },
+    "roles": [
+      "playable"
+    ],
+    "production": "ready"
+  },
+  {
+    "id": "silas",
+    "name": "Silas",
+    "title": "Constancia",
+    "bio": "Cantó y oró junto a Pablo en prisión.",
+    "order": 58,
+    "initial": false,
+    "special": false,
+    "published": true,
+    "assets": {
+      "still": "imgs/mobile/characters/silas-still-v1.webp",
+      "portrait": "imgs/mobile/characters/silas-portrait-v1.webp",
+      "idle": "imgs/mobile/characters/silas-idle-v1.webp",
+      "thumbnail": "imgs/mobile/characters/silas-portrait-v1.webp"
+    },
+    "requirement": {
+      "type": "milestone",
+      "label": "Supera 12 niveles de Hechos",
+      "value": 12,
+      "condition": {
+        "metric": "book.acts.levels",
+        "value": 12
+      }
+    },
+    "period": 3966,
+    "breath": 0.004,
+    "times": [
+      2154,
+      450,
+      115,
+      850,
+      330,
+      670,
+      295,
+      850
+    ],
+    "rarity": "uncommon",
+    "pack": "Nuevo Testamento",
+    "testament": "nuevo",
+    "category": "Misionero",
+    "story": "La iglesia de Jerusalén lo envió a Antioquía con una carta para los creyentes. Más tarde viajó con Pablo y compartió el encarcelamiento en Filipos.",
+    "references": [
+      "Hechos 15–18"
+    ],
+    "personality": "Alegre y perseverante",
+    "voice": {
+      "status": "sin grabar"
+    },
+    "roles": [
+      "playable"
+    ],
+    "production": "ready"
+  },
+  {
+    "id": "lidia",
+    "name": "Lidia",
+    "title": "Acogida",
+    "bio": "Abrió su hogar en Filipos.",
+    "order": 59,
+    "initial": false,
+    "special": false,
+    "published": true,
+    "assets": {
+      "still": "imgs/mobile/characters/lidia-still-v1.webp",
+      "portrait": "imgs/mobile/characters/lidia-portrait-v1.webp",
+      "idle": "imgs/mobile/characters/lidia-idle-v1.webp",
+      "thumbnail": "imgs/mobile/characters/lidia-portrait-v1.webp"
+    },
+    "requirement": {
+      "type": "milestone",
+      "label": "Supera 6 niveles de Hechos",
+      "value": 6,
+      "condition": {
+        "metric": "book.acts.levels",
+        "value": 6
+      }
+    },
+    "period": 4093,
+    "breath": 0.004,
+    "times": [
+      2167,
+      450,
+      115,
+      960,
+      330,
+      745,
+      295,
+      850
+    ],
+    "rarity": "uncommon",
+    "pack": "Nuevo Testamento",
+    "testament": "nuevo",
+    "category": "Iglesia de Filipos",
+    "story": "Comerciaba con telas de púrpura y era de Tiatira. Escuchó a Pablo junto al río y recibió a los viajeros en casa. Allí volvieron a reunirse tras salir de prisión.",
+    "references": [
+      "Hechos 16:11–15 y 40"
+    ],
+    "personality": "Atenta y emprendedora",
+    "voice": {
+      "status": "sin grabar"
+    },
+    "roles": [
+      "playable"
+    ],
+    "production": "ready"
+  },
+  {
+    "id": "set",
+    "name": "Set",
+    "title": "",
+    "bio": "Adán y Eva lo recibieron después de la muerte de Abel.",
+    "story": "Adán y Eva lo recibieron después de la muerte de Abel.",
+    "references": [
+      "Génesis 4:25–26"
+    ],
+    "testament": "antiguo",
+    "category": "Tesoros de Sabiduría",
+    "pack": "Tesoros",
+    "personality": "",
+    "rarity": "common",
+    "order": 60,
+    "initial": false,
+    "special": true,
+    "published": false,
+    "production": "pending",
+    "roles": [
+      "playable"
+    ],
+    "requirement": {
+      "type": "treasure",
+      "label": "Tesoro exclusivo",
+      "edition": "story_set",
+      "value": 1
+    },
+    "assets": {
+      "portrait": "",
+      "still": "",
+      "idle": "",
+      "thumbnail": "",
+      "reveal": ""
+    },
+    "period": 4200,
+    "breath": 0.004,
+    "times": [
+      2300,
+      550,
+      110,
+      700,
+      600,
+      350,
+      400,
+      1400
+    ],
+    "voice": {
+      "status": "sin grabar"
+    }
+  },
+  {
+    "id": "sem",
+    "name": "Sem",
+    "title": "",
+    "bio": "Hijo de Noé, salió del arca tras el diluvio.",
+    "story": "Hijo de Noé, salió del arca tras el diluvio.",
+    "references": [
+      "Génesis 9:18–19"
+    ],
+    "testament": "antiguo",
+    "category": "Tesoros de Sabiduría",
+    "pack": "Tesoros",
+    "personality": "",
+    "rarity": "common",
+    "order": 61,
+    "initial": false,
+    "special": true,
+    "published": false,
+    "production": "pending",
+    "roles": [
+      "playable"
+    ],
+    "requirement": {
+      "type": "treasure",
+      "label": "Tesoro exclusivo",
+      "edition": "story_sem",
+      "value": 1
+    },
+    "assets": {
+      "portrait": "",
+      "still": "",
+      "idle": "",
+      "thumbnail": "",
+      "reveal": ""
+    },
+    "period": 4200,
+    "breath": 0.004,
+    "times": [
+      2300,
+      550,
+      110,
+      700,
+      600,
+      350,
+      400,
+      1400
+    ],
+    "voice": {
+      "status": "sin grabar"
+    }
+  },
+  {
+    "id": "jafet",
+    "name": "Jafet",
+    "title": "",
+    "bio": "Junto con Sem cubrió a su padre con respeto.",
+    "story": "Junto con Sem cubrió a su padre con respeto.",
+    "references": [
+      "Génesis 9:23"
+    ],
+    "testament": "antiguo",
+    "category": "Tesoros de Sabiduría",
+    "pack": "Tesoros",
+    "personality": "",
+    "rarity": "common",
+    "order": 62,
+    "initial": false,
+    "special": true,
+    "published": false,
+    "production": "pending",
+    "roles": [
+      "playable"
+    ],
+    "requirement": {
+      "type": "treasure",
+      "label": "Tesoro exclusivo",
+      "edition": "story_jafet",
+      "value": 1
+    },
+    "assets": {
+      "portrait": "",
+      "still": "",
+      "idle": "",
+      "thumbnail": "",
+      "reveal": ""
+    },
+    "period": 4200,
+    "breath": 0.004,
+    "times": [
+      2300,
+      550,
+      110,
+      700,
+      600,
+      350,
+      400,
+      1400
+    ],
+    "voice": {
+      "status": "sin grabar"
+    }
+  },
+  {
+    "id": "lea",
+    "name": "Lea",
+    "title": "",
+    "bio": "Madre de Judá, expresó su gratitud al darle nombre.",
+    "story": "Madre de Judá, expresó su gratitud al darle nombre.",
+    "references": [
+      "Génesis 29:31–35"
+    ],
+    "testament": "antiguo",
+    "category": "Tesoros de Sabiduría",
+    "pack": "Tesoros",
+    "personality": "",
+    "rarity": "common",
+    "order": 63,
+    "initial": false,
+    "special": true,
+    "published": false,
+    "production": "pending",
+    "roles": [
+      "playable"
+    ],
+    "requirement": {
+      "type": "treasure",
+      "label": "Tesoro exclusivo",
+      "edition": "story_lea",
+      "value": 1
+    },
+    "assets": {
+      "portrait": "",
+      "still": "",
+      "idle": "",
+      "thumbnail": "",
+      "reveal": ""
+    },
+    "period": 4200,
+    "breath": 0.004,
+    "times": [
+      2300,
+      550,
+      110,
+      700,
+      600,
+      350,
+      400,
+      1400
+    ],
+    "voice": {
+      "status": "sin grabar"
+    }
+  },
+  {
+    "id": "benjamin",
+    "name": "Benjamín",
+    "title": "",
+    "bio": "El menor de los hermanos de José viajó a Egipto.",
+    "story": "El menor de los hermanos de José viajó a Egipto.",
+    "references": [
+      "Génesis 43:15–30"
+    ],
+    "testament": "antiguo",
+    "category": "Tesoros de Sabiduría",
+    "pack": "Tesoros",
+    "personality": "",
+    "rarity": "common",
+    "order": 64,
+    "initial": false,
+    "special": true,
+    "published": false,
+    "production": "pending",
+    "roles": [
+      "playable"
+    ],
+    "requirement": {
+      "type": "treasure",
+      "label": "Tesoro exclusivo",
+      "edition": "story_benjamin",
+      "value": 1
+    },
+    "assets": {
+      "portrait": "",
+      "still": "",
+      "idle": "",
+      "thumbnail": "",
+      "reveal": ""
+    },
+    "period": 4200,
+    "breath": 0.004,
+    "times": [
+      2300,
+      550,
+      110,
+      700,
+      600,
+      350,
+      400,
+      1400
+    ],
+    "voice": {
+      "status": "sin grabar"
+    }
+  },
+  {
+    "id": "felipe_apostol",
+    "name": "Felipe, apóstol",
+    "title": "",
+    "bio": "Invitó a Natanael a conocer a Jesús.",
+    "story": "Invitó a Natanael a conocer a Jesús.",
+    "references": [
+      "Juan 1:43–46"
+    ],
+    "testament": "nuevo",
+    "category": "Tesoros de Sabiduría",
+    "pack": "Tesoros",
+    "personality": "",
+    "rarity": "common",
+    "order": 65,
+    "initial": false,
+    "special": true,
+    "published": false,
+    "production": "pending",
+    "roles": [
+      "playable"
+    ],
+    "requirement": {
+      "type": "treasure",
+      "label": "Tesoro exclusivo",
+      "edition": "story_felipe_apostol",
+      "value": 1
+    },
+    "assets": {
+      "portrait": "",
+      "still": "",
+      "idle": "",
+      "thumbnail": "",
+      "reveal": ""
+    },
+    "period": 4200,
+    "breath": 0.004,
+    "times": [
+      2300,
+      550,
+      110,
+      700,
+      600,
+      350,
+      400,
+      1400
+    ],
+    "voice": {
+      "status": "sin grabar"
+    }
+  },
+  {
+    "id": "sefora",
+    "name": "Séfora",
+    "title": "",
+    "bio": "Hija de un sacerdote de Madián y esposa de Moisés.",
+    "story": "Hija de un sacerdote de Madián y esposa de Moisés.",
+    "references": [
+      "Éxodo 2:16–22"
+    ],
+    "testament": "antiguo",
+    "category": "Tesoros de Sabiduría",
+    "pack": "Tesoros",
+    "personality": "",
+    "rarity": "uncommon",
+    "order": 66,
+    "initial": false,
+    "special": true,
+    "published": false,
+    "production": "pending",
+    "roles": [
+      "playable"
+    ],
+    "requirement": {
+      "type": "treasure",
+      "label": "Tesoro exclusivo",
+      "edition": "story_sefora",
+      "value": 1
+    },
+    "assets": {
+      "portrait": "",
+      "still": "",
+      "idle": "",
+      "thumbnail": "",
+      "reveal": ""
+    },
+    "period": 4200,
+    "breath": 0.004,
+    "times": [
+      2300,
+      550,
+      110,
+      700,
+      600,
+      350,
+      400,
+      1400
+    ],
+    "voice": {
+      "status": "sin grabar"
+    }
+  },
+  {
+    "id": "jetro",
+    "name": "Jetro",
+    "title": "",
+    "bio": "Aconsejó a Moisés compartir la tarea de juzgar al pueblo.",
+    "story": "Aconsejó a Moisés compartir la tarea de juzgar al pueblo.",
+    "references": [
+      "Éxodo 18:13–24"
+    ],
+    "testament": "antiguo",
+    "category": "Tesoros de Sabiduría",
+    "pack": "Tesoros",
+    "personality": "",
+    "rarity": "uncommon",
+    "order": 67,
+    "initial": false,
+    "special": true,
+    "published": false,
+    "production": "pending",
+    "roles": [
+      "playable"
+    ],
+    "requirement": {
+      "type": "treasure",
+      "label": "Tesoro exclusivo",
+      "edition": "story_jetro",
+      "value": 1
+    },
+    "assets": {
+      "portrait": "",
+      "still": "",
+      "idle": "",
+      "thumbnail": "",
+      "reveal": ""
+    },
+    "period": 4200,
+    "breath": 0.004,
+    "times": [
+      2300,
+      550,
+      110,
+      700,
+      600,
+      350,
+      400,
+      1400
+    ],
+    "voice": {
+      "status": "sin grabar"
+    }
+  },
+  {
+    "id": "rahab",
+    "name": "Rahab",
+    "title": "",
+    "bio": "Protegió a los mensajeros de Israel en Jericó.",
+    "story": "Protegió a los mensajeros de Israel en Jericó.",
+    "references": [
+      "Josué 2:1–21"
+    ],
+    "testament": "antiguo",
+    "category": "Tesoros de Sabiduría",
+    "pack": "Tesoros",
+    "personality": "",
+    "rarity": "uncommon",
+    "order": 68,
+    "initial": false,
+    "special": true,
+    "published": false,
+    "production": "pending",
+    "roles": [
+      "playable"
+    ],
+    "requirement": {
+      "type": "treasure",
+      "label": "Tesoro exclusivo",
+      "edition": "story_rahab",
+      "value": 1
+    },
+    "assets": {
+      "portrait": "",
+      "still": "",
+      "idle": "",
+      "thumbnail": "",
+      "reveal": ""
+    },
+    "period": 4200,
+    "breath": 0.004,
+    "times": [
+      2300,
+      550,
+      110,
+      700,
+      600,
+      350,
+      400,
+      1400
+    ],
+    "voice": {
+      "status": "sin grabar"
+    }
+  },
+  {
+    "id": "abigail",
+    "name": "Abigail",
+    "title": "",
+    "bio": "Intervino para evitar que David se vengara de Nabal.",
+    "story": "Intervino para evitar que David se vengara de Nabal.",
+    "references": [
+      "1 Samuel 25:23–35"
+    ],
+    "testament": "antiguo",
+    "category": "Tesoros de Sabiduría",
+    "pack": "Tesoros",
+    "personality": "",
+    "rarity": "uncommon",
+    "order": 69,
+    "initial": false,
+    "special": true,
+    "published": false,
+    "production": "pending",
+    "roles": [
+      "playable"
+    ],
+    "requirement": {
+      "type": "treasure",
+      "label": "Tesoro exclusivo",
+      "edition": "story_abigail",
+      "value": 1
+    },
+    "assets": {
+      "portrait": "",
+      "still": "",
+      "idle": "",
+      "thumbnail": "",
+      "reveal": ""
+    },
+    "period": 4200,
+    "breath": 0.004,
+    "times": [
+      2300,
+      550,
+      110,
+      700,
+      600,
+      350,
+      400,
+      1400
+    ],
+    "voice": {
+      "status": "sin grabar"
+    }
+  },
+  {
+    "id": "priscila",
+    "name": "Priscila",
+    "title": "",
+    "bio": "Junto con Aquila instruyó a Apolos en Éfeso.",
+    "story": "Junto con Aquila instruyó a Apolos en Éfeso.",
+    "references": [
+      "Hechos 18:24–26"
+    ],
+    "testament": "nuevo",
+    "category": "Tesoros de Sabiduría",
+    "pack": "Tesoros",
+    "personality": "",
+    "rarity": "uncommon",
+    "order": 70,
+    "initial": false,
+    "special": true,
+    "published": false,
+    "production": "pending",
+    "roles": [
+      "playable"
+    ],
+    "requirement": {
+      "type": "treasure",
+      "label": "Tesoro exclusivo",
+      "edition": "story_priscila",
+      "value": 1
+    },
+    "assets": {
+      "portrait": "",
+      "still": "",
+      "idle": "",
+      "thumbnail": "",
+      "reveal": ""
+    },
+    "period": 4200,
+    "breath": 0.004,
+    "times": [
+      2300,
+      550,
+      110,
+      700,
+      600,
+      350,
+      400,
+      1400
+    ],
+    "voice": {
+      "status": "sin grabar"
+    }
+  },
+  {
+    "id": "aquila",
+    "name": "Aquila",
+    "title": "",
+    "bio": "Compartió con Pablo el oficio de hacer tiendas.",
+    "story": "Compartió con Pablo el oficio de hacer tiendas.",
+    "references": [
+      "Hechos 18:1–3"
+    ],
+    "testament": "nuevo",
+    "category": "Tesoros de Sabiduría",
+    "pack": "Tesoros",
+    "personality": "",
+    "rarity": "uncommon",
+    "order": 71,
+    "initial": false,
+    "special": true,
+    "published": false,
+    "production": "pending",
+    "roles": [
+      "playable"
+    ],
+    "requirement": {
+      "type": "treasure",
+      "label": "Tesoro exclusivo",
+      "edition": "story_aquila",
+      "value": 1
+    },
+    "assets": {
+      "portrait": "",
+      "still": "",
+      "idle": "",
+      "thumbnail": "",
+      "reveal": ""
+    },
+    "period": 4200,
+    "breath": 0.004,
+    "times": [
+      2300,
+      550,
+      110,
+      700,
+      600,
+      350,
+      400,
+      1400
+    ],
+    "voice": {
+      "status": "sin grabar"
+    }
+  },
+  {
+    "id": "caleb",
+    "name": "Caleb",
+    "title": "",
+    "bio": "Animó al pueblo a confiar cuando regresaron los exploradores.",
+    "story": "Animó al pueblo a confiar cuando regresaron los exploradores.",
+    "references": [
+      "Números 13:30"
+    ],
+    "testament": "antiguo",
+    "category": "Tesoros de Sabiduría",
+    "pack": "Tesoros",
+    "personality": "",
+    "rarity": "rare",
+    "order": 72,
+    "initial": false,
+    "special": true,
+    "published": false,
+    "production": "pending",
+    "roles": [
+      "playable"
+    ],
+    "requirement": {
+      "type": "treasure",
+      "label": "Tesoro exclusivo",
+      "edition": "story_caleb",
+      "value": 1
+    },
+    "assets": {
+      "portrait": "",
+      "still": "",
+      "idle": "",
+      "thumbnail": "",
+      "reveal": ""
+    },
+    "period": 4200,
+    "breath": 0.004,
+    "times": [
+      2300,
+      550,
+      110,
+      700,
+      600,
+      350,
+      400,
+      1400
+    ],
+    "voice": {
+      "status": "sin grabar"
+    }
+  },
+  {
+    "id": "bezaleel",
+    "name": "Bezaleel",
+    "title": "",
+    "bio": "Artesano encargado de la obra del santuario.",
+    "story": "Artesano encargado de la obra del santuario.",
+    "references": [
+      "Éxodo 31:1–5"
+    ],
+    "testament": "antiguo",
+    "category": "Tesoros de Sabiduría",
+    "pack": "Tesoros",
+    "personality": "",
+    "rarity": "rare",
+    "order": 73,
+    "initial": false,
+    "special": true,
+    "published": false,
+    "production": "pending",
+    "roles": [
+      "playable"
+    ],
+    "requirement": {
+      "type": "treasure",
+      "label": "Tesoro exclusivo",
+      "edition": "story_bezaleel",
+      "value": 1
+    },
+    "assets": {
+      "portrait": "",
+      "still": "",
+      "idle": "",
+      "thumbnail": "",
+      "reveal": ""
+    },
+    "period": 4200,
+    "breath": 0.004,
+    "times": [
+      2300,
+      550,
+      110,
+      700,
+      600,
+      350,
+      400,
+      1400
+    ],
+    "voice": {
+      "status": "sin grabar"
+    }
+  },
+  {
+    "id": "barac",
+    "name": "Barac",
+    "title": "",
+    "bio": "Respondió al llamado que Débora le comunicó.",
+    "story": "Respondió al llamado que Débora le comunicó.",
+    "references": [
+      "Jueces 4:6–10"
+    ],
+    "testament": "antiguo",
+    "category": "Tesoros de Sabiduría",
+    "pack": "Tesoros",
+    "personality": "",
+    "rarity": "rare",
+    "order": 74,
+    "initial": false,
+    "special": true,
+    "published": false,
+    "production": "pending",
+    "roles": [
+      "playable"
+    ],
+    "requirement": {
+      "type": "treasure",
+      "label": "Tesoro exclusivo",
+      "edition": "story_barac",
+      "value": 1
+    },
+    "assets": {
+      "portrait": "",
+      "still": "",
+      "idle": "",
+      "thumbnail": "",
+      "reveal": ""
+    },
+    "period": 4200,
+    "breath": 0.004,
+    "times": [
+      2300,
+      550,
+      110,
+      700,
+      600,
+      350,
+      400,
+      1400
+    ],
+    "voice": {
+      "status": "sin grabar"
+    }
+  },
+  {
+    "id": "natan",
+    "name": "Natán",
+    "title": "",
+    "bio": "Con una historia llevó a David a reconocer su falta.",
+    "story": "Con una historia llevó a David a reconocer su falta.",
+    "references": [
+      "2 Samuel 12:1–13"
+    ],
+    "testament": "antiguo",
+    "category": "Tesoros de Sabiduría",
+    "pack": "Tesoros",
+    "personality": "",
+    "rarity": "rare",
+    "order": 75,
+    "initial": false,
+    "special": true,
+    "published": false,
+    "production": "pending",
+    "roles": [
+      "playable"
+    ],
+    "requirement": {
+      "type": "treasure",
+      "label": "Tesoro exclusivo",
+      "edition": "story_natan",
+      "value": 1
+    },
+    "assets": {
+      "portrait": "",
+      "still": "",
+      "idle": "",
+      "thumbnail": "",
+      "reveal": ""
+    },
+    "period": 4200,
+    "breath": 0.004,
+    "times": [
+      2300,
+      550,
+      110,
+      700,
+      600,
+      350,
+      400,
+      1400
+    ],
+    "voice": {
+      "status": "sin grabar"
+    }
+  },
+  {
+    "id": "nicodemo",
+    "name": "Nicodemo",
+    "title": "",
+    "bio": "Visitó a Jesús de noche para conversar con él.",
+    "story": "Visitó a Jesús de noche para conversar con él.",
+    "references": [
+      "Juan 3:1–9"
+    ],
+    "testament": "nuevo",
+    "category": "Tesoros de Sabiduría",
+    "pack": "Tesoros",
+    "personality": "",
+    "rarity": "rare",
+    "order": 76,
+    "initial": false,
+    "special": true,
+    "published": false,
+    "production": "pending",
+    "roles": [
+      "playable"
+    ],
+    "requirement": {
+      "type": "treasure",
+      "label": "Tesoro exclusivo",
+      "edition": "story_nicodemo",
+      "value": 1
+    },
+    "assets": {
+      "portrait": "",
+      "still": "",
+      "idle": "",
+      "thumbnail": "",
+      "reveal": ""
+    },
+    "period": 4200,
+    "breath": 0.004,
+    "times": [
+      2300,
+      550,
+      110,
+      700,
+      600,
+      350,
+      400,
+      1400
+    ],
+    "voice": {
+      "status": "sin grabar"
+    }
+  },
+  {
+    "id": "apolos",
+    "name": "Apolos",
+    "title": "",
+    "bio": "Enseñó en Éfeso y luego ayudó a los creyentes de Acaya.",
+    "story": "Enseñó en Éfeso y luego ayudó a los creyentes de Acaya.",
+    "references": [
+      "Hechos 18:24–28"
+    ],
+    "testament": "nuevo",
+    "category": "Tesoros de Sabiduría",
+    "pack": "Tesoros",
+    "personality": "",
+    "rarity": "rare",
+    "order": 77,
+    "initial": false,
+    "special": true,
+    "published": false,
+    "production": "pending",
+    "roles": [
+      "playable"
+    ],
+    "requirement": {
+      "type": "treasure",
+      "label": "Tesoro exclusivo",
+      "edition": "story_apolos",
+      "value": 1
+    },
+    "assets": {
+      "portrait": "",
+      "still": "",
+      "idle": "",
+      "thumbnail": "",
+      "reveal": ""
+    },
+    "period": 4200,
+    "breath": 0.004,
+    "times": [
+      2300,
+      550,
+      110,
+      700,
+      600,
+      350,
+      400,
+      1400
+    ],
+    "voice": {
+      "status": "sin grabar"
+    }
+  },
+  {
+    "id": "josue_sacerdote",
+    "name": "Josué, sumo sacerdote",
+    "title": "",
+    "bio": "Hijo de Josadac, colaboró en la reconstrucción del templo.",
+    "story": "Hijo de Josadac, colaboró en la reconstrucción del templo.",
+    "references": [
+      "Hageo 1:12–15"
+    ],
+    "testament": "antiguo",
+    "category": "Tesoros de Sabiduría",
+    "pack": "Tesoros",
+    "personality": "",
+    "rarity": "epic",
+    "order": 78,
+    "initial": false,
+    "special": true,
+    "published": false,
+    "production": "pending",
+    "roles": [
+      "playable"
+    ],
+    "requirement": {
+      "type": "treasure",
+      "label": "Tesoro exclusivo",
+      "edition": "story_josue_sacerdote",
+      "value": 1
+    },
+    "assets": {
+      "portrait": "",
+      "still": "",
+      "idle": "",
+      "thumbnail": "",
+      "reveal": ""
+    },
+    "period": 4200,
+    "breath": 0.004,
+    "times": [
+      2300,
+      550,
+      110,
+      700,
+      600,
+      350,
+      400,
+      1400
+    ],
+    "voice": {
+      "status": "sin grabar"
+    }
+  },
+  {
+    "id": "ezequias",
+    "name": "Ezequías",
+    "title": "",
+    "bio": "Presentó en oración la amenaza de Asiria.",
+    "story": "Presentó en oración la amenaza de Asiria.",
+    "references": [
+      "2 Reyes 19:14–19"
+    ],
+    "testament": "antiguo",
+    "category": "Tesoros de Sabiduría",
+    "pack": "Tesoros",
+    "personality": "",
+    "rarity": "epic",
+    "order": 79,
+    "initial": false,
+    "special": true,
+    "published": false,
+    "production": "pending",
+    "roles": [
+      "playable"
+    ],
+    "requirement": {
+      "type": "treasure",
+      "label": "Tesoro exclusivo",
+      "edition": "story_ezequias",
+      "value": 1
+    },
+    "assets": {
+      "portrait": "",
+      "still": "",
+      "idle": "",
+      "thumbnail": "",
+      "reveal": ""
+    },
+    "period": 4200,
+    "breath": 0.004,
+    "times": [
+      2300,
+      550,
+      110,
+      700,
+      600,
+      350,
+      400,
+      1400
+    ],
+    "voice": {
+      "status": "sin grabar"
+    }
+  },
+  {
+    "id": "hulda",
+    "name": "Hulda",
+    "title": "",
+    "bio": "Profetisa consultada tras el hallazgo del libro de la Ley.",
+    "story": "Profetisa consultada tras el hallazgo del libro de la Ley.",
+    "references": [
+      "2 Reyes 22:14–20"
+    ],
+    "testament": "antiguo",
+    "category": "Tesoros de Sabiduría",
+    "pack": "Tesoros",
+    "personality": "",
+    "rarity": "epic",
+    "order": 80,
+    "initial": false,
+    "special": true,
+    "published": false,
+    "production": "pending",
+    "roles": [
+      "playable"
+    ],
+    "requirement": {
+      "type": "treasure",
+      "label": "Tesoro exclusivo",
+      "edition": "story_hulda",
+      "value": 1
+    },
+    "assets": {
+      "portrait": "",
+      "still": "",
+      "idle": "",
+      "thumbnail": "",
+      "reveal": ""
+    },
+    "period": 4200,
+    "breath": 0.004,
+    "times": [
+      2300,
+      550,
+      110,
+      700,
+      600,
+      350,
+      400,
+      1400
+    ],
+    "voice": {
+      "status": "sin grabar"
+    }
+  },
+  {
+    "id": "sadrac",
+    "name": "Sadrac",
+    "title": "",
+    "bio": "Ananías recibió este nombre en Babilonia y permaneció fiel.",
+    "story": "Ananías recibió este nombre en Babilonia y permaneció fiel.",
+    "references": [
+      "Daniel 1:6–7 y 3:16–18"
+    ],
+    "testament": "antiguo",
+    "category": "Tesoros de Sabiduría",
+    "pack": "Tesoros",
+    "personality": "",
+    "rarity": "epic",
+    "order": 81,
+    "initial": false,
+    "special": true,
+    "published": false,
+    "production": "pending",
+    "roles": [
+      "playable"
+    ],
+    "requirement": {
+      "type": "treasure",
+      "label": "Tesoro exclusivo",
+      "edition": "story_sadrac",
+      "value": 1
+    },
+    "assets": {
+      "portrait": "",
+      "still": "",
+      "idle": "",
+      "thumbnail": "",
+      "reveal": ""
+    },
+    "period": 4200,
+    "breath": 0.004,
+    "times": [
+      2300,
+      550,
+      110,
+      700,
+      600,
+      350,
+      400,
+      1400
+    ],
+    "voice": {
+      "status": "sin grabar"
+    }
+  },
+  {
+    "id": "mesac",
+    "name": "Mesac",
+    "title": "",
+    "bio": "Misael se negó con sus compañeros a adorar la estatua.",
+    "story": "Misael se negó con sus compañeros a adorar la estatua.",
+    "references": [
+      "Daniel 1:6–7 y 3:16–18"
+    ],
+    "testament": "antiguo",
+    "category": "Tesoros de Sabiduría",
+    "pack": "Tesoros",
+    "personality": "",
+    "rarity": "epic",
+    "order": 82,
+    "initial": false,
+    "special": true,
+    "published": false,
+    "production": "pending",
+    "roles": [
+      "playable"
+    ],
+    "requirement": {
+      "type": "treasure",
+      "label": "Tesoro exclusivo",
+      "edition": "story_mesac",
+      "value": 1
+    },
+    "assets": {
+      "portrait": "",
+      "still": "",
+      "idle": "",
+      "thumbnail": "",
+      "reveal": ""
+    },
+    "period": 4200,
+    "breath": 0.004,
+    "times": [
+      2300,
+      550,
+      110,
+      700,
+      600,
+      350,
+      400,
+      1400
+    ],
+    "voice": {
+      "status": "sin grabar"
+    }
+  },
+  {
+    "id": "abed_nego",
+    "name": "Abed-nego",
+    "title": "",
+    "bio": "Azarías salió del horno junto con sus compañeros.",
+    "story": "Azarías salió del horno junto con sus compañeros.",
+    "references": [
+      "Daniel 1:6–7 y 3:26–27"
+    ],
+    "testament": "antiguo",
+    "category": "Tesoros de Sabiduría",
+    "pack": "Tesoros",
+    "personality": "",
+    "rarity": "epic",
+    "order": 83,
+    "initial": false,
+    "special": true,
+    "published": false,
+    "production": "pending",
+    "roles": [
+      "playable"
+    ],
+    "requirement": {
+      "type": "treasure",
+      "label": "Tesoro exclusivo",
+      "edition": "story_abed_nego",
+      "value": 1
+    },
+    "assets": {
+      "portrait": "",
+      "still": "",
+      "idle": "",
+      "thumbnail": "",
+      "reveal": ""
+    },
+    "period": 4200,
+    "breath": 0.004,
+    "times": [
+      2300,
+      550,
+      110,
+      700,
+      600,
+      350,
+      400,
+      1400
+    ],
+    "voice": {
+      "status": "sin grabar"
+    }
+  },
+  {
+    "id": "melquisedec",
+    "name": "Melquisedec",
+    "title": "",
+    "bio": "Rey de Salem y sacerdote que bendijo a Abram.",
+    "story": "Rey de Salem y sacerdote que bendijo a Abram.",
+    "references": [
+      "Génesis 14:18–20"
+    ],
+    "testament": "antiguo",
+    "category": "Tesoros de Sabiduría",
+    "pack": "Tesoros",
+    "personality": "",
+    "rarity": "legendary",
+    "order": 84,
+    "initial": false,
+    "special": true,
+    "published": false,
+    "production": "pending",
+    "roles": [
+      "playable"
+    ],
+    "requirement": {
+      "type": "treasure",
+      "label": "Tesoro exclusivo",
+      "edition": "story_melquisedec",
+      "value": 1
+    },
+    "assets": {
+      "portrait": "",
+      "still": "",
+      "idle": "",
+      "thumbnail": "",
+      "reveal": ""
+    },
+    "period": 4200,
+    "breath": 0.004,
+    "times": [
+      2300,
+      550,
+      110,
+      700,
+      600,
+      350,
+      400,
+      1400
+    ],
+    "voice": {
+      "status": "sin grabar"
+    }
+  },
+  {
+    "id": "enoc",
+    "name": "Enoc",
+    "title": "",
+    "bio": "Padre de Matusalén, caminó con Dios.",
+    "story": "Padre de Matusalén, caminó con Dios.",
+    "references": [
+      "Génesis 5:21–24"
+    ],
+    "testament": "antiguo",
+    "category": "Tesoros de Sabiduría",
+    "pack": "Tesoros",
+    "personality": "",
+    "rarity": "legendary",
+    "order": 85,
+    "initial": false,
+    "special": true,
+    "published": false,
+    "production": "pending",
+    "roles": [
+      "playable"
+    ],
+    "requirement": {
+      "type": "treasure",
+      "label": "Tesoro exclusivo",
+      "edition": "story_enoc",
+      "value": 1
+    },
+    "assets": {
+      "portrait": "",
+      "still": "",
+      "idle": "",
+      "thumbnail": "",
+      "reveal": ""
+    },
+    "period": 4200,
+    "breath": 0.004,
+    "times": [
+      2300,
+      550,
+      110,
+      700,
+      600,
+      350,
+      400,
+      1400
+    ],
+    "voice": {
+      "status": "sin grabar"
+    }
+  },
+  {
+    "id": "matusalen",
+    "name": "Matusalén",
+    "title": "",
+    "bio": "Hijo de Enoc y padre de Lamec en la genealogía de Adán.",
+    "story": "Hijo de Enoc y padre de Lamec en la genealogía de Adán.",
+    "references": [
+      "Génesis 5:25–27"
+    ],
+    "testament": "antiguo",
+    "category": "Tesoros de Sabiduría",
+    "pack": "Tesoros",
+    "personality": "",
+    "rarity": "legendary",
+    "order": 86,
+    "initial": false,
+    "special": true,
+    "published": false,
+    "production": "pending",
+    "roles": [
+      "playable"
+    ],
+    "requirement": {
+      "type": "treasure",
+      "label": "Tesoro exclusivo",
+      "edition": "story_matusalen",
+      "value": 1
+    },
+    "assets": {
+      "portrait": "",
+      "still": "",
+      "idle": "",
+      "thumbnail": "",
+      "reveal": ""
+    },
+    "period": 4200,
+    "breath": 0.004,
+    "times": [
+      2300,
+      550,
+      110,
+      700,
+      600,
+      350,
+      400,
+      1400
+    ],
+    "voice": {
+      "status": "sin grabar"
+    }
+  },
+  {
+    "id": "josias",
+    "name": "Josías",
+    "title": "",
+    "bio": "Reunió al pueblo para renovar el pacto.",
+    "story": "Reunió al pueblo para renovar el pacto.",
+    "references": [
+      "2 Reyes 23:1–3"
+    ],
+    "testament": "antiguo",
+    "category": "Tesoros de Sabiduría",
+    "pack": "Tesoros",
+    "personality": "",
+    "rarity": "legendary",
+    "order": 87,
+    "initial": false,
+    "special": true,
+    "published": false,
+    "production": "pending",
+    "roles": [
+      "playable"
+    ],
+    "requirement": {
+      "type": "treasure",
+      "label": "Tesoro exclusivo",
+      "edition": "story_josias",
+      "value": 1
+    },
+    "assets": {
+      "portrait": "",
+      "still": "",
+      "idle": "",
+      "thumbnail": "",
+      "reveal": ""
+    },
+    "period": 4200,
+    "breath": 0.004,
+    "times": [
+      2300,
+      550,
+      110,
+      700,
+      600,
+      350,
+      400,
+      1400
+    ],
+    "voice": {
+      "status": "sin grabar"
+    }
+  },
+  {
+    "id": "zorobabel",
+    "name": "Zorobabel",
+    "title": "",
+    "bio": "Gobernador de Judá que participó en la reconstrucción del templo.",
+    "story": "Gobernador de Judá que participó en la reconstrucción del templo.",
+    "references": [
+      "Hageo 1:12–15"
+    ],
+    "testament": "antiguo",
+    "category": "Tesoros de Sabiduría",
+    "pack": "Tesoros",
+    "personality": "",
+    "rarity": "legendary",
+    "order": 88,
+    "initial": false,
+    "special": true,
+    "published": false,
+    "production": "pending",
+    "roles": [
+      "playable"
+    ],
+    "requirement": {
+      "type": "treasure",
+      "label": "Tesoro exclusivo",
+      "edition": "story_zorobabel",
+      "value": 1
+    },
+    "assets": {
+      "portrait": "",
+      "still": "",
+      "idle": "",
+      "thumbnail": "",
+      "reveal": ""
+    },
+    "period": 4200,
+    "breath": 0.004,
+    "times": [
+      2300,
+      550,
+      110,
+      700,
+      600,
+      350,
+      400,
+      1400
+    ],
+    "voice": {
+      "status": "sin grabar"
+    }
+  },
+  {
+    "id": "simeon_templo",
+    "name": "Simeón",
+    "title": "",
+    "bio": "Recibió a Jesús en el templo y bendijo a Dios.",
+    "story": "Recibió a Jesús en el templo y bendijo a Dios.",
+    "references": [
+      "Lucas 2:25–35"
+    ],
+    "testament": "nuevo",
+    "category": "Tesoros de Sabiduría",
+    "pack": "Tesoros",
+    "personality": "",
+    "rarity": "legendary",
+    "order": 89,
+    "initial": false,
+    "special": true,
+    "published": false,
+    "production": "pending",
+    "roles": [
+      "playable"
+    ],
+    "requirement": {
+      "type": "treasure",
+      "label": "Tesoro exclusivo",
+      "edition": "story_simeon_templo",
+      "value": 1
+    },
+    "assets": {
+      "portrait": "",
+      "still": "",
+      "idle": "",
+      "thumbnail": "",
+      "reveal": ""
+    },
+    "period": 4200,
+    "breath": 0.004,
+    "times": [
+      2300,
+      550,
+      110,
+      700,
+      600,
+      350,
+      400,
+      1400
+    ],
+    "voice": {
+      "status": "sin grabar"
+    }
+  }
+]

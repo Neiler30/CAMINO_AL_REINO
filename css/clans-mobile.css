@@ -1,0 +1,97 @@
+/* Illustrated fellowship camp. All interaction surfaces remain live HTML. */
+.kingdom-clans .game-container{background:#f4e3be!important}
+.kingdom-clans .clan-scene{display:block;padding:0!important;scrollbar-width:none}
+.clan-scene *,.clan-sheet *{box-sizing:border-box}
+.clan-scene [hidden],.clan-sheet [hidden]{display:none!important}
+.clan-camp{position:relative;min-height:350px;padding:12px 18px 88px;background:url('../imgs/mobile/clans/camp-v1.webp') center 48%/cover;text-align:center;isolation:isolate}
+.clan-camp:after{content:'';position:absolute;inset:47% 0 0;background:linear-gradient(transparent,#183f4c99 45%,#15384ade);z-index:-1}
+.clan-camp-top{display:flex;align-items:center;justify-content:space-between;gap:10px;color:#fff9e7;font-size:10px;font-weight:900;letter-spacing:1.3px;text-shadow:0 1px 3px #184f73}
+.clan-camp-top a,.clan-camp-top button{width:36px;height:36px;display:grid;place-items:center;text-decoration:none;font:bold 26px/1 'Trebuchet MS',sans-serif;border:2px solid #fff1c6;border-radius:50%;color:#fff6da;background:#075797d9;box-shadow:0 3px 0 #073b6d}
+.clan-camp-top button{font-size:19px}
+.clan-standard{display:flex;flex-direction:column;align-items:center;margin:13px auto 4px;background:none;border:0;position:relative;color:#fff7d8;cursor:default}
+.clan-standard img{width:126px;height:134px;object-fit:contain;filter:drop-shadow(0 6px 3px #1b3e4055);animation:clan-banner 6s ease-in-out infinite;transform-origin:50% 5%}
+.clan-standard.is-editable{cursor:pointer}.clan-standard span{font-size:9px;font-weight:bold;background:#0c4f85;padding:4px 10px;border-radius:12px;border:1px solid #f3d393;margin-top:-6px;z-index:1}
+.clan-camp-copy{color:#fff8df;text-shadow:0 2px 2px #173047;max-width:380px;margin:auto}
+.clan-camp-copy>span{font-size:9px;font-weight:900;letter-spacing:1.3px;color:#ffe8a1}
+.kingdom-clans .clan-camp-copy h1{display:block;font:900 29px/1.1 'Trebuchet MS',sans-serif;letter-spacing:-.6px;color:#fffaf0;margin:7px 0 8px;overflow-wrap:anywhere}
+.clan-camp-copy p{font:500 12px/1.5 'Trebuchet MS',sans-serif;margin:0;overflow-wrap:anywhere;white-space:pre-line}
+.clan-content{
+  position:relative;margin-top:-18px;padding:1px 15px 25px;min-height:190px;color:#274763;
+  border-radius:32px 32px 0 0;background:linear-gradient(#fff2d3,#f4e3be);
+  box-shadow:inset 0 4px #fff9e9,0 -2px #d9ac5a,0 -8px 10px -5px #1a283044;
+}
+/* El borde del pergamino queda detrás de las acciones del campamento. */
+.clan-menu{
+  display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);
+  gap:14px;margin:-42px 2px 24px;
+}
+.clan-menu:empty{display:none}
+.clan-menu button{
+  --light:#57d2ff;--shade:#0872c3;--base:#07468f;--edge:#083665;
+  position:relative;isolation:isolate;display:flex;flex-direction:column;align-items:center;
+  justify-content:flex-end;min-width:0;padding:0 2px 9px;cursor:pointer;
+  font:900 clamp(14px,4vw,17px)/1.15 'Trebuchet MS',sans-serif;color:#fff;text-shadow:0 2px var(--edge);
+  border:2px solid #ffecac;border-radius:24px 24px 19px 19px;
+  background:radial-gradient(ellipse at 50% 12%,#fff9,transparent 62%),linear-gradient(var(--light),var(--shade) 60%,var(--base));
+  box-shadow:inset 0 3px #ffffff75,inset 0 -3px #0002,0 0 0 1px #b37828,0 5px var(--edge),0 8px 7px #66370852;
+  transition:transform .14s ease,box-shadow .14s ease;
+}
+.clan-menu button:nth-child(2){
+  --light:#ffe989;--shade:#ffbc33;--base:#f28b14;--edge:#99500e;
+  color:#5e2a09;text-shadow:0 1px #ffe494;
+}
+.clan-menu button:nth-child(3){--light:#8ae594;--shade:#20965f;--base:#0d6449;--edge:#064639}
+.clan-menu button::before{
+  content:'';position:absolute;z-index:-1;inset:3px 3px 33%;border-radius:20px 20px 50% 50%;
+  background:repeating-conic-gradient(from 5deg at 50% 74%,#fffee92e 0 10deg,transparent 11deg 23deg);
+  mask-image:linear-gradient(#000 0%,transparent 89%);
+}
+.clan-menu img{
+  width:82px;max-width:100%;height:76px;object-fit:contain;margin:-17px auto 1px;
+  filter:drop-shadow(0 3px 1px #44220766);
+}
+.clan-menu.is-leader{gap:10px}
+.clan-menu.is-leader button{font-size:clamp(12px,3.35vw,15px)}
+.clan-menu.is-leader span{display:grid;place-items:center;height:2.3em}
+.clan-menu button:focus-visible{outline:3px solid #153456;outline-offset:5px}
+.clan-menu button:active{
+  transform:translateY(3px);
+  box-shadow:inset 0 3px #0001,0 0 0 1px #b37828,0 2px var(--edge),0 4px 4px #66370840;
+}
+.clan-status{text-align:center;font-size:13px;line-height:1.6;padding:18px}.clan-status:empty{display:none}
+.clan-section-heading{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:12px}.clan-section-heading h2{font:900 19px 'Trebuchet MS',sans-serif;margin:0}.clan-section-heading>span{font-size:10px;color:#775c38}
+.clan-search{display:flex;align-items:center;background:#fffaf0;border:2px solid #d5b67b;border-radius:14px;margin:0 0 14px;padding:0 10px;gap:7px;box-shadow:inset 0 2px 3px #be98551c}
+.clan-search img{width:31px;height:31px;object-fit:contain}.kingdom-clans .clan-search input{flex:1;min-width:0;border:0!important;background:transparent!important;outline:0;min-height:45px;font:14px 'Trebuchet MS',sans-serif;color:#23466b;box-shadow:none!important;padding:8px 2px;margin:0}
+.clan-search:focus-within{outline:3px solid #3ca1db;outline-offset:2px}
+.clan-list{display:grid;gap:9px}
+.clan-row{display:flex;align-items:center;gap:10px;padding:12px 10px;border:2px solid #fffaf0;border-bottom-color:#d7b786;border-radius:17px;background:#fffaeb;box-shadow:0 3px 0 #c8a77838;min-width:0}
+.clan-row-art{width:53px;height:60px;object-fit:contain;flex-shrink:0}.clan-row .clan-portrait{width:43px;height:43px;border-radius:50%;border:2px solid #ddb76c;background:#f8e2ad;object-fit:cover;flex-shrink:0}
+.clan-row-copy{flex:1;min-width:0;text-align:left}.clan-row-copy strong{display:block;font-size:14px;color:#244c74;overflow-wrap:anywhere;line-height:1.25}.clan-row-copy small{display:block;color:#78654c;font-size:10px;line-height:1.5;margin-top:4px}.clan-row-copy .clan-admin{color:#8a5a08;font-size:9px;font-style:normal;display:inline-block;margin-left:5px}
+.clan-row>button.clan-row-open{border:0;background:transparent;display:flex;align-items:center;gap:10px;text-align:left;width:100%;padding:0;color:inherit;min-width:0;cursor:pointer}
+.clan-arrow{font-size:28px;color:#b28030}.clan-pending{font-size:9px;color:#177547;font-weight:bold}
+.clan-empty{text-align:center;border:1px dashed #c6aa75;border-radius:15px;padding:25px 16px;font-size:13px;color:#7a6442;line-height:1.6}
+.clan-btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:47px;border:2px solid #fff0ad;border-bottom-color:#d49732;border-radius:14px;background:linear-gradient(#ffe38a,#ffc33e);box-shadow:0 3px 0 #a96d28;color:#644014;padding:10px 17px;font:900 14px 'Trebuchet MS',sans-serif;cursor:pointer;text-decoration:none}
+.clan-btn.blue{color:#fff8e8;border-color:#98ddfa;border-bottom-color:#0c68a3;background:linear-gradient(#36a4e8,#0c70b9);box-shadow:0 3px 0 #084d84}
+.clan-btn.quiet{box-shadow:none;background:#f5e5c8;color:#6c5539;border-color:#d3b887}.clan-btn.danger{background:#f8e0cd;color:#9e3f30;border-color:#dca18a;box-shadow:none}
+.clan-btn.small{font-size:11px;min-height:42px;padding:8px 10px}.clan-btn:disabled{opacity:.6;cursor:default;box-shadow:none}.clan-btn:active:not(:disabled){transform:translateY(2px)}
+.clan-rank{display:grid;grid-template-columns:49px 1fr auto;gap:5px 9px;align-items:center;padding:13px 11px;border-radius:19px;background:#184f83;color:#fff5d8;border:2px solid #ffedba;box-shadow:0 4px 0 #c29a58;margin-bottom:19px}
+.clan-rank img{width:49px;height:53px;object-fit:contain}.clan-rank small{font-size:8px;font-weight:bold;letter-spacing:1px;color:#badffa;display:block}.clan-rank div strong{display:block;font-size:17px;margin:3px 0}.clan-rank div span{font-size:9px;color:#e2eefa;display:block}.clan-rank>strong{font-size:14px;color:#ffdd82;text-align:right;max-width:85px;overflow-wrap:anywhere}.clan-rank progress{grid-column:1/-1;width:100%;height:9px;border:0;border-radius:8px;overflow:hidden;accent-color:#ffc645;background:#0b3159}.clan-rank progress::-webkit-progress-bar{background:#0b3159}.clan-rank progress::-webkit-progress-value{background:#ffc645;border-radius:8px}
+.clan-tabs{display:flex;gap:5px;margin-bottom:12px;border-bottom:2px solid #d7bc87}.clan-tabs button{flex:1;background:none;border:0;border-bottom:3px solid transparent;padding:12px 3px;font:bold 13px 'Trebuchet MS',sans-serif;color:#8d754f;cursor:pointer}.clan-tabs button[aria-selected=true]{color:#175a92;border-bottom-color:#1a80c3}.clan-tabs span{font-size:10px;background:#e9cf9a;padding:2px 6px;border-radius:8px;margin-left:3px;color:#72551d}
+.clan-member-points{display:flex;align-items:center;gap:3px;font-size:12px;color:#8b6022;white-space:nowrap}.clan-member-points img{width:20px;height:24px;object-fit:contain}.clan-member-menu{width:36px;min-height:44px;font-size:23px;border:0;background:none;color:#52728a;cursor:pointer}.clan-row.is-self{border-color:#e8c46f;background:#fff1cc}.clan-role{color:#93601a!important}.clan-leave{display:block;margin:24px auto 0;min-height:44px;padding:10px;border:0;background:none;color:#995e42;font:700 12px 'Trebuchet MS',sans-serif;cursor:pointer}
+.clan-sheet{padding:8px 19px 18px;padding-bottom:calc(18px + env(safe-area-inset-bottom));position:fixed;inset:auto 0 0;margin:0 auto;width:min(100%,480px);max-width:480px;max-height:92dvh;overflow-y:auto;overscroll-behavior:contain;border:3px solid #fff6d5;border-bottom:0;border-radius:28px 28px 0 0;background:linear-gradient(#fff9e9,#f6e3be);color:#294b69;box-shadow:0 -8px 35px #0a315c55;font-family:'Trebuchet MS',sans-serif}
+.clan-sheet::backdrop{background:#092846a8}.clan-sheet[open]{animation:clan-sheet-in .26s ease-out}.clan-sheet-handle{width:40px;height:4px;border-radius:4px;background:#d0b483;margin:0 auto 14px}.clan-sheet>header{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:17px}.clan-sheet>header small{font-size:8px;letter-spacing:1.2px;color:#a37a34;font-weight:900}.clan-sheet h2{font-size:23px;margin:4px 0 0;font-weight:900}.clan-close{width:40px;height:40px;flex-shrink:0;border-radius:13px;border:2px solid #a5ddf4;background:#126daf;color:#fff4d8;font-size:26px;box-shadow:0 3px 0 #084779;cursor:pointer}
+.clan-sheet label:not(.clan-search){display:block;font-size:12px;font-weight:bold;margin:14px 0 7px}.clan-sheet input:not([type=search]),.clan-sheet textarea{width:100%;padding:12px;border:2px solid #dac28e;border-radius:12px;background:#fffdf5;color:#284763;font:16px 'Trebuchet MS',sans-serif}.clan-sheet textarea{resize:vertical;min-height:76px}.clan-sheet p{font-size:13px;line-height:1.55}.clan-sheet #clan-sheet-error{color:#ab4935;margin:12px 0 0}.clan-sheet #clan-sheet-error:empty{display:none}.clan-sheet .clan-btn.full{width:100%;margin-top:17px}.clan-sheet-art{display:block;object-fit:contain;width:104px;height:106px;margin:0 auto 6px}.clan-shields{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:11px 0}.clan-shield-option{border:2px solid transparent;border-radius:16px;background:transparent;min-height:77px;position:relative;cursor:pointer}.clan-shield-option img{width:67px;height:68px;object-fit:contain}.clan-shield-option[aria-pressed=true]{border-color:#dbad43;background:#ffe7a8;box-shadow:inset 0 1px #fff9d8}.clan-shield-option[aria-pressed=true]:after{content:'✓';position:absolute;right:6px;bottom:3px;color:#177252;font-weight:bold}.clan-detail-description{white-space:pre-line;overflow-wrap:anywhere;text-align:center}.clan-sheet-summary{text-align:center;color:#8d6831;font-size:12px}.clan-management{display:grid;gap:10px}.clan-management .clan-btn{justify-content:flex-start}.clan-management img{width:36px;height:36px;object-fit:contain}.clan-sheet .clan-list{margin-top:12px}.clan-request-actions{display:flex;gap:6px}.clan-request-row{flex-wrap:wrap}.clan-request-row .clan-request-actions{flex-basis:100%;justify-content:flex-end}.clan-request-actions .clan-btn{flex:1}.clan-invite-heading{font-size:14px;margin:16px 0 8px}
+.clan-sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.clan-sheet :focus-visible,.clan-scene :focus-visible{outline:3px solid #25a6e1;outline-offset:3px}
+@keyframes clan-banner{0%,100%{transform:rotate(-1deg)}50%{transform:rotate(1deg)}}
+@keyframes clan-sheet-in{from{transform:translateY(45px);opacity:0}to{transform:translateY(0);opacity:1}}
+@media(max-height:680px){.clan-camp{min-height:284px;padding-bottom:78px}.clan-standard{margin-top:5px}.clan-standard img{width:94px;height:102px}.kingdom-clans .clan-camp-copy h1{font-size:25px}.clan-menu img{height:67px;width:74px}.clan-menu{margin:-34px 2px 20px}.clan-sheet{max-height:95dvh}}
+@media(max-width:350px){.clan-content{padding-left:11px;padding-right:11px}.clan-camp{padding-left:12px;padding-right:12px}.clan-camp-top{font-size:8px}.clan-row{gap:7px;padding:10px 8px}.clan-row-copy strong{font-size:12px}.clan-menu{gap:10px}.clan-sheet{padding-left:14px;padding-right:14px}.clan-rank{grid-template-columns:40px 1fr auto}.clan-rank img{width:40px}.clan-member-points{font-size:11px}}
+@media(max-height:600px){
+  .clan-camp{min-height:0}
+  .clan-standard{margin:-12px auto 0}
+  .clan-standard img{width:80px;height:82px}
+  .kingdom-clans .clan-camp-copy h1{margin:4px 0}
+  .clan-section-heading{margin-bottom:8px}
+}
+@media(prefers-reduced-motion:reduce){.clan-standard img,.clan-sheet[open]{animation:none}.clan-menu button{transition:none}.clan-menu button:active{transform:none}}

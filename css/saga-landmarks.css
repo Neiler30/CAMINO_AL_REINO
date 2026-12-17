@@ -1,0 +1,7 @@
+/* Éxodo · painted props mounted with the region, clear of the playable route. */
+.world-landmark{position:absolute;pointer-events:none;user-select:none;translate:-50% -60%;width:clamp(81px,26%,122px);aspect-ratio:1;isolation:isolate}
+.world-landmark.burning-bush{left:83%}
+.world-landmark.golden-calf{left:18%;width:clamp(73px,23%,107px)}
+.world-landmark:before{content:"";position:absolute;inset:78% 1% -3%;background:radial-gradient(ellipse,#532610ab,transparent 68%);z-index:-1}
+.world-landmark img{width:100%;height:100%;display:block;filter:drop-shadow(0 2px 1px #46210761)}
+.world-landmark.golden-calf img{transform:scaleX(-1)}

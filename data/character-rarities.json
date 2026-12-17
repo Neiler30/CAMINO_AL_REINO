@@ -1,0 +1,37 @@
+{
+  "common": {
+    "name": "Común",
+    "color": "#bbc9d9",
+    "ink": "#39516a",
+    "motif": "Concha del peregrino",
+    "icon": "imgs/mobile/characters/kit/common-v1.webp"
+  },
+  "uncommon": {
+    "name": "Poco común",
+    "color": "#71df97",
+    "ink": "#146039",
+    "motif": "Semilla de vida",
+    "icon": "imgs/mobile/characters/kit/uncommon-v1.webp"
+  },
+  "rare": {
+    "name": "Raro",
+    "color": "#66caff",
+    "ink": "#075598",
+    "motif": "Gota de zafiro",
+    "icon": "imgs/mobile/characters/kit/rare-v1.webp"
+  },
+  "epic": {
+    "name": "Épico",
+    "color": "#d29bff",
+    "ink": "#682b9b",
+    "motif": "Amatista alada",
+    "icon": "imgs/mobile/characters/kit/epic-v1.webp"
+  },
+  "legendary": {
+    "name": "Legendario",
+    "color": "#ffce53",
+    "ink": "#854105",
+    "motif": "Corona del Reino",
+    "icon": "imgs/mobile/characters/kit/legendary-v1.webp"
+  }
+}

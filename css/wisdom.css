@@ -1,0 +1,49 @@
+/* Rayo del Camino · a la izquierda de la portada, opuesto al estado. */
+.saga-node .wisdom-node{position:absolute;z-index:5;top:5%;left:-7px;width:29px;height:34px;pointer-events:none;filter:drop-shadow(0 2px 2px #77310870)}
+.saga-node.is-locked:has(.wisdom-node){filter:drop-shadow(0 3px 2px #493c3144)!important}
+.saga-node.is-locked:has(.wisdom-node)>:not(.wisdom-node){filter:grayscale(.65)}
+.wisdom-book::after,.wisdom-track .has-bolt::after{content:"";display:inline-block;width:1em;height:1.18em;background:url(../imgs/mobile/icons/wisdom-bolt-v1.svg) center/contain no-repeat;vertical-align:-.21em;margin-left:4px}
+#wisdom-preview:not([hidden]),.wisdom-result{display:grid;grid-template-columns:auto 1fr;gap:4px 9px;align-items:center;text-align:left;padding:8px 12px;margin:7px auto;border:2px solid #ffc355;border-radius:17px;background:linear-gradient(#fff6cc,#ffe1a5);box-shadow:0 2px #bd763b;color:#66320b;font:14px/1.3 'Trebuchet MS',sans-serif}
+.wisdom-result img{width:33px}
+#wisdom-preview span,.wisdom-result span{display:block;font-size:12px}
+#wisdom-preview p{grid-column:1/-1;margin:0;font-size:12px;line-height:1.32;color:#674121;text-align:left}
+@media(max-height:680px){
+ #level-preview:has(#wisdom-preview:not([hidden])){padding:12px 15px 17px}
+ #level-preview:has(#wisdom-preview:not([hidden])) .journey-preview-art{width:36px;height:36px}
+ #level-preview:has(#wisdom-preview:not([hidden])) h2{min-height:60px;padding-block:6px 10px}
+ #level-preview:has(#wisdom-preview:not([hidden])) #level-preview-stars{height:65px}
+ #level-preview:has(#wisdom-preview:not([hidden])) .victory-star{width:63px;height:63px}
+ #level-preview:has(#wisdom-preview:not([hidden])) #level-preview-stars .victory-star:nth-child(2){width:71px;height:71px}
+}
+.adventure-progress[hidden],.wisdom-badge[hidden]{display:none!important}
+.wisdom-track{display:flex;gap:4px;align-items:center;margin:11px 1px 4px}
+.wisdom-track span{flex:1;position:relative;background:#142f5266;box-shadow:inset 0 1px 2px #00152466,0 1px #ffffff55;height:8px;border-radius:6px}
+.wisdom-track .has-bolt{background:#ff9927}
+.wisdom-track .has-bolt::after{position:absolute;top:50%;left:50%;margin:0;transform:translate(-50%,-50%);width:19px;height:23px}
+.wisdom-track .current{outline:2px solid #fffad7;background:#ffda6a}
+.wisdom-track .right{background:#a5eb55}
+.wisdom-track .miss{background:#ff7770}
+.wisdom-track :is(.right,.miss).has-bolt::after{top:-5px;width:14px;height:17px}
+.wisdom-active .adventure-battle-panel{background:linear-gradient(#d56312,#994206)!important;border-color:#ffde77!important;border-bottom-color:#6c330e!important}
+.wisdom-active .adventure-panel-title{text-shadow:0 2px #883300}
+.wisdom-active .adventure-question-card{border:3px solid #ffb631!important;border-bottom:5px solid #ce6815!important;background:linear-gradient(#ffe4a4,#fff9e7 65%)!important;box-shadow:inset 0 0 0 2px #fffae3,0 4px 8px #71371242!important;padding:10px 13px 15px}
+.wisdom-active .adventure-question-card::before{display:none}
+.wisdom-badge{display:flex;gap:5px;align-items:center;justify-content:center;margin:0 0 8px;color:#833807;font:bold clamp(13px,3.8vw,16px)/1.12 'Trebuchet MS',sans-serif;text-align:left}
+.wisdom-badge small{padding:5px 8px;border-radius:12px;background:#a94708;color:white;font-size:11px;white-space:nowrap}
+.wisdom-active .adventure-answer-btn:not(.correct,.wrong)::before{background:linear-gradient(#f99924,#ce5508);border-color:#ffda66;border-bottom-color:#984000;text-shadow:0 1px #963902}
+.wisdom-entering :is(.wisdom-badge,.adventure-question-text,.adventure-answers-grid){visibility:hidden}
+.wisdom-intro{position:fixed;inset:0;margin:auto;max-width:480px;display:grid;place-items:center;z-index:9000;isolation:isolate;color:#fff8db;text-align:center;font-family:'Trebuchet MS',sans-serif}
+.wisdom-intro::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse at 50% 44%,#ffaf20,#ad4505 38%,#472218e8 85%);animation:wisdom-light 1.25s both}
+.wisdom-intro>div{position:relative}
+.wisdom-intro img{display:block;margin:0 auto;filter:drop-shadow(0 4px 6px #83300094)}
+.wisdom-intro strong,.wisdom-intro span{display:block;animation:wisdom-light 1.12s both;text-shadow:0 3px #773008,0 0 5px #a03a02}
+.wisdom-intro strong{font-size:clamp(23px,6.7vw,31px);letter-spacing:-1px;margin:10px 0 5px}
+.wisdom-intro span{font-size:15px;font-weight:bold;color:#fff6b8}
+.wisdom-intro i{position:absolute;top:52px;left:calc(50% - 5px);width:10px;height:15px;background:#fff5a7;clip-path:polygon(50% 0,65% 38%,100% 50%,65% 62%,50% 100%,35% 62%,0 50%,35% 38%);animation:wisdom-spark .77s .1s both}
+@keyframes wisdom-light{0%,100%{opacity:0}16%,78%{opacity:1}}
+@keyframes wisdom-spark{0%{transform:rotate(var(--angle)) translateY(-33px) scale(.15);opacity:0}35%{opacity:1}100%{transform:rotate(var(--angle)) translateY(-99px);opacity:0}}
+@media(prefers-reduced-motion:no-preference){
+ .wisdom-active:not(.wisdom-entering) :is(.adventure-question-text,.adventure-answers-grid){animation:wisdom-read .21s ease-out}
+ .adventure-question-area:has(.wisdom-track) .adventure-battle-panel{transition:border-color .25s}
+}
+@keyframes wisdom-read{from{opacity:.1;transform:translateY(4px)}}

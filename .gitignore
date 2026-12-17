@@ -1,0 +1,21 @@
+# Local settings / editor state
+.env
+.env.*
+!.env.example
+/php/includes/db.local.php
+/.qodo/
+/.vscode/
+/.idea/
+.DS_Store
+Thumbs.db
+
+# Local design workshop, build products, database backups
+/output/
+/dist/
+/backups/
+*.zip
+*.gz
+*.tmp
+*.log
+*.bak
+node_modules/

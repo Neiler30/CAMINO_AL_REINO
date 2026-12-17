@@ -1,0 +1,66 @@
+.ev [hidden]{display:none!important}
+.ev .ev-hero{background:linear-gradient(100deg,#113f6b 12%,#125e93eb 48%,#125e9344),url(../../imgs/mobile/events/genesis-garden-small-v1.webp) center 43%/cover}
+.ev .ev-states{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin-top:15px}
+.ev .ev-states button{flex-wrap:wrap;padding:12px;gap:6px}
+.ev button[aria-pressed=true]{color:#603d0b;background:#fff2cf;border-color:#edb444;box-shadow:inset 0 -3px #ffc34e}
+.ev .ev-entry{display:grid;grid-template-columns:110px minmax(200px,1.25fr) minmax(150px,1fr) auto;align-items:center;gap:14px;padding:10px}
+.ev .ev-photo{position:relative;overflow:hidden;border-radius:13px;background:#ecf3f5;height:94px}
+.ev .ev-photo img{width:100%;height:100%;object-fit:cover}
+.ev .ev-photo img+img{position:absolute;inset:5% 0;width:100%;height:90%;object-fit:contain;filter:drop-shadow(0 3px 3px #10345247)}
+.ev .ev-entry h3{margin:6px 0 2px}
+.ev-prizes,.ev-prizes span,.ev-wallet span{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.ev-prizes{gap:10px;margin:4px 0;font-weight:700}
+.ev .ev-prizes img{width:26px;height:26px}
+.ev-history{border-top:1px solid #dfe9f0;padding:10px 0;overflow-wrap:anywhere}
+.ev-history summary{cursor:pointer;font-weight:650}
+.ev-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(304px,35%);align-items:start;gap:20px}
+.ev fieldset{margin:0;border:0;padding:0;min-inline-size:0}
+.ev .ev-preview{position:sticky;top:84px;max-height:calc(100dvh - 106px);overflow:auto;background:#f6fafe}
+.ev .ev-preview .pc-head{margin:0}
+.ev-tabs,.ev-save{display:flex;gap:5px;margin:0 0 12px;scroll-margin-top:90px}
+.ev .ev-tabs button{flex:1;padding:8px 2px}
+.ev-save{position:sticky;bottom:8px;z-index:2;padding:8px;background:#fffefaee;border:1px solid #dbe5ee;box-shadow:0 6px 18px #0d40621f;border-radius:18px}
+.ev-save button{flex:1}
+.ev-gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(70px,1fr));gap:6px}
+.ev .ev-gallery button{padding:3px;background:#eff6fa}
+.ev .ev-gallery img{width:100%;height:60px;object-fit:cover;border-radius:9px}
+.ev .ev-gallery button[aria-pressed=true]{background:#ffc34e}
+.ev-wallet{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(134px,100%),1fr));gap:10px}
+.ev .ev-wallet span{font-size:12px;min-height:42px;flex-wrap:nowrap}
+.ev .ev-wallet img{width:32px;height:32px}
+.ev .ev-mobile{display:none}
+.ev .pc-changes{overflow-wrap:anywhere}
+.ev .pc-head:empty{display:none}
+.ev [role=alert]{color:#a93527}
+.ev .pc-box select,.ev .pc-box input[type=datetime-local]{font-size:14px;min-width:0}
+.ev #ev-receipts a{color:#145c96}
+@media(max-width:1250px){
+ .ev .ev-entry{grid-template-columns:96px minmax(180px,1fr) minmax(140px,1fr) 105px}
+ .ev .ev-entry footer>*{width:100%}
+ .ev .ev-states button{display:grid}
+}
+@media(max-width:1060px){
+ .ev-layout{display:block}.ev .ev-preview{position:static;max-height:none;margin:14px auto;max-width:448px;scroll-margin-top:80px}
+ .ev .ev-mobile{display:flex}
+ .ev .ev-entry{grid-template-columns:100px 1fr auto}
+ .ev .ev-entry>div:nth-child(3){grid-column:2}.ev .ev-photo{grid-row:1/3;height:100%}
+ .ev .ev-entry footer{grid-column:3;grid-row:1/3;display:grid}
+}
+@media(max-width:660px){
+ .ev .pc-tools>select{flex-basis:158px}
+ .ev .ev-states{grid-template-columns:repeat(3,1fr)}
+ .ev .ev-states button{padding:8px;font-size:12px;gap:2px}
+ .ev .ev-entry{grid-template-columns:75px 1fr;gap:9px}
+ .ev .ev-entry footer{grid-column:1/-1;grid-row:auto;grid-template-columns:1fr 1fr}
+ .ev .ev-photo{grid-row:auto;height:95px}
+ .ev .ev-entry>div:nth-child(3){grid-column:1/-1}
+ .ev .ev-entry p{font-size:12px}
+ .ev .ev-tabs{display:grid;grid-template-columns:repeat(2,1fr)}
+ .ev .pc-banner>.pc-btn,.ev .pc-tools>.pc-btn{width:100%}
+ .ev .pc-box .pc-flex>label:has(input[type=datetime-local]){flex-basis:100%}
+ .ev .ev-save button{padding:6px}
+ .ev .pc-head .pc-flex>button,.ev .pc-head .pc-flex>a{flex:1}
+ .ev .pc-head>.pc-flex{width:100%}
+ .ev .pc-changes{font-size:12px}
+}
+@media(prefers-reduced-motion:reduce){.ev button:active{transform:none}}

@@ -1,0 +1,346 @@
+<?php
+/**
+ * QUICK_REFERENCE.php
+ * Referencia rápida de funciones disponibles
+ * 
+ * Este archivo NO se ejecuta, es solo documentación
+ * Cópialo a tu editor preferido para tener referencia rápida
+ */
+
+// =============================================================
+// REFERENCIA RÁPIDA - SISTEMA SOCIAL
+// =============================================================
+
+// IMPORTAR HELPERS
+require_once 'php/includes/social_helpers.php';
+
+// =============================================================
+// FUNCIONES DISPONIBLES EN social_helpers.php
+// =============================================================
+
+// 1. AUTENTICACIÓN
+$user_id = get_authenticated_user(); // Obtiene user_id o false
+// Uso: if (!$user_id) send_json_response(false, 'No autenticado');
+
+// 2. VALIDACIÓN DE USUARIOS
+if (validate_different_users($user1_id, $user2_id)) {   
+    // Los usuarios son diferentes
+}
+
+
+// 3. INFO DE USUARIO
+$user = get_user_info($conn, $user_id);
+// Retorna: ['id', 'username', 'email']
+
+// 4. GRUPO DEL USUARIO
+$group_id = get_user_group($conn, $user_id);
+// Retorna: ID del grupo o null
+
+// 5. VERIFICAR LÍDER
+if (is_group_leader($conn, $user_id, $group_id)) {
+    // Usuario es líder del grupo
+}
+
+// 6. VERIFICAR MIEMBRO
+if (is_group_member($conn, $user_id, $group_id)) {
+    // Usuario es miembro del grupo
+}
+
+// 7. SANITIZAR INPUT
+$safe_text = sanitize_input($_POST['nombre']);
+// Elimina espacios, HTMLspecialchars
+
+// 8. RESPUESTA JSON
+send_json_response(true, 'Mensaje', ['data' => 'value']);
+// Salida: {"success":true,"message":"Mensaje","data":{"data":"value"}}
+
+// 9. INFO DEL GRUPO
+$group = get_group_info($conn, $group_id);
+// Retorna: ['id', 'name', 'leader_id', 'leader_name', etc]
+
+// 10. CONTAR MIEMBROS
+$count = get_group_member_count($conn, $group_id);
+// Retorna: número de miembros
+
+// 11. VALIDAR GRUPO
+if (validate_group_exists($conn, $group_id)) {
+    // Grupo existe y está activo
+}
+
+// =============================================================
+// EJEMPLOS DE USO EN ENDPOINTS
+// =============================================================
+
+// EJEMPLO 1: Crear endpoint simple
+?>
+
+<?php
+/**
+ * EJEMPLO: ejemplo_endpoint.php
+ * GET /php/api/ejemplo_endpoint.php
+ */
+
+if (!session_id()) session_start();
+header('Content-Type: application/json');
+
+require_once __DIR__ . '/../includes/db.php';
+require_once __DIR__ . '/../includes/social_helpers.php';
+
+// 1. Validar autenticación
+$user_id = get_authenticated_user();
+if (!$user_id) {
+    send_json_response(false, 'Usuario no autenticado');
+}
+
+// 2. Obtener datos
+$data = json_decode(file_get_contents('php://input'), true);
+$target_id = isset($data['target_id']) ? (int)$data['target_id'] : 0;
+
+// 3. Validaciones
+if ($target_id <= 0) {
+    send_json_response(false, 'ID inválido');
+}
+
+// 4. Verificar permisos
+$group_id = get_user_group($conn, $user_id);
+if (!$group_id) {
+    send_json_response(false, 'No perteneces a un grupo');
+}
+
+if (!is_group_leader($conn, $user_id, $group_id)) {
+    send_json_response(false, 'Solo el líder puede hacer esto');
+}
+
+// 5. Lógica de negocio
+// ... tu código aquí ...
+
+// 6. Responder
+send_json_response(true, 'Acción realizada', [
+    'target_id' => $target_id,
+    'group_id' => $group_id
+]);
+?>
+
+<?php
+// =============================================================
+// FLUJOS TÍPICOS
+// =============================================================
+
+// FLUJO: Enviar solicitud de amistad
+/*
+1. Validar user_id autenticado
+2. Obtener target_user_id de request
+3. Validar que no sea el mismo usuario
+4. Validar que el usuario existe
+5. Verificar que no haya solicitud activa
+6. Insertar en tabla friends
+7. Responder con datos
+*/
+
+// FLUJO: Crear grupo
+/*
+1. Validar user_id autenticado
+2. Obtener datos (name, description)
+3. Validar que no esté en otro grupo
+4. Validar nombre único
+5. Insertar grupo
+6. Agregar usuario como líder en group_members
+7. Responder con datos
+*/
+
+// FLUJO: Invitar a grupo
+/*
+1. Validar user_id autenticado
+2. Obtener datos (target_user_id, group_id)
+3. Validar permisos (es líder)
+4. Validar que target no está en grupo
+5. Validar que no hay invitación activa
+6. Insertar invitación con expires_at
+7. Responder con datos
+*/
+
+// FLUJO: Aceptar invitación
+/*
+1. Validar user_id autenticado
+2. Obtener datos (invitation_id, action)
+3. Validar que es para el usuario actual
+4. Validar que está pendiente
+5. Validar que no expiró
+6. Si action=aceptar: insertar en group_members
+7. Actualizar status en invitations
+8. Responder
+*/
+
+// =============================================================
+// CONSULTAS SQL FRECUENTES
+// =============================================================
+
+// Obtener amigos aceptados
+$query = "
+    SELECT u.* FROM users u
+    INNER JOIN friends f ON 
+        (f.requester_id = ? AND f.receiver_id = u.id) OR
+        (f.receiver_id = ? AND f.requester_id = u.id)
+    WHERE f.status = 'aceptada'
+";
+
+// Obtener solicitudes pendientes recibidas
+$query = "
+    SELECT u.*, f.id as request_id FROM users u
+    INNER JOIN friends f ON f.requester_id = u.id
+    WHERE f.receiver_id = ? AND f.status = 'pendiente'
+";
+
+// Obtener grupo del usuario
+$query = "
+    SELECT group_id FROM group_members
+    WHERE user_id = ? AND group_id IN 
+    (SELECT id FROM groups WHERE is_active = 1)
+";
+
+// Obtener miembros de grupo
+$query = "
+    SELECT u.*, gm.role FROM users u
+    INNER JOIN group_members gm ON gm.user_id = u.id
+    WHERE gm.group_id = ?
+    ORDER BY CASE WHEN gm.role='líder' THEN 0 ELSE 1 END
+";
+
+// Obtener invitaciones pendientes
+$query = "
+    SELECT gi.*, g.name, u.username as inviter_name FROM group_invitations gi
+    INNER JOIN groups g ON gi.group_id = g.id
+    LEFT JOIN users u ON gi.inviter_id = u.id
+    WHERE gi.invited_user_id = ? AND gi.status = 'pendiente'
+    AND (gi.expires_at IS NULL OR gi.expires_at > NOW())
+";
+
+// =============================================================
+// RESPUESTAS JSON ESTÁNDAR
+// =============================================================
+
+/*
+ÉXITO:
+{
+  "success": true,
+  "message": "Descripción del resultado",
+  "data": {
+    "id": 1,
+    "name": "valor"
+  }
+}
+
+ERROR:
+{
+  "success": false,
+  "message": "Descripción del error",
+  "data": {}
+}
+
+LISTA:
+{
+  "success": true,
+  "message": "Elemento obtenido",
+  "data": {
+    "count": 5,
+    "items": [...]
+  }
+}
+*/
+
+// =============================================================
+// CÓDIGOS DE ERROR COMUNES
+// =============================================================
+
+/*
+- Usuario no autenticado
+- ID inválido
+- Recurso no encontrado
+- Ya existe [elemento]
+- No tienes permiso
+- Esta invitación ha expirado
+- Ya perteneces a un grupo
+- Solo el líder puede [acción]
+- No puedes [acción] a ti mismo
+*/
+
+// =============================================================
+// CONSTANTES ÚTILES
+// =============================================================
+
+define('ROLE_LEADER', 'líder');
+define('ROLE_MEMBER', 'miembro');
+
+define('STATUS_PENDING', 'pendiente');
+define('STATUS_ACCEPTED', 'aceptada');
+define('STATUS_REJECTED', 'rechazada');
+define('STATUS_EXPIRED', 'expirada');
+
+define('INVITATION_EXPIRY_HOURS', 24);
+
+// =============================================================
+// SNIPPETS REUTILIZABLES
+// =============================================================
+
+// VALIDAR AUTENTICACIÓN
+if (!session_id()) session_start();
+$user_id = get_authenticated_user();
+if (!$user_id) send_json_response(false, 'Usuario no autenticado');
+
+// OBTENER Y VALIDAR ID
+$data = json_decode(file_get_contents('php://input'), true);
+$target_id = isset($data['target_id']) ? (int)$data['target_id'] : 0;
+if ($target_id <= 0) send_json_response(false, 'ID inválido');
+
+// VALIDAR GRUPO
+if (!validate_group_exists($conn, $group_id)) {
+    send_json_response(false, 'Grupo no encontrado');
+}
+
+// VALIDAR PERMISOS
+if (!is_group_leader($conn, $user_id, $group_id)) {
+    send_json_response(false, 'Solo el líder puede hacer esto');
+}
+
+// RESPONSE SUCCESS
+send_json_response(true, 'Acción completada', ['id' => $id]);
+
+// RESPONSE ERROR
+send_json_response(false, 'Algo salió mal: ' . $conn->error);
+
+// =============================================================
+// DEBUGGING
+// =============================================================
+
+// En desarrollo, puedes agregar logging:
+error_log('Debug: ' . json_encode(['user_id' => $user_id, 'group_id' => $group_id]));
+
+// Mostrar error SQL real
+if (!$stmt->execute()) {
+    error_log('SQL Error: ' . $conn->error);
+    send_json_response(false, 'Error: ' . $conn->error);
+}
+
+// =============================================================
+// TESTING CON CURL
+// =============================================================
+
+/*
+curl -X POST http://localhost/juego/php/api/create_group.php \
+  -H "Content-Type: application/json" \
+  -H "Cookie: PHPSESSID=xxxxx" \
+  -d '{"name":"Mi Grupo","description":"Descripción"}'
+
+curl -X GET http://localhost/juego/php/api/get_friends.php?type=aceptada \
+  -H "Cookie: PHPSESSID=xxxxx"
+
+curl -X POST http://localhost/juego/php/api/send_friend_request.php \
+  -H "Content-Type: application/json" \
+  -H "Cookie: PHPSESSID=xxxxx" \
+  -d '{"target_user_id":2}'
+*/
+
+// =============================================================
+// FIN DE REFERENCIA RÁPIDA
+// =============================================================
+?>

@@ -1,0 +1,17 @@
+.game-action-sheet{position:fixed;inset:auto 0 0;margin:0 auto;width:min(100%,480px);max-width:100%;max-height:90dvh;border:0;padding:0;background:transparent;overflow:visible;color:#234d68;font-family:'Trebuchet MS',sans-serif}
+.game-action-sheet::backdrop{background:#102b48a3;backdrop-filter:blur(5px)}
+.game-action-content{position:relative;box-sizing:border-box;border:3px solid #fff3ce;border-bottom:0;border-radius:30px 30px 0 0;background:linear-gradient(#fff9eb,#f4dfbd);padding:30px 24px calc(24px + env(safe-area-inset-bottom));box-shadow:0 -6px 32px #172e4433;max-height:88dvh;overflow-y:auto;text-align:center;animation:game-sheet-rise .25s cubic-bezier(.2,.8,.2,1)}
+.game-sheet-handle{position:absolute;top:10px;left:calc(50% - 22px);width:44px;height:5px;background:#c9ad83;border-radius:8px}
+.game-action-art{display:block;width:78px;height:78px;object-fit:contain;margin:0 auto 10px}
+.game-action-content h2{font:900 25px/1.15 'Trebuchet MS',sans-serif;margin:0 0 12px;color:#18567e}
+.game-action-content p{font:600 14px/1.5 'Trebuchet MS',sans-serif;color:#6b5a46;white-space:pre-line;margin:0 auto 24px;max-width:340px}
+.game-action-buttons{display:flex;gap:10px}
+.game-action-buttons button{flex:1;min-height:49px;padding:10px 12px;border-radius:15px;font:900 14px 'Trebuchet MS',sans-serif;cursor:pointer}
+.game-action-cancel{background:#fff9eb;border:2px solid #d2bb90;color:#5e583e;box-shadow:0 3px 0 #baa178}
+.game-action-accept{border:2px solid #b2e2ff;background:linear-gradient(#288fcb,#11699e);color:#fff8dd;box-shadow:0 3px 0 #164565}
+.game-action-accept.is-danger{background:linear-gradient(#e98d54,#c75b36);border-color:#ffcf9b;box-shadow:0 3px 0 #883f2c}
+.game-action-buttons button:focus-visible{outline:3px solid #1c7fae;outline-offset:3px}
+.game-feedback{position:fixed;z-index:20000;bottom:calc(100px + env(safe-area-inset-bottom));left:50%;transform:translate(-50%,15px);width:max-content;max-width:min(86vw,400px);box-sizing:border-box;padding:13px 19px;border-radius:18px;background:#235e59;color:#fff4d7;border:2px solid #cde0a6;box-shadow:0 4px 15px #17342744;font:800 13px/1.4 'Trebuchet MS',sans-serif;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .18s,transform .18s;text-align:center}
+.game-feedback.is-visible{opacity:1;visibility:visible;transform:translate(-50%,0)}.game-feedback.is-error{background:#8e493a;border-color:#eec39a}
+@keyframes game-sheet-rise{from{transform:translateY(55px);opacity:.4}to{transform:translateY(0);opacity:1}}
+@media(prefers-reduced-motion:reduce){.game-action-content{animation:none}.game-feedback{transition:none}}

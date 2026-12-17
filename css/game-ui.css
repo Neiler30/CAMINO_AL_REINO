@@ -1,0 +1,469 @@
+/* Lenguaje visual compartido de Camino al Reino: papel, madera, cielo y arte original. */
+:root {
+    --cr-paper: #fffaf0;
+    --cr-paper-deep: #f0dfc1;
+    --cr-wood: #8b4c1e;
+    --cr-wood-dark: #603718;
+    --cr-sky: #4682b4;
+    --cr-sky-dark: #285d84;
+    --cr-gold: #efb32d;
+    --cr-ink: #533519;
+    --cr-shadow: 0 8px 22px rgba(52,36,21,.15);
+}
+
+.game-shared-page .hud-top:not(.game-shared-top),
+.game-shared-page .menu-bottom:not(.game-shared-bottom) {
+    display: none !important;
+}
+
+.game-shared-top {
+    position: fixed;
+    z-index: 1200;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    display: grid;
+    grid-template-columns: minmax(0,1fr) 44px auto;
+    align-items: center;
+    gap: 8px;
+    width: min(100%,456px);
+    height: 58px;
+    padding: 5px 12px;
+    color: #fff;
+    background: linear-gradient(180deg,#4d8fbe,#3977a8);
+    border-bottom: 3px solid var(--cr-sky-dark);
+    box-shadow: 0 4px 0 rgba(72,43,18,.16),0 7px 16px rgba(36,30,22,.17);
+    font-family: 'Fredoka One',sans-serif;
+}
+
+.game-hud-player { display:flex;align-items:center;gap:8px;min-width:0;color:#fff;text-decoration:none; }
+.game-hud-player img { flex:0 0 42px;width:42px;height:42px;object-fit:cover;border:2px solid #ffe49b;border-radius:50%;box-shadow:0 2px 6px rgba(44,25,11,.35); }
+.game-hud-player span { display:grid;gap:2px;min-width:0; }.game-hud-player strong { max-width:112px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:13px;line-height:1.1; }.game-hud-player small { color:#ffdc65;font:700 10px 'DM Sans',sans-serif; }
+.game-hud-brand { display:grid;place-items:center;width:44px;height:44px; }.game-hud-brand img { width:42px;height:38px;object-fit:contain;filter:drop-shadow(0 2px 1px rgba(60,35,14,.28)); }
+.game-hud-actions { display:flex;align-items:center;justify-content:flex-end;gap:12px; }
+.game-hud-action { position:relative;display:grid;place-items:center;width:34px;height:42px;padding:0;border:0;background:transparent;color:#fff4d0;box-shadow:none;cursor:pointer;transition:transform .16s; }
+.game-hud-action:hover { transform:translateY(-2px) scale(1.08); }.game-hud-action i { font-size:21px;text-shadow:0 2px 3px rgba(35,54,65,.48); }.game-hud-action img { display:block;width:37px;height:37px;object-fit:contain;filter:drop-shadow(0 2px 2px rgba(35,54,65,.42)); }
+.game-hud-badge { position:absolute;top:-1px;right:-5px;min-width:18px;height:18px;padding:0 4px;border:2px solid #3977a8;border-radius:999px;background:#e94837;color:#fff;text-align:center;font:800 9px/14px 'DM Sans',sans-serif;box-shadow:0 2px 5px rgba(45,24,10,.35); }.game-hud-badge[hidden] { display:none; }
+.game-shared-bottom { position:fixed;z-index:1200;left:50%;bottom:0;transform:translateX(-50%);display:flex;align-items:center;justify-content:space-around;gap:3px;width:min(100%,456px);min-height:calc(65px + env(safe-area-inset-bottom));padding:4px 5px env(safe-area-inset-bottom);border-top:2px solid rgba(139,76,30,.25);border-radius:19px 19px 0 0;background:linear-gradient(180deg,rgba(255,248,231,.98),#efd8b5);box-shadow:0 -7px 20px rgba(65,42,22,.17); }
+.game-hud-nav-item { position:relative;display:grid;place-items:center;flex:1 1 0;min-width:0;height:52px;padding:3px 0;border-radius:15px;text-decoration:none;transition:transform .18s,background .18s; }.game-hud-nav-item img { display:block;width:auto;height:46px;max-width:100%;object-fit:contain;filter:drop-shadow(0 2px 1px rgba(51,31,13,.3)); }.game-hud-nav-item.is-active { transform:translateY(-2px);background:rgba(239,179,45,.2);box-shadow:inset 0 -3px #c9853d; }.game-hud-nav-item.is-active::before { content:'';position:absolute;top:-3px;width:5px;height:5px;border-radius:50%;background:#c9853d; }
+.game-shared-page .game-container { height:100dvh!important;min-height:0!important;padding-top:58px!important;padding-bottom:calc(67px + env(safe-area-inset-bottom))!important; }
+.game-shared-page .central-scene { height:auto!important;min-height:0;flex:1 1 auto; }
+.home-page.game-shared-page .central-scene { overflow:hidden!important; }
+.game-shared-page .map-container { height:calc(100dvh - 125px)!important; }
+.standalone-settings-page .settings-modal { z-index:1300!important;padding:72px 12px 82px!important; }
+.standalone-settings-page .settings-container { max-height:calc(100dvh - 160px)!important; }
+.event-detail-page .detail-topbar { padding-top:68px!important; }
+.event-detail-page .detail-content { padding-top:20px; }
+.game-hud-overlay { position:fixed;inset:0;z-index:5000;display:flex;align-items:flex-end;justify-content:center;padding:12px;background:rgba(27,26,23,.48);backdrop-filter:blur(5px);opacity:0;visibility:hidden;pointer-events:none;transition:opacity .18s ease,visibility .18s ease; }.game-hud-overlay.is-open { opacity:1;visibility:visible;pointer-events:auto; }
+.game-hud-panel { position:relative;width:min(100%,430px);max-height:min(78dvh,650px);overflow:auto;overscroll-behavior:contain;padding:26px 20px max(20px,env(safe-area-inset-bottom));border:3px solid var(--cr-wood);border-radius:27px 27px 18px 18px;background:linear-gradient(160deg,var(--cr-paper),var(--cr-paper-deep));color:var(--cr-ink);box-shadow:0 9px 0 rgba(86,48,22,.6),0 24px 50px rgba(0,0,0,.35);transform:translateY(28px);transition:transform .22s cubic-bezier(.2,.8,.2,1); }.game-hud-overlay.is-open .game-hud-panel { transform:translateY(0); }
+.game-hud-panel::before { content:'';position:absolute;left:calc(50% - 22px);top:8px;width:44px;height:5px;border-radius:9px;background:#c8a678; }.game-hud-close { position:absolute;top:18px;right:16px;width:35px;height:35px;border:0;border-radius:50%;background:var(--cr-sky);color:white;font:700 24px/1 Arial,sans-serif;box-shadow:0 3px 0 var(--cr-sky-dark);cursor:pointer; }.game-hud-kicker { margin:3px 44px 4px 0;color:#a66a2b;font:800 9px 'DM Sans',sans-serif;letter-spacing:.16em; }.game-hud-panel h2 { margin:0 42px 20px 0;color:var(--cr-ink);font:800 24px 'Fredoka One',sans-serif; }
+.game-hud-setting { display:flex;align-items:center;gap:12px;margin:9px 0;padding:12px;border:1px solid #e4cba4;border-radius:16px;background:rgba(255,255,255,.72);box-shadow:0 3px 0 rgba(134,87,42,.11); }.game-hud-setting-art { display:grid;place-items:center;flex:0 0 40px;width:40px;height:40px;border-radius:13px;background:linear-gradient(145deg,#75b5dc,var(--cr-sky));color:#fff;font-size:17px;box-shadow:0 3px 0 #32658c; }.game-hud-setting>span:nth-child(2) { display:grid;gap:3px;flex:1;color:#57391d; }.game-hud-setting strong { font:700 13px 'DM Sans',sans-serif; }.game-hud-setting small { color:#8b755b;font:500 11px 'DM Sans',sans-serif; }
+.game-hud-toggle { flex:0 0 48px;width:48px;height:28px;padding:3px;border:0;border-radius:20px;background:#b6a58c;cursor:pointer;transition:background .18s; }.game-hud-toggle i { display:block;width:22px;height:22px;border-radius:50%;background:#fff;box-shadow:0 1px 4px #624b34;transition:transform .18s; }.game-hud-toggle.is-on { background:var(--cr-sky); }.game-hud-toggle.is-on i { transform:translateX(20px); }.game-hud-save-note { display:flex;align-items:center;gap:9px;margin:14px 2px;color:#79664f;font:500 11px/1.4 'DM Sans',sans-serif; }.game-hud-save-note i { color:var(--cr-sky);font-size:17px; }.game-hud-logout { display:flex;align-items:center;justify-content:center;gap:8px;width:100%;margin-top:17px;padding:8px;border:1px solid #e1c7a2;border-radius:14px;background:rgba(255,255,255,.65);color:#80512b;font:700 12px 'DM Sans',sans-serif;cursor:pointer; }.game-hud-logout img { width:28px;height:28px;object-fit:contain; }
+.game-hud-notification-list { max-height:55dvh;overflow:auto;overscroll-behavior:contain; }.game-hud-empty { padding:34px 12px;text-align:center;color:#947d60;font:600 13px 'DM Sans',sans-serif; }.game-hud-notification { display:flex;align-items:flex-start;gap:11px;margin:8px 0;padding:13px;border:1px solid #e4cba4;border-radius:15px;background:rgba(255,255,255,.65);color:#57391d; }.game-hud-notification.is-unread { border-color:#78acd0;background:#edf6fb; }.game-hud-notification-art { flex:0 0 42px;width:42px;height:42px;border:2px solid #e5c783;border-radius:50%;object-fit:cover;box-shadow:0 2px 5px rgba(75,48,20,.18); }.game-hud-notification-art.is-shield { border:0;border-radius:0;object-fit:contain; }.game-hud-notification-content { flex:1;min-width:0; }.game-hud-notification p { margin:0 0 8px;font:500 13px/1.45 'DM Sans',sans-serif; }.game-hud-notification button { flex:1;padding:9px 10px;border:1px solid var(--cr-wood);border-radius:12px;background:linear-gradient(145deg,#5b9ac8,var(--cr-sky));color:#fff;font:700 11px 'DM Sans',sans-serif;box-shadow:0 3px 0 var(--cr-sky-dark);cursor:pointer; }.game-hud-notification button.is-secondary { background:linear-gradient(145deg,#e8ad61,#c9853d);box-shadow:0 3px 0 var(--cr-wood); }.game-hud-notification button:disabled { opacity:.6; }.game-hud-notification-actions { display:flex;gap:8px;margin-top:10px; }.game-hud-notification small { display:block;margin-top:8px;color:#8b6b48;font:700 11px 'DM Sans',sans-serif; }
+.game-hud-panel-open { overflow:hidden; }
+
+@media(max-width:380px) {
+    .game-shared-top { grid-template-columns:minmax(0,1fr) 36px auto;gap:4px;padding-right:8px;padding-left:8px; }
+    .game-hud-player { gap:6px; }.game-hud-player img { flex-basis:38px;width:38px;height:38px; }.game-hud-player strong { max-width:104px;font-size:12px; }
+    .game-hud-brand,.game-hud-brand img { width:36px;height:34px; }.game-hud-actions { gap:8px; }.game-hud-action { width:32px; }
+    .game-hud-nav-item img { height:40px; }
+}
+
+/* La misma silueta cálida de los paneles de ajustes en las pantallas del juego. */
+.game-container .info-card,
+.game-container .stat-card,
+.game-container .rank-info-card,
+.game-container .ranking-list-container,
+.game-container .ranking-wrapper,
+.game-container .profile-info-stage,
+.game-container .clanes-container,
+.game-container .sala-entry-card,
+.game-container .combat-question-panel,
+.game-container .adventure-question-card,
+.game-container .adventure-feedback-card {
+    border-radius: 20px !important;
+    border-color: rgba(139,76,30,.24) !important;
+    box-shadow: 0 4px 0 rgba(137,81,36,.11), var(--cr-shadow) !important;
+}
+
+.game-container .info-card,
+.game-container .stat-card,
+.game-container .rank-info-card,
+.game-container .sala-entry-card,
+.game-container .combat-question-panel,
+.game-container .adventure-question-card,
+.game-container .adventure-feedback-card {
+    background: linear-gradient(150deg,rgba(255,250,239,.97),rgba(240,223,193,.94)) !important;
+}
+
+.settings-container,
+.daily-rewards-modal,
+.verse-modal,
+.modal-content,
+.avatar-modal,
+.config-modal,
+.confirm-modal-box,
+.invite-friends-panel {
+    color: var(--cr-ink);
+    border: 2px solid rgba(139,76,30,.72) !important;
+    border-radius: 24px !important;
+    background: linear-gradient(155deg,var(--cr-paper),var(--cr-paper-deep)) !important;
+    box-shadow: 0 6px 0 rgba(96,55,24,.32),0 20px 46px rgba(35,25,16,.26) !important;
+}
+
+.settings-item,
+.modal-detail-item {
+    border-color: rgba(139,76,30,.15) !important;
+    border-radius: 15px !important;
+    background: rgba(255,255,255,.68) !important;
+}
+
+.settings-toggle.active,
+.settings-select,
+.settings-icon {
+    border-color: var(--cr-sky-dark) !important;
+}
+
+.settings-toggle.active,
+.settings-icon {
+    background: linear-gradient(145deg,#75b5dc,var(--cr-sky)) !important;
+}
+
+.hud-top {
+    background: linear-gradient(180deg,#4d8fbe,#3977a8) !important;
+    border-bottom: 3px solid var(--cr-sky-dark) !important;
+    box-shadow: 0 4px 0 rgba(72,43,18,.16),0 7px 16px rgba(36,30,22,.17) !important;
+}
+
+.menu-bottom {
+    background: linear-gradient(180deg,rgba(255,248,231,.98),#efd8b5) !important;
+    border-top: 2px solid rgba(139,76,30,.25) !important;
+    box-shadow: 0 -7px 20px rgba(65,42,22,.17) !important;
+}
+
+.menu-item.active {
+    border-radius: 15px !important;
+    background: rgba(239,179,45,.2) !important;
+    box-shadow: inset 0 -3px #c9853d !important;
+}
+
+.btn-primary,
+.claim-btn,
+.modal-claim-btn,
+.profile-actions-row button {
+    border-color: var(--cr-wood) !important;
+    border-radius: 16px !important;
+    background: linear-gradient(145deg,#5b9ac8,var(--cr-sky)) !important;
+    box-shadow: 0 4px 0 var(--cr-sky-dark),0 7px 13px rgba(48,44,35,.18) !important;
+}
+
+.btn-secondary,
+.close-btn,
+.tab-btn.active {
+    border-color: var(--cr-wood) !important;
+    border-radius: 16px !important;
+    background: linear-gradient(145deg,#e8ad61,#c9853d) !important;
+    box-shadow: 0 4px 0 var(--cr-wood),0 7px 13px rgba(48,44,35,.16) !important;
+}
+
+.reward-card,
+.player-card,
+.champion-card,
+.clan-action-card,
+.clan-card {
+    border-radius: 18px !important;
+    box-shadow: 0 4px 0 rgba(96,55,24,.12),0 9px 20px rgba(52,36,21,.12) !important;
+}
+
+.reward-card img,
+.player-card img,
+.clan-card img,
+.clan-action-card img,
+.menu-item img {
+    object-fit: contain;
+}
+
+/* Aventura: las placas quedan legibles sobre el mapa y el camino dibujado conecta cada nivel. */
+.game-shared-page .fixed-book-header { top:58px;z-index:1100;background:linear-gradient(100deg,rgba(81,47,23,.93),rgba(139,76,30,.91));border-bottom:2px solid #e2b75e; }
+.game-shared-page .fixed-nav-arrow { top:102px;z-index:1090;background:rgba(255,248,231,.94);color:#85501f;border-bottom:1px solid rgba(139,76,30,.28); }
+.game-shared-page #fixed-nav-arrow-prev { top:140px; }
+.game-shared-page .map-container { z-index:10; }
+.game-shared-page .book-section { padding-top:34px;padding-bottom:30px; }
+.game-shared-page .locked-overlay { border:2px solid #e8c878;border-radius:18px;background:rgba(71,45,24,.86);font-family:'Fredoka One',sans-serif;box-shadow:0 5px 0 rgba(58,34,16,.36),0 16px 30px rgba(29,24,18,.25); }
+.game-shared-page .map-route-exit { position:absolute;top:5px;z-index:1;display:flex;align-items:center;gap:5px;transform:translateX(-50%);padding:5px 10px;border:1px solid rgba(255,245,216,.78);border-radius:99px;background:rgba(92,57,27,.82);color:#fff1c4;font:800 8px 'DM Sans',sans-serif;letter-spacing:.11em;white-space:nowrap;box-shadow:0 3px 8px rgba(49,33,16,.22); }
+.game-shared-page .map-route-exit b { color:#f7ca58;font:900 14px 'DM Sans',sans-serif; }
+.game-shared-page .map-route-exit.is-finish b { color:#ffe08a; }
+.game-shared-page .map-start-cloud { position:absolute;z-index:1;display:flex;align-items:center;justify-content:center;gap:5px;min-width:110px;height:42px;padding:0 17px;transform:translateX(-50%);border:2px solid #f1e5ca;border-radius:24px;background:linear-gradient(180deg,#fffdf7,#e9f3f7);color:#6d4a2a;font:900 9px 'Fredoka One',sans-serif;letter-spacing:.11em;box-shadow:0 5px 0 rgba(103,75,45,.18),0 9px 15px rgba(48,42,28,.2); }
+.game-shared-page .map-start-cloud::before,.game-shared-page .map-start-cloud::after { content:'';position:absolute;z-index:-1;border:2px solid #f1e5ca;border-bottom:0;border-radius:50% 50% 0 0;background:#f8fbfa; }
+.game-shared-page .map-start-cloud::before { width:37px;height:24px;left:10px;top:-16px; }.game-shared-page .map-start-cloud::after { width:47px;height:29px;right:12px;top:-20px; }
+.game-shared-page .map-start-cloud span,.game-shared-page .map-start-cloud b { position:relative;z-index:1; }.game-shared-page .map-start-cloud b { color:#d79b30;font-size:12px; }
+.game-shared-page .map-start-cloud.is-continuation { border-color:#e3d6bd;background:linear-gradient(180deg,#fffdf7,#f5e5c1); }
+
+/* Perfil, ranking, recompensas y clanes comparten tarjetas de pergamino y madera. */
+.game-shared-page .profile-scene-layout,
+.game-shared-page .ranking-wrapper,
+.game-shared-page .rewards-container,
+.game-shared-page .clanes-container,
+.game-shared-page .social-card,
+.game-shared-page .social-wrapper {
+    color:var(--cr-ink);
+}
+.game-shared-page .info-card,
+.game-shared-page .rank-info-card,
+.game-shared-page .stat-card,
+.game-shared-page .rewards-showcase,
+.game-shared-page .social-card,
+.game-shared-page .social-list,
+.game-shared-page .clanes-container,
+.game-shared-page .clan-view,
+.game-shared-page .no-clan-section {
+    border:2px solid rgba(139,76,30,.26)!important;
+    border-radius:21px!important;
+    background:linear-gradient(150deg,rgba(255,250,239,.96),rgba(240,223,193,.93))!important;
+    box-shadow:0 4px 0 rgba(137,81,36,.12),0 12px 25px rgba(52,36,21,.14)!important;
+}
+.game-shared-page .player-card,
+.game-shared-page .friend-item,
+.game-shared-page .member-item,
+.game-shared-page .reward-card,
+.game-shared-page .clan-action-card,
+.game-shared-page .sala-entry-card,
+.game-shared-page .player-card.is-me {
+    border:1px solid rgba(139,76,30,.22)!important;
+    border-radius:17px!important;
+    box-shadow:0 3px 0 rgba(137,81,36,.11),0 8px 18px rgba(52,36,21,.12)!important;
+}
+.game-shared-page .player-card.is-me,
+.game-shared-page .member-item:hover,
+.game-shared-page .friend-item:hover { background:linear-gradient(145deg,#fff5db,#f0d69b)!important; }
+.game-shared-page .champion-card { border:3px solid #e3b94f!important;border-radius:26px!important;box-shadow:0 6px 0 #99601e,0 18px 35px rgba(59,37,15,.22)!important; }
+.game-shared-page .reward-card { background:linear-gradient(150deg,rgba(255,250,239,.98),rgba(240,223,193,.96)); }
+.game-shared-page .reward-card.unlocked { border-color:#dfa839!important; }
+.game-shared-page .reward-card.claimed { filter:saturate(.78); }
+.game-shared-page .reward-icon-wrapper,
+.game-shared-page .clan-action-icon { border-radius:16px!important; }
+.game-shared-page .profile-actions-row button,
+.game-shared-page .clan-action-card,
+.game-shared-page .join-btn,
+.game-shared-page .popup-btn,
+.game-shared-page .answer-btn,
+.game-shared-page .adventure-next-btn,
+.game-shared-page .btn-play {
+    border:2px solid rgba(255,245,218,.8)!important;
+    border-radius:16px!important;
+    box-shadow:0 4px 0 rgba(96,55,24,.4),0 8px 15px rgba(52,36,21,.16)!important;
+    transition:transform .16s,filter .16s,box-shadow .16s;
+}
+.game-shared-page .profile-actions-row button:active,
+.game-shared-page .clan-action-card:active,
+.game-shared-page .join-btn:active,
+.game-shared-page .answer-btn:active,
+.game-shared-page .adventure-next-btn:active { transform:translateY(2px) scale(.98); }
+.game-shared-page .rewards-title,
+.game-shared-page .player-name-display,
+.game-shared-page .showcase-title,
+.game-shared-page .section-title,
+.game-shared-page .clan-detail-title,
+.game-shared-page .settings-title { color:var(--cr-wood-dark)!important; }
+.game-shared-page .tab-btn.active,
+.game-shared-page .social-tab.active,
+.game-shared-page .list-tab-btn.active { color:var(--cr-wood-dark)!important;border-color:var(--cr-gold)!important; }
+
+/* Aventura y sala usan el mismo tablero de papel, con las ilustraciones del juego. */
+.game-shared-page .combat-player-card,
+.game-shared-page .combat-question-panel,
+.game-shared-page .adventure-battle-panel,
+.game-shared-page .adventure-surface,
+.game-shared-page .question-card,
+.game-shared-page .battle-panel,
+.game-shared-page .overlay-card,
+.game-shared-page .lobby-container,
+.game-shared-page .config-modal {
+    border:2px solid rgba(139,76,30,.38)!important;
+    border-radius:22px!important;
+    background:linear-gradient(155deg,rgba(255,250,239,.97),rgba(240,223,193,.95))!important;
+    box-shadow:0 5px 0 rgba(96,55,24,.18),0 14px 28px rgba(40,29,19,.18)!important;
+}
+.game-shared-page .adventure-slot,
+.game-shared-page .config-group,
+.game-shared-page .player-card,
+.game-shared-page .member-item,
+.game-shared-page .friend-item { border-radius:15px!important; }
+.game-shared-page .answer-btn { border-color:#d6b98a!important;background:linear-gradient(145deg,#fffaf0,#eedbb9)!important;color:#57391d!important; }
+.game-shared-page .answer-btn:hover { border-color:#4682b4!important;background:linear-gradient(145deg,#fff,#e6f2fa)!important; }
+
+/* Eventos y páginas de información mantienen sus fondos ilustrados, con una tarjeta común. */
+.game-shared-page .event-banner,
+.game-shared-page .event-featured,
+.event-detail-page .detail-card,
+.event-detail-page .detail-hero,
+.game-shared-page .modal-box,
+.game-shared-page .popup-box {
+    border-radius:23px!important;
+    box-shadow:0 6px 0 rgba(96,55,24,.18),0 16px 30px rgba(38,28,20,.2)!important;
+}
+.event-detail-page .detail-card { border:2px solid rgba(139,76,30,.3)!important;background:linear-gradient(155deg,#fffaf0,#f0dfc1)!important;color:var(--cr-ink)!important; }
+.event-detail-page .detail-topbar { padding-top:68px!important; }
+.event-detail-page .detail-content { padding-top:20px; }
+
+@media(max-width:768px) {
+    .game-shared-page .central-scene { overflow-y:auto;overscroll-behavior:contain; }
+    .home-page.game-shared-page .central-scene { overflow:hidden!important; }
+    .game-shared-page .map-container { overflow-y:auto; }
+    .game-shared-page .game-container .profile-scene-layout,
+    .game-shared-page .game-container .ranking-wrapper,
+    .game-shared-page .game-container .rewards-container,
+    .game-shared-page .game-container .clanes-wrapper,
+    .game-shared-page .game-container .social-wrapper { padding-bottom:12px; }
+}
+
+@media (max-width: 768px) {
+    .daily-rewards-overlay,
+    .verse-modal-overlay,
+    .config-modal-overlay,
+    .avatar-modal-overlay {
+        padding: 12px !important;
+        backdrop-filter: blur(4px);
+    }
+
+    .settings-container,
+    .daily-rewards-modal,
+    .verse-modal,
+    .modal-content,
+    .avatar-modal,
+    .config-modal,
+    .confirm-modal-box,
+    .invite-friends-panel {
+        max-height: min(84dvh,760px);
+        overflow-y: auto;
+        overscroll-behavior: contain;
+    }
+}
+
+/* Pantallas de acceso: primer contacto con el mismo mundo ilustrado del juego. */
+.auth-page { height:100dvh;min-height:100dvh;overflow:hidden;background:#ead8bb;color:var(--cr-ink); }
+.auth-page .game-container { position:relative;width:100%;height:100dvh;min-height:0;padding:68px 14px 18px;overflow:hidden;background:linear-gradient(180deg,rgba(255,250,239,.84),rgba(238,216,180,.88)); }
+.auth-page .video-background { opacity:.28;filter:saturate(.78) sepia(.12); }
+.auth-page .game-container::after { content:'';position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(180deg,rgba(255,250,239,.24),rgba(79,49,24,.14)); }
+.auth-topbar { position:absolute;z-index:20;top:0;left:0;right:0;min-height:58px;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:7px 14px;background:linear-gradient(180deg,#4d8fbe,#3977a8);border-bottom:3px solid var(--cr-sky-dark);box-shadow:0 4px 0 rgba(72,43,18,.2); }
+.auth-brand { display:flex;align-items:center;gap:8px;color:#fff;text-decoration:none;font:800 12px 'Fredoka One',sans-serif;letter-spacing:.035em; }
+.auth-brand img { width:39px;height:39px;object-fit:contain;filter:drop-shadow(0 2px 2px rgba(55,33,15,.35)); }
+.auth-switch { display:inline-flex;align-items:center;gap:7px;padding:8px 11px;border:1px solid rgba(255,242,209,.6);border-radius:13px;background:rgba(255,250,239,.16);color:#fff;text-decoration:none;font:700 11px 'DM Sans',sans-serif; }
+.auth-page .central-scene { position:relative;z-index:5;flex:1;min-height:0;width:100%;overflow-y:auto;overscroll-behavior:contain;justify-content:center;padding:12px 0 max(12px,env(safe-area-inset-bottom)); }
+.auth-page .form-container { width:min(100%,430px);margin:auto;padding:clamp(20px,5vw,30px);border:2px solid rgba(139,76,30,.38);border-radius:26px 26px 20px 20px;background:linear-gradient(155deg,rgba(255,251,242,.97),rgba(242,222,190,.96));box-shadow:0 6px 0 rgba(96,55,24,.27),0 18px 42px rgba(45,32,20,.25);color:var(--cr-ink); }
+.auth-page .form-container h2 { color:var(--cr-wood-dark)!important;font:800 clamp(25px,7vw,32px)/1.08 'Fredoka One',sans-serif!important;text-shadow:0 2px rgba(255,255,255,.7); }
+.auth-page .form-container form { display:grid;gap:12px; }
+.auth-page .form-group { margin:0!important; }
+.auth-page .form-group label { display:flex;align-items:center;gap:7px;margin:0 0 6px;color:#70451f;font:700 12px 'DM Sans',sans-serif; }
+.auth-page .form-group label i { color:var(--cr-sky)!important; }
+.auth-page .form-group input:not([type=checkbox]),.auth-page .form-group select { width:100%;min-height:46px;padding:10px 12px;border:1.5px solid #d8bb8e;border-radius:13px;background:rgba(255,255,255,.88);color:#49341f;font:600 14px 'DM Sans',sans-serif;box-shadow:inset 0 2px 4px rgba(86,55,27,.05); }
+.auth-page .form-group input:focus,.auth-page .form-group select:focus { outline:3px solid rgba(70,130,180,.2);border-color:var(--cr-sky); }
+.auth-page .form-group small { display:block;margin-top:4px;color:#8d765d!important;font:500 10px 'DM Sans',sans-serif; }
+.auth-page .form-container form > div[style*="margin-top"] { margin-top:3px!important; }
+.auth-page .form-container .btn { min-height:46px!important;margin:4px 0!important;border:1px solid var(--cr-wood)!important;border-radius:15px!important;font:800 12px 'Fredoka One',sans-serif;box-shadow:0 4px 0 rgba(96,55,24,.38),0 7px 13px rgba(52,36,21,.13)!important; }
+.auth-page .form-container .btn-primary { background:linear-gradient(145deg,#5b9ac8,var(--cr-sky))!important; }
+.auth-page .form-container .btn-secondary,.auth-page .form-container .btn-tertiary { background:linear-gradient(145deg,#e8ad61,#c9853d)!important;color:#fff!important; }
+.auth-page .form-container p { color:#77654f!important;font:500 12px 'DM Sans',sans-serif; }
+.auth-page .form-error,.auth-page .form-success { font:700 12px/1.4 'DM Sans',sans-serif; }
+.auth-page .modal { z-index:10000;display:none;align-items:center;justify-content:center;padding:14px;background:rgba(36,30,23,.58);backdrop-filter:blur(5px); }
+.auth-page .modal-content { width:min(100%,410px);max-height:86dvh;overflow:auto;margin:auto;padding:24px 20px;border:3px solid var(--cr-wood)!important;border-radius:26px!important;background:linear-gradient(155deg,var(--cr-paper),var(--cr-paper-deep))!important;color:var(--cr-ink); }
+.auth-page .modal-title { color:var(--cr-wood-dark);font:800 25px 'Fredoka One',sans-serif; }
+.auth-page .modal-text { color:#725b3e;font:500 14px/1.5 'DM Sans',sans-serif; }
+.auth-page .modal-button { border:1px solid var(--cr-wood);border-radius:15px;background:linear-gradient(145deg,#5b9ac8,var(--cr-sky));box-shadow:0 4px 0 var(--cr-sky-dark); }
+@media(max-height:720px) { .auth-page .central-scene { justify-content:flex-start; }.auth-page .form-container { margin:auto; }.auth-page .form-container form { gap:8px; }.auth-page .form-group input:not([type=checkbox]),.auth-page .form-group select { min-height:42px; } }
+@media(max-width:360px) { .auth-page .game-container { padding-right:10px;padding-left:10px; }.auth-brand { font-size:11px; }.auth-brand img { width:34px;height:34px; }.auth-page .form-container { padding:18px 15px;border-radius:22px; } }
+
+/* Home: sube la acción principal, agranda el arte y marca con claridad la pestaña actual. */
+.home-page .home-hub { transform:none;grid-template-rows:auto 14px minmax(0,1fr); }
+.home-page .home-mode-grid { padding:0 18px!important;gap:0!important;transform:translateY(-36px); }
+.home-page .home-mode-card { width:100%;height:100%;margin:0; }
+.home-page .mode-art { width:min(100%,136px)!important;height:auto!important;max-width:none; }
+.home-page .quick-art { width:82px!important;height:82px!important; }
+.home-page .home-quick-grid { top:55%!important; }
+.home-page #btn-eventos { left:-8px;top:-47px; }
+.home-page #floating-calendar { left:-8px;top:42px; }
+.home-page #floating-clan { right:-8px;top:-47px; }
+.home-page #floating-bible { right:-8px;top:42px; }
+.game-hud-nav-item.is-active { z-index:2;transform:translateY(-8px) scale(1.1);border:2px solid rgba(255,248,223,.94);border-radius:17px;background:linear-gradient(155deg,#fff7df,#efd298);box-shadow:0 5px 0 #9c612b,0 9px 16px rgba(62,39,17,.25),inset 0 0 0 1px rgba(197,139,57,.2); }
+.game-hud-nav-item.is-active img { height:48px;filter:drop-shadow(0 3px 2px rgba(51,31,13,.35)); }
+.game-hud-nav-item.is-active::before { top:-6px;width:8px;height:8px;box-shadow:0 0 0 3px rgba(239,179,45,.22); }
+@media(max-width:380px) {
+  .home-page .home-mode-grid { padding:0 14px!important; }
+  .home-page .home-mode-grid { transform:translateY(-30px); }
+  .home-page .home-mode-card { width:100%;margin:0; }
+  .home-page .mode-art { width:min(100%,128px)!important; }
+  .home-page .quick-art { width:74px!important;height:74px!important; }
+  .game-hud-nav-item.is-active { transform:translateY(-7px) scale(1.06); }
+  .game-hud-nav-item.is-active img { height:42px; }
+}
+
+/* Ranking móvil: podium destacado, rangos desplazables y lista que ocupa el espacio disponible. */
+.ranking-page .central-scene { min-height:0!important;padding:0!important;overflow:hidden!important; }
+.ranking-page .ranking-wrapper { position:relative;width:100%;height:100%;min-height:0;align-items:stretch;padding:10px 10px 0!important;overflow:hidden; }
+.ranking-page .ranking-content { flex:1;min-height:0;gap:9px; }
+.ranking-page .ranking-content::before { display:block;flex:0 0 auto;padding:2px 4px;color:#fff1cc;font:800 10px 'DM Sans',sans-serif;letter-spacing:.15em;text-shadow:0 2px 3px rgba(48,31,15,.7); }
+.ranking-page #players-ranking::before { content:'SALÓN DE CAMPEONES'; }
+.ranking-page #clans-ranking::before { content:'LEGADO DE LOS CLANES'; }
+.ranking-page .top-ranking-container { display:flex;flex:0 0 auto;flex-direction:column;gap:8px;width:100%;padding:0; }
+.ranking-page .champion-section { width:100%;margin:0;animation:none; }
+.ranking-page .champion-crown { top:-15px;left:auto;right:13px;font-size:28px;transform:none;animation:bounce 2.3s infinite; }
+.ranking-page .champion-card { display:grid;width:100%;min-height:104px;grid-template-columns:72px minmax(0,1fr) auto;grid-template-rows:auto auto auto;align-items:center;column-gap:11px;padding:12px 14px;border:2px solid #e5b83c!important;border-radius:22px!important;background:linear-gradient(110deg,#fffaf0,#f4dfad)!important;box-shadow:0 5px 0 #9c612b,0 12px 22px rgba(45,30,16,.25)!important;text-align:left; }
+.ranking-page .champion-avatar { grid-column:1;grid-row:1/4;width:68px;height:68px;margin:0;border:3px solid #fff7df;background:#efc34b; }
+.ranking-page .champion-card>div:nth-child(2) { grid-column:2/4;grid-row:1;max-width:100%;margin:0!important;color:#4d3219!important;font:800 15px 'Fredoka One',sans-serif!important; }
+.ranking-page .champion-card>div:nth-child(3) { grid-column:2;grid-row:2;color:#8b4c1e!important;font:800 13px 'DM Sans',sans-serif!important; }
+.ranking-page .champion-card>div:nth-child(4) { grid-column:3;grid-row:2/4;white-space:nowrap; }
+.ranking-page .rank-info-card { display:flex;flex:0 0 34px;min-width:0;overflow:hidden;padding:0!important;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important; }
+.ranking-page .rank-info-title { display:none; }
+.ranking-page .rank-info-list { display:flex;gap:6px;overflow-x:auto;scrollbar-width:none; }
+.ranking-page .rank-info-list::-webkit-scrollbar { display:none; }
+.ranking-page .rank-info-item { flex:0 0 auto;align-items:center;gap:7px;padding:6px 9px;border:1px solid rgba(255,241,205,.52);border-radius:99px;background:rgba(77,49,25,.72);color:#fff4d7;font:700 9px 'DM Sans',sans-serif;white-space:nowrap; }
+.ranking-page .rank-info-item>span:last-child { color:#ffe29a; }
+.ranking-page .ranking-list-container { display:flex;flex:1;flex-direction:column;min-height:0;width:100%;max-width:none;margin:0!important;padding:0 11px 82px!important;overflow-y:auto;overscroll-behavior:contain;border:2px solid rgba(139,76,30,.24)!important;border-bottom:0!important;border-radius:24px 24px 0 0!important;background:linear-gradient(180deg,rgba(255,250,239,.98),rgba(241,222,190,.97))!important;box-shadow:0 -5px 20px rgba(53,37,21,.16)!important; }
+.ranking-page .list-header-tabs { position:sticky;top:0;z-index:5;flex:0 0 auto;gap:0;margin:0 -11px 10px;padding:10px 12px 8px;border-bottom:1px solid #e4cfad;background:rgba(255,250,239,.96);backdrop-filter:blur(8px); }
+.ranking-page .list-tab-btn { flex:1;padding:6px 4px;border:0!important;border-bottom:3px solid transparent!important;border-radius:0!important;background:transparent!important;color:#a58a69!important;font:800 12px 'Fredoka One',sans-serif; }
+.ranking-page .list-tab-btn.active,.ranking-page .list-tab-btn.active.clan-mode { color:#75441d!important;border-bottom-color:#e4ad34!important;box-shadow:none!important; }
+.ranking-page .player-card { flex:0 0 auto;min-height:66px;margin:6px 0;padding:9px 10px!important;border:1px solid rgba(139,76,30,.18)!important;border-left:4px solid #c9853d!important;border-radius:16px!important;background:rgba(255,255,255,.76)!important; }
+.ranking-page .player-card.is-me { border:2px solid #4682b4!important;background:#e8f4fb!important; }
+.ranking-page .pos-badge { flex:0 0 29px;width:29px;height:29px;margin-right:8px;font:800 12px 'Fredoka One',sans-serif; }
+.ranking-page .ranking-list-container>div[style*="text-align: center"] { margin:auto;color:#927653!important;font:600 13px 'DM Sans',sans-serif; }
+@media(max-width:380px) { .ranking-page .ranking-wrapper { padding-right:7px!important;padding-left:7px!important; }.ranking-page .champion-card { min-height:94px;padding:10px;grid-template-columns:62px minmax(0,1fr) auto; }.ranking-page .champion-avatar { width:58px;height:58px; }.ranking-page .champion-card>div:nth-child(2) { font-size:13px!important; }.ranking-page .rank-info-item { padding:5px 7px;font-size:8px; } }
+/* La primera posición se presenta como una corona que vale la pena defender. */
+.ranking-page .champion-section { position:relative;padding:13px 4px 0; }
+.ranking-page .champion-section::before { content:"";position:absolute;inset:0 4px 18px;border-radius:28px;background:radial-gradient(ellipse at 50% 0%,rgba(255,232,143,.65),rgba(229,184,60,.18) 44%,transparent 73%);pointer-events:none; }
+.ranking-page .champion-section::after { content:"✦  DEFIENDE LA CORONA · CADA PUNTO CUENTA  ✦";position:relative;display:block;margin:8px 0 0;color:#fff1c5;text-align:center;text-shadow:0 2px 4px rgba(49,31,14,.75);font:800 8px 'DM Sans',sans-serif;letter-spacing:.09em; }
+.ranking-page .champion-crown { z-index:2;top:-8px!important;right:auto!important;left:48px!important;transform:translateX(-50%);font-size:36px!important;line-height:1;filter:drop-shadow(0 2px 0 #9b621e) drop-shadow(0 0 9px rgba(255,214,73,.9));animation:rank-crown-pulse 2.4s ease-in-out infinite!important; }
+.ranking-page .champion-card { position:relative;overflow:visible!important;min-height:112px!important;padding-top:18px!important;border:3px solid #e4b337!important;border-radius:23px!important;background:linear-gradient(115deg,#fff9df 0%,#f3d982 48%,#fff4cc 100%)!important;box-shadow:0 0 0 3px rgba(255,235,166,.32),0 6px 0 #9c612b,0 13px 25px rgba(45,30,16,.3),inset 0 2px rgba(255,255,255,.95)!important; }
+.ranking-page .champion-card::before { content:"#1 · CAMPEÓN";position:absolute;top:-9px;right:12px;padding:4px 13px;border:1px solid #fff0b8;border-radius:99px;background:linear-gradient(180deg,#f8d45f,#d99b27);color:#684013;font:900 8px 'DM Sans',sans-serif;letter-spacing:.15em;white-space:nowrap;box-shadow:0 2px 5px rgba(93,57,18,.28); }
+.ranking-page .champion-avatar {border:4px solid #fff4c8!important;background:linear-gradient(145deg,#ffd956,#c88a20)!important;box-shadow:0 0 0 3px #d89e2c,0 5px 11px rgba(102,65,20,.3)!important; }
+.ranking-page .champion-card>div:nth-child(2) {color:#563512!important;font-size:16px!important;text-shadow:0 1px rgba(255,255,255,.8); }
+.ranking-page .champion-card>div:nth-child(3) {color:#9c5c13!important;font-size:15px!important;text-shadow:0 1px rgba(255,255,255,.8); }
+.ranking-page .champion-card>div:nth-child(4) {border:1px solid rgba(255,255,255,.75);box-shadow:0 2px 5px rgba(68,43,18,.22); }
+@keyframes rank-crown-pulse { 0%,100%{transform:translateX(-50%) translateY(0) scale(1)}50%{transform:translateX(-50%) translateY(-4px) scale(1.08)} }
+@media(max-width:380px) { .ranking-page .champion-card { min-height:104px!important;padding-top:17px!important; }.ranking-page .champion-crown { left:39px!important; }.ranking-page .champion-section::after { font-size:7px;letter-spacing:.06em; } }
+
+/* Recompensa diaria como tablero semanal compacto, con el botón siempre dentro del área visible. */
+.home-page .daily-rewards-overlay { align-items:flex-end!important;justify-content:center!important;padding:8px 8px max(8px,env(safe-area-inset-bottom))!important;background:rgba(35,28,20,.62)!important;backdrop-filter:blur(6px); }
+.home-page .daily-rewards-modal { width:min(100%,440px)!important;max-width:440px!important;max-height:min(86dvh,760px)!important;overflow-y:auto!important;overscroll-behavior:contain;padding:19px 15px max(14px,env(safe-area-inset-bottom))!important;border:3px solid #8b4c1e!important;border-radius:27px 27px 19px 19px!important;background:linear-gradient(155deg,#fffaf0,#f0dfc1)!important;box-shadow:0 7px 0 rgba(86,48,22,.48),0 18px 38px rgba(0,0,0,.34)!important;text-align:center; }
+.home-page .daily-rewards-modal::before { inset:-7px -5px!important;border-radius:31px!important;background:linear-gradient(135deg,#f5ce67,#c9853d,#e4b653)!important;opacity:.42!important; }
+.home-page .daily-header { position:relative;margin:0 34px 12px!important;color:#70421c!important;font:800 clamp(18px,5vw,23px)/1.1 'Fredoka One',sans-serif!important;text-shadow:0 2px #fff!important; }
+.home-page .calendar-grid { grid-template-columns:repeat(4,minmax(0,1fr))!important;grid-template-rows:auto auto!important;gap:7px!important;margin:12px 0!important; }
+.home-page .calendar-grid .day-cell:nth-child(5) { grid-column:2; }
+.home-page .calendar-grid .day-cell:nth-child(7) { grid-column:auto!important;grid-row:auto!important; }
+.home-page .day-cell { position:relative;width:100%;min-width:0;min-height:68px!important;padding:7px 3px!important;border:1.5px solid #dec59b!important;border-radius:14px!important;background:rgba(255,255,255,.78)!important;color:#68411f!important;box-shadow:0 3px 0 rgba(121,76,33,.14);font:700 10px 'DM Sans',sans-serif; }
+.home-page .day-cell.claimed { border-color:#4682b4!important;background:linear-gradient(145deg,#74b7dd,#4682b4)!important;color:#fff!important; }
+.home-page .day-cell.available { border:2px solid #d29322!important;background:linear-gradient(145deg,#ffe89c,#e9b53d)!important;color:#68411f!important;box-shadow:0 4px 0 #b17922,0 0 0 3px rgba(239,179,45,.18)!important; }
+.home-page .day-cell.locked { background:rgba(227,215,195,.64)!important;color:#9a866a!important; }
+.home-page .day-name { font-size:9px!important; }.home-page .day-icon { font-size:18px!important; }.home-page .day-points { font-size:8px!important; }
+.home-page .reward-info { margin:8px 0 4px!important;color:#70421c!important;font:700 12px/1.4 'DM Sans',sans-serif; }
+.home-page .progress-info { margin:4px 0 8px!important;color:#927653!important;font:700 10px 'DM Sans',sans-serif; }
+.home-page .daily-rewards-modal .claim-btn { width:100%!important;max-width:none!important;min-height:48px;margin:8px 0 5px!important;border:2px solid #fff1c4!important;border-radius:16px!important;background:linear-gradient(145deg,#5b9ac8,#3977a8)!important;color:#fff!important;box-shadow:0 4px 0 #285d84,0 8px 15px rgba(40,63,79,.2)!important;font:800 13px 'Fredoka One',sans-serif; }
+.home-page .daily-rewards-modal .close-btn { width:100%;min-height:39px;margin:4px 0 0!important;border:1px solid #a46934!important;border-radius:13px!important;background:linear-gradient(145deg,#e8ad61,#c9853d)!important;color:#fff!important;box-shadow:0 3px 0 #8b4c1e;font:700 11px 'DM Sans',sans-serif; }
+@media(max-height:650px) { .home-page .daily-rewards-modal { max-height:90dvh!important;padding-top:14px!important; }.home-page .calendar-grid { gap:5px!important;margin:8px 0!important; }.home-page .day-cell { min-height:57px!important; }.home-page .day-icon { font-size:15px!important; } }
+
+.kingdom-credit { display:grid; justify-items:center; gap:2px; margin:10px auto; text-align:center; color:#6e5135; font:600 12px/1.4 "Trebuchet MS",sans-serif }
+.kingdom-credit strong { color:#0a5385; font-weight:900; font-size:14px }
+.kingdom-credit strong::before,.kingdom-credit strong::after { content:""; display:inline-block; width:6px; height:6px; background:#e89a23; transform:rotate(45deg); margin:0 9px 2px; border-radius:1px }
+
+.game-install-link { display:flex; align-items:center; justify-content:center; gap:8px; min-height:44px; margin:10px 0; border-radius:14px; background:linear-gradient(#197bc1,#084e89); color:white; font:bold 15px "Trebuchet MS",sans-serif; text-decoration:none; box-shadow:0 3px #063761 }
+.game-install-link span { font-size:22px }
+@media (display-mode: standalone), (display-mode: fullscreen) { .game-install-link { display:none } }

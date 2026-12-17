@@ -1,0 +1,7 @@
+(() => {
+ const tabs=[...document.querySelectorAll('[data-board]')],guide=document.querySelector('#hall-guide');let previous;
+ function activate(tab){tabs.forEach(t=>{const selected=t===tab;t.setAttribute('aria-selected',String(selected));t.tabIndex=selected?0:-1;document.querySelector('#hall-'+t.dataset.board).hidden=!selected;});}
+ tabs.forEach((tab,i)=>{tab.onclick=()=>activate(tab);tab.onkeydown=e=>{if(['ArrowLeft','ArrowRight','Home','End'].includes(e.key)){e.preventDefault();const next=tabs[e.key==='Home'?0:e.key==='End'?tabs.length-1:(i+(e.key==='ArrowRight'?1:-1)+tabs.length)%tabs.length];activate(next);next.focus();}};});
+ document.querySelectorAll('[data-guide]').forEach(button=>button.onclick=()=>{previous=button;guide.querySelectorAll('[data-ranks]').forEach(e=>e.hidden=e.dataset.ranks!==button.dataset.guide);guide.querySelector('h2').textContent=button.dataset.guide==='clans'?'Rangos de los clanes':'Los rangos del Reino';guide.querySelector('h2 + p').textContent=button.dataset.guide==='clans'?'Cada integrante aporta sus puntos al estandarte del clan.':'Tu rango cambia con tus puntos.';guide.showModal();});
+ guide.querySelector('.hall-guide-close').onclick=()=>guide.close();guide.addEventListener('close',()=>previous?.focus({preventScroll:true}));guide.addEventListener('click',e=>{if(e.target!==guide)return;const r=guide.getBoundingClientRect();if(e.clientY<r.top||e.clientX<r.left||e.clientX>r.right)guide.close();});
+})();

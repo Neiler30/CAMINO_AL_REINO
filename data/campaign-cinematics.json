@@ -1,0 +1,172 @@
+{
+  "version": 3,
+  "flags": {
+    "opening": true,
+    "crossing": true,
+    "tutorials": true,
+    "skip": true,
+    "sound": true,
+    "voice": true
+  },
+  "opening": {
+    "title": "Antiguo Testamento",
+    "subtitle": "Génesis · El principio de todo",
+    "eyebrow": "Tu aventura comienza",
+    "button": "¡Comenzar mi aventura!",
+    "guide": "auto",
+    "lines": [
+      {
+        "id": "bienvenida",
+        "pose": "welcome",
+        "expression": "smile",
+        "talk": "pilgrim-v1",
+        "events": [
+          [
+            0.12,
+            "welcome"
+          ],
+          [
+            2.83,
+            "smile"
+          ],
+          [
+            6.7,
+            "look"
+          ]
+        ],
+        "sound": 523,
+        "musicScale": 0.85,
+        "end": "auto",
+        "text": "¡Hola, viajero! ¡Qué alegría tenerte aquí! Soy Peregrino, y seré tu compañero en esta gran aventura. Hoy comenzamos un viaje extraordinario a través de las Sagradas Escrituras."
+      },
+      {
+        "id": "comienzo",
+        "pose": "look",
+        "expression": "wonder",
+        "talk": "pilgrim-v1",
+        "events": [
+          [
+            1.27,
+            "dawn"
+          ],
+          [
+            1.55,
+            "testament"
+          ],
+          [
+            3.72,
+            "genesis"
+          ],
+          [
+            4.78,
+            "look"
+          ]
+        ],
+        "sound": 659,
+        "musicScale": 1,
+        "end": "auto",
+        "text": "Nuestra aventura comienza en el Antiguo Testamento, en el libro de Génesis. Desde la creación del mundo hasta las grandes historias de los patriarcas, descubriremos cómo comienza esta maravillosa historia."
+      },
+      {
+        "id": "mision",
+        "pose": "think",
+        "expression": "focus",
+        "talk": "pilgrim-v1",
+        "events": [
+          [
+            0.7,
+            "book"
+          ],
+          [
+            5.5,
+            "think"
+          ],
+          [
+            12.2,
+            "smile"
+          ]
+        ],
+        "sound": 493,
+        "musicScale": 0.91,
+        "end": "auto",
+        "text": "Nos esperan sesenta y seis libros, cientos de historias y miles de desafíos. Pero recuerda, nuestra misión no es solamente conocer la Biblia, sino aprender a comprenderla, estudiarla y descubrir la riqueza de sus enseñanzas."
+      },
+      {
+        "id": "desafios",
+        "pose": "cheer",
+        "expression": "joy",
+        "talk": "pilgrim-v1",
+        "events": [
+          [
+            3.6,
+            "star"
+          ],
+          [
+            5,
+            "wisdom"
+          ],
+          [
+            7.27,
+            "gift"
+          ],
+          [
+            9,
+            "friend"
+          ],
+          [
+            10.8,
+            "cheer"
+          ]
+        ],
+        "sound": 784,
+        "musicScale": 1,
+        "end": "auto",
+        "text": "Durante el camino pondrás a prueba tus conocimientos, conseguirás estrellas, superarás desafíos de sabiduría, descubrirás tesoros y desbloquearás nuevos compañeros de aventura. ¡Cada paso será una oportunidad para aprender algo nuevo!"
+      },
+      {
+        "id": "aventura",
+        "pose": "hero",
+        "expression": "joy",
+        "talk": "pilgrim-v1",
+        "events": [
+          [
+            0,
+            "think"
+          ],
+          [
+            4.68,
+            "smile"
+          ],
+          [
+            8.4,
+            "look"
+          ],
+          [
+            10.46,
+            "finale"
+          ]
+        ],
+        "sound": 587,
+        "musicScale": 1.15,
+        "end": "auto",
+        "text": "El camino será largo, y algunos desafíos no serán nada fáciles. Pero no te preocupes, ¡estaremos juntos en esta aventura! Y bien... ¿estás preparado? ¡Que comience nuestro Camino al Reino!"
+      }
+    ],
+    "music": "sonidos/nivel_genesis.mp3",
+    "destination": "first_level"
+  },
+  "crossing": {
+    "title": "Nuevo Testamento",
+    "subtitle": "Evangelio según Mateo",
+    "button": "Entrar en Mateo",
+    "guide": "auto",
+    "greeting": "¡Mira hasta dónde has llegado!",
+    "message": "¡Completaste los 39 libros del Antiguo Testamento!",
+    "previewGreeting": "¡Mira esa estrella!",
+    "previewMessage": "Nos guía a Belén. ¿Vienes conmigo?"
+  },
+  "mix": {
+    "voice": 100,
+    "music": 24
+  }
+}

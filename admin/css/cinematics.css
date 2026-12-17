@@ -1,0 +1,55 @@
+.cinema-admin{--ocean:#105782;--ink:#184e64;max-width:1170px;margin:auto;color:var(--ink);padding:clamp(10px,2vw,25px)}
+.cinema-admin section,.cinema-admin footer{background:#fffefa;border:1px solid #e1e5de;box-shadow:0 4px 14px #1643690b;padding:clamp(13px,2vw,24px);border-radius:20px;margin-bottom:16px}
+.cinema-admin h2{font-size:1.24rem;color:#104d78;margin:0 0 8px}
+.cinema-admin p{font-size:.94rem;line-height:1.45;margin:6px 0 14px}
+.cinema-admin button,.cinema-admin summary{color:var(--ocean);font:inherit;font-weight:800;cursor:pointer}
+.cinema-admin button{border:1px solid #c8deeb;border-radius:14px;background:#edf8ff;padding:10px 14px;min-height:44px}
+.cinema-admin button:hover{filter:brightness(.95)}
+.cinema-admin summary{padding:14px 0;border-top:1px solid #e4e6dc}
+.cinema-admin details[open]{padding-bottom:1rem}
+.cinema-admin label{font-size:.92rem;font-weight:bold}
+.cinema-admin :is(input[type=text],select,textarea){margin-top:6px;width:100%;max-width:100%;padding:10px;color:#183d5e;background:white;border:1px solid #bcd2db;border-radius:11px;min-height:44px;font:inherit;font-weight:500;box-sizing:border-box}
+.cinema-admin textarea{resize:vertical}
+.cinema-scenes,.cinema-flags,.cinema-fields{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr))}
+.cinema-scenes{grid-template-columns:repeat(3,minmax(0,1fr))}
+.cinema-scenes button{position:relative;display:grid;gap:6px;text-align:left;padding:18px;background:linear-gradient(85deg,#062348ed,#06234833),var(--scene) center 45%/cover;border:0;color:white;text-shadow:0 1px 4px #00233b}
+.cinema-scenes [value=opening]{--scene:url(../../imgs/mobile/world/v4/genesis-dawn-v1.webp)}
+.cinema-scenes [value=crossing]{--scene:url(../../imgs/mobile/world/v4/bethlehem-v1.webp);background-position:center 15%}
+.cinema-scenes [value=first_level]{--scene:url(../../imgs/mobile/world/level-book-v1.svg);background:var(--scene) right 8% center / 27% auto no-repeat,linear-gradient(112deg,#10446a,#358e89)}
+.cinema-scenes small{letter-spacing:.12em;text-transform:uppercase;color:#ffe19a}
+.cinema-scenes strong{font-size:1.13rem}
+.cinema-scenes span{font-size:.85rem;margin-top:17px}
+.cinema-test,.cinema-reset,.cinema-admin footer,.cinema-lines li div{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.cinema-test{margin:16px 0}
+.cinema-test p{flex:1 1 230px;margin:0}
+.cinema-flags label{padding:10px;border-radius:12px;background:#f0f6f8;display:flex;align-items:center;gap:12px;cursor:pointer}
+.cinema-flags input{width:21px;height:21px;flex:none;accent-color:#147864}
+.cinema-admin .cinema-lines{padding-left:26px;margin:0}
+.cinema-lines li{margin-bottom:14px}
+.cinema-lines li::marker{font-weight:900;color:var(--ocean)}
+.cinema-lines li div{flex-wrap:nowrap}
+.cinema-lines li select{margin:0;min-width:0}
+.cinema-admin footer{position:sticky;bottom:5px;z-index:2;justify-content:space-between;padding-block:11px;box-shadow:0 2px 18px #19456d26}
+.cinema-admin footer button{background:#0c628e;color:white;border:0}
+.cinema-admin [role=status],.cinema-admin [role=alert]{background:#def6e9;color:#11614a;padding:12px;border-radius:12px}
+.cinema-admin [role=alert]{background:#ffe4da;color:#842f1e}
+@media(max-width:800px){
+  .cinema-scenes{grid-template-columns:100%}
+  .cinema-scenes button{padding:12px 16px}
+  .cinema-scenes span{margin-top:3px}
+  .cinema-scenes [value=first_level]{background-size:auto 85%,cover}
+}
+
+.cinema-clips{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(270px,100%),1fr));gap:12px}
+.cinema-clips article{padding:12px;background:#edf6f9;border-radius:16px;overflow-wrap:anywhere;display:grid;gap:8px;min-width:0}
+.cinema-clips audio{width:100%;height:42px;min-width:0}
+.cinema-clips small{color:#226556}
+.cinema-clips button{background:#fff}
+.cinema-admin input[type=range]{display:block;width:100%;margin:10px 0;accent-color:#0c628e}
+.cinema-admin .cinema-flags+.cinema-fields{margin-top:18px}
+.cinema-admin [data-original]{font-size:.84rem;background:none;border:0;padding:6px}
+
+.cinema-narrators{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0 8px}
+.cinema-narrators a{display:flex;gap:6px;align-items:center;min-height:44px;border:1px solid #c1d6e1;background:#f6fafb;color:#104d78;text-decoration:none;font-weight:800;font-size:14px;border-radius:25px;padding:3px 12px 3px 4px}
+.cinema-narrators a[aria-current]{background:#0c5889;color:white;border-color:#0c5889}
+.cinema-narrators img{border-radius:50%;background:#ffebb4}

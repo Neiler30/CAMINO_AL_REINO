@@ -1,0 +1,8 @@
+<meta name="theme-color" content="#08548d">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Camino al Reino">
+<link rel="icon" href="imgs/app-192.png" type="image/png">
+<link rel="apple-touch-icon" sizes="180x180" href="imgs/apple-touch.png">
+<link rel="manifest" href="manifest.webmanifest">
+<script src="js/pwa.js?v=1" defer></script>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 112" fill="none">
+  <defs>
+    <linearGradient id="sun" x1="32" x2="65" y1="12" y2="93" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fffec5"/><stop offset=".32" stop-color="#ffe64e"/><stop offset=".72" stop-color="#ffaf09"/><stop offset="1" stop-color="#ff7610"/>
+    </linearGradient>
+    <linearGradient id="edge" x2=".35" y2="1"><stop stop-color="#ffbc14"/><stop offset="1" stop-color="#de4904"/></linearGradient>
+    <path id="shape" d="M43 9 78 5Q87 5 82 13L62 41 84 39Q95 39 88 49L30 105Q23 110 25 101L36 66 12 69Q3 70 7 60L35 15Q38 10 43 9Z"/>
+  </defs>
+  <use href="#shape" fill="#99330a" stroke="#fff7cf" stroke-width="9" stroke-linejoin="round"/>
+  <use href="#shape" fill="url(#edge)" stroke="#793014" stroke-width="5" stroke-linejoin="round"/>
+  <path fill="url(#sun)" stroke="#fff39c" stroke-width="2" stroke-linejoin="round" d="M43 13 77 9 51 44 82 43 32 94 44 59 12 63Z"/>
+  <path d="m43 13 34-4-9 8-22 3-25 34-9 9Z" fill="#fffde2"/>
+  <path d="m52 44 24-33-15 32Z" fill="#e76100"/>
+  <path d="M43 58 82 43 32 94Z" fill="#ffca13"/>
+  <path d="M32 94 75 48 52 61Z" fill="#ff9412"/>
+  <path d="m43 58 11-9 22-4-24 12Z" fill="#fffaac"/>
+</svg>

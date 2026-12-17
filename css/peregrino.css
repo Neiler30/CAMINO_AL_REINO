@@ -1,0 +1,66 @@
+/* Peregrino Guide System. The map retains the real target and its hit area. */
+.pg-stage{position:fixed;top:0;height:100dvh;overflow:hidden;container-type:size;pointer-events:none;z-index:1000000;isolation:isolate;font-family:"Trebuchet MS",sans-serif}
+.campaign-teaching .game-shared-bottom,.pg-stage [hidden],.campaign-teaching .saga-player-pin,.campaign-teaching #saga-scroll-hint,.campaign-teaching #saga-locate{display:none!important}
+.campaign-teaching .saga-footer{visibility:hidden}
+.pg-shade{position:absolute;inset:0;background:radial-gradient(circle at var(--cx) var(--cy),transparent 0 calc(var(--radius) - 14px),#ffce5538 var(--radius),#081e45a1 calc(var(--radius) + 28px),#041633bf 80%),linear-gradient(transparent 64%,#031734 92%)}
+.pg-ring{position:absolute;left:var(--x);top:var(--y);translate:-50% -50%;width:96px;height:96px;border-radius:50%;opacity:0;box-shadow:0 0 22px 4px #ffc02c,inset 0 0 12px #ffcb36;border:2px solid #fff3a5}
+.pg-stage[data-effect=wisdom] .pg-ring{width:46px;height:46px;box-shadow:0 0 16px 5px #ff941d,inset 0 0 12px #ffbd38}
+.pg-ring i{position:absolute;left:50%;top:50%;width:7px;height:9px;rotate:var(--angle);transform:translateY(-68px);background:#fff9a4;clip-path:polygon(50% 0,64% 36%,100% 50%,64% 62%,50% 100%,36% 62%,0 50%,36% 36%)}
+.pg-stage[data-effect=wisdom] .pg-ring i:nth-child(even){background:#ffae39}
+.pg-label{position:absolute;translate:-50% 0;white-space:nowrap;border-radius:14px;padding:6px 15px;color:#fff6cd;background:linear-gradient(#b66014,#82340c);font-size:clamp(13px,3.6cqw,17px);font-weight:1000;text-shadow:0 2px #662408;box-shadow:0 3px 0 #713010,0 6px 10px #29150b6b;border:2px solid #ffe17a;opacity:0}
+.pg-label::before,.pg-label::after{content:"";display:inline-block;background:#ffdc59;width:6px;height:6px;transform:rotate(45deg);vertical-align:middle;margin:0 8px 3px}
+.pg-stage.is-pointing :is(.pg-ring,.pg-label){opacity:1}
+.pg-actor{position:absolute;left:-3%;aspect-ratio:320/440;filter:drop-shadow(0 4px 4px #271b14aa)}
+.pg-right .pg-actor{left:auto;right:-3%;transform:scaleX(-1)}
+.pg-sprite{position:absolute;inset:0;transform:scaleX(-1);clip-path:polygon(23% 0,100% 0,100% 100%,30% 100%,28% 59%,31% 57%,24% 54%,10% 54%,10% 45%,25% 44%,23% 40%)}
+.pg-sprite :is(img,canvas){display:block;width:100%;height:100%;object-fit:contain}
+.pg-stage[data-actor=peregrina] .pg-sprite{clip-path:polygon(22% 0,100% 0,100% 100%,24% 100%,23% 53%,25% 51%,20% 49%,8% 49%,8% 41%,24% 40%,22% 36%)}
+.pg-staff{position:absolute;width:9.5%;left:80.625%;top:49.55%;height:83%;translate:-50% -50%;transform:rotate(6deg);transform-origin:50% 50%}
+.pg-staff svg{display:block;width:100%;height:100%;overflow:visible}
+.is-pointing .pg-staff{transform:rotate(var(--aim));height:calc(2 * var(--reach));filter:drop-shadow(0 0 3px #ffcb5e88)}
+.pg-panel{position:absolute;bottom:calc(1.5cqh + env(safe-area-inset-bottom));left:4%;width:92%;pointer-events:auto}
+.pg-panel .creation-dialogue{display:flex;align-items:center;position:relative;left:auto;bottom:auto;box-sizing:border-box;width:100%;height:auto;min-height:clamp(94px,13.5cqh,128px);padding:22px 5% 19px;font:700 clamp(14px,4.05cqw,18px)/1.28 "Trebuchet MS",sans-serif;text-align:left}
+.pg-panel .creation-dialogue::before{top:-8px;bottom:auto;border-radius:4px;transform:rotate(45deg)}
+.pg-panel .creation-speaker{font-size:clamp(14px,4.1cqw,18px);padding:5px 15px}
+.pg-panel .creation-dialogue .creation-text::after{display:none}
+.pg-pages{position:absolute;bottom:8px;left:50%;translate:-50%;display:flex;gap:4px}
+.pg-pages i{width:5px;height:5px;border-radius:9px;background:#d5b784}
+.pg-pages i.current{width:15px;background:#bf6011}
+.pg-actions{display:flex;align-items:center;justify-content:space-between;margin-top:14px;min-height:42px}
+.pg-actions .voice-controls{position:static;display:flex}
+.pg-actions .voice-controls button{height:40px;min-width:40px;font-size:clamp(12px,3.6cqw,16px)}
+.pg-actions .voice-controls .voice-repeat{font-size:25px}
+.pg-dismiss{margin-left:auto;padding:0 13px;min-height:40px;background:#103655ed;color:#fff9e6;font:800 14px "Trebuchet MS",sans-serif;border:1px solid #fff6cdab;border-radius:26px;cursor:pointer}
+.pg-reader{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.pg-panel button:focus-visible{outline:3px solid #ffe68a;outline-offset:2px}
+.pg-right .creation-dialogue::before{left:auto;right:16%}
+.pg-right .creation-speaker{left:auto;right:3cqw}
+.campaign-teaching .saga-node.pg-target:focus{outline:none!important}
+.campaign-teaching :is(.saga-header,.game-shared-top,.saga-node:not(.pg-target)){pointer-events:none}
+.pg-target.pg-lit .wisdom-node{filter:drop-shadow(0 0 5px #ffbc24)}
+@media(max-height:510px){
+  .campaign-teaching :is(.game-shared-top,.saga-header,.saga-footer){display:none!important}
+  .campaign-teaching .saga-viewport{position:fixed;inset:0;width:min(480px,100vw);margin:auto}
+  .campaign-teaching .saga-scroll::after{content:"";display:block;height:180px}
+  .pg-panel .creation-dialogue{min-height:74px;font-size:14px;padding:15px 12px 14px}
+  .pg-panel .creation-speaker{font-size:13px;padding:3px 12px}
+  .pg-actions{margin-top:8px}
+  .pg-label{font-size:13px;padding:4px 10px}
+  .pg-actor{left:0}
+  .pg-right .pg-actor{right:0}
+}
+@media (prefers-reduced-motion:no-preference){
+  .pg-shade{animation:pg-fade .38s both}
+  .pg-actor{animation:pg-enter .48s .18s both}
+  .pg-panel{animation:pg-enter .4s .35s both}
+  .pg-stage.pg-leaving{opacity:0;transition:opacity .25s}
+  .pg-staff{transition:transform .6s cubic-bezier(.25,.8,.23,1.15),height .57s ease-out}
+  .pg-ring,.pg-label{transition:opacity .32s}
+  .is-pointing .pg-label{animation:pg-fade .38s .16s both}
+  .pg-ring i{animation:pg-spark 2.2s infinite ease-out}
+  .pg-lit .wisdom-node,.pg-lit:not(:has(.wisdom-node)) .saga-book-cover{animation:pg-breathe 1.65s ease-in-out infinite}
+  @keyframes pg-fade{from{opacity:0}}
+  @keyframes pg-enter{from{opacity:0;margin-bottom:-14px;translate:0 14px}}
+  @keyframes pg-spark{from{opacity:0;transform:translateY(-30px) scale(.4)}40%{opacity:1}to{opacity:0;transform:translateY(-78px) scale(1.15)}}
+  @keyframes pg-breathe{50%{scale:1.08}}
+}

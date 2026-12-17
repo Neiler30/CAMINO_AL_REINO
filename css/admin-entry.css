@@ -1,0 +1,12 @@
+.game-admin-entry{display:flex;align-items:center;gap:10px;width:100%;min-height:64px;margin:12px 0 16px;padding:10px 13px;box-sizing:border-box;border:2px solid #ffe7a3;border-bottom-color:#b48634;border-radius:16px;background:linear-gradient(#236da7,#114d80);box-shadow:0 3px 0 #0b365b;color:#fff8df;text-decoration:none;font-family:'Trebuchet MS',Arial,sans-serif;text-align:left}
+.game-admin-entry img{width:40px;height:40px;object-fit:contain;flex-shrink:0}
+.game-admin-entry>span:nth-child(2){flex:1;min-width:0}.game-admin-entry strong{display:block;font-size:14px;line-height:1.3;color:#fff6d6}.game-admin-entry small{display:block;font-size:11px;color:#d6e9f5;margin-top:4px}.game-admin-entry>span:last-child{font-size:25px;color:#ffe09b}.game-admin-entry:focus-visible{outline:3px solid #22a5e3;outline-offset:4px}.game-admin-entry:active{transform:translateY(2px);box-shadow:0 1px 0 #0b365b}
+
+.game-hud-panel:has(.hud-encounters){max-height:calc(94dvh - env(safe-area-inset-top,0px));overflow-y:auto;box-sizing:border-box;overscroll-behavior:contain}
+.hud-encounters{display:grid;grid-template-columns:44px 1fr;gap:7px 10px;align-items:center;text-align:left;margin:12px 0 16px;padding:9px 12px;border-radius:17px;border:2px solid #ffdf88;background:linear-gradient(#116fae,#124676);box-shadow:0 3px #0c395c;color:#fff7dc;font:14px/1.25 "Trebuchet MS",sans-serif}
+.hud-encounters small{display:block;color:#e3f6ff;font-size:12px;margin-top:2px}
+.hud-encounters [role=status],.hud-views{grid-column:1/-1;text-align:center}
+.hud-views{display:flex;padding:3px;gap:2px;border-radius:13px;background:#062f58;box-shadow:inset 0 1px 3px #042346}
+.hud-views button{flex:1;min-width:0;min-height:40px;padding:0 3px;background:none;color:#e4f6ff;border:0;border-radius:10px;font:700 13px "Trebuchet MS",sans-serif;cursor:pointer}
+.hud-views button[aria-pressed=true]{background:linear-gradient(#ffed99,#ffb32b);color:#613409;box-shadow:inset 0 2px #fff8d4,0 2px #ac5c10}
+.hud-views button:focus-visible{outline:2px solid white}

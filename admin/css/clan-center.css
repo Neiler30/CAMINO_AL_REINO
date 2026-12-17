@@ -1,0 +1,48 @@
+.cc .cc-camp{background:linear-gradient(95deg,#083453 0%,#103f69e6 40%,#19354b42),url(../../imgs/mobile/clans/camp-v1.webp) center 57%/cover;min-height:138px}
+.cc .cc-card{display:grid;align-items:center;grid-template-columns:76px 1.3fr 1.15fr 1fr auto;gap:16px}
+.cc .cc-card progress{margin:6px 0}
+.cc img.cc-shield{width:70px;height:74px;filter:drop-shadow(0 3px 2px #40241136)}
+.cc .pc-grid.metrics{margin:12px 0}
+.cc .pc-metric{text-decoration:none}
+.cc .pc-row footer{display:flex;gap:6px;flex-wrap:wrap}
+.cc .pc-row footer:empty{display:none}
+.cc .cc-mini{display:none}
+.cc .pc-tools{align-items:end}
+.cc .pc-tools>a{padding:12px}
+.cc .pc-tools>label{max-width:210px}
+.cc .cc-emblems{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:7px}
+.cc .cc-emblems button{padding:7px}
+.cc .cc-emblems img.cc-shield{width:100%;max-width:70px;height:68px}
+.cc .cc-emblems [aria-pressed=true]{background:#ffedb9;outline:3px solid #eea116}
+.cc #cc-sample{padding:12px;background:#eef7fc;border-radius:15px}
+.cc #adjust,.cc #item-list{display:grid;gap:12px}
+.cc #piece{display:flex;align-items:center;gap:10px;font-weight:700}
+.cc #cc-error{color:#ae2c20;font-weight:bold;overflow-wrap:anywhere}
+.cc .cc-recipients{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(245px,100%),1fr));gap:6px;max-height:42dvh;overflow:auto}
+.cc .cc-recipients label{display:flex;align-items:center;gap:9px;background:#f3f7fa;padding:8px;border:1px solid #dfebf5;border-radius:14px;cursor:pointer}
+.cc .cc-recipients label:has(:checked){background:#fff3d4;border-color:#dbac35}
+.cc .cc-recipients small{display:block;font-weight:400}
+.cc .cc-recipients .pc-face{width:40px;height:40px}
+.cc details{margin-top:14px}.cc summary{cursor:pointer;font-weight:bold;padding:12px 0}
+.cc textarea{resize:vertical}
+.cc dialog>footer{flex-wrap:wrap}
+.cc dialog small{overflow-wrap:anywhere}
+@media(max-width:1150px){.cc .cc-card{grid-template-columns:70px 1fr 1fr}.cc .cc-card>div:nth-child(4){grid-column:2}.cc .pc-row{flex-wrap:wrap}}
+@media(max-width:680px){
+.cc .pc-banner .wide{display:none}.cc .cc-mini{display:inline-flex}
+.cc img.cc-shield{height:56px;width:52px}
+.cc .cc-camp{background-image:linear-gradient(95deg,#083453ee,#143e65a1),url(../../imgs/mobile/clans/camp-v1.webp)}
+.cc .cc-camp button{width:100%}
+.cc .cc-card{grid-template-columns:62px 1fr;gap:10px}
+.cc .cc-card>div:nth-child(3),.cc .cc-card>div:nth-child(4),.cc .cc-card>a{grid-column:1/-1}
+.cc .pc-grid.metrics{grid-template-columns:1fr 1fr}
+.cc .cc-emblems{grid-template-columns:repeat(3,1fr)}
+.cc .pc-row footer{flex-basis:100%}
+.cc .pc-tools>label{max-width:none}
+.cc dialog{padding:14px}
+.cc dialog>footer{bottom:-14px;gap:5px}
+.cc dialog>footer button{flex:1;padding:8px}
+.cc .pc-changes>div{grid-template-columns:1.2fr 1fr 1fr}
+.cc .pc-banner h2{font-size:18px}
+}
+@media(prefers-reduced-motion:reduce){.cc *{transition:none!important;animation:none!important}.cc button:active{transform:none}}

@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "guides": [
+    {
+      "id": "campaign_first_step",
+      "stateKey": "first_level",
+      "name": "El primer paso",
+      "badge": "¡Tu primer paso!",
+      "condition": "first_entry",
+      "target": ".saga-book-cover",
+      "priority": 10,
+      "pose": "welcome",
+      "events": [
+        [
+          0.1,
+          "welcome"
+        ],
+        [
+          2.9,
+          "look"
+        ],
+        [
+          8.74,
+          "point"
+        ],
+        [
+          10.28,
+          "cheer"
+        ]
+      ],
+      "pages": [
+        "¡Mira, viajero! Este es nuestro camino.",
+        "Cada uno de estos niveles guarda un nuevo desafío",
+        "que nos ayudará a comprender mejor las Escrituras.",
+        "¿Ves ese primer nivel? ¡Tócalo para iniciar con esta gran aventura!"
+      ],
+      "screen": "camino",
+      "staff": "aim",
+      "talk": "pilgrim-v1",
+      "effect": "gold",
+      "action": "open_level",
+      "repeat": "once",
+      "musicScale": 1,
+      "pointPage": 3
+    },
+    {
+      "id": "first_wisdom_challenge",
+      "stateKey": "first_wisdom_challenge",
+      "name": "Primer Desafío de Sabiduría",
+      "badge": "Desafío de Sabiduría",
+      "condition": "first_wisdom",
+      "target": ".wisdom-node",
+      "priority": 20,
+      "pose": "look",
+      "events": [
+        [
+          0.1,
+          "look"
+        ],
+        [
+          1.46,
+          "point"
+        ],
+        [
+          4.4,
+          "cheer"
+        ],
+        [
+          12.34,
+          "think"
+        ],
+        [
+          17.63,
+          "smile"
+        ]
+      ],
+      "pages": [
+        "¡Un momento, viajero! ¿Ves ese rayo dorado?",
+        "Nos encontramos ante nuestro primer Desafío de Sabiduría.",
+        "En estos niveles encontrarás preguntas",
+        "que exigirán una comprensión más profunda de las Escrituras.",
+        "No bastará con recordar lo que has leído,",
+        "también tendrás que analizarlo e interpretarlo.",
+        "¡Confío en que estás preparado!"
+      ],
+      "screen": "camino",
+      "staff": "aim",
+      "talk": "pilgrim-v1",
+      "effect": "wisdom",
+      "action": "open_level",
+      "repeat": "once",
+      "musicScale": 1,
+      "pointPage": 0
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+/* The authentication scene is self-contained; game styles never override its controls. */
+*{box-sizing:border-box} :root{color-scheme:light;--ink:#253d4e;--muted:#657883;--gold:#ffc94d;--blue:#176b99} body{margin:0;font-family:'Trebuchet MS',Arial,sans-serif;color:var(--ink);background:#123f51} button,input{font:inherit} button,a,input{-webkit-tap-highlight-color:transparent}button,a{touch-action:manipulation}button{cursor:pointer}a{color:var(--blue)}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #0985bc;outline-offset:4px}[hidden]{display:none!important}
+.world{position:fixed;inset:0;background:linear-gradient(90deg,rgba(8,49,64,.6),rgba(9,48,62,.08) 65%),url('../imgs/auth/kingdom-v1.webp') center 40%/cover;z-index:-1}.topbar{max-width:1180px;margin:auto;display:flex;align-items:center;gap:14px;padding:max(22px,env(safe-area-inset-top)) 28px 12px;color:white}.back-link,.settings-button{display:grid;place-items:center;width:44px;height:44px;border:1px solid #ffffff65;border-radius:15px;background:#13465d8c;color:#fff;box-shadow:0 3px 0 #12394d55;text-decoration:none;font-size:28px}.wordmark{color:#fff4d2;text-shadow:0 2px 0 #204c62;text-decoration:none;font-weight:900;letter-spacing:1.4px;font-size:16px;line-height:1.1}.wordmark span{display:block;font-size:21px}.settings-button{margin-left:auto;font-size:24px}.auth-layout{max-width:1060px;min-height:calc(100svh - 130px);margin:auto;display:grid;grid-template-columns:1fr 430px;gap:72px;align-items:center;padding:32px 24px}.adventure{color:white;text-shadow:0 3px 18px #113f54}.eyebrow{font-size:10px;letter-spacing:1.8px;font-weight:800}.adventure>.eyebrow{border:1px solid #ffffff70;background:#12556f88;padding:10px 14px;border-radius:30px;display:inline-block}.adventure h1{font-size:76px;line-height:.98;letter-spacing:-3px;margin:24px 0;color:#fff7dc;text-shadow:0 5px 0 #1a5665,0 10px 26px #204a60;font-weight:900}.adventure h1 span{color:var(--gold)}.adventure p{font-size:18px;line-height:1.6}.adventure-tags{display:flex;gap:20px;font-weight:bold;font-size:12px;margin-top:30px;color:#ffe49b}.auth-card{position:relative;background:linear-gradient(145deg,#fffcf4,#fff4df);border:3px solid #fff9e4;border-radius:30px;padding:22px 28px 20px;box-shadow:0 7px 0 #bd9864,0 11px 0 #5c705d77,0 25px 60px #12374866;animation:arrive .4s ease-out}.card-emblem{position:absolute;left:50%;top:-65px;transform:translateX(-50%);width:105px;height:100px;filter:drop-shadow(0 5px 3px #695b3d44);pointer-events:none}.card-emblem img{width:100%;height:100%;object-fit:contain}.auth-tabs{display:flex;background:#e7e9df;border:1px solid #d5dccc;border-radius:13px;padding:4px;margin:18px 0 22px}.auth-tabs a{flex:1;text-align:center;padding:11px 2px;border-radius:9px;text-decoration:none;color:#61737a;font-size:12px;font-weight:bold}.auth-tabs a[aria-current]{background:#fffdf7;color:#225b79;box-shadow:0 2px 4px #284c511c}.card-heading{text-align:center;margin-bottom:21px}.card-heading .eyebrow{color:#9a6a25;font-size:9px}.card-heading h2{font-size:29px;letter-spacing:-1px;margin:7px 0}.card-heading p{font-size:12px;color:var(--muted);margin:0;line-height:1.5}.field{margin-bottom:15px}.field>label{display:block;font-size:12px;font-weight:bold;margin-bottom:7px}.field input{width:100%;height:49px;border:1.5px solid #d4dccf;border-radius:12px;padding:0 13px;background:#fffefa;color:var(--ink);box-shadow:inset 0 2px 2px #4a63430a;font-size:16px}.field input::placeholder{color:#8b9698;font-size:13px}.field input:focus{border-color:#2285af}.password-wrap{position:relative}.password-wrap input{padding-right:60px}.reveal{position:absolute;right:4px;top:3px;height:43px;padding:0 12px;background:transparent;border:0;color:#3a6c81;font-weight:bold;font-size:11px}.remember{display:flex;align-items:center;gap:7px;font-size:12px;color:#5d707b;margin:2px 0 18px;min-height:24px}.remember input{width:18px;height:18px;accent-color:#1d7ca2}.primary{display:flex;align-items:center;justify-content:center;gap:18px;min-height:52px;width:100%;border:1px solid #da9a26;border-top:2px solid #fff1a3;border-radius:14px;background:linear-gradient(#ffdf75,#ffc347);box-shadow:0 4px 0 #b27a22,0 7px 12px #a77d2720;color:#604015;font-weight:900;font-size:16px;text-shadow:0 1px #ffffff66;transition:transform .15s,filter .15s}.primary span{font-size:22px}.primary:hover{filter:brightness(1.04)}.primary:active{transform:translateY(3px);box-shadow:none}.primary:disabled{opacity:.65}.divider{display:flex;align-items:center;gap:10px;color:#809091;font-size:10px;margin:23px 0 14px}.divider:before,.divider:after{content:'';height:1px;background:#dce0d2;flex:1}.card-foot{font-size:11px;text-align:center;margin:20px 0 0;color:#728084}.card-foot a{font-weight:bold;text-underline-offset:3px}.page-footer{color:#fff6dd;text-align:center;font-size:11px;padding:12px 16px max(18px,env(safe-area-inset-bottom));text-shadow:0 1px 5px #143e4e}.page-footer span{color:#ffd264;margin-right:8px}.notice{background:#fff0e9;border:1px solid #e7b3a0;color:#9a3929;border-radius:12px;padding:10px 12px;margin-bottom:16px;font-size:12px;line-height:1.5}.notice p{margin:3px 0}.submit-status{font-size:12px;text-align:center;margin:10px 0 0}.submit-status:empty{display:none}.steps{display:flex;gap:8px;margin:0 0 18px}.steps span{flex:1;padding:8px;border-bottom:3px solid #dfe5db;font-size:11px;color:#85928f}.steps .active{color:#267293;border-color:#39a0bb;font-weight:bold}.avatar-picker{padding:0;border:0;margin:17px 0 20px;display:flex;gap:10px}.avatar-picker legend{font-size:12px;font-weight:bold;margin-bottom:10px}.avatar-picker label{flex:1;position:relative;cursor:pointer}.avatar-picker input{position:absolute;opacity:0}.avatar-picker label>span{display:flex;align-items:center;gap:6px;border:2px solid #dce1d4;border-radius:13px;padding:8px;background:#f7f7ec;font-size:11px;font-weight:bold}.avatar-picker img{height:45px;width:38px;object-fit:contain}.avatar-picker b{margin-left:auto;visibility:hidden;color:#1f7da1}.avatar-picker input:checked+span{border-color:#3898b7;background:#e9f4ef}.avatar-picker input:checked+span b{visibility:visible}.avatar-picker input:focus-visible+span{outline:3px solid #268bc0}.field small{display:block;font-size:11px;color:#71817f;margin-top:7px}.text-button{background:none;border:0;color:#457383;padding:14px 8px;font-size:12px;width:100%;min-height:44px}.next-step,.previous-step{display:none}.enhanced .next-step,.enhanced .previous-step{display:flex;justify-content:center}.setting-row{display:flex;justify-content:space-between;align-items:center;min-height:55px;border-bottom:1px solid #dce3da}.setting-row input{width:22px;height:22px;accent-color:#2084a6}dialog{width:min(90%,390px);border:3px solid #fff6d8;border-radius:24px;padding:28px;background:#fff8e9;color:var(--ink);box-shadow:0 20px 70px #002c4599}dialog::backdrop{background:#062e4e99;backdrop-filter:blur(5px)}dialog h2{margin:14px 0}dialog p{font-size:13px;color:#617982;line-height:1.5}.dialog-close{float:right;border:0;background:#e5eee4;border-radius:12px;width:38px;height:38px;font-size:24px;color:#306079}
+@keyframes arrive{from{opacity:0;translate:0 12px}to{opacity:1;translate:0 0}}
+@media(max-width:760px){.world{background:linear-gradient(0deg,#133f47bb,transparent 75%),url('../imgs/auth/kingdom-v1.webp') center top/auto max(100svh,850px) no-repeat;background-color:#225645}.topbar{padding: max(12px,env(safe-area-inset-top)) 18px 6px;gap:10px}.wordmark{font-size:11px}.wordmark span{font-size:16px}.back-link,.settings-button{width:38px;height:38px;border-radius:12px}.auth-layout{display:flex;flex-direction:column;gap:0;padding:12px 18px 8px;min-height:0;max-width:460px}.adventure{text-align:center;width:100%;padding:0 0 58px}.adventure>.eyebrow{font-size:8px;padding:6px 10px;letter-spacing:1.3px}.adventure h1{font-size:38px;letter-spacing:-1.3px;margin:9px 0 5px;line-height:1}.adventure h1 br{display:none}.adventure p{font-size:12px;margin:0}.adventure p br{display:none}.adventure-tags{display:none}.auth-card{width:100%;padding:19px 22px 20px;border-radius:26px}.card-emblem{width:83px;height:80px;top:-51px}.auth-tabs{margin:12px 0 18px}.card-heading{margin-bottom:18px}.card-heading h2{font-size:27px}.page-footer{font-size:10px;padding-top:18px}.is-register .adventure p{display:none}.is-register .adventure{padding-bottom:55px}.is-register .card-heading{margin-bottom:12px}}
+@media(max-width:360px){.auth-layout{padding-left:12px;padding-right:12px}.auth-card{padding:18px 16px}.adventure h1{font-size:33px}.card-foot{font-size:10px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media(max-width:760px){.adventure h1{font-size:34px}.adventure{padding-bottom:48px}.auth-tabs{margin-bottom:14px}.card-heading{margin-bottom:15px}.field{margin-bottom:12px}.divider{margin-top:18px}.auth-card{padding-top:16px;padding-bottom:16px}.card-foot{margin-top:15px}}
+
+.auth-card .auth-logo{width:136px;height:94px;top:-66px}.auth-card .card-heading h2{overflow-wrap:anywhere}.auth-card form+.text-button,.auth-card form+form .text-button{display:block;margin:12px auto 0}
+@media(max-width:760px){.auth-card .auth-logo{width:110px;height:78px;top:-51px}}
+.welcome-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px 9px;
+}
+.welcome-actions form { margin: 0; min-width: 0; }
+.welcome-resume, .welcome-forget_device { grid-column: 1 / -1; }
+.welcome-button {
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  gap: 4px; width: 100%; height: 100%; min-height: 74px; padding: 7px 9px;
+  border: 1px solid #8bb9c9; border-radius: 14px;
+  background: linear-gradient(#f1fbff, #d4ebf4); color: #164e6a;
+  box-shadow: inset 0 2px #fff, 0 3px #72a3b3;
+  font: 800 13px/1.17 'Trebuchet MS',sans-serif; text-wrap: balance;
+}
+.welcome-button img { object-fit: contain; flex: none; }
+.welcome-create_account .welcome-button {
+  color: #285735; border-color: #9cbc87;
+  background: linear-gradient(#f5fbe9, #ddecc8); box-shadow: inset 0 2px #fff, 0 3px #89a56e;
+}
+.welcome-forget_device .welcome-button {
+  min-height: 44px; background: #fff6e8; color: #745738; border-color: #d9c6ab;
+  font-size: 12px; box-shadow: 0 1px #d9c6ab;
+}
+.welcome-button:active { transform: translateY(2px); box-shadow: none; }
+.welcome-info { margin-top: 5px; }
+.welcome-info a { display: inline-flex; align-items: center; min-height: 44px; font-size: 12px; }
+
+/* Welcome and registration share the illustrated Galilee entrance. */
+.auth-page .world {
+  background: #79b7cb url('../imgs/auth/galilee-v1.webp') center 39% / cover no-repeat;
+}
+.auth-page .auth-layout {
+  display: flex; flex-direction: column; justify-content: center; align-items: center;
+  width: 100%; max-width: 460px; min-height: 100svh; gap: 0;
+  margin: 0 auto; padding: max(124px,env(safe-area-inset-top)) 16px max(26px,env(safe-area-inset-bottom));
+}
+.auth-page .auth-card { width: 100%; padding: 32px clamp(18px,5vw,30px) 19px; }
+.auth-page .auth-logo { width: 145px; height: 106px; top: -76px; }
+.auth-page .auth-tabs { margin: 7px 0 21px; }
+
+.auth-settings-bar {
+  position: absolute; z-index: 2; top: max(12px,env(safe-area-inset-top));
+  right: max(14px,env(safe-area-inset-right));
+}
+.auth-settings-bar .game-hud-action {
+  display: grid; place-items: center; width: 46px; height: 46px;
+  border-radius: 50%; border: 2px solid #8cc6e8;
+  background: linear-gradient(#2178b8,#104e85); box-shadow: 0 3px 0 #134568;
+}
+.auth-settings-bar .ui-icon {
+  width: 27px; height: 27px; fill: #fff8e8; stroke: #fff8e8;
+  stroke-width: 1.3; filter: drop-shadow(0 2px 0 #653e27);
+}
+.auth-visually-hidden { position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap; }
+@media(max-height:680px){.auth-page .auth-layout{padding-top:99px}.auth-page .auth-logo{height:88px;top:-64px}}
+@media(prefers-reduced-motion:reduce){.auth-page .game-hud-panel,.auth-page .game-hud-overlay{transition:none}}
+
+.auth-card .card-foot a { display:inline-flex; align-items:center; min-height:44px; padding:0 4px; font-size:12px }
+@media (display-mode: standalone), (display-mode: fullscreen) { .auth-get-app { display:none } }
+
+
+/* Return to the adventure. Keep the hero and the logo independent of the actions. */
+.auth-page .welcome-card { padding:0 16px 6px; background:linear-gradient(#fffaf0,#ffedcd); border-color:#ffefc9; box-shadow:0 5px #a36936,0 16px 36px #05344e66 }
+.welcome-card .auth-logo { z-index:1 }
+.welcome-scene {
+  position:relative; isolation:isolate; margin:0 -16px 16px; padding:29px 14px 10px 5px;
+  display:grid; grid-template-columns:42% minmax(0,1fr); align-items:center;
+  background:linear-gradient(95deg,transparent 12%,#06346529 32%,#093d70db 58%,#083661fa),url(../imgs/mobile/kingdom-scene-v2.webp) center 42%/cover;
+  border-radius:inherit; border-bottom-left-radius:0; border-bottom-right-radius:0; border-bottom:4px solid #ecab42;
+}
+.welcome-hero { position:relative; height:clamp(154px,22svh,200px); filter:drop-shadow(0 4px 2px #49260959) }
+.welcome-hero img,.welcome-hero canvas { position:absolute; width:100%; height:100%; object-fit:contain; inset:0 }
+.welcome-hero [hidden] { display:none }
+.welcome-details { text-align:center; color:white; text-shadow:0 2px 2px #03284d }
+.welcome-details h2 { font-size:clamp(16px,4.6vw,21px); line-height:1.18; margin:6px 0 13px; letter-spacing:-.4px }
+.welcome-details h2 strong { display:block; color:#ffda58; font-size:clamp(23px,6.2vw,30px); line-height:1.08; overflow-wrap:anywhere; margin-top:7px; text-wrap:balance; text-shadow:0 2px #86400d,0 4px 5px #051f46 }
+.welcome-details span { display:inline-flex; align-items:center; gap:6px; color:white; font:bold 15px 'Trebuchet MS',sans-serif; background:#032b54c9; border:1px solid #a9dbff99; border-radius:24px; padding:2px 14px 2px 5px }
+.welcome-details span img { object-fit:contain }
+.welcome-actions .primary { font-size:20px; gap:9px; background:linear-gradient(#ffea8a,#ffb219); border:2px solid #fff4bb; box-shadow:0 4px #b66211,0 6px 10px #76330a2b }
+.welcome-card .welcome-actions { gap:13px 10px }
+.welcome-card .welcome-button { font-size:14px; border-radius:16px }
+.welcome-card .welcome-forget_device .welcome-button { flex-direction:row; background:transparent; color:#81532f; border:0; box-shadow:none; font-size:13px; text-decoration:underline; text-underline-offset:3px }
+.welcome-card .welcome-info { margin:0; border-top:1px solid #d1a65d70 }
+.welcome-card .submit-status:empty { margin:0 }
+@media(max-width:360px) {
+  .welcome-scene { padding-right:7px }
+  .welcome-card .welcome-button { font-size:13px; padding-inline:4px }
+}
+@media(max-height:680px) {
+  .welcome-scene { padding-top:20px; padding-bottom:4px; margin-bottom:10px }
+  .welcome-hero { height:130px }
+  .welcome-card .welcome-button { min-height:64px; padding-block:4px }
+  .welcome-card .welcome-forget_device .welcome-button { min-height:44px }
+  .welcome-card .welcome-actions { row-gap:10px }
+  .welcome-card .primary { min-height:46px }
+}

@@ -1,0 +1,23 @@
+<?php
+return [
+ '¿Qué comunica principalmente la expresión hebrea "bereshit" en Génesis 1:1?'=>'Observa la diferencia entre el encabezamiento y las acciones de separar, nombrar y ordenar de los días siguientes.',
+ '¿Qué significado teológico tiene que el Espíritu se moviera sobre las aguas en Génesis 1:2?'=>'Observa quién está presente antes de que la tierra tenga forma. ¿Se narra una lucha entre dos poderes equivalentes?',
+ '¿Por qué es teológicamente significativo que la luz sea creada antes que las lumbreras en Génesis 1?'=>'Compara lo que ya sucede en el primer día con la tarea que reciben el sol y la luna en el cuarto.',
+ '¿Qué implica el uso del plural "hagamos" en Génesis 1:26 según la exégesis tradicional?'=>'Distingue la voz que anuncia la intención en el versículo 26 del sujeto que realiza la acción en el 27. La pregunta apunta a una lectura tradicional.',
+ '¿Qué función cumple la repetición "y vio Dios que era bueno" en la estructura literaria de Génesis 1?'=>'Busca en qué momentos se repite la frase y cómo cambia al concluir el sexto día.',
+ '¿Qué diferencia fundamental existe entre la creación del hombre y los animales según Génesis 1?'=>'Ambos aparecen en el sexto día. ¿Qué dice Dios al presentar a la humanidad que no había dicho de las otras criaturas?',
+ '¿Cómo se relaciona el concepto de "imagen de Dios" con el mandato de señorío en Génesis 1:26-28?'=>'Lee juntos los verbos de los versículos 26 y 28. ¿De quién procede la tarea y sobre qué seres se ejerce?',
+ '¿Qué propósito teológico tiene el sábado en el relato de la creación de Génesis 2:1-3?'=>'Compara cómo concluyen los seis primeros días con lo que Dios bendice al terminar su obra.',
+ '¿Qué diferencia existe entre Génesis 1:27 y 2:7 respecto a la creación del hombre?'=>'En un versículo observa a quiénes incluye la declaración. En el otro, fíjate en los detalles de la acción y los materiales.',
+ '¿Qué implica que Adán nombrara a los animales en Génesis 2:19-20?'=>'Observa quién trae las criaturas, quién decide el nombre y qué lugar tiene esa tarea antes de la creación de la mujer.',
+ '¿Qué cambia al pasar de la lista de antepasados de Génesis 5 a las familias de Génesis 10:1-5?'=>'Compara la fórmula de edad y descendencia de Génesis 5 con las palabras que cierran la primera rama de Génesis 10.',
+ '¿Qué aporta la mención de las costas y las lenguas en Génesis 10:5 a la lista de descendientes de Jafet?'=>'Localiza qué información añade el versículo 5 a los nombres de los versículos 2 a 4.',
+ 'Según Génesis 10:6, ¿qué error se comete al extender a toda la familia de Cam las palabras que Noé dirige a Canaán en 9:25?'=>'Distingue entre el padre, los hijos enumerados en 10:6 y el nombre específico que aparece en 9:25.',
+ '¿Qué efecto tiene que Génesis 10:8-10 interrumpa la serie de nombres para contar un dicho popular sobre Nimrod?'=>'¿Qué cambia cuando, en medio de una genealogía, el narrador cuenta lo que la gente decía de una persona?',
+ 'Un lector afirma que Nimrod dirigió la obra de la torre. ¿Hasta dónde llega la evidencia de Génesis 10:10 y 11:1-4?'=>'Distingue entre mencionar una ciudad y nombrar a los responsables de una obra. Revisa los sujetos de los verbos en ambos pasajes.',
+ '¿Qué aporta Génesis 10:15-19 al pasar de los hijos de Canaán a una descripción de fronteras?'=>'Compara la clase de datos de los versículos 15 y 16 con la manera de ubicar a esas familias en el versículo 19.',
+ 'Génesis 10:25 relaciona a Peleg con una división de la tierra. ¿Qué lectura toma en serio tanto la nota como sus límites?'=>'Subraya lo que el versículo dice de la época de Peleg. ¿Explica también el mecanismo de esa división?',
+ '¿Por qué conviene leer juntos los cierres de las ramas de Jafet, Cam y Sem en Génesis 10:5, 20 y 31?'=>'Identifica los términos que vuelven al final de cada rama, aun cuando cambie el orden de las palabras.',
+ '¿Qué relación guarda el resumen de Génesis 10:32 con la bendición de Génesis 9:1?'=>'Compara lo que se pide a Noé y sus hijos al salir del arca con el resultado que describe el cierre de la genealogía.',
+ 'Génesis 10 ya menciona varias lenguas y 11:1 comienza con una sola. ¿Qué lectura explica mejor el orden de ambas escenas?'=>'¿Puede un narrador presentar un resultado general antes de detenerse en un episodio que lo explica?',
+];
