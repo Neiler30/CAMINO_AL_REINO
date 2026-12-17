@@ -45,7 +45,7 @@ if (isset($_POST['action']) && $_POST['action'] === 'create_user') {
     $passwordHash = password_hash($password, PASSWORD_DEFAULT);
     try {
         $conn->begin_transaction();
-        $created=identity_create_user($conn,$username,$email,$passwordHash,$sexo,$avatar);
+        $created=identity_create_user($conn,$username,$email,$passwordHash,$sexo,$avatar,inTransaction:true);
         $test=isset($_POST['is_test']);
         if($test)pc_write($conn,$created['id'],'is_test',1);
         ach_q($conn,"INSERT INTO player_admin_log(operation_id,user_id,actor_id,action,reason,outcome,changes) VALUES(?,?,?,'create','Alta administrativa','aplicado',?)",[bin2hex(random_bytes(16)),$created['id'],$_SESSION['user_id'],st_json([['Cuenta',null,$test?'Prueba':'Jugador']])]);

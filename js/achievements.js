@@ -8,7 +8,7 @@ function button(text,fn,cls='action'){const b=el('button',cls,text);b.type='butt
 function reward(r){const ch=data?.characters.find(c=>c.id===r.value);const types={xp:'XP',points:'puntos',wisdom:'sabiduría',title:'Título',frame:'Marco',skin:'Variante',character:'Personaje',medallion:'Medallón',badge:'Insignia',trophy:'Trofeo',collectible:'Coleccionable'};return ['xp','points','wisdom'].includes(r.type)?`+${fmt(r.value)} ${types[r.type]}`:`${types[r.type]||'Distinción'}${r.type==='character'?': '+(ch?.name||r.value):r.type==='title'?': '+r.value:''}${r.pending||['frame','skin'].includes(r.type)||r.type==='character'&&!ch?' · pendiente de producción':''}`;}
 async function api(body){const r=await fetch('php/api/achievements.php',{method:body?'POST':'GET',headers:body?{'Content-Type':'application/json','X-CSRF-Token':data.csrf}:{},body:body?JSON.stringify(body):undefined,cache:'no-store',signal:AbortSignal.timeout(20000)});const j=await r.json();if(!r.ok)throw new Error(j.error||'No pudimos completar la acción.');return j;}
 const familyNames={levels:'Niveles superados',login_best:'Rachas de inicio de sesión',activity_total:'Jornadas acumuladas',activity_best:'Rachas de aventura',perfect_best:'Primeras finalizaciones perfectas',perfect_levels:'Niveles perfectos acumulados',improvements:'Superación de marcas',stars:'Estrellas acumuladas',points_earned:'Frutos del camino',wisdom_earned:'Sabiduría acumulada',unique_correct:'Conocimiento general',answer_best:'Rachas de respuestas',additional_characters:'Nuevos compañeros',character_collection_v2:'Colección V2',titles:'Títulos coleccionados',showcase:'Trofeos destacados',frames:'Marcos de perfil'};
-const nav=$('#ach-nav'),world=$('.achievement-world'),base='imgs/mobile/achievements/';
+const nav=$('#ach-nav'),base='imgs/mobile/achievements/';
 const tabs={summary:['Resumen','overview'],achievements:['Logros','trophy'],album:['Colección','album'],rewards:['Premios','rewards'],showcase:['Vitrina','showcase']};
 const types={trophy:'Trofeos',badge:'Insignias',title:'Títulos',skin:'Variantes',frame:'Marcos',collectible:'Otros tesoros'};
 const seals={locked:'Por completar',bronze:'Bronce',silver:'Plata',gold:'Oro'};
@@ -54,14 +54,6 @@ function message(s){
  clearTimeout(toastTimer);status.textContent='';$('.rv-message').textContent='';const area=dialog.open?$('.rv-message'):status;area.textContent=s;
  toastTimer=setTimeout(()=>area.textContent='',3700);
 }
-function adjust(){
- const top=$('.game-shared-top'),bottom=$('.game-shared-bottom');
- if(top)world.style.top=Math.ceil(top.getBoundingClientRect().bottom+6)+'px';
- if(bottom)world.style.bottom=Math.ceil(innerHeight-bottom.getBoundingClientRect().top)+'px';
-}
-const observer=new ResizeObserver(adjust);
-document.querySelectorAll('.game-shared-top,.game-shared-bottom').forEach(x=>observer.observe(x));
-window.addEventListener('resize',adjust);adjust();
 
 function readRoute(){
  const q=new URLSearchParams(location.search),hash=location.hash.slice(1);
@@ -80,6 +72,8 @@ function go(target,area=''){
  readRoute();render(0);panel.focus({preventScroll:true});
 }
 function render(y=panel.scrollTop){
+ panel.dataset.guideTab=tab;
+ panel.dataset.guideSection=section||'';
  nav.replaceChildren();panel.replaceChildren();panel.ariaBusy='false';
  for(const [id,[label,key]] of Object.entries(tabs)){
   const b=btn(label,()=>go(id),key,'tab');if(tab===id)b.setAttribute('aria-current','page');

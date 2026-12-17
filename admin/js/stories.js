@@ -7,7 +7,8 @@ const card=(...kids)=>wrap('ns-card',...kids),row=(...kids)=>wrap('ns-row',...ki
 const note=t=>el('small',t),head=t=>el('h3',t),warning=t=>el('div',t,'warn');
 const image=(path,size=60)=>{const x=el('img');x.loading='lazy';x.alt='';x.src='../'+path;x.width=x.height=size;return x;};
 const api=d=>Stories.api(d,'../php/api/admin_stories.php');
-function message(t){status.textContent=t;}
+let noticeDelay;
+function message(t){status.textContent=t;clearTimeout(noticeDelay);if(t)noticeDelay=setTimeout(()=>status.textContent='',4800)}
 function btn(text,fn){
  const b=el('button',text);b.type='button';b.onclick=async()=>{
   if(b.disabled)return;b.disabled=true;message('');
@@ -53,7 +54,7 @@ function home(){
  host.append(dist,btn('＋ Crear encuentro',()=>editor()));
  for(const r of stories){
   const s=r.script;
-  host.append(card(row(r.actor&&image(r.actor.portrait),wrap('',note(book(s.level)+' · '+s.level+' · '+states[s.state]),head(s.internal),note(types[s.type]+' · '+r.files.filter(f=>f.exists).length+'/'+r.files.length+' voces')),btn('Editar',()=>editor(r)),btn('Ensayar',()=>rehearse(s))),r.warning&&warning(r.warning)));
+  host.append(card(row(r.actor&&image(r.actor.portrait),wrap('',note(book(s.level)+' · '+s.level+' · '+states[s.state]),head(s.internal),note(types[s.type]+' · '+r.files.filter(f=>f.exists).length+'/'+r.files.length+' voces')),btn('Voces',()=>{view(()=>voices(s.internal));nav.lastChild.classList.add('chosen')}),btn('Editar',()=>editor(r)),btn('Ensayar',()=>rehearse(s))),r.warning&&warning(r.warning)));
  }
 }
 function editor(r){
@@ -83,6 +84,20 @@ function editor(r){
    for(const g of data.narrators){
     const slots=line.voices[g.id]??={};
     audio.append(head(g.name),grid(field(slots,'audio','Narración .mp3'),...(line.kind==='pregunta'?[field(slots,'yesAudio','Acierto .mp3'),field(slots,'noAudio','Corrección .mp3')]:[])));
+   }
+   if(r){
+     const studio=el('details'),slot=wrap('ns-clip-slot');
+     studio.append(el('summary','Escuchar y cargar voces de este paso'),slot);
+     const saved=r.script.steps[i];
+     studio.ontoggle=()=>{
+       if(!studio.open){stopSamples();slot.replaceChildren();return}
+       if(!saved||['kind','text','yes','no','voices'].some(k=>JSON.stringify(saved[k]??{})!==JSON.stringify(line[k]??{})&&!(k==='voices'&&!saved[k]&&Object.values(line[k]).every(v=>!Object.keys(v).length)))){
+          slot.textContent='Guarda el guion antes de producir el audio del paso modificado.';return;
+       }
+       const codes=r.files.filter(f=>f.step===i).map(f=>f.code);
+       voices(r.script.internal,slot,codes).catch(e=>slot.textContent=e.message);
+     };
+     c.append(studio);
    }
    c.append(audio);
    list.append(c);
@@ -199,44 +214,97 @@ async function copyScript(text){
   const area=el('textarea');area.value=text;area.readOnly=true;host.prepend(area);area.focus();area.select();message('Copia el texto seleccionado con el teclado.');
  }
 }
-function voices(){
+let recordings;
+async function voiceRequest(op='list',f=null,file=null){
+ const body=new FormData();body.set('op',op);body.set('csrf',document.querySelector('meta[name=story-token]').content);
+ if(f){
+   const entry=recordings.clips[f.code];body.set('code',f.code);body.set('revision',entry.revision);body.set('textHash',entry.textHash);
+   if(file){if(file.size>recordings.limit)throw Error('Este archivo supera el máximo de subida.');body.set('audio',file)}
+ }
+ const res=await fetch('story-voice-api.php',{method:'POST',body});
+ let json;
+ try{json=await res.json()}catch{throw Error('Carga interrumpida. Comprueba el tamaño del MP3 y la conexión.')}
+ if(!res.ok)throw Error(json.error);
+ recordings=json;
+}
+function audioCard(f,entry,filename){
+ const player=el('audio');player.controls=true;player.preload='none';player.src='../'+entry.src;
+ player.onplay=()=>{stopSamples();samplePlayer=player};
+ const download=el('a','Descargar MP3');download.href=player.src;download.download=filename;
+ return wrap('ns-audio',player,row(note(entry.seconds+' s · '+Math.ceil(entry.size/1024)+' KB · '+entry.updated),download));
+}
+async function voices(story='all',container=host,codes=null){
+ const initial=container.appendChild(note('Leyendo grabaciones…'));
+ try{await voiceRequest()}catch(e){initial.textContent=e.message;return}
+ if(!initial.isConnected)return;initial.remove();
  const unique=new Map();
- const add=(f,title)=>{
-  const old=unique.get(f.path);
-  if(old){old.titles.add(title);if(old.text!==f.text)old.conflict=true;return;}
-  unique.set(f.path,{...f,titles:new Set([title])});
- };
- for(const s of data.stories)for(const f of s.files)add(f,s.script.internal);
- for(const f of data.voices)add(f,'Tutoriales');
- const pendingPilgrim=location.hash==='#voces-peregrino';
- const all=[...unique.values()],filter={guide:pendingPilgrim?'peregrino':'all',state:pendingPilgrim?'missing':'all',story:'all'};
+ for(const s of data.stories)for(const f of s.files){
+   const old=unique.get(f.code);
+   if(old){old.titles.add(s.script.internal);if(old.text!==f.text)old.conflict=true}
+   else unique.set(f.code,{...f,titles:new Set([s.script.internal])});
+ }
+ const pendingPilgrim=location.hash==='#voces-peregrino'&&story==='all';
+ const all=[...unique.values()].filter(f=>!codes||codes.includes(f.code)),filter={guide:pendingPilgrim?'peregrino':'all',state:pendingPilgrim?'missing':'all',story};
  const tally=head(''),meter=el('progress'),list=wrap('ns-recordings');
- const select=()=>all.filter(f=>(filter.guide==='all'||f.guide===filter.guide)&&(filter.state==='all'||(filter.state==='missing'?!f.exists:f.exists))&&(filter.story==='all'||f.titles.has(filter.story)));
+ const meta=f=>recordings.clips[f.code];
+ const ready=f=>!!meta(f)?.current?.src&&!meta(f).changed;
+ const select=()=>all.filter(f=>(filter.guide==='all'||f.guide===filter.guide)&&(filter.state==='all'||(filter.state==='missing'?!ready(f):filter.state==='draft'?meta(f)?.draft:ready(f)))&&(filter.story==='all'||f.titles.has(filter.story)));
  const choices=Object.fromEntries([...new Set(all.flatMap(f=>[...f.titles]))].map(t=>[t,t]));
  function draw(){
   stopSamples();list.replaceChildren();
-  const rows=select(),made=all.filter(f=>f.exists).length;
-  tally.textContent=made+' de '+all.length+' grabaciones · '+(all.length-made)+' pendientes';
+  const rows=select(),made=all.filter(ready).length;
+  tally.textContent=made+' de '+all.length+' voces publicadas · '+(all.length-made)+' pendientes · '+all.filter(f=>meta(f)?.draft).length+' borradores';
   meter.max=all.length||1;meter.value=made;
   list.append(head(rows.length+' fragmentos en la selección'));
   for(const f of rows){
-   const state=el('b',f.exists?'Disponible':'Por grabar',f.exists?'ok':'warn');
-   const file=f.path.split('/').pop(),duration=note('Duración pendiente');
-   const c=card(row(image(data.narrators.find(g=>g.id===f.guide).portrait,44),wrap('',head(f.guide==='peregrina'?'Peregrina':'Peregrino'),note([...f.titles].join(' · '))),state),el('p',f.text),el('strong',file),note(f.path),row(btn('Copiar texto',()=>copyScript(f.text)),btn('Copiar ruta',()=>copyScript(f.path)),duration));
-   if(f.conflict)c.append(warning('Dos textos distintos usan este archivo. Revisa el nombre antes de grabar.'));
-   if(f.exists){
-    const a=el('audio');a.controls=true;a.preload='metadata';a.src='../'+f.path;
-    a.onloadedmetadata=()=>duration.textContent=Number.isFinite(a.duration)?a.duration.toFixed(1)+' s':'Duración desconocida';
-    a.onerror=()=>{state.textContent='Archivo ilegible';state.className='warn';};
-    a.onplay=()=>{if(samplePlayer!==a)stopSamples();samplePlayer=a;};
-    c.append(a);
+   const m=meta(f);if(!m)continue;
+   const file=f.source.split('/').pop(),hint=note(''),guide=data.narrators.find(g=>g.id===f.guide);
+   const type=({yesAudio:'Acierto',noAudio:'Corrección',gift:'Premio',audio:'Diálogo'})[f.slot];
+   const c=card(row(image(guide.portrait,45),wrap('',head(guide.name+' · '+type+(f.step>=0?' '+(f.step+1):'')),note([...f.titles].join(' · '))),el('b',ready(f)?'Publicada':'Pendiente',ready(f)?'ok':'warn')),el('p',f.text),el('strong',file),note(f.source),row(btn('Copiar texto',()=>copyScript(f.text)),btn('Copiar nombre',()=>copyScript(file)),btn('Copiar ruta',()=>copyScript(m.current.src||f.source))));
+   list.append(c);c.dataset.clip=f.code;
+   if(f.conflict){c.append(warning('Este archivo tiene textos distintos. Asigna nombres diferentes en el guion.'));continue}
+   if(m.changed)c.append(warning('El texto cambió. Graba la nueva versión.'));
+   if(m.current.src)c.append(audioCard(f,m.current,file));
+   const shared=f.titles.size>1?' Se aplicará a '+f.titles.size+' encuentros.':'';
+   async function act(op,file){
+     stopSamples();c.inert=true;hint.textContent=op==='upload'?'Validando y guardando…':'Aplicando cambio…';
+     try{
+       const y=c.getBoundingClientRect().top;
+       await voiceRequest(op,f,file);
+       if(!c.isConnected)return;
+       draw();
+       const updated=list.querySelector('[data-clip="'+f.code+'"]');
+       if(updated)window.scrollBy(0,updated.getBoundingClientRect().top-y);
+       const msg=({upload:'Borrador guardado. Escúchalo antes de publicar.',publish:'Voz publicada.',remove:'Voz retirada. Se conserva el texto.',discard:'Borrador descartado.',restore:'Versión anterior recuperada como borrador.'})[op];
+       message(msg);if(updated)updated.append(note(msg));
+       data=await api({action:'overview'});
+     }catch(e){hint.textContent=e.message;message(e.message)}finally{c.inert=false}
    }
-   list.append(c);
+   const input=el('input');input.type='file';input.hidden=true;input.accept='.mp3,audio/mpeg';
+   input.onchange=()=>{const audio=input.files[0];input.value='';if(audio)act('upload',audio)};
+   const actions=row(btn(m.current.src||m.draft?'Reemplazar MP3':'Cargar MP3',()=>input.click()),input);
+   if(m.current.src)actions.append(btn('Retirar voz',()=>confirm('¿Retirar la voz publicada y descartar el borrador? Se mostrará el texto.'+shared)&&act('remove')));
+   if(m.restore)actions.append(btn('Recuperar anterior',()=>confirm('¿Recuperar la edición anterior en el borrador?')&&act('restore')));
+   c.append(actions,hint);
+   if(m.draft){
+     const b=wrap('ns-draft',head('Borrador · '+guide.name),m.draft.src?audioCard(f,m.draft,file):note('Solo texto'));
+     if(m.draft.changed)b.append(warning('Guion modificado. Reemplaza esta voz antes de publicar.'));
+     else b.append(btn('Publicar',()=>confirm('¿Publicar este fragmento?'+shared)&&act('publish')));
+     b.append(btn('Descartar',()=>confirm('¿Descartar el borrador?')&&act('discard')));c.append(b);
+   }
   }
  }
- host.append(card(head('Producción de voces'),tally,meter,note('Elige la voz oficial en ElevenLabs. Graba cada fragmento en su propio archivo. Las despedidas y los premios compartidos aparecen una sola vez por voz.'),
-  grid(field(filter,'guide','Narrador',{all:'Ambos',peregrino:'Peregrino',peregrina:'Peregrina'},draw),field(filter,'state','Estado',{all:'Todos',missing:'Faltantes',ready:'Disponibles'},draw),field(filter,'story','Encuentro',{all:'Todos',...choices},draw)),
-  row(btn('Copiar todos los textos',()=>copyScript([...new Set(select().map(f=>f.text))].join('\n\n'))),btn('Copiar guion con rutas',()=>copyScript(select().map(f=>f.path+'\n'+f.text).join('\n\n'))),btn('Actualizar',async()=>{await load();view(voices);}))),list);
+ const help=el('a','Voces de los tutoriales de encuentro ›');help.href='guides#stories_meeting';
+ if(codes){container.append(list);draw();return}
+ function exportRows(format){
+   const records=select().map(f=>[f.guide,[...f.titles].join(' · '),f.source,ready(f)?'Publicada':'Pendiente',f.text]);
+   const csv=v=>'"'+v.replace(/^[=+@-]/,c=>"'"+c).replaceAll('"','""')+'"';
+   const text=format==='csv'?[['Voz','Encuentro','Archivo','Estado','Guion'],...records].map(r=>r.map(csv).join(',')).join('\r\n'):records.map(r=>r.join('\n')).join('\n\n');
+   const link=el('a');link.href=URL.createObjectURL(new Blob(['\ufeff'+text],{type:'text/plain;charset=utf-8'}));link.download='encuentros.'+format;link.click();setTimeout(()=>URL.revokeObjectURL(link.href),5000);
+ }
+ host.append(card(head('Producción de voces'),tally,meter,note('Sube cada MP3 con el nombre que te entregue ElevenLabs. Máximo '+(recordings.limit/1000000).toFixed(2)+' MB. Las despedidas y premios compartidos aparecen una vez por voz. El juego usará el nuevo audio al publicarlo.'),help,
+  grid(field(filter,'guide','Narrador',{all:'Ambos',peregrino:'Peregrino',peregrina:'Peregrina'},draw),field(filter,'state','Estado',{all:'Todos',missing:'Faltantes',draft:'Con borrador',ready:'Publicados'},draw),field(filter,'story','Encuentro',{all:'Todos',...choices},draw)),
+  row(btn('TXT',()=>exportRows('txt')),btn('CSV',()=>exportRows('csv')),btn('Copiar todos los textos',()=>copyScript([...new Set(select().map(f=>f.text))].join('\n\n'))),btn('Copiar guion con rutas',()=>copyScript(select().map(f=>f.source+'\n'+f.text).join('\n\n'))),btn('Actualizar',async()=>{await load();view(voices);}))),list);
  draw();
 }
 for(const [t,v] of [['Encuentros',home],['Distribución',distribution],['Ayudas y reglas',economy],['Inventario',inventory],['Voces',voices]]){

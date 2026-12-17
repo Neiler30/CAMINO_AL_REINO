@@ -8,7 +8,7 @@
 
 Una aventura de preguntas bíblicas para móvil. Recorre el mapa, descubre qué pistas ofrece cada pasaje y comparte el desafío con tu grupo.
 
-<p><img src="docs/readme/estado.svg" width="572" alt="Versión 1.0.0 · Jugable · PWA instalable · En desarrollo"></p>
+<p><img src="docs/readme/estado.svg" width="572" alt="Versión 1.1.4 · Jugable · PWA instalable · En desarrollo"></p>
 
 [El juego](#sobre-el-juego) · [Galería](#recorrido-visual) · [Desafío](#prueba-un-desafío) · [Campaña](#estado-de-la-campaña) · [Instalación](#instalación) · [Documentación](#documentación) · [Autoría](#autoría)
 
@@ -21,6 +21,8 @@ Una aventura de preguntas bíblicas para móvil. Recorre el mapa, descubre qué 
 **Camino al Reino** sigue el orden de los libros de la Biblia. Peregrino o Peregrina te acompaña desde Génesis. En cada nivel respondes diez preguntas y, después de cada respuesta, recibes una explicación que te ayuda a volver al texto y entender por qué una opción encaja mejor que las demás.
 
 Puedes jugar a tu ritmo, repasar en familia o abrir una sala para tu grupo de jóvenes. Una buena forma de empezar en grupo es leer juntos el pasaje, responder por separado y comparar las pistas que encontró cada persona.
+
+**El parche 1.1.4** muestra los avisos activos en cada entrada al juego con un acceso directo a su detalle. El parche 1.1.3 permite pausar y ampliar los avisos de versiones desde Administración. El parche 1.1.2 incorpora el avance automático de los tutoriales y reinicia sus explicaciones para todas las cuentas. La [versión 1.1.0](docs/RELEASES.md) incorporó la Guía del Reino y los avisos de publicación.
 
 **La versión 1.0.0 es el primer lanzamiento jugable.** El Pentateuco está completo y ya puedes jugar los primeros 15 de los 30 niveles de Josué. El desarrollo continúa.
 
@@ -106,7 +108,7 @@ La aplicación web progresiva (PWA) requiere HTTPS o `localhost`. Conserva una p
 1. Prepara **Apache 2.4** con `mod_rewrite` y `AllowOverride All`, **PHP 8.2 o superior** con `mysqli`, `mysqlnd`, `mbstring` y `zlib`, y **MySQL o MariaDB**. El servidor integrado de PHP no procesa las reglas de Apache.
 2. Coloca el proyecto en la carpeta pública del servidor, por ejemplo `C:\xampp\htdocs\juego`. Conserva los archivos ocultos `.htaccess`.
 3. Importa el esquema en una base de pruebas. Revisa las [migraciones](php/migrations/) que correspondan a esa versión y haz un respaldo antes de aplicarlas.
-4. Configura `CAR_DB_HOST`, `CAR_DB_NAME`, `CAR_DB_USER` y `CAR_DB_PASSWORD` en el servidor. Si tu proveedor no admite estas variables, copia [db.example.php](php/includes/db.example.php) a `php/includes/db.local.php` y completa la copia con los datos de conexión. Usa una cuenta de base de datos exclusiva del juego.
+4. [db.php](php/includes/db.php) usa la configuración de cada instalación. En XAMPP con localhost y los valores predeterminados basta con llamar `camino_al_reino` a la base. En el hosting, copia [db.example.php](php/includes/db.example.php) a `php/includes/db.local.php` y completa la copia privada. Las variables `CAR_DB_HOST`, `CAR_DB_NAME`, `CAR_DB_USER`, `CAR_DB_PASSWORD` y `CAR_DB_PORT` tienen prioridad. El archivo privado queda excluido de Git y del ZIP de publicación. Consérvalo al actualizar el servidor.
 5. Abre `http://localhost/juego/info` para ver la presentación o `http://localhost/juego/` para iniciar sesión. Si eliges otra carpeta, ajusta la ruta.
 
 ### Verificación
@@ -117,6 +119,7 @@ Ejecuta desde la raíz del proyecto con Apache y la base de pruebas activos. En 
 php tests/routes.php http://localhost/juego/
 php tests/content_progress.php
 php tests/wisdom.php
+php tests/releases.php
 ```
 
 Estas comprobaciones cubren rutas y permisos, contenido jugable y desafíos de sabiduría. Otras pruebas pueden cambiar datos. Ejecútalas en un entorno aislado.
@@ -124,12 +127,16 @@ Estas comprobaciones cubren rutas y permisos, contenido jugable y desafíos de s
 <details>
 <summary><strong>Publicar en hosting Apache y preparar el respaldo</strong></summary>
 
+Para actualizar una instalación existente, sigue el [flujo de publicaciones y avisos](docs/RELEASES.md). Prepara un único registro por despliegue y activa el historial al final.
+
 1. Habilita la extensión ZIP de PHP y crea una carpeta de salida fuera del proyecto. Desde la raíz ejecuta `php tools/package-hosting.php "C:/ruta/de/salida"`.
 2. Extrae el contenido del ZIP en el dominio o subdirectorio elegido. Conserva la configuración privada del servidor en cada actualización y activa HTTPS.
 3. Traslada la base de datos por separado y comprueba los permisos de escritura que necesita el panel para catálogos, recursos de eventos y copias privadas de progreso.
 4. Sustituye la URL del comando de rutas por la de tu instalación. Comprueba también el acceso, la sesión guardada, el panel y la instalación en un teléfono.
 
 **Qué respaldar por separado.** Guarda una copia privada de la base de datos, la configuración local y el taller de arte `output/`. Las cuentas y partidas residen en la base de datos. El taller conserva originales y fuentes de diseño excluidos de Git y del ZIP.
+
+**Instalación limpia.** Desde una instalación actualizada puedes generar un SQL para una base vacía con [export-clean-db.php](tools/export-clean-db.php). Recibe una ruta de salida privada y el correo del nuevo administrador como argumentos. La contraseña se proporciona por entrada estándar desde un gestor de secretos. El archivo contiene el esquema, los catálogos, los eventos, las reglas y el hash del administrador. Excluye cuentas de origen, partidas, sesiones e historiales personales. Conserva los JSON de preguntas en el despliegue porque la campaña combina MySQL y archivos. Para actualizar una base con jugadores utiliza las migraciones correspondientes.
 
 Antes de subir cambios, revisa `git status` y `git diff --cached`. Mantén fuera de Git las credenciales, los volcados y los datos de jugadores. El banco de preguntas incluye las soluciones. Si deseas reservarlas para el equipo editorial, mantén privado el repositorio.
 
@@ -156,7 +163,7 @@ Las rutas se resuelven respecto a la carpeta de instalación. La PWA arranca en 
 
 | Área | Rutas |
 | --- | --- |
-| Presentación y acceso | `info`, `descarga`, `entrar`, `registro` |
+| Presentación y acceso | `info`, `descarga`, `documentacion`, `entrar`, `registro` |
 | Jugador | `inicio`, `perfil`, `ajustes`, `premios` |
 | Partidas y comunidad | `camino`, `jugar`, `combate`, `clanes`, `comunidad`, `ranking`, `eventos`, `eventos/detalle?id=1` |
 | Administración | `admin/`, `admin/usuarios`, `admin/design-studio` |
@@ -167,6 +174,9 @@ Las visitas GET a las páginas antiguas conservan la consulta al redirigirse. Lo
 
 ## Documentación
 
+La [Guía del Reino](app/pages/documentation.php) está en `/documentacion` dentro de la instalación. Desde Ajustes se puede consultar el historial por versión, explorar la campaña y volver a ver los anuncios.
+
+- **Publicaciones** · [Versionamiento y avisos del servidor](docs/RELEASES.md) · [Historial de cambios](data/releases.json)
 - **Contenido bíblico** · [Progreso editorial](docs/CONTENT_PROGRESS.md) · [Historias vivientes](docs/HISTORIAS_VIVIENTES.md) · [Resultados de nivel](docs/VICTORY_RESULTS.md)
 - **Diseño y sonido** · [Game UI Kit](docs/GAME_UI_KIT.md) · [Colección de personajes](docs/CHARACTER_COLLECTION_V2.md) · [Audio](docs/GAME_AUDIO_KIT.md) · [Voces](docs/VOICE_KIT.md)
 - **Progresión** · [Economía](docs/GAME_ECONOMY_PROGRESSION.md) · [Logros](docs/ACHIEVEMENTS.md) · [Premios](docs/REWARDS_V3.md) · [Tesoros de Sabiduría](docs/WISDOM_TREASURES.md)
@@ -181,8 +191,12 @@ Las visitas GET a las páginas antiguas conservan la consulta al redirigirse. Lo
 **DEKL4N dev**<br>
 Desarrollado por **Neyller Castro** · 2026
 
-[Versión 1.0.0](app/release.php) · Primer lanzamiento jugable
+[Versión 1.1.4](data/releases.json) · Guía y novedades del Reino
 
 [Volver al inicio](#camino-al-reino)
 
 </div>
+
+## Producción de voces
+
+[Guías y voces del Camino](docs/GUIAS_Y_VOCES.md) explica cómo cargar, ensayar, publicar y recuperar narraciones desde el Estudio de tutoriales y el Estudio Narrativo.

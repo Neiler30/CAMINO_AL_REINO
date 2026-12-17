@@ -18,7 +18,7 @@ if(!$isOwnProfile){$q=$conn->prepare("SELECT id,requester_id,receiver_id,status 
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#145c96">
 <title><?= profile_escape($profile['username']) ?> · Camino al Reino</title><link rel="icon" href="imgs/icono.jpg">
-<link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/game-ui.css"><link rel="stylesheet" href="css/kingdom-mobile.css?v=9"><link rel="stylesheet" href="css/realm-cartoon.css?v=13"><link rel="stylesheet" href="css/character-select.css?v=6"><link rel="stylesheet" href="css/companions.css?v=2"><script defer src="js/characters/reveal.js?v=2"></script><link rel="preload" as="image" href="<?= profile_escape(character_asset($userAvatar)) ?>"><link rel="stylesheet" href="css/player-identity.css?v=1"><link rel="stylesheet" href="css/profile-mobile.css?v=3">
+<link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/game-ui.css"><link rel="stylesheet" href="css/kingdom-mobile.css?v=9"><link rel="stylesheet" href="css/realm-cartoon.css?v=14"><link rel="stylesheet" href="css/character-select.css?v=6"><link rel="stylesheet" href="css/companions.css?v=2"><script defer src="js/characters/reveal.js?v=2"></script><link rel="preload" as="image" href="<?= profile_escape(character_asset($userAvatar)) ?>"><link rel="stylesheet" href="css/player-identity.css?v=1"><link rel="stylesheet" href="css/profile-mobile.css?v=3">
 <style><?= user_badge_render_styles() ?></style>
 <script src="js/audio.js?v=11"></script>
 <?php if($isOwnProfile): ?>

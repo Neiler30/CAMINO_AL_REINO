@@ -9,7 +9,14 @@ function st_landscape(string $key):string{
 function st_narrator_info(string $id):array{
  return ['id'=>$id,'name'=>ucfirst($id),'portrait'=>character_asset($id,'portrait'),'poster'=>character_asset($id)];
 }
+// Request-local registry. Clients receive only the selected published recording.
+function st_recordings(?mysqli $db=null):array{
+ static $clips=[];
+ if($db)$clips=tour_live($db);
+ return $clips;
+}
 function st_narrator(mysqli $db,array $p):array{
+ st_recordings($db);
  $settings=campaign_settings($db);
  $id=campaign_guide_id($db,(int)$p['id'],$p['sexo']??'',$settings['opening']['guide']);
  return st_narrator_info($id)+['choose'=>!campaign_sex_guide($p['sexo']??''),'enabled'=>(bool)$settings['flags']['voice'],'volume'=>($settings['mix']['voice']??100)/100];
@@ -23,8 +30,13 @@ function st_choose(mysqli $db,int $uid,string $id):array{
 }
 function st_valid_file($file):bool{return is_string($file)&&preg_match('/^[a-z0-9_-]{1,65}\.mp3$/D',$file);}
 function st_clip(string $path,string $guide,string $text):array{
+ $source=$path;
+ $code='clip-'.substr(hash('sha256',$path),0,40);
+ $live=st_recordings()[$code]??null;
+ $outdated=$live&&($live['text']??null)!==$text;
+ if($live)$path=$live['src']??'';
  $full=__DIR__.'/../../'.$path;
- return ['path'=>$path,'guide'=>$guide,'text'=>$text,'exists'=>is_file($full)&&filesize($full)>0];
+ return compact('code','source','outdated','guide','text')+['path'=>$path?:$source,'exists'=>!$outdated&&$path!==''&&is_file($full)&&filesize($full)>0];
 }
 function st_voice(array $s,int $i,string $guide,string $slot='audio'):array{
  $line=$s['steps'][$i];

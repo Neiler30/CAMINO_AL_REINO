@@ -1,13 +1,26 @@
 # Camino al Reino Game UI Kit
 
+## Guía del Reino y anuncios de versión
+
+- La guía en `documentacion` usa el encabezado público, la paloma mensajera, navegación fija por secciones, búsqueda y preguntas desplegables. Las ilustraciones de cada grupo proceden de los iconos del juego. En el Estudio de diseño, Avisos del Reino enlaza con la última publicación.
+- El componente `includes/release-dialog.php` con `css/release-dialog.css` y `js/release-dialog.js` presenta el arte panorámico, la categoría, el resumen, las mejoras, la versión y el cierre. Se comparte entre Inicio y la vista previa de la guía. Para un aviso con destino a la guía, la ilustración, el texto y el botón dorado abren el manual. La X cierra el diálogo y la campana conserva su propia acción de lectura. Conserva la zona central del arte libre de texto. La ventana admite desplazamiento interno, cierre de teclado, controles táctiles y movimiento reducido.
+- [Fuente de la paloma](../imgs/mobile/dispatch-v1.png) · [Exportación para el juego](../imgs/mobile/dispatch-v1.webp) · [Prompt y proceso de publicación](RELEASES.md)
+
 ## Presentación, instalación y firma
 
 - `includes/public-page.php`, `css/public.css` y `includes/public-footer.php` usan la ilustración original `pilgrims-v1.webp`, las figuras de Aventura y Sala, los iconos del HUD y el lago del login. La firma `includes/developer-credit.php` se comparte con los ajustes.
 - La presentación y la descarga son públicas y no enlazan al login ni a las partidas. La navegación conduce a secciones de Info o a Descarga, que comienza con Android y vuelve a Info. La aplicación instalada arranca por el manifiesto.
 - En `info.php`, la ficha de lanzamiento comparte la versión y la etiqueta de `app/release.php` con la firma de Ajustes. La ficha cuenta los personajes con `published` y `character_ready`, y solo muestra las figuras de los guías iniciales. Los contadores se animan una vez al entrar en pantalla y mantienen las cifras finales con movimiento reducido. La práctica incluye justificación y el ejemplo de Sabiduría se toma de Génesis 10. Cada análisis guardado por el panel de contenido actualiza `data/public-campaign.json` desde `content_publish_campaign`. Este resumen abarca los niveles consecutivos con diez preguntas válidas y jugables hasta el primer hueco. Al publicar, incluir este JSON y dar permiso de escritura sobre su carpeta al proceso de actualización si se desea regenerarlo en el servidor.
-- `includes/pwa-head.php` enlaza el manifiesto y registra el service worker mediante `js/pwa.js`. La identidad y el arranque se conservan en `./index.php`. La PWA requiere HTTPS o localhost. En Apache, `.htaccess` define el tipo del manifiesto y la revalidación. En otro servidor, usar `application/manifest+json` para `.webmanifest` y `Cache-Control: no-cache` para el manifiesto y el worker.
+- `includes/pwa-head.php` enlaza el manifiesto y registra el service worker mediante `js/pwa.js`. El identificador se conserva en `./index.php` y el arranque `./` abre el acceso al juego. Mantener `crossorigin="use-credentials"` en el enlace al manifiesto del mismo origen para que InfinityFree entregue JSON en lugar de la página de verificación. La PWA requiere HTTPS o localhost. En Apache, `.htaccess` define el tipo del manifiesto y la revalidación. En otro servidor, usar `application/manifest+json` para `.webmanifest` y `Cache-Control: no-cache` para el manifiesto y el worker.
+- El botón azul del acceso y los enlaces de Info llevan a Descarga. El botón dorado «Instalar ahora» acompaña la versión jugable de `app/release.php`. En `js/install.js` se usa una sola vez cada aviso nativo y, si falta, se despliega la guía del dispositivo. Al abrir la guía manualmente se muestra Android de entrada. Al instalar o entrar desde el icono, se ocultan las acciones de instalación.
 - Para exportar los PNG de 192 y 512 px, el adaptable de Android y el de Apple, ejecutar `php -d extension=gd tools/export-pwa-icons.php` con la fuente transparente `imgs/mobile/icons/home-logo-original.png`. El nombre del archivo adaptable es `maskable-512.png`.
 - Al modificar la pantalla sin conexión o sus imágenes, incrementar la versión de `SHELL` en `service-worker.js`. La caché de instalación contiene solo la página de reintento y los dos recursos de identidad. Las páginas privadas, los datos del jugador, las API y los archivos multimedia en streaming quedan fuera.
+
+## Área útil del juego en móvil
+
+- `css/realm-cartoon.css` ancla el juego a los cuatro bordes de la ventana. Usar `--top` y `--bottom` para reservar las barras y los márgenes seguros una sola vez. En algunas PWA, `100dvh` puede incluir el espacio de las barras de Android.
+- Inicio permanece fijo. Los modos, los cuatro accesos y el indicador de regalo se dimensionan con el alto del contenedor `home`. Las pantallas desplazables reservan espacio al final del contenido. En Sala, el teclado puede redimensionar el área de juego.
+- Probar a 360 × 716 con una pantalla de 360 × 800, a 320, 390 y 430 px de ancho, con márgenes seguros y en escritorio. Verificar los rótulos de Recompensas y La Palabra, la tarjeta de código de sala completa al final del desplazamiento y las pestañas de Premios tras girar el dispositivo.
 
 ## Acciones del campamento de clanes
 
@@ -403,3 +416,38 @@ En el [Estudio de Diseño](../admin/design-studio.php#avisos-salida) se pueden e
 La lámina transparente, su prompt y la exportación reproducible con PHP GD están en output/mobile/discipline. Los WebP de imgs/mobile/discipline usan el sufijo -v2. Los cuatro principales de 224 px son warning (Biblia abierta), last (triángulo con olivos), stop (reloj de arena) y return (Biblia con visto bueno). Los de 112 px son streak (llama) y exit (señal de madera). Se reutilizan el fruto de puntos y el paisaje del amanecer.
 
 GameDialog conserva el foco en Seguir jugando. js/discipline.js y css/discipline.css componen el aviso, el reloj de la ficha de nivel y las notificaciones del HUD. Los paneles conservan los controles abajo, permiten desplazar textos largos y respetan movimiento reducido. Al desactivar las penalizaciones se oculta el contador y se indica que se conserva la racha. Al cerrar la pestaña el aviso nativo lo controla el navegador.
+
+## Acompañamiento global y estudios de voz V2
+
+El [manual de guías y voces](GUIAS_Y_VOCES.md) documenta el flujo editorial, el almacenamiento, los permisos, la migración y la reversión.
+
+| Componente | Uso |
+| --- | --- |
+| Tutorial Spotlight | Foco dorado sobre el control registrado. El resto del juego queda atenuado y bloqueado durante la explicación. |
+| Guide Dialogue Card | Pergamino compacto con puntero, texto desplazable y nombre del guía. Elige el lado con espacio. |
+| Guide Character Animation | Retrato e idle del catálogo de personajes. Usa el atlas activo y la boca de CharacterVoice. Respeta movimiento reducido. |
+| Tutorial Progress Indicator | Paso actual, total de pasos visibles y barra de avance. |
+| Tutorial Audio Player | Reproducción y repetición de la voz correcta, atenuación musical y lectura en silencio cuando falta audio. |
+| Tutorial Navigation Controls | Continuar, omitir y cerrar el repaso. El gesto sobre el foco puede avanzar sin activar el control del juego. |
+| Tutorial Target Registry | Selectores, textos y claves estables en data/peregrino-guides.json. |
+| Tutorial Admin Editor | Guion por narrador, objetivos, orden, activación, recuperación y ensayo aislado en admin/guides. |
+| Audio Upload Component | Archivo MP3, validación de tramas en servidor, borrador, escucha y publicación versionada. Disponible en ambos estudios. |
+| Tutorial Production Dashboard | Recuento de voces, filtros, revisión, exportación y diagnóstico de almacenamiento. |
+
+Las imágenes de admin/media/guide-lab proceden de capturas locales con cuenta ficticia, movimiento reducido y el diálogo temporalmente oculto. scenes.json guarda el rectángulo de cada objetivo y de las cuatro ayudas por tamaño. Para regenerarlas abre la pantalla con datos de ensayo, mide getBoundingClientRect al estabilizar el foco y guarda la vista sin diálogo con el mismo tamaño. El laboratorio usa estas imágenes solo en administración. En partida se ilumina el elemento real. No se generaron ilustraciones ni voces sustitutivas.
+
+## Alcance de tutoriales y aviso 1.1.1
+
+El formulario `.gs-audience` de [Estudio de tutoriales](../admin/guides.php) reúne el alcance actual, la explicación y una acción reversible. En móvil el arte ocupa la cabecera y el botón usa el ancho disponible. El [banner del aviso](../imgs/mobile/dispatch-guides-v1.webp) muestra a los dos guías consultando el mapa. Usar recorte centrado y texto fuera de la ilustración. [Fuente y prompt](RELEASES.md).
+
+### Guías narradas · 1.1.2
+
+El aviso de bienvenida utiliza `imgs/mobile/dispatch-welcome-v1.webp`, con fuente PNG y prompt en RELEASES.md. Los diálogos avanzan con la narración y conservan controles opcionales para adelantar u omitir. Solo los administradores ven el acceso manual de Ajustes.
+
+### Avisos de versiones · 1.1.3
+
+La cuadrícula de Administración → Avisos reutiliza el diálogo real en vista previa sin registrar el cierre. Cada tarjeta muestra la ilustración, vigencia en hora de Colombia, estado, cierres y envíos. La publicación #5 usa `imgs/mobile/dispatch-dove-v1.webp` y conserva el original PNG. Ver RELEASES.md para el prompt.
+
+### Detalle de avisos · 1.1.4
+
+El diálogo compartido de Inicio, Avisos y la Guía del Reino usa un botón dorado Ver detalle y una X de cierre independiente. La imagen de la publicación #6 es `imgs/mobile/dispatch-book-v1.webp`, con fuente PNG y prompt en RELEASES.md.

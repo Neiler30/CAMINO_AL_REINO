@@ -8,6 +8,7 @@
         <p class="game-hud-save-note"><i class="fas fa-cloud"></i> Tu avance se guarda automáticamente.</p>
         <?php endif ?>
         <?php include __DIR__.'/developer-credit.php'; ?>
+        <a class="game-release-link" href="<?= htmlspecialchars($gameHudPrefix ?? '', ENT_QUOTES, 'UTF-8') ?>documentacion<?= empty($authSettingsOnly) ? '?desde=juego' : '' ?>#versiones">Guía y novedades del Reino <span aria-hidden="true">›</span></a>
         <?php if (empty($authSettingsOnly)): ?>
         <?php if (!empty($showInstallLink)): ?>
         <a class="game-install-link" href="descarga">Instalar Camino al Reino <span aria-hidden="true">›</span></a>

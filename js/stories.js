@@ -32,11 +32,12 @@ function modal(cls='',onClose){
  dlg.showModal();
  return {dlg,body,close:()=>dlg.close()};
 }
-function guide(g){
- if(!g)return Promise.resolve();
+async function guide(g){
+ if(!g)return;
+ if(await window.CaminoGuide?.tip(g,null))return;
  return new Promise(resolve=>{
   let skip=true;
-  const win=modal('st-guide',()=>{api({action:'guide',tip:g.tip,skip}).catch(()=>{});resolve();});
+  const win=modal('st-guide',()=>{api({action:'guide',tip:g.tip,generation:g.generation,skip}).catch(()=>{});resolve();});
   win.body.append(box('st-guide-art',img(g.poster)),title(g.name),para(g.text));
   const audio=media(g.audio);if(audio)win.body.append(audio);
   win.body.append(button('Entendido',()=>{skip=false;win.close();},'st-btn gold'),button('Omitir',win.close,'st-link'));
@@ -55,8 +56,10 @@ function battle(level,opened,update){
   const special=opened.questions[index]?.is_wisdom_challenge;
   for(const [key,item] of Object.entries(cfg.items)){
    const reason=state.disabled[key],active=(key==='shield'&&state.shield)||state.applied[key];
-   const b=button('',()=>{
+   const b=button('',async()=>{
     if(locked||answers.inert||idx!==state.index)return;
+    await window.CaminoGuide?.aids();
+    if(locked||answers.inert||idx!==state.index||!b.isConnected)return;
     const win=modal('st-aid');win.dlg.oncancel=e=>{if(locked)e.preventDefault()};
     win.body.append(img(item.icon),title(item.name),para(item.description),
      para(state.bag[key]+' en tu bolsa · Hasta '+cfg.perLevel+' por nivel y '+cfg.perQuestion+' por pregunta.'));
@@ -391,10 +394,15 @@ function map(world,scroll,model,busy){
   if(reposition===true&&lit)seen.delete(lit.dataset.story);
   clearTimeout(lightTimer);lit=null;call.hidden=true;shade.classList.remove('visible');
  }
- function invite(guest,item){
+ async function invite(guest,item){
   if(seen.has(item.id)||item.done||busy()||document.querySelector('dialog[open]'))return;
   const r=guest.getBoundingClientRect(),frame=scroll.getBoundingClientRect();
   if(r.top<frame.top-4||r.bottom>frame.bottom+4)return;
+  if(data.guide&&data.modeId==='normal'&&window.CaminoGuide){
+   const tip=data.guide;data.guide=null;
+   if(!await window.CaminoGuide.tip(tip,guest))data.guide=tip;
+   if(!guest.isConnected||busy())return;
+  }
   seen.add(item.id);lit=guest;call.hidden=false;
   const x=r.left+r.width/2;
   shade.style.setProperty('--guest-x',x+'px');
@@ -457,7 +465,7 @@ function map(world,scroll,model,busy){
      if(busy())return;
      dim();active=null;clearTimeout(guideTimer);
      if(data.guide){
-      api({action:'guide',tip:data.guide.tip,skip:false}).catch(()=>{});data.guide=null;
+      api({action:'guide',tip:data.guide.tip,generation:data.guide.generation,skip:false}).catch(()=>{});data.guide=null;
      }
      scene({...item,trial:data.modeId==='all'},data.config,changed=>changed?refresh():sync(),null,guest);
     });

@@ -18,10 +18,10 @@ foreach ($routes as $slug=>$file) {
     if (!is_file(__DIR__.'/../app/pages/'.$file.'.php')) throw new RuntimeException($file);
     verify_route($file.'.php?x=1',302,$slug.'?x=1');
 }
-foreach (['','entrar','registro','info','descarga'] as $route) verify_route($route,200);
+foreach (['','entrar','registro','info','descarga','documentacion'] as $route) verify_route($route,200);
 foreach (['admin/','admin/usuarios','admin/dashboard'] as $route) verify_route($route,302,'entrar?next=admin');
 verify_route('admin/usuarios.php?x=1',302,'admin/usuarios?x=1');
 verify_route('eventos/evento_detalle.php?id=1',302,'detalle?id=1');
 verify_route('ruta-inexistente',404);
-foreach (['app/pages/login.php','php/includes/db.php','tests/routes.php','data/characters.json'] as $route) verify_route($route,403);
+foreach (['app/pages/login.php','php/includes/db.php','tests/routes.php','data/characters.json','data/releases.json'] as $route) verify_route($route,403);
 echo "OK · Rutas públicas, compatibilidad, permisos y archivos internos.\n";

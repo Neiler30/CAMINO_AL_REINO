@@ -1,0 +1,44 @@
+.dispatch {
+    box-sizing:border-box; width:min(410px,92vw); padding:0; margin:auto;
+    position:fixed; inset:0; max-width:none; max-height:90vh;
+    max-height:calc(94dvh - env(safe-area-inset-top) - env(safe-area-inset-bottom));
+    border:3px solid #fff6ca; border-radius:27px; overflow:auto; overscroll-behavior:contain;
+    color:#183e60; background:linear-gradient(#fffef5 34%,#ffecc8);
+    box-shadow:0 5px #b66e26,0 24px 58px #001a3d77;
+    font:16px/1.4 "Trebuchet MS",Arial,sans-serif; text-align:center;
+}
+.dispatch * { box-sizing:border-box }
+.dispatch::backdrop { background:#041f43ba; backdrop-filter:blur(4px) }
+body:has(.dispatch[open]) { overflow:hidden }
+.dispatch button { cursor:pointer; font:inherit; font-weight:900; touch-action:manipulation }
+.dispatch-cover { position:relative; background:#229eda; border-bottom:3px solid #ffbf46 }
+.dispatch-cover img { width:100%; height:clamp(95px,22dvh,173px); display:block; object-fit:cover }
+.dispatch .dispatch-x { position:absolute; right:8px; top:8px; width:44px; height:44px; padding:0; background:#0b5088; border:2px solid #fff; border-radius:50%; font:900 28px/1 Arial; color:white; box-shadow:0 3px #073258 }
+.dispatch-cover span { position:absolute; left:50%; bottom:-15px; transform:translateX(-50%); padding:5px 18px; white-space:nowrap; color:white; background:linear-gradient(#137bba,#014581); border-radius:24px; border:2px solid #ffdc7c; font-size:13px; font-weight:900; box-shadow:0 2px #9c581f }
+.dispatch-body { padding:28px 6% 16px }
+.dispatch h2 { margin:0 0 10px; font:900 clamp(23px,6vw,28px)/1.06 "Trebuchet MS",Arial,sans-serif; letter-spacing:-.04em; color:#093761; text-wrap:balance }
+.dispatch p { font-size:15px; margin:0; line-height:1.38; color:#335675 }
+.dispatch ul { list-style:none; text-align:left; margin:14px 0; padding:10px 12px; background:#f7dfae80; border-radius:16px }
+.dispatch li { padding-left:25px; font-size:14px; line-height:1.32; margin:5px 0; background:url('../imgs/mobile/victory/star-v1.webp') left 1px/18px auto no-repeat }
+.dispatch small { font-size:12px; font-weight:700; color:#77532c }
+.dispatch .dispatch-accept { display:block; width:100%; color:#683400; font-size:18px; padding:10px; border:2px solid #fff3ad; border-radius:17px; background:linear-gradient(#ffe984,#ffb124); box-shadow:0 4px #ac5c0e; margin:10px 0 5px }
+.dispatch button.dispatch-accept:active { transform:translateY(2px); box-shadow:0 2px #ac5c0e }
+.dispatch a.dispatch-accept { font-weight:900; text-decoration:none }
+.dispatch .dispatch-guide::after { content:""; position:absolute; inset:0; z-index:1 }
+.dispatch .dispatch-x { z-index:2 }
+.dispatch a { display:inline-block; font-size:14px; padding:14px 6px 8px; font-weight:700; color:#09548b; text-decoration:underline }
+@media (prefers-reduced-motion:no-preference) {
+    .dispatch[open] { animation:dispatch-in .32s cubic-bezier(.17,.87,.34,1.15) }
+    @keyframes dispatch-in { from { opacity:0; transform:translateY(24px) scale(.95) } }
+}
+
+@media(max-height:650px) {
+    .dispatch-cover img { height:18dvh }
+    .dispatch-body { padding:23px 5% 9px }
+    .dispatch h2 { margin-bottom:6px; font-size:22px }
+    .dispatch p { font-size:14px; line-height:1.3 }
+    .dispatch ul { padding:5px 8px; margin:8px 0 }
+    .dispatch li { font-size:13px; line-height:1.24 }
+    .dispatch .dispatch-accept { margin-top:6px }
+    .dispatch a { padding-top:10px }
+}

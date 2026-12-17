@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "guides": [
     {
       "id": "campaign_first_step",
@@ -92,5 +92,559 @@
       "musicScale": 1,
       "pointPage": 0
     }
-  ]
+  ],
+  "tours": {
+    "home": {
+      "screen": "inicio",
+      "name": "Tu primera visita",
+      "steps": [
+        {
+          "id": "home_bienvenida",
+          "target": ".game-hud-player",
+          "name": "Bienvenida",
+          "text": "¡Te doy la bienvenida a Camino al Reino! Desde aquí podrás iniciar tus aventuras, descubrir recompensas y compartir tus conocimientos de las Escrituras. ¡Déjame mostrarte!"
+        },
+        {
+          "id": "home_experiencia",
+          "target": "[data-wallet=xp]",
+          "name": "Experiencia",
+          "text": "La experiencia, también llamada equis pe, se acumula al jugar. Te permite alcanzar metas y reclamar premios en el Pase del Reino."
+        },
+        {
+          "id": "home_puntos",
+          "target": "[data-wallet=points]",
+          "name": "Puntos",
+          "text": "Los puntos reflejan tu desempeño y determinan tu posición en el ranking. Supera desafíos y procura mantener un buen saldo."
+        },
+        {
+          "id": "home_sabiduria",
+          "target": "[data-wallet=sabiduria]",
+          "name": "Sabiduría",
+          "text": "La sabiduría es un recurso muy especial. Acumúlala para conseguir llaves, abrir tesoros y obtener ayudas y recompensas extraordinarias."
+        },
+        {
+          "id": "home_aventura",
+          "target": ".realm-adventure",
+          "name": "Aventura",
+          "text": "Aquí comienza nuestro gran recorrido por las Escrituras. Avanza por los libros de la Biblia, supera niveles y descubre personajes, encuentros y nuevos desafíos."
+        },
+        {
+          "id": "home_salas",
+          "target": ".realm-room",
+          "name": "Sala",
+          "text": "En las salas podrás compartir tus conocimientos con otros jugadores, participar en partidas y disfrutar de desafíos en compañía."
+        },
+        {
+          "id": "home_eventos",
+          "target": "#btn-eventos",
+          "name": "Eventos",
+          "text": "Aquí encontrarás actividades especiales y desafíos temporales cuando estén disponibles. ¡No olvides estar pendiente!"
+        },
+        {
+          "id": "home_clan",
+          "target": "#floating-clan",
+          "name": "Mi clan",
+          "text": "Los clanes te permiten formar parte de una comunidad, compartir objetivos y avanzar junto a otros jugadores."
+        },
+        {
+          "id": "home_recompensas",
+          "target": "#floating-calendar",
+          "name": "Recompensas",
+          "text": "Visita esta sección para descubrir las recompensas diarias que tengas disponibles. ¡Cada día puede traer nuevas oportunidades!"
+        },
+        {
+          "id": "home_palabra",
+          "target": "#floating-bible",
+          "name": "La Palabra",
+          "text": "Dedica un momento a descubrir el versículo del día. Que las Escrituras también sean parte de tu vida fuera de esta aventura."
+        },
+        {
+          "id": "home_navegacion",
+          "target": ".game-shared-bottom",
+          "name": "Navegación",
+          "text": "Desde este menú podrás regresar al camino, consultar tu perfil, volver al inicio, visitar el ranking y descubrir tus premios. ¡Ya estás listo para explorar!"
+        }
+      ]
+    },
+    "nivel": {
+      "screen": "nivel",
+      "name": "Tu primera partida",
+      "steps": [
+        {
+          "id": "nivel_vidas",
+          "target": "#lives-container",
+          "name": "Vidas",
+          "text": "¡Antes de comenzar, mira estos corazones! Representan tus tres vidas. Cada respuesta incorrecta te hará perder una. Si pierdes las tres, finalizará el intento. En cada nuevo nivel comenzarás con todas tus vidas."
+        },
+        {
+          "id": "nivel_progreso",
+          "target": "#progress-text",
+          "name": "Progreso",
+          "text": "Aquí puedes consultar tu progreso. Cada nivel contiene diez preguntas. Este indicador te mostrará en cuál te encuentras y cuántas te faltan por responder."
+        },
+        {
+          "id": "nivel_libro",
+          "target": ".adventure-slot:last-child",
+          "name": "Libro y nivel",
+          "text": "En este espacio encontrarás el libro de la Biblia que estás estudiando y el nivel en el que te encuentras. Nuestra aventura comienza en Génesis."
+        },
+        {
+          "id": "nivel_pregunta",
+          "target": ".adventure-question-card",
+          "name": "Pregunta",
+          "text": "Aquí aparecerá la pregunta que debes resolver. Léela con atención. Recuerda que no se trata solamente de memorizar las Escrituras, sino también de comprenderlas."
+        },
+        {
+          "id": "nivel_respuestas",
+          "target": "#options-container",
+          "name": "Respuestas",
+          "text": "Debajo encontrarás cuatro posibles respuestas. Piensa cuidadosamente y selecciona la que consideres correcta."
+        },
+        {
+          "id": "nivel_ayudas",
+          "target": "#st-bar",
+          "name": "Ayudas",
+          "text": "Estas son tus ayudas especiales. Puedes eliminar respuestas incorrectas, recibir una pista, recuperar una vida o protegerte de un error. Úsalas con sabiduría, porque son limitadas. ¡Ahora sí, comencemos nuestra aventura!"
+        }
+      ]
+    },
+    "mapa": {
+      "screen": "camino",
+      "name": "Explorar el mapa",
+      "steps": [
+        {
+          "id": "mapa_libros",
+          "target": "#saga-open-atlas",
+          "name": "Elegir libros",
+          "text": "Toca el nombre del libro para abrir el atlas. Puedes visitar otros paisajes sin perder tu lugar, incluso si quedan niveles por completar."
+        },
+        {
+          "id": "mapa_regreso",
+          "target": "#saga-locate",
+          "name": "Mi nivel",
+          "text": "Si te alejas de la ruta dorada, toca Mi nivel y volverás al libro que te espera."
+        }
+      ]
+    },
+    "seleccion": {
+      "screen": "camino",
+      "name": "Antes de jugar",
+      "steps": [
+        {
+          "id": "seleccion_nivel",
+          "target": "#level-preview-stars",
+          "name": "Elegir nivel",
+          "text": "Las estrellas muestran tu mejor marca. Si el nivel está disponible, confirma que quieres jugar. Puedes repetirlo para mejorar."
+        }
+      ]
+    },
+    "victoria": {
+      "screen": "nivel",
+      "name": "Primera victoria",
+      "steps": [
+        {
+          "id": "victoria_estrellas",
+          "target": ".victory-stars",
+          "name": "Estrellas y medias estrellas",
+          "text": "¡Lo lograste! Al terminar con vidas, cinco aciertos valen media estrella. Cada acierto más suma otra media. Con diez, ¡consigues las tres!"
+        },
+        {
+          "id": "victoria_premios",
+          "target": ".victory-rewards",
+          "name": "Resultado",
+          "text": "Aquí ves lo que acabas de ganar. Sigue al siguiente nivel o vuelve al Camino. Repetir una etapa conserva tu mejor marca."
+        }
+      ]
+    },
+    "derrota": {
+      "screen": "nivel",
+      "name": "Volver a intentarlo",
+      "steps": [
+        {
+          "id": "derrota_primera",
+          "target": ".victory-actions",
+          "name": "Primera derrota",
+          "text": "¡Ánimo! Un intento difícil también enseña. Repasa las explicaciones y vuelve a intentarlo con todas tus vidas."
+        }
+      ]
+    },
+    "ayudas": {
+      "screen": "nivel",
+      "name": "Tus cuatro ayudas",
+      "steps": [
+        {
+          "id": "ayuda_mitad",
+          "target": "#st-bar .st-tool:nth-child(1)",
+          "name": "50/50",
+          "text": "Con cincuenta y cincuenta apartas dos respuestas incorrectas. Tú eliges entre las otras dos."
+        },
+        {
+          "id": "ayuda_pista",
+          "target": "#st-bar .st-tool:nth-child(2)",
+          "name": "Pista",
+          "text": "El pergamino ofrece una pista si la pregunta tiene una preparada. En un desafío de sabiduría algunas ayudas se reservan."
+        },
+        {
+          "id": "ayuda_vida",
+          "target": "#st-bar .st-tool:nth-child(3)",
+          "name": "Vida",
+          "text": "Si ya perdiste una vida y aún sigues jugando, recupera un corazón. Puedes tener hasta tres."
+        },
+        {
+          "id": "ayuda_escudo",
+          "target": "#st-bar .st-tool:nth-child(4)",
+          "name": "Escudo",
+          "text": "El escudo protege tu próxima vida en una pregunta permitida. Si fallas, el error sigue contando."
+        }
+      ]
+    },
+    "perfil": {
+      "screen": "perfil",
+      "name": "Tu identidad",
+      "steps": [
+        {
+          "id": "perfil_personaje",
+          "target": "#profile-character",
+          "name": "Perfil",
+          "text": "Tu compañero te representa en el juego. Tócalo para explorar la colección. Aunque lo cambies, seguiré siendo tu guía."
+        },
+        {
+          "id": "perfil_id",
+          "target": "#copy-player-id",
+          "name": "ID de jugador",
+          "text": "Este número es tu identificación pública. Tócalo para copiarlo y compártelo con un amigo para que pueda encontrarte."
+        },
+        {
+          "id": "perfil_pase",
+          "target": ".gp-experience",
+          "name": "Experiencia",
+          "text": "Toca aquí para ver el Pase del Reino. Cada meta se alcanza acumulando experiencia entre partidas."
+        }
+      ]
+    },
+    "personajes": {
+      "screen": "perfil",
+      "name": "Elegir compañero",
+      "steps": [
+        {
+          "id": "personajes_seleccion",
+          "target": "#character-select [data-roster]",
+          "name": "Selector",
+          "text": "Desliza entre los compañeros. Al elegir uno que ya tengas, regresarás al perfil."
+        },
+        {
+          "id": "personajes_historia",
+          "target": "#character-select [data-info]",
+          "name": "Rareza y desbloqueo",
+          "text": "Abre su historia para conocer al personaje y descubrir cómo conseguirlo. La rareza describe la forma de obtenerlo. Todos juegan en igualdad de condiciones."
+        }
+      ]
+    },
+    "apariencia": {
+      "screen": "perfil",
+      "name": "Personaliza tu perfil",
+      "steps": [
+        {
+          "id": "perfil_marcos",
+          "target": ".wt-look[open] .wt-look-body",
+          "name": "Marcos",
+          "text": "Elige uno de tus marcos para decorar tu retrato. Podrás cambiarlo cuando quieras."
+        }
+      ]
+    },
+    "titulos": {
+      "screen": "premios",
+      "name": "Títulos equipables",
+      "steps": [
+        {
+          "id": "perfil_titulo",
+          "target": "#ach-panel .chapter",
+          "name": "Títulos",
+          "text": "Tus títulos recuerdan lo que has conseguido. Revisa la ficha de un título obtenido y equípalo para lucirlo en tu perfil."
+        }
+      ]
+    },
+    "ranking": {
+      "screen": "ranking",
+      "name": "Salón de la Fama",
+      "steps": [
+        {
+          "id": "ranking_tablas",
+          "target": ".hall-tabs",
+          "name": "Clasificaciones",
+          "text": "Compara tu posición con otros jugadores o consulta la de tu clan. Cuentan los puntos actuales."
+        },
+        {
+          "id": "ranking_rangos",
+          "target": ".hall-guide-trigger",
+          "name": "Rangos",
+          "text": "Abre los emblemas para ver cuántos puntos necesitas para alcanzar tu próximo rango."
+        }
+      ]
+    },
+    "deudor": {
+      "screen": "perfil",
+      "name": "Recupera tu rango",
+      "steps": [
+        {
+          "id": "ranking_deudor",
+          "target": ".gp-debt",
+          "name": "Deudor",
+          "text": "Aquí ves cuántos puntos te faltan para volver a cero. Gánalos jugando y recuperarás el rango Bronce. Tus colecciones siguen contigo."
+        }
+      ]
+    },
+    "abandono": {
+      "screen": "nivel",
+      "name": "Al salir de una partida",
+      "steps": [
+        {
+          "id": "nivel_abandono",
+          "target": ".ds-warning .ds-progress",
+          "name": "Abandonos y pausas",
+          "text": "Si sales antes de terminar, revisa primero la advertencia. Podrías perder puntos o tener una pausa. Puedes cancelar y seguir jugando."
+        }
+      ]
+    },
+    "salon": {
+      "screen": "premios",
+      "name": "Salón de logros",
+      "steps": [
+        {
+          "id": "salon_menu",
+          "target": "#ach-nav",
+          "name": "Premios",
+          "text": "Aquí puedes consultar tus metas, recoger premios y mostrar tus piezas favoritas. Explora cada pestaña a tu ritmo."
+        }
+      ]
+    },
+    "logros": {
+      "screen": "premios",
+      "name": "Tus objetivos",
+      "steps": [
+        {
+          "id": "salon_logros",
+          "target": "#ach-nav [aria-current]",
+          "name": "Logros",
+          "text": "Elige una categoría y abre un logro para saber qué pide y cuánto llevas avanzado."
+        }
+      ]
+    },
+    "reclamar": {
+      "screen": "premios",
+      "name": "Recoger recompensas",
+      "steps": [
+        {
+          "id": "salon_reclamar",
+          "target": "#ach-nav [aria-current]",
+          "name": "Reclamar",
+          "text": "Aquí verás las recompensas que tienes pendientes. Abre la ficha de cada premio y confirma para recibirlo."
+        }
+      ]
+    },
+    "coleccion": {
+      "screen": "premios",
+      "name": "Tu colección",
+      "steps": [
+        {
+          "id": "salon_coleccion",
+          "target": "#ach-nav [aria-current]",
+          "name": "Colección",
+          "text": "Reúne recuerdos de tu viaje. Los trofeos celebran tus metas y las insignias distinguen tus logros."
+        },
+        {
+          "id": "salon_medallones",
+          "target": "#ach-panel .chapter",
+          "name": "Medallones bíblicos",
+          "text": "Consulta los libros de la colección para descubrir sus medallones y los requisitos que todavía te faltan."
+        }
+      ]
+    },
+    "vitrina": {
+      "screen": "premios",
+      "name": "Tu vitrina",
+      "steps": [
+        {
+          "id": "salon_vitrina",
+          "target": "#ach-nav [aria-current]",
+          "name": "Vitrina",
+          "text": "Escoge las piezas que quieras exhibir en tu perfil. Al cambiar una, conservarás la anterior en tu colección."
+        }
+      ]
+    },
+    "pase": {
+      "screen": "premios",
+      "name": "Pase del Reino",
+      "steps": [
+        {
+          "id": "pase_xp",
+          "target": ".gp-pass-head",
+          "name": "Metas de XP",
+          "text": "Toca una tarjeta para ver su premio y cómo usarlo. Cuando lo reclames, conservarás toda la experiencia acumulada."
+        }
+      ]
+    },
+    "tesoros": {
+      "screen": "premios",
+      "name": "Cámara de tesoros",
+      "steps": [
+        {
+          "id": "tesoro_tipos",
+          "target": ".vt-edition",
+          "name": "Cinco cofres",
+          "text": "Desliza para elegir. Bronce y Plata son los primeros cofres. Oro, Épico y Legendario ofrecen premios más valiosos. Cada uno usa su propia llave."
+        },
+        {
+          "id": "tesoro_probabilidad",
+          "target": ".vt-info",
+          "name": "Probabilidades",
+          "text": "Abre los detalles para comparar el premio garantizado con los extras que dependen del azar. Los premios únicos solo salen una vez."
+        },
+        {
+          "id": "tesoro_abrir",
+          "target": ".vt-actions,.vt-ui [data-va=tab]",
+          "name": "Abrir cofres",
+          "text": "Mira cuántas llaves tienes. Puedes abrir uno o hasta tres cofres de la misma clase juntos. Verás todos los premios en un solo resumen."
+        }
+      ]
+    },
+    "forja": {
+      "screen": "premios",
+      "name": "Forja de llaves",
+      "steps": [
+        {
+          "id": "forja_llaves",
+          "target": ".vt-line",
+          "name": "Forja",
+          "text": "Escoge la llave del cofre que quieres abrir. Revisa el coste en sabiduría antes de forjarla. Las llaves quedan guardadas en tu bolsa."
+        }
+      ]
+    },
+    "bolsa": {
+      "screen": "premios",
+      "name": "Inventario",
+      "steps": [
+        {
+          "id": "bolsa_llaves",
+          "target": ".wt-rail",
+          "name": "Llaves y ayudas",
+          "text": "Consulta las llaves por tipo y las ayudas que te quedan. Puedes guardarlas para cuando más las necesites."
+        }
+      ]
+    },
+    "sala": {
+      "screen": "sala",
+      "name": "Una partida juntos",
+      "steps": [
+        {
+          "id": "sala_crear",
+          "target": ".room-create-card",
+          "name": "Crear sala",
+          "text": "Elige cómo jugar y comparte el código con tu grupo. Espera a que todos se unan antes de empezar."
+        },
+        {
+          "id": "sala_unirse",
+          "target": ".sala-join-row",
+          "name": "Unirte",
+          "text": "Si un amigo creó la sala, escribe aquí su código y toca Entrar."
+        }
+      ]
+    },
+    "comunidad": {
+      "screen": "comunidad",
+      "name": "Tus amigos",
+      "steps": [
+        {
+          "id": "amigos_solicitud",
+          "target": ".community-tabs",
+          "name": "Solicitudes",
+          "text": "Busca a un amigo con su identificación de jugador. Revisa las solicitudes recibidas y acepta a quienes conozcas."
+        }
+      ]
+    },
+    "clanes": {
+      "screen": "clanes",
+      "name": "Jugar en compañía",
+      "steps": [
+        {
+          "id": "clanes_equipo",
+          "target": ".clan-menu,.clan-tabs",
+          "name": "Clan",
+          "text": "Puedes buscar un clan o fundar el tuyo. Los puntos de los integrantes cuentan para la clasificación del grupo."
+        }
+      ]
+    },
+    "eventos": {
+      "screen": "eventos",
+      "name": "Retos temporales",
+      "steps": [
+        {
+          "id": "eventos_calendario",
+          "target": ".event-tabs",
+          "name": "Eventos",
+          "text": "Consulta los eventos activos y los que vienen. Revisa la meta y la hora de cierre antes de participar."
+        }
+      ]
+    },
+    "palabra": {
+      "screen": "inicio",
+      "name": "Una lectura para hoy",
+      "steps": [
+        {
+          "id": "palabra_versiculo",
+          "target": ".daily-word-reading",
+          "name": "La Palabra",
+          "text": "Cada día te espera un versículo. Usa la referencia para leer el pasaje completo en tu Biblia."
+        }
+      ]
+    },
+    "diaria": {
+      "screen": "inicio",
+      "name": "Regalos diarios",
+      "steps": [
+        {
+          "id": "regalos_diarios",
+          "target": "#daily-gifts .daily-treasure",
+          "name": "Regalo de hoy",
+          "text": "Revisa el regalo de hoy y recógelo cuando esté disponible. Vuelve mañana para descubrir el siguiente."
+        }
+      ]
+    },
+    "notificaciones": {
+      "screen": "global",
+      "name": "Noticias del Reino",
+      "steps": [
+        {
+          "id": "avisos_bandeja",
+          "target": "#gameHudNotificationsTitle",
+          "name": "Notificaciones",
+          "text": "Aquí recibirás novedades y avisos del juego. Toca una novedad para consultar los detalles en la guía."
+        }
+      ]
+    },
+    "ajustes": {
+      "screen": "global",
+      "name": "A tu manera",
+      "steps": [
+        {
+          "id": "ajustes_guia",
+          "target": "#gameHudSettingsTitle",
+          "name": "Ajustes",
+          "text": "Aquí puedes cambiar el sonido y consultar mis explicaciones. Repetir una guía no cambia tu partida."
+        }
+      ]
+    },
+    "cruce": {
+      "screen": "camino",
+      "name": "El Nuevo Testamento",
+      "steps": [
+        {
+          "id": "cruce_mateo",
+          "target": "#testament-crossing[open] #testament-speech",
+          "name": "De Malaquías a Mateo",
+          "text": "Con Mateo comienzan los Evangelios. Puedes explorar los paisajes del Nuevo Testamento y volver a Malaquías sin perder tu progreso."
+        }
+      ]
+    }
+  }
 }

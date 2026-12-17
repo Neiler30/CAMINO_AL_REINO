@@ -21,6 +21,7 @@ function st_production(array $s):array{
   'missing'=>!$a||!character_ready($a)||!is_file(__DIR__.'/../../'.st_landscape($s['scene']))];
 }
 function st_overview(mysqli $db):array{
+ st_recordings($db);
  $cfg=st_settings($db);$stories=$actors=$voices=$stats=[];
  foreach(st_rows($db,'SELECT * FROM story_editions ORDER BY level_id') as $row){
   $s=json_decode($row['script'],true);$warning='';
@@ -31,7 +32,11 @@ function st_overview(mysqli $db):array{
  foreach(st_cast() as $a)if($a['published'])$actors[$a['id']]=$a['name'];
  foreach(ST_GUIDES as $a)foreach(st_tips() as $k=>$text){
   $path="sonidos/dialogos/$a/stories_$k.mp3";
-  $voices[]=st_clip($path,$a,$text);
+  $entry=tour_live($db)['stories_'.$k]??null;
+  if($entry){
+   $v=tour_source($entry['steps'][0],$a);
+   $voices[]=['guide'=>$a,'text'=>$v['text'],'path'=>$v['src']??$path,'exists'=>isset($v['src'])];
+  }else $voices[]=st_clip($path,$a,$text);
  }
  $stock=array_column(st_rows($db,'SELECT item,SUM(qty) n FROM story_bag GROUP BY item'),'n','item');
  $moves=array_column(st_rows($db,"SELECT item,SUM(IF(delta>0,delta,0)) gained,SUM(IF(source='campaign',-delta,0)) spent FROM story_ledger GROUP BY item"),null,'item');
@@ -60,6 +65,7 @@ function st_config_check(mysqli $db,array $c):void{
  }
 }
 function st_studio(mysqli $db,int $actor,array $d):array{
+ st_recordings($db);
  $action=$d['action']??'';
  if($action==='overview')return st_overview($db);
  if($action==='levels'){

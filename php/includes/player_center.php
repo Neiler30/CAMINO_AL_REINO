@@ -146,6 +146,8 @@ function pc_read(mysqli $db,int $id,int $actor,array $catalog):array{
  $cues=['opening'=>'Antiguo Testamento','crossing'=>'Nuevo Testamento'];
  foreach(campaign_guides() as $key=>$g)$cues[$key]=$g['name'];
  foreach(st_tips() as $key=>$text)$cues['stories_'.$key]=['meeting'=>'Primer encuentro','found'=>'Primera ayuda obtenida','bag'=>'Cómo usar la bolsa'][$key]??$text;
+ foreach(tour_definitions() as $k=>$t)$cues[$k]=$t['name'];
+ $narrator=campaign_guide_id($db,$id,$u['sexo']??'');
  $states=campaign_states($db,$id);$guide=st_one($db,'SELECT guide FROM campaign_guide_preferences WHERE user_id=?',[$id])['guide']??'auto';
  $history=st_rows($db,'SELECT l.operation_id,l.created_at,l.reason,l.action,l.outcome,l.state_hash IS NOT NULL reversible,a.username FROM player_admin_log l LEFT JOIN users a ON a.id=l.actor_id WHERE l.user_id=? ORDER BY l.id DESC LIMIT 100',[$id]);
  $saves=st_rows($db,"SELECT id,kind,name,created_at FROM player_admin_saves WHERE actor_id=? AND (user_id=? OR kind='preset') ORDER BY id DESC",[$actor,$id]);
@@ -153,7 +155,7 @@ function pc_read(mysqli $db,int $id,int $actor,array $catalog):array{
  $clans=$get('SELECT g.id,g.name,g.is_active,m.role,m.joined_at FROM group_members m JOIN groups g ON g.id=m.group_id WHERE m.user_id=?');
  $rooms=$get('SELECT s.room_code,s.status,s.created_at,p.score FROM game_session_players p JOIN game_sessions s ON s.id=p.session_id WHERE p.user_id=? ORDER BY s.id DESC LIMIT 50');
  $daily=daily_reward_snapshot($db,$id);
- return compact('u','books','stats','levels','performance','attempts','cast','defs','inventory','items','bag','stories','cues','states','guide','history','saves','social','clans','rooms','daily','flags')+$catalog+[
+ return compact('u','books','stats','levels','performance','attempts','cast','defs','inventory','items','bag','stories','cues','states','guide','narrator','history','saves','social','clans','rooms','daily','flags')+$catalog+[
  'snapshot'=>array_values(PC_TABLES),'ledger'=>$get("SELECT item,delta,source,IF(source='campaign','Partida',origin) origin,reason,created_at FROM story_ledger WHERE user_id=? ORDER BY id DESC LIMIT 100"),
  'money'=>$get('SELECT tipo,valor,detalle,fecha FROM recompensas_log WHERE user_id=? ORDER BY id DESC LIMIT 100'),
  'answers'=>$get("SELECT COALESCE(discipline,'Sin clasificar') discipline, COUNT(*) total,SUM(correct) correct FROM achievement_answers WHERE user_id=? GROUP BY discipline"),

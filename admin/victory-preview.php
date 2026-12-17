@@ -12,7 +12,7 @@ $stage=isset($_GET['stage']);
     <?php if($stage): ?>
     <link rel="stylesheet" href="../css/game-ui.css?v=13">
     <link rel="stylesheet" href="../css/kingdom-mobile.css?v=9">
-    <link rel="stylesheet" href="../css/realm-cartoon.css?v=13">
+    <link rel="stylesheet" href="../css/realm-cartoon.css?v=14">
     <link rel="stylesheet" href="../css/character-select.css?v=4">
     <link rel="stylesheet" href="../css/victory-results.css?v=5">
     <style>

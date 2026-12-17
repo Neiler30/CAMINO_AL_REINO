@@ -128,6 +128,8 @@ window.PeregrinoGuide=(()=>{
       reading=false;ended=true;point();dismiss.textContent='Cerrar';
       showPage(item.pages.length-1,item.pages.at(-1));
       if(!marked){marked=true;save('completed');}
+      clearTimeout(readTimer);
+      readTimer=setTimeout(()=>close('completed'),1200);
     }
     function readPage(index){
       clearTimeout(readTimer);

@@ -25,6 +25,9 @@ foreach (['admin','app','css','data','imgs','includes','js','php/includes','php/
         $files[]=$file;
     }
 }
+// Keep the publication marker behind its code, campaign data and artwork.
+$files = array_diff($files, ['data/releases.json']);
+$files[] = 'data/releases.json';
 foreach ($files as $file) {
     if (!$zip->addFile($root.'/'.$file,$file)) throw new RuntimeException("Falta $file");
     if (preg_match('~\.(?:webp|png|jpe?g|mp3|mp4|ogg|webm)$~i',$file)) $zip->setCompressionName($file,ZipArchive::CM_STORE);

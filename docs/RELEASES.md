@@ -1,0 +1,112 @@
+# Publicaciones y avisos del Reino
+
+La [Guía del Reino](../app/pages/documentation.php) se abre en `documentacion`. Contiene el manual, la campaña jugable, el historial de versiones y la vista previa del mismo aviso que se muestra en Inicio. Se puede consultar sin iniciar sesión. Las cuentas, las cifras de destinatarios y las herramientas de administración quedan fuera de esta página.
+
+## Punto de partida
+
+- **1.0.0 · R001 · #1** reúne todo el desarrollo anterior al lanzamiento y los ajustes iniciales de instalación y espacio móvil. Es la primera versión jugable. No reconstruimos fechas ni versiones intermedias que no se publicaron.
+- Al arrancar el historial hay 165 niveles, 1.650 preguntas, 17 desafíos, cinco libros completos y los primeros quince niveles de Josué. El catálogo contiene 60 personajes publicados y listos. La ficha pública cuenta el contenido jugable continuo hasta la primera interrupción. Consulta [Progreso editorial](CONTENT_PROGRESS.md).
+- **1.1.0 · R001 · #2** se incorporan la guía pública, la revisión editorial, la ficha por sección, el aviso de Inicio, el mensaje en la campana y el seguimiento administrativo. Con la opción `--guide`, la tarjeta del aviso y la notificación abren la guía directamente. La X cierra el aviso. La entrada #1 es histórica. Puede activarse como modal desde la versión 1.1.3 y nunca envía una notificación retroactiva.
+
+## Tres identificadores
+
+| Campo | Se incrementa cuando | Ejemplo |
+| --- | --- | --- |
+| Versión del juego | Hay una corrección, una función nueva o un cambio mayor | 1.0.1, 1.1.0 o 2.0.0 |
+| Revisión editorial | Se amplían niveles o se revisan preguntas, justificaciones, pistas o desafíos | R001 → R002 |
+| Número de publicación | Se publica un lote de novedades, aunque mantenga la misma versión de juego | #1 → #2 |
+
+El número de publicación es correlativo y permanente. Cada fila de `data/releases.json` guarda una fotografía de la campaña, título, resumen, lista de cambios, arte y secciones afectadas. La página muestra la última versión publicada que tocó cada sección usando `CAR_COMPONENTS` en `app/release.php`. La revisión de caché del service worker, los sufijos de recursos y las ediciones internas de diseño son independientes de la versión pública.
+
+## Flujo de trabajo
+
+1. Trabajar en local. Actualizar la documentación del sistema que cambió, el manual de jugadores en `app/guide.php` si corresponde y el [Game UI Kit](GAME_UI_KIT.md) para arte e interfaz. No desplegar ni avisar a jugadores hasta que el titular pida publicar.
+2. Al preparar el despliegue autorizado, revisar la diferencia con la última publicación. Definir las áreas de `CAR_COMPONENTS` y reunir los cambios en un solo aviso. Redactar texto comprensible para jugadores, sin nombres, datos internos ni credenciales. Crear el arte con ImageGen al preparar el anuncio. La aplicación sirve el archivo estático, sin usar servicios de generación en los teléfonos.
+3. Ejecutar las pruebas. Para una publicación que incluya campaña, contrastar los libros y los niveles con Administración → Contenido. El preparador lee la campaña efectiva con `content_scan` y `content_public_campaign`. Solo cuenta niveles continuos con todas sus preguntas válidas y jugables. Si el número de niveles disminuye, revisar la causa antes de modificar la historia.
+4. Generar y revisar una vista previa mediante el comando correspondiente. Los ejemplos siguientes ilustran publicaciones posibles. Ejecuta solo el que describa el cambio real.
+5. Para preparar los archivos definitivos en local, ejecutar el mismo comando una vez con `--save`. Así se actualizan `data/public-campaign.json` y `data/releases.json`. Verificar la fecha de Colombia, el número, la revisión y el arte en `documentacion#versiones`. Revisar también Información, Descarga y Ajustes. Hacer la prueba en 320–430 px y escritorio. Actualizar el README y su distintivo cuando cambie la versión pública.
+6. Respaldar y desplegar los datos jugables, el servidor, la interfaz y los recursos que corresponda. Conservar la configuración privada y los datos de los jugadores. Verificar las rutas y la campaña en el destino. **Activar `data/releases.json` al final**, sustituyendo el archivo completo de forma atómica cuando sea posible. El empaquetador lo coloca al final del ZIP. Si el hosting extrae en otro orden, subir el historial por separado al terminar.
+7. Abrir Inicio con la cuenta administradora en el servidor y comprobar el aviso, la campana y el enlace a la publicación. En Administración → Estudio de diseño → Avisos del Reino revisar el número de envíos registrados y cierres. Al recargar tras cerrar el aviso, no debe volver a abrirse. El historial sigue disponible.
+
+### Ejemplos desde la raíz del repositorio
+
+```sh
+php tests/routes.php http://localhost/juego/
+php tests/content_progress.php
+php tests/wisdom.php
+php tests/releases.php
+php tests/releases.php --database
+
+php tools/prepare-release.php --type=content
+php tools/prepare-release.php --type=content --title="Pistas revisadas" --summary="Revisa el contexto de las respuestas de Génesis." --change="Mejoramos las justificaciones de los primeros niveles."
+php tools/prepare-release.php --type=patch --areas=pwa,rooms --title="Más espacio para jugar" --summary="Ahora puedes ver el código de sala completo." --change="Ajustamos la pantalla de los teléfonos pequeños."
+php tools/prepare-release.php --type=minor --guide --areas=docs,notifications,admin,design,pwa --title="¡Llega la Guía del Reino!" --summary="Descubre cómo jugar y qué ha cambiado desde tu última visita." --change="Busca respuestas en la guía desde Ajustes." --change="Revisa los avisos del servidor en la campana." --image=imgs/mobile/dispatch-v1.webp
+```
+
+- Sin `--save` se imprime una propuesta. El comando no publica, no sube archivos ni envía mensajes. Con XAMPP se puede usar `C:\xampp\php\php.exe` en lugar de `php`.
+- `content` conserva la versión de la aplicación. Cuando hay nuevos niveles, el título y el texto se proponen automáticamente, con un mensaje especial si algún libro alcanza sus 30 niveles. Si solo hay correcciones editoriales, aporta título, resumen y cambios.
+- `patch`, `minor` y `major` actualizan la aplicación. Indica las áreas afectadas con `--areas`. La ampliación de campaña incrementa además la revisión editorial. Si también se revisaron preguntas sin cambiar los totales, añade `--editorial`. Puedes repetir `--change` para enumerar mejoras.
+- `--database` crea y elimina una base desechable en 127.0.0.1. Usa las variables opcionales `CAR_TEST_USER` y `CAR_TEST_PASSWORD`. Las pruebas simulan jugadores sin copiar filas del juego.
+- En un reintento de subida, reutiliza exactamente la misma publicación y su ID. Si hay un fallo de red después de activar el historial, comprueba primero el registro administrativo. Un aviso entregado permanece en la campana. Una rectificación posterior lleva otro ID.
+
+## Entrega y privacidad
+
+Inicio y la consulta autenticada de la campana llaman a `release_sync`. La primera de esas solicitudes tras la activación distribuye el aviso en el servidor a las cuentas existentes en ese momento. Todas las cuentas, incluidas las nuevas, pueden ver los modales vigentes en Inicio. El historial público sigue disponible al vencer el plazo. Es una notificación interna, sin push del sistema operativo, correo ni permisos del navegador.
+
+En Windows, CLI y servidores en loopback, la entrega está desactivada por defecto. En el alojamiento Linux se activa con dirección de servidor no local. La variable de entorno de servidor `CAR_RELEASES_ENABLED=0` permite deshabilitarla en un entorno de ensayo. El valor `1` la activa de forma explícita. Para ensayar entregas, usar exclusivamente una base desechable. Nunca habilitarla en una copia conectada a producción.
+
+La primera entrega crea de forma idempotente `game_release_log` y `game_release_seen`. El registro único y la inserción en `notifications` se confirman en una misma transacción InnoDB. Un fallo de entrega se revierte y se reintenta. Una nueva consulta con el mismo número no reenvía. Los cierres se guardan por cuenta y publicación. El endpoint `php/api/release_seen.php` exige POST, sesión, origen admitido, token CSRF y un aviso vigente para registrar un nuevo cierre. Si falla el guardado del cierre, el aviso puede reaparecer. La campana conserva su propio estado de lectura.
+
+Si se acumulan varios avisos, Inicio los presenta del más reciente al más antiguo y respeta los comunicados que ya están en pantalla. El historial público usa el mismo componente en modo de lectura. Su botón de prueba no genera recibos. El Estudio de diseño muestra los envíos y los cierres registrados, sin identificar jugadores.
+
+## Dirección artística
+
+Arte original creado con la herramienta integrada ImageGen. Fuente [PNG](../imgs/mobile/dispatch-v1.png) y [WebP móvil](../imgs/mobile/dispatch-v1.webp) de 1100 px. El ZIP excluye la fuente de alta resolución. Para futuras publicaciones, usar una ruta nueva por ilustración, conservar el PNG y documentar el prompt. La paloma se usa como portada y como recurso predeterminado. El texto se representa con HTML accesible.
+
+**Prompt de la paloma mensajera**
+
+> Wide 2.35:1 illustrated panoramic splash art for a family-friendly mobile biblical adventure game 'Camino al Reino', a royal dispatch from the Kingdom. Original stylized hand painted cartoon art, warm and joyful, bold readable silhouettes, sculpted round shapes, soft cel shadows, luminous edges, highly polished 2D casual game quality. Absolutely not realistic. No text, lettering, UI, frames, human figures or watermarks. Single continuous image. Hero subject centered in middle 45% of canvas: a beautiful plump white messenger dove in lively three-quarter view flying LEFT across the turquoise sky, bright shiny eyes, tiny coral beak carrying a small rolled cream parchment with elegant blue ribbon and a small golden star wax seal, wings joyfully outstretched. Silhouette, face and scroll clearly visible even at 320 pixels. Keep all important parts inside central horizontal band because banner will be cropped above and below. Behind it, layered sunlit olive groves, turquoise lake and a distant golden sandstone ancient Judean hilltop village with cypress trees, terracotta roofs, arched gateway on the right, misty lilac mountains, creamy puffy clouds. Olive branches with a few golden leaves framing the edges. Saturated azure blue and golden sunshine, clear focal contrast between bird and blue sky, gentle painterly details in background.
+
+## 1.1.1 · R001 · #3 · 17 de diciembre de 2026
+
+Parche de tutoriales. Se amplía el acompañamiento en Inicio, Camino, partidas y premios, con repetición desde Ajustes. El [Estudio de tutoriales](GUIAS_Y_VOCES.md) permite activar las guías para cuentas existentes y nuevas sin reiniciar las terminadas u omitidas. El estudio narrativo recibe voces para los encuentros. Cada estudio valida el MP3 y separa borrador y publicación. Se conserva la campaña de 165 niveles con 1.650 preguntas y 17 desafíos.
+
+Arte de la publicación generado con ImageGen a partir de los retratos de cuerpo entero de Peregrino y Peregrina. Original en imgs/mobile/dispatch-guides-v1.png. Exportación WebP de 1100 px para Inicio y Documentación.
+
+> Panoramic wide 2.4:1 illustrated announcement banner, original mobile biblical cartoon adventure game. Use these two official characters faithfully, the curly brown haired boy Peregrino on the left, the cream veiled girl Peregrina on the right, as friendly guides together. Both waist up near the center, smiling with delight as they consult one large open cream parchment map between them with a winding dotted golden path to a star. Boy pointing to the star, girl holding the map, their eyes looking at each other. Staff beside them. Sunlit ancient Judean hills, turquoise lake, olives, far sandstone village with blue banners, puffy white clouds. Rich blue and golden hour lighting, vivid polished 2.5D cartoon, round sculpted cheerful shapes, same faces, hair and clothing as the two official sprites. Faces and map form a tight central focal group, entirely contained within middle 65% height to allow cropping. No text, no letters, no numbers, no UI, no watermark. Landscape, no realism.
+
+Verificación de publicación en InfinityFree el 17/12/2026. Se activó la audiencia global. El aviso #3 registró cuatro notificaciones y un cierre durante la comprobación. Se validaron la ruta de novedades desde la campana y el tutorial de Inicio tras cerrar el aviso. La carpeta de diálogos usa el controlador MP3 nativo del hosting y una regla de acceso limitada a pistas MP3.
+
+## 1.1.2 · Guías narradas · R001 · Publicación #4
+
+Peregrino y Peregrina avanzan al terminar la voz o al cumplirse el tiempo de lectura. La repetición manual desde Ajustes queda reservada a administración. El reinicio global restablece guías completadas, omitidas y en curso, incluida la introducción. Mantiene intactos los niveles, las recompensas y la selección del personaje. Conservar los MP3 del servidor y publicar los borradores completos desde el estudio antes de activar el aviso #4. El cliente usa la caché v84.
+
+Ilustración `imgs/mobile/dispatch-welcome-v1.webp` con original PNG y los dos guías oficiales. Prompt de ImageGen
+
+New illustration, a panoramic 2.4:1 banner for children's biblical adventure game. Use these two official cartoon characters faithfully, curly chestnut haired boy Peregrino and cream veiled girl Peregrina, half length in center grouped together, smiling and welcoming the viewer with a friendly wave, girl carrying an ancient blue book with gold trim, boy with his wooden walking staff. They stand in front of the gate of a bright sunlit biblical town, white limestone arch, flags blue and gold, olive leaves and pink flowers, turquoise sky with fluffy puffy clouds. Vibrant high-end soft sculpted 2.5D cartoon illustration, match characters' faces and clothes. Faces and waving hands entirely contained in center 65% of height for safe cropping. No text, no lettering, no interface or logos, no realism.
+
+Verificación de producción el 17/12/2026. Se reiniciaron las 38 guías en las cuatro cuentas y se publicaron 33 borradores completos. Quedaron 140 voces publicadas. El aviso #4 registró cuatro notificaciones y un cierre de prueba. Inicio avanzó automáticamente de bienvenida a experiencia y puntos. La guía de Inicio de ADMIN quedó nuevamente pendiente tras la prueba. Se verificó la ficha pública de la versión.
+
+## 1.1.3 · Vigencia de los avisos · R001 · Publicación #5
+
+En Administración → Avisos y mensajes, cada versión tiene vista previa, número de cierres, envíos originales y una fecha de fin en hora de Colombia. Pausar oculta el modal en las siguientes visitas a Inicio. Reactivar conserva la fecha futura o abre un plazo de 96 horas si ya venció. Cambiar vigencia permite sumar 96 horas al plazo restante o elegir una fecha y hora futuras. Gestionar todos activa todas las versiones durante al menos cuatro días y respeta cualquier fecha posterior. Estas operaciones conservan los cierres y las notificaciones originales. Las cuentas nuevas pueden cerrar modales sin recibir mensajes retroactivos.
+
+La tabla game_release_windows guarda la vigencia en segundos Unix y una revisión por aviso. La migración conserva los envíos previos y sus fechas. Las versiones nuevas tienen 96 horas de vigencia desde su distribución. La ficha histórica de lanzamiento se activa únicamente por decisión administrativa. El servidor comprueba la fecha al preparar la cola de Inicio. Los avisos manuales de eventos conservan su programación independiente.
+
+Ilustración `imgs/mobile/dispatch-dove-v1.webp`. Original PNG y prompt de ImageGen
+
+A panoramic 2.4:1 announcement banner for Camino al Reino, a polished mobile biblical cartoon adventure game. A charming small white messenger dove with warm golden rimlight, big expressive eyes and uplifted wings swoops in with a little rolled parchment invitation tied with a royal blue ribbon and gold seal in its beak, by a chunky golden hanging bell on an old sandstone arch on the right. Behind, a sunlit ancient hilltop town, blue sky, olive trees, red flower pots. Large iconic shapes, cheerful sculpted 2.5D cartoon illustration, painterly Mediterranean afternoon, saturated blue and amber palette. Keep bird face, scroll and bell near center height for a wide crop. Landscape. No text, no letters, no UI, no watermarks, no realism.
+
+Comprobación en producción del 17/12/2026. Se activaron las cuatro fichas anteriores hasta el 21/12/2026 a las 17:17 de Colombia. La publicación #5 quedó activa hasta las 17:18 del mismo día y registró cuatro envíos. Inicio mostró la ficha y el enlace a la publicación #5. La activación del lanzamiento #1 conservó cero envíos a la campana.
+
+## 1.1.4 · Avisos por entrada al juego · R001 · Publicación #6
+
+Desde esta versión, cada entrada con contraseña o con el botón Entrar de la cuenta guardada inicia una visita. Los avisos vigentes se muestran en orden descendente, aunque se hayan cerrado en otra visita. Ver detalle abre la publicación correspondiente o Cómo jugar para el aviso de la guía. La X y la consulta de un detalle cierran ese aviso durante la visita. Volver a Inicio o recargar continúa con los que falten. Los avisos vencidos y pausados quedan fuera de la cola. El registro permanente game_release_seen sigue contando cuentas únicas y la campana recibe un único envío por publicación. El panel y la documentación permiten consultar la vista previa sin registrar cierres.
+
+Verificación de publicación. Cerrar los avisos y recargar Inicio no debe volver a mostrarlos. Volver a entrar sí debe restaurar todos los vigentes sin duplicar notificaciones. Caché de la PWA v85.
+
+Ilustración `imgs/mobile/dispatch-book-v1.webp` con fuente PNG. Prompt de ImageGen
+
+New panoramic 2.4:1 illustration for Camino al Reino, a mobile biblical adventure game's news banner. An inviting big leather-bound blue and gold chronicle book open on a wooden desk, with thick parchment pages depicting a tiny colorful map of ancient Judea, a golden star and a few simple dotted paths, no letters. A red bookmark is dangling. Magnifying glass with chunky wooden handle over one page, small glowing oil lamp beside it. Through the sandstone window a blue Mediterranean lake, olive tree, little biblical hillside village and sailing boat at sunset. Polished bright 2.5D animated cartoon aesthetic, oversized rounded proportions and sculpted shapes, hand painted highlights, saturated teal sky and honey amber sunlight, no realism. Cinematic close-up with the book and magnifying glass prominently framed at center height. No logos, no text, no numbers, no UI, no watermark, no humans.
+
+Comprobación en producción el 17/12/2026. Inicio mostró el aviso #5 pese a su cierre histórico. Ver detalle abrió su publicación y al regresar apareció el #4. Tras activar el registro, se verificó la publicación #6, su enlace, las seis tarjetas activas y cuatro envíos de la versión 1.1.4. Se probó el reingreso con cuenta guardada en una base local aislada.

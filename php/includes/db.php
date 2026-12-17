@@ -2,18 +2,34 @@
 header('Access-Control-Allow-Origin: *');
 header('Access-Control-Allow-Methods: POST, GET, OPTIONS');
 header('Access-Control-Allow-Headers: Content-Type');
-if ($_SERVER['REQUEST_METHOD'] === 'OPTIONS') { exit(0); }
-// Keep the existing XAMPP defaults. The hosting configuration stays out of Git.
-$localFile = __DIR__.'/db.local.php';
-$localDb = is_file($localFile) ? require $localFile : [];
-$servername = getenv('CAR_DB_HOST') ?: ($localDb['host'] ?? 'localhost');
-$username = getenv('CAR_DB_USER') ?: ($localDb['user'] ?? 'root');
-$password = getenv('CAR_DB_PASSWORD') !== false ? getenv('CAR_DB_PASSWORD') : ($localDb['password'] ?? '');
-$dbname = getenv('CAR_DB_NAME') ?: ($localDb['database'] ?? 'camino_al_reino');
-unset($localDb);
+if (($_SERVER['REQUEST_METHOD'] ?? '') === 'OPTIONS') { exit(0); }
+// Each installation supplies its own private configuration. Never select a
+// database from request headers or make a second connection on failure.
 try {
-    $conn = new mysqli($servername, $username, $password, $dbname);
-    if ($conn->connect_errno || !$conn->set_charset('utf8mb4')) throw new RuntimeException();
+    $conn = (static function (): mysqli {
+        $file = __DIR__.'/db.local.php';
+        $config = is_file($file) ? require $file : [];
+        $dev = PHP_SAPI === 'cli' || PHP_SAPI === 'cli-server'
+            || in_array($_SERVER['SERVER_ADDR'] ?? '', ['127.0.0.1', '::1'], true)
+            || (PHP_OS_FAMILY === 'Windows' && is_dir(dirname(__DIR__, 2).'/.git'));
+        if ($dev && !$config && getenv('CAR_DB_HOST') === false) {
+            $config = ['host'=>'localhost', 'database'=>'camino_al_reino', 'user'=>'root', 'password'=>''];
+        }
+        foreach (['host'=>'HOST', 'database'=>'NAME', 'user'=>'USER', 'password'=>'PASSWORD', 'port'=>'PORT'] as $key=>$suffix) {
+            $value = getenv('CAR_DB_'.$suffix);
+            if ($value !== false) $config[$key] = $value;
+        }
+        if (empty($config['host']) || empty($config['database']) || empty($config['user'])
+            || !isset($config['password']) || (!$dev && $config['password']==='')) {
+            throw new RuntimeException('Configuración incompleta');
+        }
+        $port = filter_var($config['port'] ?? 3306, FILTER_VALIDATE_INT, ['options'=>['min_range'=>1,'max_range'=>65535]]);
+        if (!$port) throw new RuntimeException('Puerto inválido');
+        mysqli_report(MYSQLI_REPORT_ERROR | MYSQLI_REPORT_STRICT);
+        $db = new mysqli($config['host'], $config['user'], $config['password'], $config['database'], $port);
+        $db->set_charset('utf8mb4');
+        return $db;
+    })();
 } catch (Throwable $error) {
     http_response_code(503);
     exit('La base de datos no está disponible. Inténtalo de nuevo en un momento.');

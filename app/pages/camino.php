@@ -157,7 +157,7 @@ header_remove('Access-Control-Allow-Origin');
 
 <link rel="stylesheet" href="css/kingdom-mobile.css?v=9">
 
-<link rel="stylesheet" href="css/realm-cartoon.css?v=13">
+<link rel="stylesheet" href="css/realm-cartoon.css?v=14">
 
 <link rel="stylesheet" href="css/adventure-mobile.css?v=1">
 
@@ -178,7 +178,7 @@ header_remove('Access-Control-Allow-Origin');
 <link rel="stylesheet" href="css/wisdom.css?v=1">
 <link rel="stylesheet" href="css/level-entry.css?v=1">
 <script src="js/level-entry.js?v=1" defer></script>
-<?php if($isLoggedIn&&!$campaignPreview): ?><meta name="story-token" content="<?= identity_csrf() ?>"><link rel="stylesheet" href="css/stories.css?v=4"><script defer src="js/stories.js?v=5"></script><?php endif; ?>
+<?php if($isLoggedIn&&!$campaignPreview): ?><meta name="story-token" content="<?= identity_csrf() ?>"><link rel="stylesheet" href="css/stories.css?v=4"><script defer src="js/stories.js?v=7"></script><?php endif; ?>
 </head>
 
 <body class="kingdom-page kingdom-map kingdom-saga game-shared-page<?= $campaign['opening']?' campaign-arrival':'' ?><?= $campaignPreview?' campaign-preview':'' ?>">
@@ -377,9 +377,9 @@ header_remove('Access-Control-Allow-Origin');
 <script src="js/saga/view.js?v=8" defer></script>
 
 <script id="campaign-data" type="application/json"><?= json_encode($campaign,JSON_HEX_TAG|JSON_HEX_AMP|JSON_UNESCAPED_UNICODE|JSON_THROW_ON_ERROR) ?></script>
-<?php if($campaign['opening'] || $campaign['guides']): ?><script src="js/saga/voice.js?v=5" defer></script><?php endif; ?>
+<?php if($campaign['opening'] || $campaign['guides']): ?><script src="js/saga/voice.js?v=6" defer></script><?php endif; ?>
 <script src="js/saga/campaign.js?v=6" defer></script>
-<?php if($campaign['guides']): ?><script src="js/saga/peregrino.js?v=2" defer></script><?php endif; ?>
+<?php if($campaign['guides']): ?><script src="js/saga/peregrino.js?v=3" defer></script><?php endif; ?>
 <script src="js/saga/controller.js?v=20" defer></script>
 
 </body>

@@ -1,0 +1,48 @@
+.kingdom-adventure #question-area.gt-practice{padding-bottom:calc(110px + env(safe-area-inset-bottom));gap:7px}
+@media(max-height:700px){
+.kingdom-adventure #question-area.gt-practice #options-container .adventure-answer-btn{min-height:34px;padding-block:2px;font-size:13px}
+.kingdom-adventure #question-area.gt-practice .adventure-question-card{padding:7px}
+.kingdom-adventure #question-area.gt-practice .adventure-question-text{font-size:15px}
+}
+dialog.car-tour{position:fixed;inset:0;margin:0;box-sizing:border-box;width:100%;height:100%;max-width:none;max-height:none;overflow:hidden;background:none;border:0;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom);font:700 15px/1.35 system-ui,sans-serif;color:#133b5b;animation:gt-in .24s ease-out}
+.car-tour::backdrop{background:transparent}
+.car-tour.gt-leave{transition:opacity .17s;opacity:0}
+.car-tour [hidden]{display:none!important}
+.gt-focus{position:absolute;border:3px solid #fff8af;box-sizing:border-box;border-radius:21px;box-shadow:0 0 0 100vmax #031a35b8,0 0 18px #ffe37b,inset 0 0 9px #ffc84280;transition:all .28s cubic-bezier(.2,.74,.24,1)}
+.gt-focus:before,.gt-focus i{content:"";position:absolute;inset:-4px;border-radius:inherit;box-shadow:0 0 12px 3px #ffc44a;animation:gt-pulse 1.5s ease-in-out infinite alternate}
+.gt-focus i{inset:auto;border:2px solid gold;background:#ffd35540;border-radius:12px;transition:left .3s}
+.gt-focus[hidden]+.gt-card{box-shadow:0 0 0 100vmax #031a35bb}
+.gt-tappable{cursor:pointer}
+.gt-card{position:absolute;left:50%;transform:translateX(-50%);transition:top .24s ease;box-sizing:border-box;width:min(94%,407px);border:2px solid #ffda81;border-radius:23px;padding:12px 12px 10px;background:linear-gradient(165deg,#fffef7,#ffedc8);box-shadow:inset 0 2px white,0 4px #bb7431,0 10px 24px #0419386b;text-align:left}
+.gt-focus:not([hidden])+.gt-card:before{position:absolute;content:"";left:var(--tip);top:-8px;width:15px;height:15px;background:#fffaf0;transform:rotate(45deg);border:solid #ffda81;border-width:2px 0 0 2px}
+.gt-focus:not([hidden])+.gt-card[data-side=above]:before{top:auto;bottom:-8px;transform:rotate(225deg);background:#ffedc8}
+.gt-body{display:grid;grid-template-columns:clamp(56px,20vw,83px) 1fr;gap:6px;align-items:center}
+.gt-actor{position:relative;aspect-ratio:320/440;filter:drop-shadow(0 4px 3px #67360f36);transform-origin:bottom}
+.gt-actor>*{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.gt-card[data-pose=point] .gt-actor{rotate:6deg}
+.gt-card[data-pose=cheer] .gt-actor{scale:1.12}
+.speaking .gt-card:not([data-animation=still]) .gt-actor{animation:gt-talk .65s ease-in-out infinite alternate}
+.gt-card[data-animation=still] canvas{display:none}
+.gt-card[data-animation=still] .gt-actor img[hidden]{display:block!important}
+.gt-script{min-width:0}
+.gt-script header,.gt-card footer{display:flex;align-items:center;gap:6px;justify-content:space-between}
+.gt-script header b{font-size:16px;color:#08558b}
+.gt-script header span{color:#8b5517;font-size:12px}
+.gt-script p{margin:4px 0 0;max-height:min(35dvh,max(45px,var(--room) - 111px));font:600 clamp(13px,3.6vw,15px)/1.36 system-ui,sans-serif;color:#173c59;overflow:auto;overflow-wrap:anywhere}
+.gt-card footer{margin:9px 0 5px}
+.gt-card button,.gt-help button{background:#145a92;border-radius:14px;border:1px solid #fff2c8;font:800 14px system-ui;color:white;min-height:41px;min-width:42px;padding:4px 10px;cursor:pointer;box-shadow:0 3px #063e69}
+.gt-card .gt-repeat{font-size:22px}
+.gt-card .gt-skip{color:#22577d;background:transparent;border:none;box-shadow:none}
+.gt-card .gt-go{background:linear-gradient(#ffe687,#ffb82f);color:#633509;flex:1;box-shadow:0 3px #b26a10}
+.gt-card progress{display:block;accent-color:#168bc4;height:5px;width:96%;margin:9px auto 0}
+.gt-help{box-sizing:border-box;background:#fff4db;color:#164566;width:min(94%,426px);padding:18px;border-radius:24px;border:2px solid #ffc465;max-height:82dvh;margin:auto;overscroll-behavior:contain}
+.gt-help::backdrop{background:#041d3acc}
+.gt-help form{float:right}
+.gt-help>button{display:block;width:100%;text-align:left;margin-bottom:7px}
+.gt-help h2,.gt-help h3{margin:12px 0}
+button.game-release-link{width:100%;cursor:pointer}
+@keyframes gt-talk{to{transform:translateY(-3px) rotate(-2deg)}}
+@keyframes gt-in{from{opacity:0}}
+@keyframes gt-pulse{to{opacity:.42}}
+@media(max-height:500px){.gt-body{grid-template-columns:44px 1fr}.gt-card{padding:6px 10px}.gt-card footer{margin:3px 0}.gt-script p{font-size:13px}}
+@media(prefers-reduced-motion:reduce){.car-tour,.car-tour *,.car-tour *:before{transition:none!important;animation:none!important}}

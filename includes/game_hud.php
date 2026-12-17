@@ -84,8 +84,9 @@ $gameHudActive = in_array($gameHudActive, ['camino', 'profile', 'home', 'ranking
 <link rel="stylesheet" href="<?= $gameHudPrefix ?>css/discipline.css?v=2">
 <script src="<?= $gameHudPrefix ?>js/discipline.js?v=2" defer></script>
 <script src="<?= $gameHudPrefix ?>js/game-dialog.js?v=3" defer></script>
-<script src="<?= $gameHudPrefix ?>js/game-hud.js?v=18" defer></script>
+<script src="<?= $gameHudPrefix ?>js/game-hud.js?v=19" defer></script>
 <link rel="stylesheet" href="<?= $gameHudPrefix ?>css/progression.css?v=5">
 <?php if(empty($campaignPreview)&&!empty($_SESSION['user_id'])): ?>
+<?php if(empty($isDemoMode)&&empty($_SESSION['campaign_test_user'])) include __DIR__.'/guide-hud.php'; ?>
 <script src="<?= $gameHudPrefix ?>js/progression.js?v=5" data-base="<?= $gameHudPrefix ?>" data-token="<?=identity_csrf()?>" defer></script>
 <?php endif; ?>

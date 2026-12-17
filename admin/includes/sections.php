@@ -2,7 +2,7 @@
 $adminSections = [
     'cinematics' => ['Introducciones y cinemáticas', 'Configura la llegada a Génesis y el paso a Mateo.', 'path', 'AJUSTES'],
     'stories' => ['Estudio Narrativo', 'Edita las historias, voces y ayudas del Camino.', '../stories/studio', 'AJUSTES'],
-    'guides' => ['Tutoriales y guía de Peregrino', 'Prueba la narración, el cayado y el enfoque en el mapa real.', 'bible', 'AJUSTES'],
+    'guides' => ['Estudio de tutoriales', 'Edita los guiones, prepara las voces y ensaya las guías.', 'bible', 'AJUSTES'],
     'tesoros' => ['Estudio de Tesoros', 'Llaves, premios, probabilidades y laboratorio.', 'ranking', 'ESTUDIO'],
     'design-studio' => ['Estudio de diseño', 'Game UI Kit, recursos y animaciones reales del reino.', 'home-logo', 'ESTUDIO'],
     'victory-preview' => ['Laboratorio de victoria', 'Reacciones, estrellas, diálogos y estados del resultado.', 'ranking', 'ESTUDIO'],

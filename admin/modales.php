@@ -8,6 +8,26 @@ require_once '../includes/modales.php';
 auth_require_admin($conn, '../index.php');
 
 modales_ensure_schema($conn);
+require_once __DIR__.'/includes/release_windows.php';
+$csrf=identity_csrf();
+if ($_SERVER['REQUEST_METHOD']==='POST' && !hash_equals($csrf,(string)($_SERVER['HTTP_X_CSRF_TOKEN']??$_POST['csrf']??''))) {
+    http_response_code(403);
+    exit('Recarga el panel para renovar la sesión.');
+}
+$releases=car_releases();
+release_schema($conn);
+if ($_SERVER['REQUEST_METHOD']==='POST' && ($_POST['action']??'')==='release_window') {
+    try {
+        $_SESSION['notice_flash']=notice_update($conn,$releases,$_POST);
+    } catch (InvalidArgumentException $e) {
+        $_SESSION['notice_flash']=$e->getMessage();
+    } catch (Throwable $e) {
+        error_log('Error de vigencia de avisos '.$e->getCode());
+        $_SESSION['notice_flash']='No se pudo guardar. Revisa la vigencia y vuelve a intentarlo.';
+    }
+    header('Location: modales#publicaciones',true,303);
+    exit;
+}
 
 // Endpoint JSON para guardar modal desde el diseñador integrado
 if ($_SERVER['REQUEST_METHOD'] === 'POST' && strpos($_SERVER['CONTENT_TYPE'] ?? '', 'application/json') !== false) {
@@ -62,23 +82,23 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && strpos($_SERVER['CONTENT_TYPE'] ?? 
     }
 }
 
-if (isset($_GET['delete'])) {
-    $id = (int)$_GET['delete'];
+if (isset($_POST['delete'])) {
+    $id = (int)$_POST['delete'];
     $stmt = $conn->prepare("DELETE FROM modales_globales WHERE id = ? LIMIT 1");
     $stmt->bind_param("i", $id);
     $stmt->execute();
     $stmt->close();
-    header('Location: modales');
+    header('Location: modales#manuales');
     exit();
 }
 
-if (isset($_GET['toggle'])) {
-    $id = (int)$_GET['toggle'];
+if (isset($_POST['toggle'])) {
+    $id = (int)$_POST['toggle'];
     $stmt = $conn->prepare("UPDATE modales_globales SET activo = NOT activo WHERE id = ?");
     $stmt->bind_param("i", $id);
     $stmt->execute();
     $stmt->close();
-    header('Location: modales');
+    header('Location: modales#manuales');
     exit();
 }
 
@@ -117,7 +137,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['action']) && $_POST['
         $stmt->execute();
         $stmt->close();
     }
-    header('Location: modales');
+    header('Location: modales#manuales');
     exit();
 }
 
@@ -148,7 +168,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['action']) && $_POST['
         $stmt->execute();
         $stmt->close();
     }
-    header('Location: modales');
+    header('Location: modales#manuales');
     exit();
 }
 
@@ -186,7 +206,7 @@ if (isset($_GET['edit'])) {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <title>Modales Globales — Administración</title>
+    <title>Avisos y mensajes · Administración</title>
     <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
@@ -459,6 +479,8 @@ if (isset($_GET['edit'])) {
     }
     </style>
     <link rel="stylesheet" href="css/admin-shell.css?v=2">
+    <link rel="stylesheet" href="../css/release-dialog.css?v=2">
+    <link rel="stylesheet" href="css/release-board.css?v=1">
 </head>
 
 <body class="admin-app" data-admin-page="modales">
@@ -467,7 +489,7 @@ if (isset($_GET['edit'])) {
         <div id="content">
             <nav class="top-navbar"><button type="button" class="admin-menu-toggle" aria-controls="sidebar"
                     aria-expanded="false" aria-label="Abrir menú"><span aria-hidden="true">☰</span></button>
-                <h1 class="h4 mb-0">Centro de Modales y Mensajes</h1>
+                <h1 class="h4 mb-0">Avisos y mensajes</h1>
                 <div class="d-flex gap-2">
                     <button class="btn btn-outline-light btn-sm rounded-pill px-3"
                         onclick="openScheduledMessagesModal()"><i class="fas fa-clock me-2"></i>Programados</button>
@@ -477,14 +499,16 @@ if (isset($_GET['edit'])) {
             </nav>
             <?php include __DIR__.'/includes/toolbar.php'; ?>
             <div class="main-container" id="admin-workspace" tabindex="-1">
-                <div class="cardx mb-3">
-                    <h5 class="mb-1">Modales Globales vinculados a eventos</h5>
-                    <small class="text-secondary">Gestiona modales del sistema y su conexión con eventos.</small>
+                <?php require __DIR__.'/includes/release_board.php'; ?>
+                <div class="cardx mb-3" id="manuales">
+                    <h5 class="mb-1">Avisos manuales y eventos</h5>
+                    <small class="text-secondary">Aquí aparecen los comunicados que guardes como modal global.</small>
                 </div>
                 <?php if ($editModal): ?>
                 <div class="cardx mb-3">
                     <h6 class="mb-3">Editar modal #<?= (int)$editModal['id'] ?></h6>
                     <form method="post" class="row g-2">
+                        <input type="hidden" name="csrf" value="<?= $csrf ?>">
                         <input type="hidden" name="action" value="editar_modal">
                         <input type="hidden" name="id" value="<?= (int)$editModal['id'] ?>">
                         <div class="col-md-4"><input required class="form-control" name="titulo"
@@ -580,11 +604,13 @@ if (isset($_GET['edit'])) {
                                     </td>
                                     <td class="d-flex gap-1 flex-wrap">
                                         <a class="btn btn-sm btn-outline-info"
-                                            href="?edit=<?= (int)$m['id'] ?>">Editar</a>
-                                        <a class="btn btn-sm btn-outline-danger" href="?delete=<?= (int)$m['id'] ?>"
-                                            onclick="return confirm('¿Eliminar este modal?')">Eliminar</a>
-                                        <a class="btn btn-sm btn-outline-light"
-                                            href="?toggle=<?= (int)$m['id'] ?>"><?= (int)$m['activo'] === 1 ? 'Desactivar' : 'Activar' ?></a>
+                                            href="?edit=<?= (int)$m['id'] ?>#manuales">Editar</a>
+                                        <form method="post">
+                                            <input type="hidden" name="csrf" value="<?= $csrf ?>">
+                                            <button class="btn btn-sm btn-outline-danger" name="delete" value="<?= (int)$m['id'] ?>"
+                                                onclick="return confirm('¿Eliminar este modal?')">Eliminar</button>
+                                            <button class="btn btn-sm btn-outline-light" name="toggle" value="<?= (int)$m['id'] ?>"><?= (int)$m['activo'] === 1 ? 'Desactivar' : 'Activar' ?></button>
+                                        </form>
                                     </td>
                                 </tr>
                                 <?php endforeach; ?>
@@ -960,7 +986,7 @@ if (isset($_GET['edit'])) {
                     const saveResp = await fetch('modales.php', {
                         method: 'POST',
                         headers: {
-                            'Content-Type': 'application/json'
+                            'Content-Type': 'application/json','X-CSRF-Token': <?=json_encode($csrf)?>
                         },
                         body: JSON.stringify({
                             action: 'crear_modal_desde_designer',
@@ -1051,7 +1077,7 @@ if (isset($_GET['edit'])) {
         document.getElementById('scheduledMessagesModal').style.display = 'none';
     }
     </script>
-    <script src="js/admin-shell.js?v=2" defer></script>
+    <script src="js/admin-shell.js?v=3" defer></script>
     <script src="js/admin-phone-preview.js?v=2" defer></script>
 </body>
 

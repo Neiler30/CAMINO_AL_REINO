@@ -14,7 +14,7 @@ if(!identity_valid_id($pid)){header('Location: usuarios');exit;}
 <link rel="stylesheet" href="css/player-center.css?v=1">
 <script defer src="js/admin-shell.js?v=2"></script>
 <link rel="stylesheet" href="css/discipline.css?v=1"><script defer src="js/discipline.js?v=2"></script>
-<script defer src="js/player-center.js?v=5"></script>
+<script defer src="js/player-center.js?v=6"></script>
 </head><body class="admin-app" data-admin-page="jugador">
 <div class="wrapper"><?php include __DIR__.'/includes/navigation.php';?><div id="content">
 <nav class="top-navbar"><button type="button" class="admin-menu-toggle" aria-label="Abrir menú" aria-controls="sidebar" aria-expanded="false">☰</button><a class="page-title" href="usuarios">‹ Jugadores</a><?php include_once __DIR__.'/includes/vibeswitch-widget.php';?></nav>

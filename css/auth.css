@@ -68,7 +68,10 @@
 @media(prefers-reduced-motion:reduce){.auth-page .game-hud-panel,.auth-page .game-hud-overlay{transition:none}}
 
 .auth-card .card-foot a { display:inline-flex; align-items:center; min-height:44px; padding:0 4px; font-size:12px }
-@media (display-mode: standalone), (display-mode: fullscreen) { .auth-get-app { display:none } }
+.auth-card .auth-links { display:flex; align-items:center; justify-content:center; flex-wrap:wrap; gap:6px 12px; margin-top:12px; padding-top:6px }
+.auth-card .auth-links a.auth-get-app { gap:6px; padding:0 13px; background:linear-gradient(#1885cb,#085292); color:white; border:2px solid #9bdcf8; border-radius:16px; text-decoration:none; font-size:13px; box-shadow:0 3px #063561; text-shadow:0 1px #033057 }
+.auth-card .auth-links .auth-get-app:active { transform:translateY(2px); box-shadow:0 1px #063561 }
+@media (display-mode: standalone) { .auth-card .auth-links a.auth-get-app { display:none } }
 
 
 /* Return to the adventure. Keep the hero and the logo independent of the actions. */

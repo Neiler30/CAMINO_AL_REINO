@@ -5,6 +5,7 @@ return [
     'registro' => 'register',
     'salir' => 'logout',
     'info' => 'info',
+    'documentacion' => 'documentation',
     'descarga' => 'descarga',
     'inicio' => 'home',
     'camino' => 'camino',

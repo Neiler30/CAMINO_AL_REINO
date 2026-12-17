@@ -1,6 +1,7 @@
 <?php
 declare(strict_types=1);
 require_once __DIR__.'/auth.php';
+require_once __DIR__.'/guide_editions.php';
 require_once __DIR__.'/player_identity.php';
 require_once __DIR__.'/characters.php';
 
@@ -116,11 +117,11 @@ function campaign_settings(mysqli $db): array {
     return $settings;
 }
 function campaign_states(mysqli $db,int $uid): array {
-    $stmt=$db->prepare('SELECT cue,status,step,generation FROM campaign_onboarding WHERE user_id=?');
+    $stmt=$db->prepare('SELECT cue,status,step,generation,updated_at FROM campaign_onboarding WHERE user_id=?');
     $stmt->execute([$uid]);
     $result=[];
     foreach($stmt->get_result() as $row) {
-        $result[$row['cue']]=['status'=>$row['status'],'step'=>(int)$row['step'],'generation'=>(int)$row['generation']];
+        $result[$row['cue']]=['status'=>$row['status'],'step'=>(int)$row['step'],'generation'=>(int)$row['generation'],'updated'=>$row['updated_at']];
     }
     return $result;
 }
@@ -193,6 +194,20 @@ function campaign_context(mysqli $db,array $player,int $uid,string $guide,array 
         $play->execute([$uid]);
         $crossing=$play->affected_rows===1;
     }
+    $live=tour_live($db);
+    if($preview!=='voice'&&isset($live['opening'])){
+        if(!$preview&&!$live['opening']['active'])$opening=false;
+        foreach($settings['opening']['lines'] as &$line)tour_overlay_line($line,$live['opening'],$settings['opening']['actor']['id']);
+        unset($line);
+    }
+    foreach($queue as $i=>&$item){
+        $edition=$live[$item['stateKey']]??null;
+        if(!$edition)continue;
+        if(!$preview&&!$edition['active'])unset($queue[$i]);
+        else tour_overlay_line($item,$edition,$item['actor']['id']);
+    }
+    unset($item);
+    $queue=array_values($queue);
     return ['settings'=>$settings,'states'=>$states,'opening'=>$opening,'playCrossing'=>$crossing,'guides'=>$queue,
         // Only an authenticated preview POST may redirect back to administration.
         // Session rehearsals inside the game stay playable but never save cues.
@@ -208,15 +223,19 @@ function campaign_record(mysqli $db,int $uid,array $input): array {
     $step=$input['step']??0;
     $generation=$input['generation']??0;
     $cfg=campaign_settings($db);
-    if (!in_array($cue,['opening',...array_keys(campaign_guides())],true) ||
+    $context=is_string($cue)&&isset(tour_definitions()[$cue]);
+    $tour=$context?(tour_live($db)[$cue]??tour_definitions()[$cue]):[];
+    $limit=$context?count(array_filter($tour['steps'],fn($s)=>$s['active']??true)):($cue==='opening'?count($cfg['opening']['lines']):1);
+    if ((!$context&&!in_array($cue,['opening',...array_keys(campaign_guides())],true)) ||
+        ($context&&(!tour_active($cfg,$cue,$tour)||($status==='skipped'&&(!$cfg['flags']['skip']||!($tour['skip']??true))))) ||
         !in_array($status,['in_progress','completed','skipped'],true) ||
-        !is_int($step) || $step<0 || $step>=($cue==='opening'?count($cfg['opening']['lines']):1) ||
+        !is_int($step) || $step<0 || $step>=$limit ||
         !is_int($generation) || $generation<0 ||
         ($cue==='opening' && $status==='skipped' && !$cfg['flags']['skip'])) {
         throw new InvalidArgumentException('Estado no válido.');
     }
     if (!$cfg['flags'][$cue==='opening'?'opening':'tutorials']) return [];
-    if ($cue!=='opening'&&!$cfg['guides'][$cue])return [];
+    if (!$context&&$cue!=='opening'&&!$cfg['guides'][$cue])return [];
     $db->begin_transaction();
     try {
         $db->prepare('INSERT IGNORE INTO campaign_onboarding(user_id,cue) VALUES(?,?)')->execute([$uid,$cue]);
@@ -232,7 +251,7 @@ function campaign_record(mysqli $db,int $uid,array $input): array {
     }
 }
 function campaign_reset(mysqli $db,int $uid,string $cue): void {
-    if (!in_array($cue,['opening',...array_keys(campaign_guides())],true)) throw new InvalidArgumentException('Acción desconocida.');
+    if (!isset(tour_definitions()[$cue])&&!in_array($cue,['opening',...array_keys(campaign_guides())],true)) throw new InvalidArgumentException('Acción desconocida.');
     $db->prepare("INSERT INTO campaign_onboarding(user_id,cue,generation) VALUES(?,?,1)
         ON DUPLICATE KEY UPDATE status='not_started',step=0,generation=generation+1")->execute([$uid,$cue]);
 }
@@ -271,7 +290,9 @@ function campaign_save_settings(mysqli $db,array $post): void {
     }
     foreach(['greeting','previewGreeting','message','previewMessage'] as $key)
         $cfg['crossing'][$key]=$plain($post['crossing'][$key]??null,str_ends_with(strtolower($key),'greeting')?32:54);
-    $cfg['guides']=campaign_settings($db)['guides'];
+    $current=campaign_settings($db);
+    $cfg['guides']=$current['guides'];
+    $cfg['tutorialsForAll']=$current['tutorialsForAll']??false;
     campaign_publish($db,$cfg,(int)($post['revision']??0));
 }
 function campaign_publish(mysqli $db,array $cfg,int $revision): void {

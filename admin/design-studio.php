@@ -4,6 +4,7 @@ require_once __DIR__.'/../php/includes/characters.php';
 require_once __DIR__.'/../php/includes/ranks.php';
 require_once __DIR__.'/../php/includes/achievements.php';
 require_once __DIR__.'/../php/includes/discipline.php';
+require_once __DIR__.'/../php/includes/release_notifications.php';
 $cast=character_catalog();
 $assets=[];$root=realpath(__DIR__.'/../imgs/mobile');foreach(new RecursiveIteratorIterator(new RecursiveDirectoryIterator($root,FilesystemIterator::SKIP_DOTS)) as $file){if(!in_array(strtolower($file->getExtension()),['webp','png','jpg','svg']))continue;$path='imgs/mobile/'.str_replace('\\','/',substr($file->getPathname(),strlen($root)+1));$size=@getimagesize($file->getPathname());$assets[]=['path'=>$path,'name'=>$file->getBasename(),'category'=>explode('/',substr($path,12))[0],'format'=>$file->getExtension(),'width'=>$size[0]??0,'height'=>$size[1]??0,'bytes'=>$file->getSize()];}
 ?>
@@ -39,6 +40,7 @@ $assets=[];$root=realpath(__DIR__.'/../imgs/mobile');foreach(new RecursiveIterat
                         <h1>Game UI Kit</h1>
                         <p>Una aventura bíblica. Un mismo lenguaje visual.</p><a href="characters">Gestionar la
                             colección →</a>
+                        <a href="#publicaciones">Novedades y estado de envío →</a>
                     </div>
                 </header>
                 <nav class="studio-tabs"><a href="#principles">Dirección artística</a><a
@@ -46,6 +48,33 @@ $assets=[];$root=realpath(__DIR__.'/../imgs/mobile');foreach(new RecursiveIterat
                         href="#cinema">Voces y cinemáticas</a><a href="#studio-stories">Encuentros V2</a><a href="#wisdom">Sabiduría</a><a
                         href="#production">Contenido bíblico</a><a href="#assets">Assets</a><a
                         href="#patterns">Pantallas</a></nav>
+                <section id="publicaciones" class="pc">
+                    <?php
+                    $publication = car_current_release();
+                    $delivery = release_delivery_enabled();
+                    $status = $delivery ? 'Pendiente de la primera visita al juego.' : 'Envíos desactivados en este entorno.';
+                    if (!$publication['id']) $status = 'Revisa el archivo de versiones.';
+                    elseif ($publication['id'] === 1) $status = 'Historial del lanzamiento. Sin envíos retroactivos.';
+                    elseif ($delivery) {
+                        try {
+                            $receipt = $conn->prepare('SELECT recipients, (SELECT COUNT(*) FROM game_release_seen WHERE release_id=?) AS seen FROM game_release_log WHERE release_id=?');
+                            $receipt->execute([$publication['id'], $publication['id']]);
+                            if ($row = $receipt->get_result()->fetch_assoc()) {
+                                $status = (int)$row['recipients'].' notificaciones enviadas · '.(int)$row['seen'].' avisos cerrados.';
+                            }
+                        } catch (mysqli_sql_exception $e) {
+                            if ($e->getCode() !== 1146) $status = 'No se pudo consultar la entrega.';
+                        }
+                    }
+                    ?>
+                    <div class="pc-banner">
+                        <img src="../imgs/mobile/icons/bible-v1.webp" alt="">
+                        <div><small>PUBLICACIÓN #<?= $publication['id'] ?> · v<?= CAR_VERSION ?> · <?= car_revision($publication['revision']) ?></small>
+                            <h2>Avisos del Reino</h2>
+                            <p><?= htmlspecialchars($status, ENT_QUOTES, 'UTF-8') ?></p></div>
+                        <a class="pc-btn gold" href="../documentacion#publicacion-<?= $publication['id'] ?>">Vista previa</a>
+                    </div>
+                </section>
                 <section id="principles">
                     <h2>El lenguaje del Reino</h2>
                     <p>Cartoon animado, juvenil y familiar. Cabezas expresivas, siluetas claras y volúmenes redondeados.
@@ -370,7 +399,15 @@ $assets=[];$root=realpath(__DIR__.'/../imgs/mobile');foreach(new RecursiveIterat
                                 texto. El jugador puede omitir la guía o abrir la ficha del nivel iluminado. Cada cuenta
                                 guarda ambas decisiones por separado. Las muestras del panel vuelven a Administración.
                             </p>
-                            <a href="guides">Probar las dos guías y ajustar su voz →</a>
+                            <a href="guides">Ensayar las guías y ajustar su voz →</a>
+                        </article>
+                        <article>
+                            <h3>Tutorial Spotlight · Guías V2</h3>
+                            <img loading="lazy" src="media/guide-lab/320-home-1.jpg" alt="Inicio de ensayo" width="104">
+                            <p>El registro de objetivos enlaza cada guion con un control real. El foco dorado acompaña al diálogo, al guía animado y al indicador de progreso. Continuar, omitir y repetir voz respetan el movimiento reducido.</p>
+                            <a href="guides">Alcance para todos los jugadores, editor, carga MP3 y laboratorio</a>
+                            <p>Las voces se guardan por fragmento y narrador. Las ediciones publicadas conservan la anterior. Cada jugador guarda el último paso de su recorrido.</p>
+                            <a href="stories#voces">Encuentros y reacciones en el Estudio Narrativo</a>
                         </article>
                         <article>
                             <h3>Entrada al nivel</h3><img loading="lazy" width="84"

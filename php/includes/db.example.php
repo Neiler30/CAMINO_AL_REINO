@@ -1,8 +1,10 @@
 <?php
-// Copy to db.local.php on the server only. Environment variables have priority.
+// Copia este archivo como db.local.php solo en el servidor correspondiente.
+// XAMPP local funciona sin esta copia. CAR_DB_* tiene prioridad.
 return [
-    'host' => 'localhost',
-    'database' => 'camino_al_reino',
-    'user' => 'usuario_del_hosting',
-    'password' => 'cambiar_en_el_servidor',
+    'host' => 'servidor_mysql_del_hosting',
+    'port' => 3306,
+    'database' => 'nombre_completo_con_prefijo',
+    'user' => 'usuario_mysql_del_hosting',
+    'password' => '',
 ];

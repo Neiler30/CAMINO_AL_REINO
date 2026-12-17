@@ -22,8 +22,8 @@ function identity_public_id(mysqli $conn, int $id): ?string {
 }
 function identity_target_id(mysqli $conn, array $data, string $key='target_player_id'): int { return identity_internal_id($conn,$data[$key]??null); }
 
-/** UNIQUE indexes + append-only registry triggers arbitrate concurrent collisions. */
-function identity_create_user(mysqli $conn, string $name, string $email, string $hash, string $sex='masculino', string $avatar='peregrino', array $stats=[], ?callable $generator=null): array {
+/** Uniqueness is enforced by both tables even on hosts without triggers. */
+function identity_create_user(mysqli $conn, string $name, string $email, string $hash, string $sex='masculino', string $avatar='peregrino', array $stats=[], ?callable $generator=null, bool $inTransaction=false): array {
     $name=identity_name($name);$email=identity_email($email);
     if($error=identity_name_error($name))throw new InvalidArgumentException($error);
     if(!identity_email_valid($email))throw new InvalidArgumentException('Escribe un correo electrónico válido.');
@@ -34,11 +34,25 @@ function identity_create_user(mysqli $conn, string $name, string $email, string 
         $publicId=$generator ? $generator() : identity_new_id();
         if(!identity_valid_id($publicId))throw new InvalidArgumentException('Formato de ID no válido.');
         $q=$conn->prepare('INSERT INTO users(username,email,password,sexo,avatar,level,points,xp,player_id) VALUES(?,?,?,?,?,?,?,?,?)');
+        if ($inTransaction) $conn->savepoint('car_register');
+        else $conn->begin_transaction();
         try {
             $q->bind_param('sssssiiis',$name,$email,$hash,$sex,$avatar,$level,$points,$xp,$publicId);$q->execute();
-            return ['id'=>(int)$conn->insert_id,'player_id'=>$publicId,'username'=>$name,'email'=>$email,'is_admin'=>0,'level'=>$level,'points'=>$points,'avatar'=>$avatar];
-        } catch(mysqli_sql_exception $e){
-            if($e->getCode()!==1062)throw $e;
+            $id = (int)$q->insert_id;
+            // A local AFTER INSERT trigger may already have reserved this exact pair.
+            $reserved = $conn->prepare('SELECT internal_user_id FROM player_id_registry WHERE player_id=?');
+            $reserved->execute([$publicId]);
+            $owner = $reserved->get_result()->fetch_row();
+            if (!$owner || (int)$owner[0] !== $id) {
+                $conn->prepare('INSERT INTO player_id_registry(player_id,internal_user_id) VALUES(?,?)')->execute([$publicId,$id]);
+            }
+            if ($inTransaction) $conn->release_savepoint('car_register');
+            else $conn->commit();
+            return ['id'=>$id,'player_id'=>$publicId,'username'=>$name,'email'=>$email,'is_admin'=>0,'level'=>$level,'points'=>$points,'avatar'=>$avatar];
+        } catch(Throwable $e){
+            if ($inTransaction) $conn->query('ROLLBACK TO SAVEPOINT car_register');
+            else $conn->rollback();
+            if(!($e instanceof mysqli_sql_exception) || $e->getCode()!==1062)throw $e;
             // Distinguish email collisions from ID collisions; no name uniqueness check.
             $emailQuery=$conn->prepare('SELECT 1 FROM users WHERE email_login=? LIMIT 1');$emailQuery->bind_param('s',$email);$emailQuery->execute();$exists=$emailQuery->get_result()->num_rows>0;$emailQuery->close();
             if($exists)throw new IdentityEmailExists('Ese correo ya tiene una cuenta. Inicia sesión con él.');

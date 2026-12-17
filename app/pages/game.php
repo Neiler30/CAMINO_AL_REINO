@@ -309,7 +309,7 @@ $jsPlayerNames = isset($roomData['room']['players'])
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, interactive-widget=resizes-content">
     <title>Juego - Camino al Reino</title>
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/game-ui.css">
@@ -915,11 +915,11 @@ $jsPlayerNames = isset($roomData['room']['players'])
     </style>
 <link rel="stylesheet" href="css/kingdom-mobile.css?v=9">
 <meta name="theme-color" content="#153d53">
-<link rel="stylesheet" href="css/realm-cartoon.css?v=13">
-<?php if ($section === 'game' && $modo === 'aventura'): ?><link rel="stylesheet" href="css/adventure-mobile.css?v=1"><meta name="story-token" content="<?= identity_csrf() ?>"><link rel="stylesheet" href="css/stories.css?v=4"><script defer src="js/stories.js?v=5"></script><link rel="stylesheet" href="css/wisdom.css?v=1"><script defer src="js/wisdom.js?v=1"></script><?php endif; ?>
+<link rel="stylesheet" href="css/realm-cartoon.css?v=14">
+<?php if ($section === 'game' && $modo === 'aventura'): ?><link rel="stylesheet" href="css/adventure-mobile.css?v=1"><meta name="story-token" content="<?= identity_csrf() ?>"><link rel="stylesheet" href="css/stories.css?v=4"><script defer src="js/stories.js?v=7"></script><link rel="stylesheet" href="css/wisdom.css?v=1"><script defer src="js/wisdom.js?v=1"></script><?php endif; ?>
 <link rel="stylesheet" href="css/room-mobile.css?v=1">
-<script src="js/room-presentation.js?v=3" defer></script>
-<link rel="stylesheet" href="css/character-select.css?v=4"><link rel="stylesheet" href="css/victory-results.css?v=5"><script>window.victoryReady=import("./js/victory-results.js?v=7");</script>
+<script src="js/room-presentation.js?v=4" defer></script>
+<link rel="stylesheet" href="css/character-select.css?v=4"><link rel="stylesheet" href="css/victory-results.css?v=5"><script>window.victoryReady=import("./js/victory-results.js?v=8");</script>
 <?php if ($section === 'game' && $modo === 'aventura'): ?><link rel="stylesheet" href="css/level-entry.css?v=1"><?php endif; ?>
 </head>
 
@@ -1454,7 +1454,7 @@ $jsPlayerNames = isset($roomData['room']['players'])
                     </div>
 
                     <script>
-                        document.addEventListener('DOMContentLoaded', function () {
+                        document.addEventListener('DOMContentLoaded', async function () {
                             const level = <?php echo $levelParam; ?>;
                             const ANSWER_FEEDBACK_DELAY_MS = 850;
                             let questions = [], wisdom, aids;
@@ -1479,6 +1479,7 @@ $jsPlayerNames = isset($roomData['room']['players'])
 
                             const lastAttempt=history.state?.storyRun;
                             const resume=performance.getEntriesByType('navigation')[0]?.type==='reload'?lastAttempt:null;
+                            if(level===1&&!resume)await window.CaminoGuide?.first();
                             Stories.api({level,mode:'aventura',resume},'php/api/get_level_questions.php')
                                 .then(async opened => {
                                     if(opened.block){location.replace('camino?descanso='+level);return;}

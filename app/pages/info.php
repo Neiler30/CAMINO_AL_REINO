@@ -49,7 +49,8 @@ require dirname(__DIR__, 2).'/includes/public-page.php';
       </a>
       <?php endforeach ?>
     </nav>
-    <p>Esta es la primera versión jugable de Camino al Reino. El juego sigue en desarrollo y la campaña crecerá hasta cubrir los <?= $campaign['bookCount'] ?> libros de la Biblia.</p>
+    <p>La versión 1.0.0 marcó el primer lanzamiento jugable. El juego sigue en desarrollo y la campaña crecerá hasta cubrir los <?= $campaign['bookCount'] ?> libros de la Biblia.</p>
+    <a class="guide-link" href="documentacion">Guía del juego e historial de versiones ›</a>
   </section>
   <section class="how wrap" id="recorrido">
     <h2>Cómo se juega</h2>

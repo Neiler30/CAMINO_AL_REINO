@@ -16,6 +16,8 @@ if (!$user_id) {
 
 require_once __DIR__.'/../includes/discipline.php';
 ds_sync($conn,(int)$user_id);
+require_once __DIR__.'/../includes/release_notifications.php';
+release_sync($conn);
 // 1) Sincronizar notificaciones de solicitudes de amistad pendientes.
 $sql_sync_friends = "
     INSERT INTO notifications (user_id, type, message, related_id, created_at)
@@ -75,7 +77,10 @@ foreach ($notifications as &$notif) {
     $type = $notif['type'] ?? '';
     $relatedId = (int)($notif['related_id'] ?? 0);
 
-    if(str_starts_with($type,'discipline_')){
+    if ($type === 'game_release') {
+        $notif['extra']['image'] = 'imgs/mobile/icons/bible-v1.webp';
+        $notif['extra']['guide'] = (car_releases()[$relatedId]['destination'] ?? '') === 'guide';
+    } elseif(str_starts_with($type,'discipline_')){
         $image=substr($type,11);
         if(in_array($image,['warning','last','stop','clock','return'],true))$notif['extra']['image']='imgs/mobile/discipline/'.($image==='clock'?'stop':$image).'-v2.webp';
     } elseif ($type === 'friend_request') {

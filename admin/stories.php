@@ -12,12 +12,12 @@ auth_require_admin($conn,'../index.php');$activePage='stories';
 <link rel="stylesheet" href="css/admin-shell.css?v=2">
 <link rel="stylesheet" href="css/admin-workspace.css?v=2">
 <link rel="stylesheet" href="../css/stories.css?v=4">
-<link rel="stylesheet" href="css/stories.css?v=4">
+<link rel="stylesheet" href="css/stories.css?v=7">
 <link rel="stylesheet" href="../css/saga-landmarks.css?v=1">
 <script src="../js/saga/view.js?v=8" defer></script>
 <script src="../js/saga/model-v3.js?v=2" defer></script>
 <script src="../js/stories.js?v=5" defer></script>
-<script src="js/stories.js?v=5" defer></script>
+<script src="js/stories.js?v=7" defer></script>
 </head>
 <body class="admin-app">
 <div class="wrapper"><?php include __DIR__.'/includes/navigation.php';?><div id="content">

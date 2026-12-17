@@ -1,4 +1,5 @@
 <?php
+require_once __DIR__.'/../release.php';
 $page = 'download';
 require dirname(__DIR__, 2).'/includes/public-page.php';
 ?>
@@ -6,10 +7,11 @@ require dirname(__DIR__, 2).'/includes/public-page.php';
   <section class="paper install-card" aria-labelledby="installTitle">
     <img src="imgs/app-192.png" class="app-icon" alt="">
     <h1 id="installTitle">Instala Camino al Reino</h1>
-    <p id="installStatus" role="status">Una vez instalado, toca el icono del juego para iniciar sesión.</p>
-    <button class="btn gold" id="installBtn" hidden type="button"><svg aria-hidden="true"><use href="#download"/></svg>Instalar ahora</button>
-    <div id="instructions">
-      <h2>Cómo instalarlo</h2>
+    <span class="install-version"><img src="imgs/mobile/victory/star-v1.webp" alt="" width="20" height="20">Versión jugable <?= CAR_VERSION ?></span>
+    <p id="installStatus" role="status">Lleva la aventura a tu pantalla de inicio y entra desde el icono del juego.</p>
+    <button class="btn gold" id="installBtn" type="button"><svg aria-hidden="true"><use href="#download"/></svg>Instalar ahora</button>
+    <details id="instructions">
+      <summary>Instalación paso a paso</summary>
       <div class="devices" role="group" aria-label="Dispositivo" hidden>
         <button type="button" aria-controls="android">Android</button>
         <button type="button" aria-controls="ios">iPhone / iPad</button>
@@ -18,9 +20,9 @@ require dirname(__DIR__, 2).'/includes/public-page.php';
       <div id="android">
         <h3>Android</h3>
         <ol>
-          <li>Abre esta página en <b>Chrome</b>.</li>
-          <li>Toca el menú <b>⋮</b> y elige <b>Agregar a la pantalla principal</b>.</li>
-          <li>Selecciona <b>Instalar</b> y confirma.</li>
+          <li>Abre esta página en <b>Chrome</b> o <b>Brave</b>.</li>
+          <li>Toca <b>⋮</b> y elige <b>Instalar aplicación</b> o <b>Agregar a la pantalla principal</b>.</li>
+          <li>Confirma con <b>Instalar</b> y abre el juego desde su icono.</li>
         </ol>
       </div>
       <div id="ios">
@@ -34,12 +36,12 @@ require dirname(__DIR__, 2).'/includes/public-page.php';
       <div id="pc">
         <h3>PC / Mac</h3>
         <ol>
-          <li>Abre esta página en <b>Chrome o Edge</b>.</li>
+          <li>Abre esta página en <b>Chrome, Brave o Edge</b>.</li>
           <li>Pulsa el icono de instalación de la barra de direcciones o busca <b>Instalar Camino al Reino</b> en el menú del navegador.</li>
           <li>Confirma con <b>Instalar</b>.</li>
         </ol>
       </div>
-    </div>
+    </details>
     <small>Necesitas conexión a internet para jugar.</small>
   </section>
 </main>

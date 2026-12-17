@@ -32,7 +32,11 @@ if($_SERVER['REQUEST_METHOD']==='POST'){
             if($saved)identity_start_session($saved);
             else $errors[]='La sesión guardada ha caducado. Entra con tu correo y contraseña.';
         }
-        if(!$errors){header('Location: '.($adminReturn&&auth_is_admin($conn)?'admin/':'inicio'),true,303);exit;}
+        if(!$errors){
+            // A saved account can enter again while the previous PHP session is still alive.
+            unset($_SESSION['release_closed'], $_SESSION['shown_global_modals_user_'.(int)$_SESSION['user_id']]);
+            header('Location: '.($adminReturn&&auth_is_admin($conn)?'admin/':'inicio'),true,303);exit;
+        }
     }else{
         $email=identity_email(is_string($input['email']??null)?$input['email']:'');
         $password=is_string($input['password']??null)?$input['password']:'';

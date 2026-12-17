@@ -8,7 +8,7 @@
 <title><?= $isRegister ? 'Crear cuenta' : 'Entrar' ?> · Camino al Reino</title>
 <link rel="preload" as="image" href="imgs/auth/galilee-v1.webp">
 <link rel="stylesheet" href="css/game-ui.css">
-<link rel="stylesheet" href="css/auth.css?v=10">
+<link rel="stylesheet" href="css/auth.css?v=11">
 </head>
 <body class="auth-page <?= $isRegister ? 'is-register' : '' ?>">
 <div class="world" aria-hidden="true"></div>
@@ -68,9 +68,12 @@ foreach ($actions as $action=>$label): ?>
 </form>
 <?php if ($isRegister): ?><p class="card-foot"><a href="entrar">Volver al inicio de sesión</a></p><?php endif ?>
 <?php endif ?>
-<?php if (!$isRegister): ?><p class="card-foot <?= !empty($returning)?'welcome-info':'' ?>"><a href="info">Sobre el juego</a><span class="auth-get-app"> · <a href="descarga">Instalar juego</a></span></p><?php endif ?>
+<?php if (!$isRegister): ?><div class="card-foot auth-links <?= !empty($returning)?'welcome-info':'' ?>">
+  <a href="info">Sobre el juego</a>
+  <a class="auth-get-app" href="descarga"><svg width="17" height="17" aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" d="M9 2h6v8h4l-7 7-7-7h4zM2 15h3v4h14v-4h3v5q0 2-2 2H4q-2 0-2-2z"/></svg>Instalar juego</a>
+</div><?php endif ?>
 </section>
 </main>
 <?php $authSettingsOnly=true; include __DIR__.'/game-settings-panel.php'; ?>
-<script src="js/audio.js"></script><script src="js/game-hud.js?v=16" defer></script><script src="js/auth-ui.js?v=8"></script>
+<script src="js/audio.js"></script><script src="js/game-hud.js?v=19" defer></script><script src="js/auth-ui.js?v=8"></script>
 </body></html>

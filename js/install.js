@@ -6,7 +6,8 @@
   const buttons = devices.querySelectorAll('button');
   const standalone = window.matchMedia('(display-mode: standalone)');
   let promptEvent = null;
-  let installed = standalone.matches || navigator.standalone === true;
+  let installed = false;
+  let selectedDevice = null;
 
   function select(id) {
     buttons.forEach(button => {
@@ -16,7 +17,10 @@
       button.setAttribute('aria-pressed', String(!panel.hidden));
     });
   }
-  buttons.forEach(button => button.addEventListener('click', () => select(button.getAttribute('aria-controls'))));
+  buttons.forEach(button => button.addEventListener('click', () => {
+    selectedDevice = button.getAttribute('aria-controls');
+    select(selectedDevice);
+  }));
   select('android');
   devices.hidden = false;
 
@@ -25,46 +29,57 @@
     promptEvent = null;
     btn.hidden = steps.hidden = true;
     document.getElementById('installTitle').textContent = '¡Juego instalado!';
-    status.textContent = 'Toca el icono de Camino al Reino en tu dispositivo para abrir la pantalla de inicio de sesión.';
+    status.textContent = 'Abre Camino al Reino desde su icono para iniciar sesión.';
   }
-  if (installed) return showInstalled();
-  if (!window.isSecureContext) {
-    status.textContent = 'Para instalar el juego, abre esta página con HTTPS.';
-    steps.hidden = true;
-    return;
-  }
-
-  function manual() {
-    if (installed || promptEvent) return;
-    status.textContent = 'Elige tu dispositivo y sigue los pasos. Después, abre el juego desde su icono.';
-  }
-  manual();
-  window.addEventListener('pwa-unavailable', manual);
+  if (standalone.matches || navigator.standalone === true) return showInstalled();
   window.addEventListener('appinstalled', showInstalled);
   standalone.addEventListener?.('change', () => { if (standalone.matches) showInstalled(); });
+
+  // El evento nativo puede llegar tarde o no existir. La guía siempre está disponible.
+  function guide() {
+    const ios = /iPhone|iPad|iPod/i.test(navigator.userAgent) ||
+      (/Macintosh/i.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
+    const device = ios ? 'ios' : /Android/i.test(navigator.userAgent) ? 'android' : 'pc';
+    const id = selectedDevice || device;
+    select(id);
+    steps.open = true;
+    status.textContent = id === 'ios'
+      ? 'Usa el botón Compartir de Safari y sigue los pasos de abajo.'
+      : 'Para instalarlo desde el menú de tu navegador, sigue estos pasos.';
+    devices.querySelector('[aria-pressed="true"]').focus({ preventScroll: true });
+    steps.scrollIntoView({ block: 'nearest' });
+  }
+
+  if (!window.isSecureContext) {
+    status.textContent = 'La instalación requiere una conexión HTTPS.';
+    btn.lastChild.textContent = 'Abrir con HTTPS';
+    btn.addEventListener('click', () => { location.protocol = 'https:'; });
+    return;
+  }
   window.addEventListener('beforeinstallprompt', event => {
     if (installed) return;
     event.preventDefault();
     promptEvent = event;
-    btn.hidden = false;
-    status.textContent = 'Instala el juego para abrirlo directamente desde su icono.';
+    status.textContent = 'Pulsa «Instalar ahora» y confirma en tu navegador.';
   });
   btn.addEventListener('click', async () => {
-    if (!promptEvent) return;
+    if (installed || btn.disabled) return;
+    if (!promptEvent) return guide();
     const current = promptEvent;
     promptEvent = null;
     btn.disabled = true;
     try {
       await current.prompt();
       const choice = await current.userChoice;
-      if (!installed && !promptEvent) {
-        if (choice.outcome === 'accepted') status.textContent = 'Instalación solicitada. Revisa el aviso de tu navegador.';
-        else manual();
+      if (installed || promptEvent) return;
+      if (choice.outcome === 'accepted') {
+        status.textContent = 'Instalación solicitada. Revisa el aviso de tu navegador.';
+      } else {
+        status.textContent = 'Instalación cancelada. Puedes volver a intentarlo cuando quieras.';
       }
     } catch {
-      manual();
+      if (!installed) guide();
     } finally {
-      btn.hidden = !promptEvent;
       btn.disabled = false;
     }
   });

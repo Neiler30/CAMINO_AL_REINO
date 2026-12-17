@@ -55,6 +55,17 @@ try{
  st_dismiss($conn,$id,['tip'=>'bag']);
  $do([['type'=>'cue','key'=>'stories_bag']]);
  pc_expect($read()['states']['stories_bag']['status']==='not_started','reactivar tutorial de bolsa');
+ $do([['type'=>'cue','key'=>'home']]);
+ $r=$read();
+ pc_expect($r['narrator']==='peregrina'&&$r['states']['home']['generation']===1,'voz independiente del avatar y reinicio específico');
+ $old=['cue'=>'home','status'=>'completed','step'=>10,'generation'=>0];
+ pc_expect(campaign_record($conn,$id,$old)['status']==='not_started','pestaña anterior no registra el tutorial');
+ $old['generation']=1;
+ pc_expect(campaign_record($conn,$id,$old)['status']==='completed','once pasos de Inicio');
+ $snapshot=pc_user($conn,$id);
+ $do([['type'=>'reset','keys'=>['tutorials']]]);
+ $r=$read();
+ pc_expect($r['states']['home']['status']==='not_started'&&$r['states']['nivel']['generation']===1&&$snapshot===pc_user($conn,$id),'reinicio solo de guías sin cambiar al jugador');
  $reject(fn()=>$do([['type'=>'cue','key'=>'stories_fake']]),'rechazar guía inexistente');
  $finishStory=function()use($conn,$id){
    $script=json_decode(st_one($conn,"SELECT script FROM story_editions WHERE id='arco'")['script'],true);

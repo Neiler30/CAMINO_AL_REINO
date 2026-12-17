@@ -156,12 +156,18 @@ function st_guide(mysqli $db,array $p,array $cfg,string $tip):?array{
  if($tip!=='meeting'&&(!$cfg['aids']||!array_sum(st_bag($db,$uid))))return null;
  $id=campaign_guide_id($db,$uid,$p['sexo']??'',$settings['opening']['guide']);
  $audio="sonidos/dialogos/$id/stories_$tip.mp3";
- return ['tip'=>$tip,'name'=>ucfirst($id),'text'=>st_tips()[$tip],'poster'=>character_asset($id),
+ $edition=tour_live($db)[$cue]??null;
+ if($edition&&!$edition['active'])return null;
+ $v=$edition?tour_source($edition['steps'][0],$id):['text'=>st_tips()[$tip],'src'=>$audio];
+ $audio=$v['src']??'';
+ return ['generation'=>(int)($state['generation']??0),'tip'=>$tip,'name'=>ucfirst($id),'text'=>$v['text'],'poster'=>character_asset($id),
  'audio'=>!empty($settings['flags']['voice'])&&!empty($settings['guides']['voice'])&&is_file(__DIR__.'/../../'.$audio)?$audio:null];
 }
 function st_dismiss(mysqli $db,int $uid,array $d):array{
  st_check(isset(st_tips()[$d['tip']??'']));
- ach_q($db,"INSERT INTO campaign_onboarding(user_id,cue,status) VALUES(?,?,?) ON DUPLICATE KEY UPDATE status=VALUES(status)",[$uid,'stories_'.$d['tip'],!empty($d['skip'])?'skipped':'completed']);
+ $cue='stories_'.$d['tip'];
+ ach_q($db,"INSERT IGNORE INTO campaign_onboarding(user_id,cue) VALUES(?,?)",[$uid,$cue]);
+ ach_q($db,"UPDATE campaign_onboarding SET status=? WHERE user_id=? AND cue=? AND generation=? AND status IN ('not_started','in_progress')",[!empty($d['skip'])?'skipped':'completed',$uid,$cue,(int)($d['generation']??0)]);
  return ['ok'=>true];
 }
 

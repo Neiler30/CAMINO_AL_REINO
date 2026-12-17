@@ -48,6 +48,33 @@
     dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close();});
     dialog.addEventListener('close',()=>document.body.classList.remove('room-sheet-open'));
   });
+  const code = document.getElementById('codigoSala');
+  const scene = code?.closest('.sala-scene');
+  if (scene) {
+    // El teclado puede reducir el área de juego o cubrirla sin cambiar su alto.
+    const viewport = window.visualViewport;
+    const card = code.closest('.room-join-card');
+    let frame;
+    function keepCodeVisible() {
+      cancelAnimationFrame(frame);
+      frame = requestAnimationFrame(() => {
+        const bounds = scene.getBoundingClientRect();
+        const visibleEnd = viewport && viewport.scale === 1
+          ? Math.min(bounds.bottom, viewport.offsetTop + viewport.height)
+          : bounds.bottom;
+        scene.style.setProperty('--room-keyboard', Math.ceil(bounds.bottom - visibleEnd) + 'px');
+        if (document.activeElement !== code) return;
+        const target = card.offsetHeight + 24 <= visibleEnd - bounds.top ? card : code;
+        const rect = target.getBoundingClientRect();
+        if (rect.bottom > visibleEnd - 12) scene.scrollTop += Math.ceil(rect.bottom - visibleEnd + 12);
+        else if (rect.top < bounds.top + 12) scene.scrollTop -= Math.ceil(bounds.top + 12 - rect.top);
+      });
+    }
+    // Al pulsar Entrar, conservar el espacio hasta que termine de cerrarse el teclado.
+    code.addEventListener('focus', keepCodeVisible);
+    window.addEventListener('resize', keepCodeVisible);
+    viewport?.addEventListener('resize', keepCodeVisible);
+  }
   const form=document.getElementById('configForm');
   if(form)form.querySelectorAll('.config-group').forEach((group,index)=>{const label=group.querySelector('label'),input=group.querySelector('select,input:not([type=checkbox])');if(label&&input){input.id||=`room-option-${index}`;label.htmlFor=input.id;}});
 })();

@@ -1,0 +1,4 @@
+# Static voice tracks only. Keep the hosting provider's native MP3 handler.
+Options -Indexes
+RewriteEngine On
+RewriteRule !^([a-z0-9_-]+/)*[^./]+\.mp3$ - [F,NC]

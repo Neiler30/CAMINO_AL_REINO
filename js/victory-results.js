@@ -9,14 +9,14 @@ let soundContext;
 document.addEventListener('pointerdown',()=>{try{if(localStorage.getItem('soundEnabled')!=='false'){soundContext??=new (window.AudioContext||window.webkitAudioContext)();soundContext.resume().catch(()=>{});}}catch{}},{once:true});
 function chime(index){try{if(localStorage.getItem('soundEnabled')==='false'||!soundContext||soundContext.state!=='running')return;const o=soundContext.createOscillator(),g=soundContext.createGain(),t=soundContext.currentTime;o.type='sine';o.frequency.value=[523.25,659.25,783.99][index];g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.045,t+.012);g.gain.exponentialRampToValueAtTime(.001,t+.18);o.connect(g);g.connect(soundContext.destination);o.start(t);o.stop(t+.2);}catch{}}
 export function showResult(data={},context={}){
- current?.close();const dialog=document.createElement('dialog');dialog.className='victory-results';if(data.passed&&window.RealmLook?.effect==='sky')dialog.classList.add('wt-firmament');dialog.setAttribute('aria-labelledby','victory-heading');
+ current?.close();const dialog=document.createElement('dialog');dialog.className='victory-results';dialog.dataset.guideResult=data.passed?'victoria':'derrota';if(data.passed&&window.RealmLook?.effect==='sky')dialog.classList.add('wt-firmament');dialog.setAttribute('aria-labelledby','victory-heading');
  const hasHud=!!document.querySelector('.game-shared-bottom');
  function fit(){if(!hasHud)return;const top=document.querySelector('.game-shared-top').getBoundingClientRect(),bottom=document.querySelector('.game-shared-bottom').getBoundingClientRect();dialog.style.top=Math.max(0,top.bottom)+'px';dialog.style.bottom=Math.max(0,innerHeight-bottom.top)+'px';dialog.style.height=Math.max(100,bottom.top-top.bottom)+'px';dialog.style.width=bottom.width+'px';}
  if(hasHud){dialog.classList.add('with-hud');window.addEventListener('resize',fit);}
  const page=node('section','victory-page'),skip=node('button','victory-skip','Ver resultado');skip.type='button';const reduced=context.reducedMotion||matchMedia('(prefers-reduced-motion: reduce)').matches;let timers=[],stage=null,disposed=false,finished=false;
  dialog.classList.toggle('reduce-motion',!!reduced);
  function schedule(fn,ms){const t=setTimeout(()=>{if(!disposed)fn();},ms);timers.push(t);}
- function finish(){if(finished)return;finished=true;timers.forEach(clearTimeout);page.classList.add('is-revealed');page.querySelectorAll('[data-value]').forEach(e=>e.textContent='+'+Number(e.dataset.value).toLocaleString('es-CO'));skip.hidden=true;}
+ function finish(){if(finished)return;finished=true;timers.forEach(clearTimeout);page.classList.add('is-revealed');dialog.dataset.guideReady='true';page.querySelectorAll('[data-value]').forEach(e=>e.textContent='+'+Number(e.dataset.value).toLocaleString('es-CO'));skip.hidden=true;}
  skip.onclick=finish;page.append(skip);
  const pending=data.status==='pending',error=data.status==='error',lost=data.status==='lives';const score=Number(data.attempt_stars??data.stars??0),valid=!pending&&!error&&!lost;
  page.classList.toggle('is-perfect',valid&&score===3);page.classList.toggle('is-quiet',!valid||score<1.5);

@@ -5,7 +5,7 @@
 
 class SocialSystem {
     constructor() {
-        this.apiBase = '/juego/php/api';
+        this.apiBase = 'php/api';
         this.currentUserId = null;
     }
 

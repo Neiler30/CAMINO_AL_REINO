@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="572" height="28" viewBox="0 0 572 28" role="img" aria-labelledby="title">
-  <title id="title">Versión 1.0.0 · Jugable · PWA instalable · En desarrollo</title>
+  <title id="title">Versión 1.1.4 · Jugable · PWA instalable · En desarrollo</title>
   <g font-family="Verdana, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1" text-anchor="middle" fill="#fff">
     <rect width="572" height="28" fill="#223950"/>
     <path fill="#ffca58" d="M80 0h58v28H80z"/>
@@ -10,7 +10,7 @@
       <path d="M142 0v28M242 0v28M404 0v28"/>
     </g>
     <text x="40" y="18">VERSIÓN</text>
-    <text x="109" y="18" fill="#402908">1.0.0</text>
+    <text x="109" y="18" fill="#402908">1.1.4</text>
     <text x="192" y="18">JUGABLE</text>
     <text x="268" y="18">PWA</text>
     <text x="347" y="18">INSTALABLE</text>

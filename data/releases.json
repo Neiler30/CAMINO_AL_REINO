@@ -1,0 +1,216 @@
+[
+    {
+        "id": 1,
+        "version": "1.0.0",
+        "revision": 1,
+        "type": "launch",
+        "date": null,
+        "title": "¡El Camino comienza!",
+        "summary": "Ya puedes recorrer el Pentateuco y acompañar a Josué en sus primeros 15 niveles. Peregrino y Peregrina te esperan para dar el primer paso.",
+        "image": "imgs/mobile/dispatch-v1.webp",
+        "changes": [
+            "1.650 preguntas en 165 niveles, desde Génesis hasta Josué.",
+            "17 desafíos de sabiduría y una explicación para cada respuesta.",
+            "60 personajes, encuentros en el mapa y partidas con amigos."
+        ],
+        "components": [
+            "campaign",
+            "journey",
+            "play",
+            "stories",
+            "characters",
+            "rooms",
+            "social",
+            "events",
+            "economy",
+            "treasures",
+            "achievements",
+            "rank",
+            "account",
+            "notifications",
+            "design",
+            "audio",
+            "pwa",
+            "admin"
+        ],
+        "books": {
+            "Génesis": 30,
+            "Éxodo": 30,
+            "Levítico": 30,
+            "Números": 30,
+            "Deuteronomio": 30,
+            "Josué": 15
+        },
+        "questions": 1650,
+        "challenges": 17
+    },
+    {
+        "id": 2,
+        "version": "1.1.0",
+        "revision": 1,
+        "type": "minor",
+        "date": "2026-12-17",
+        "title": "¡Llega la Guía del Reino!",
+        "summary": "Ya puedes consultar la guía completa del juego y las novedades de cada versión.",
+        "image": "imgs/mobile/dispatch-v1.webp",
+        "changes": [
+            "Busca cómo ganar estrellas, usar ayudas y abrir cofres.",
+            "Consulta los libros y niveles disponibles.",
+            "Vuelve a leer los avisos desde la campana."
+        ],
+        "components": [
+            "docs",
+            "notifications",
+            "admin",
+            "design",
+            "pwa"
+        ],
+        "books": {
+            "Génesis": 30,
+            "Éxodo": 30,
+            "Levítico": 30,
+            "Números": 30,
+            "Deuteronomio": 30,
+            "Josué": 15
+        },
+        "questions": 1650,
+        "challenges": 17,
+        "destination": "guide"
+    },
+    {
+        "id": 3,
+        "version": "1.1.1",
+        "revision": 1,
+        "type": "patch",
+        "date": "2026-12-17",
+        "title": "¡Tu guía te acompaña!",
+        "summary": "Peregrino o Peregrina te guían paso a paso, incluso si ya tienes una cuenta.",
+        "image": "imgs/mobile/dispatch-guides-v1.webp",
+        "changes": [
+            "Descubre los botones de Inicio, las ayudas y los premios al visitar cada sección.",
+            "Repite las explicaciones desde Ajustes sin perder tu avance.",
+            "Si un diálogo aún no tiene voz, puedes seguir la historia con el texto en pantalla."
+        ],
+        "components": [
+            "journey",
+            "play",
+            "stories",
+            "account",
+            "audio",
+            "admin",
+            "design",
+            "docs",
+            "notifications",
+            "pwa"
+        ],
+        "books": {
+            "Génesis": 30,
+            "Éxodo": 30,
+            "Levítico": 30,
+            "Números": 30,
+            "Deuteronomio": 30,
+            "Josué": 15
+        },
+        "questions": 1650,
+        "challenges": 17
+    },
+    {
+        "id": 4,
+        "version": "1.1.2",
+        "revision": 1,
+        "type": "patch",
+        "date": "2026-12-17",
+        "title": "¡Tus guías tienen voz!",
+        "summary": "Peregrino y Peregrina vuelven a acompañarte en cada sección.",
+        "image": "imgs/mobile/dispatch-welcome-v1.webp",
+        "changes": [
+            "Las explicaciones avanzan solas al terminar cada frase.",
+            "Sin sonido, tendrás tiempo para leer antes de pasar al siguiente paso.",
+            "Todas las cuentas vuelven a recibir los tutoriales. Tu progreso y tus premios se conservan."
+        ],
+        "components": [
+            "journey",
+            "play",
+            "stories",
+            "account",
+            "audio",
+            "admin",
+            "design",
+            "docs",
+            "notifications",
+            "pwa"
+        ],
+        "books": {
+            "Génesis": 30,
+            "Éxodo": 30,
+            "Levítico": 30,
+            "Números": 30,
+            "Deuteronomio": 30,
+            "Josué": 15
+        },
+        "questions": 1650,
+        "challenges": 17
+    },
+    {
+        "id": 5,
+        "version": "1.1.3",
+        "revision": 1,
+        "type": "patch",
+        "date": "2026-12-17",
+        "title": "¡Noticias del Reino!",
+        "summary": "Ahora puedes ver las novedades de estos días aunque acabes de empezar tu aventura.",
+        "image": "imgs/mobile/dispatch-dove-v1.webp",
+        "changes": [
+            "Al entrar, verás solo los avisos vigentes que aún no hayas cerrado.",
+            "¿Quieres releerlos? Abre la Guía del Reino y busca Versiones."
+        ],
+        "components": [
+            "notifications",
+            "admin",
+            "design",
+            "docs"
+        ],
+        "books": {
+            "Génesis": 30,
+            "Éxodo": 30,
+            "Levítico": 30,
+            "Números": 30,
+            "Deuteronomio": 30,
+            "Josué": 15
+        },
+        "questions": 1650,
+        "challenges": 17
+    },
+    {
+        "id": 6,
+        "version": "1.1.4",
+        "revision": 1,
+        "type": "patch",
+        "date": "2026-12-17",
+        "title": "Las novedades, a tu ritmo",
+        "summary": "Cada vez que entres al juego encontrarás los avisos activos.",
+        "image": "imgs/mobile/dispatch-book-v1.webp",
+        "changes": [
+            "Toca Ver detalle para consultar la publicación o la guía correspondiente.",
+            "Usa la X para cerrar un aviso durante esa visita."
+        ],
+        "components": [
+            "notifications",
+            "admin",
+            "design",
+            "docs",
+            "pwa",
+            "account"
+        ],
+        "books": {
+            "Génesis": 30,
+            "Éxodo": 30,
+            "Levítico": 30,
+            "Números": 30,
+            "Deuteronomio": 30,
+            "Josué": 15
+        },
+        "questions": 1650,
+        "challenges": 17
+    }
+]

@@ -11,6 +11,9 @@ if (!isset($_SESSION['user_id'])) {
     header('Location: ./');
     exit();
 }
+require_once 'php/includes/release_notifications.php';
+require_once 'php/includes/player_identity.php';
+$dispatches = release_sync($conn, (int)$_SESSION['user_id']);
 modales_ensure_schema($conn);
 $modalGlobalActivo = modales_get_activo_para_sesion($conn, (int)$_SESSION['user_id']);
 
@@ -348,10 +351,11 @@ $displayUserName = user_badge_render_name($userName, $isAdminUser, ['glow' => tr
     </style>
 <link rel="stylesheet" href="css/kingdom-mobile.css?v=9">
 <?php include dirname(__DIR__, 2).'/includes/pwa-head.php'; ?>
-<link rel="stylesheet" href="css/realm-cartoon.css?v=13">
+<link rel="stylesheet" href="css/realm-cartoon.css?v=14">
 <link rel="stylesheet" href="css/daily-rewards.css?v=1">
 <link rel="stylesheet" href="css/daily-word.css?v=1">
 <script src="js/daily-word.js?v=1" defer></script>
+<?php if ($dispatches): ?><link rel="stylesheet" href="css/release-dialog.css?v=2"><?php endif ?>
 </head>
 <body class="kingdom-page kingdom-home home-page game-shared-page">
     <div class="game-container">
@@ -447,8 +451,8 @@ $displayUserName = user_badge_render_name($userName, $isAdminUser, ['glow' => tr
         </section>
     </div>
     <div id="modalGlobalOverlay" style="position:fixed;inset:0;background:rgba(0,0,0,.78);display:none;align-items:center;justify-content:center;z-index:6000;">
-        <div id="modalGlobalContent" style="width:min(92vw,560px);background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 20px 45px rgba(0,0,0,.45);cursor:pointer;transition:transform .18s ease;">
-            <button id="modalGlobalClose" type="button" style="position:absolute;margin:10px 0 0 510px;background:#ef4444;color:#fff;border:none;border-radius:999px;width:32px;height:32px;font-weight:700;cursor:pointer;">&times;</button>
+        <div id="modalGlobalContent" style="position:relative;width:min(92vw,560px);background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 20px 45px rgba(0,0,0,.45);cursor:pointer;transition:transform .18s ease;">
+            <button id="modalGlobalClose" type="button" style="position:absolute;top:10px;right:10px;background:#ef4444;color:#fff;border:none;border-radius:999px;width:32px;height:32px;font-weight:700;cursor:pointer;">&times;</button>
             <?php if (!empty($modalGlobalActivo['imagen'])): ?>
                 <img loading="lazy" decoding="async" src="<?= htmlspecialchars($modalGlobalActivo['imagen']) ?>" alt="<?= htmlspecialchars($modalGlobalActivo['titulo']) ?>" loading="lazy" style="width:100%;max-height:260px;object-fit:cover;">
             <?php endif; ?>
@@ -456,7 +460,7 @@ $displayUserName = user_badge_render_name($userName, $isAdminUser, ['glow' => tr
                 <h3 style="margin:0 0 8px;color:#0f172a;"><?= htmlspecialchars($modalGlobalActivo['titulo'] ?? 'Información') ?></h3>
                 <p style="margin:0;color:#334155;line-height:1.45;"><?= nl2br(htmlspecialchars($modalGlobalActivo['mensaje'] ?? '')) ?></p>
                 <?php if (!empty($modalGlobalActivo['evento_id'])): ?>
-                    <div style="margin-top:12px;color:#1d4ed8;font-weight:700;">Haz click para ir al evento relacionado</div>
+                    <a href="eventos/detalle?id=<?= (int)$modalGlobalActivo['evento_id'] ?>" onclick="event.stopPropagation()" style="display:block;margin-top:12px;border-radius:16px;padding:12px;background:linear-gradient(#ffe984,#ffb124);box-shadow:0 4px #ac5c0e;color:#683400;font-weight:900;text-decoration:none;">Ver detalle</a>
                 <?php endif; ?>
             </div>
         </div>
@@ -517,6 +521,10 @@ $displayUserName = user_badge_render_name($userName, $isAdminUser, ['glow' => tr
         ] : null, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES) ?>;
     </script>
     <script src="js/modales.js"></script>
+    <?php if ($dispatches) {
+        $dispatchCsrf = identity_csrf();
+        include dirname(__DIR__, 2).'/includes/release-dialog.php';
+    } ?>
     <script>
         function goHome() {
             showLoader();
@@ -713,7 +721,7 @@ $displayUserName = user_badge_render_name($userName, $isAdminUser, ['glow' => tr
         }
 
         function showNextAdminAlert() {
-            if (adminAlertQueue.length === 0) return;
+            if (!adminAlertQueue.length || document.querySelector('.dispatch[open]')) return;
             const n = adminAlertQueue.shift();
             
             const bodyEl = document.getElementById('adminMsgBody');

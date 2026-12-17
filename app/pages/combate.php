@@ -393,7 +393,7 @@ $isHost = (bool)$roomData['room']['is_host'];
     </style>
 <link rel="stylesheet" href="css/kingdom-mobile.css?v=9">
 <meta name="theme-color" content="#153d53">
-<link rel="stylesheet" href="css/realm-cartoon.css?v=13">
+<link rel="stylesheet" href="css/realm-cartoon.css?v=14">
 <link rel="stylesheet" href="css/combat-mobile.css?v=1">
 </head>
 <body class="kingdom-page kingdom-combat game-shared-page">
@@ -934,7 +934,7 @@ function submitAnswer(answer) {
     localHasAnswered = true;
     disableAllButtons();
 
-    fetch('/juego/php/api/submit_answer.php', {
+    fetch('php/api/submit_answer.php', {
         method : 'POST',
         headers: { 'Content-Type': 'application/json' },
         body   : JSON.stringify({ room_code: currentRoomCode, answer }),
@@ -966,7 +966,7 @@ function submitAnswer(answer) {
 }
 /* ── Fetch combat state — único punto de entrada al servidor ── */
 function fetchCombatState() {
-    fetch('/juego/php/api/get_combat_state.php?room_code=' + encodeURIComponent(currentRoomCode))
+    fetch('php/api/get_combat_state.php?room_code=' + encodeURIComponent(currentRoomCode))
         .then(r => r.json())
         .then(data => {
             if (!data.success) {

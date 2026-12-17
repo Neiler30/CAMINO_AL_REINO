@@ -90,7 +90,23 @@
         }
         const content = document.createElement('div');
         content.className = 'game-hud-notification-content';
-        content.appendChild(message);
+        if (notification.type === 'game_release') {
+          const source = document.createElement('strong');
+          source.textContent = 'Servidor · Camino al Reino';
+          const link = document.createElement('a');
+          link.className = 'game-release-link';
+          link.href = basePath + 'documentacion?desde=juego' + (extra.guide ? '' : '#publicacion-' + Number(notification.related_id));
+          link.textContent = extra.guide ? 'Abrir la guía completa ›' : 'Ver novedades ›';
+          if (extra.guide) {
+            item.style.cursor = 'pointer';
+            item.addEventListener('click', event => {
+              if (!event.target.closest('button, a')) link.click();
+            });
+          }
+          content.append(source, message, link);
+        } else {
+          content.appendChild(message);
+        }
         const status = String(extra.status || 'pendiente').toLowerCase();
         const pending = ['pendiente', 'pending'].includes(status);
         const actionType = ({ friend_request: 'friend', group_invite: 'group_invite', join_request: 'join_request', room_invite: 'room_invite' })[notification.type];
@@ -224,7 +240,7 @@
   });
 
   document.addEventListener('click',event=>{
-    const link=event.target.closest('.game-shared-bottom a,.game-hud-brand,.game-hud-player,.game-admin-entry[href]');
+    const link=event.target.closest('.game-shared-bottom a,.game-hud-brand,.game-hud-player,.game-admin-entry[href],.game-release-link');
     if(link && typeof window.requestGameNavigation==='function' && !event.ctrlKey && !event.metaKey){event.preventDefault();window.requestGameNavigation(link.getAttribute('href'));}
   });
 

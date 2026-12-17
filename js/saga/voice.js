@@ -154,6 +154,17 @@ window.CharacterVoice=(()=>{
         status('loading');
         const buffer=await decode(track);
         if(ticket!==stamp)return;
+        // New recordings have no authored phoneme data. Follow the actual buffer clock.
+        if(!track.segments.length){
+          const words=item.text.split(' ').length;
+          read=captions({...item,track:{segments:[[0,buffer.duration,words]]}});
+          const samples=buffer.getChannelData(0),hop=Math.ceil(buffer.sampleRate*track.stepMs/1000);
+          for(let i=0;i<samples.length;i+=hop){
+            let peak=0;
+            for(let j=i;j<Math.min(i+hop,samples.length);j+=8)peak=Math.max(peak,Math.abs(samples[j]));
+            track.envelope[i/hop]=Math.min(9,Math.round(peak*24));
+          }
+        }
         if(ctx.state!=='running'){
           await Promise.race([ctx.resume(),new Promise(resolve=>setTimeout(resolve,260))]);
           if(ticket!==stamp)return;
@@ -222,5 +233,5 @@ window.CharacterVoice=(()=>{
       }
     };
   }
-  return {create};
+  return {create,faceFor:id=>mouths[id]?pilgrimFace(mouths[id]):null};
 })();

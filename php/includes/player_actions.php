@@ -201,7 +201,7 @@ function pc_reset(mysqli $db,int $id,int $actor,string $key,string $reason):void
    $ids=array_column(st_rows($db,"SELECT p.reward_id FROM user_reward_progress p JOIN reward_definitions d ON d.id=p.reward_id WHERE p.user_id=? AND d.catalog='official-v2' AND $states",[$id]),'reward_id');
    if($ids)pc_reward($db,$id,['ids'=>$ids,'mode'=>'revoke']);
    break;
-  case 'tutorials':foreach(array_keys(campaign_guides()) as $cue)campaign_reset($db,$id,$cue);
+  case 'tutorials':foreach(['opening',...array_keys(tour_definitions()),...array_keys(campaign_guides())] as $cue)campaign_reset($db,$id,$cue);
    foreach(array_keys(st_tips()) as $tip)pc_reset_cue($db,$id,'stories_'.$tip);
    break;
   case 'cinema':campaign_reset($db,$id,'opening');pc_flag($db,$id,'cinema','crossing',null);break;

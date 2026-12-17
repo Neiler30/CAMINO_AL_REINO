@@ -23,7 +23,7 @@ $initialTab = $groups['live'] || !$groups['future'] ? 'live' : 'future';
 <link rel="stylesheet" href="css/style.css">
 <link rel="stylesheet" href="css/game-ui.css">
 <link rel="stylesheet" href="css/kingdom-mobile.css?v=9">
-<link rel="stylesheet" href="css/realm-cartoon.css?v=13">
+<link rel="stylesheet" href="css/realm-cartoon.css?v=14">
 <link rel="stylesheet" href="css/events-mobile.css?v=2">
 <script src="js/audio.js?v=11"></script>
 </head>

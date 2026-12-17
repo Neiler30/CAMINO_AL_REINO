@@ -239,7 +239,7 @@ $difficulty = 'normal';
     </style>
 <link rel="stylesheet" href="css/kingdom-mobile.css?v=9">
 <meta name="theme-color" content="#153d53">
-<link rel="stylesheet" href="css/realm-cartoon.css?v=13">
+<link rel="stylesheet" href="css/realm-cartoon.css?v=14">
 </head>
 <body class="kingdom-page kingdom-settings game-shared-page standalone-settings-page">
     <?php $gameHudActive = 'home'; include dirname(__DIR__, 2) . '/includes/game_hud.php'; ?>
