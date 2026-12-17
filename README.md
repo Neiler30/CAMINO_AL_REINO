@@ -1,38 +1,188 @@
+<div align="center">
+
+<img src="imgs/mobile/icons/home-logo-v1.webp" width="176" alt="Logo de Camino al Reino">
+
 # Camino al Reino
 
-Juego bíblico para móvil con campaña, salas, clanes y recompensas. Aplicación PHP con base de datos MySQL o MariaDB y PWA instalable.
+**Explora la Biblia jugando, desde la creación hasta la tierra prometida.**
 
-## Estructura
+Una aventura de preguntas bíblicas para móvil. Recorre el mapa, descubre qué pistas ofrece cada pasaje y comparte el desafío con tu grupo.
 
-| Carpeta | Contenido |
+<p><img src="docs/readme/estado.svg" width="572" alt="Versión 1.0.0 · Jugable · PWA instalable · En desarrollo"></p>
+
+[El juego](#sobre-el-juego) · [Galería](#recorrido-visual) · [Desafío](#prueba-un-desafío) · [Campaña](#estado-de-la-campaña) · [Instalación](#instalación) · [Documentación](#documentación) · [Autoría](#autoría)
+
+</div>
+
+---
+
+## Sobre el juego
+
+**Camino al Reino** sigue el orden de los libros de la Biblia. Peregrino o Peregrina te acompaña desde Génesis. En cada nivel respondes diez preguntas y, después de cada respuesta, recibes una explicación que te ayuda a volver al texto y entender por qué una opción encaja mejor que las demás.
+
+Puedes jugar a tu ritmo, repasar en familia o abrir una sala para tu grupo de jóvenes. Una buena forma de empezar en grupo es leer juntos el pasaje, responder por separado y comparar las pistas que encontró cada persona.
+
+**La versión 1.0.0 es el primer lanzamiento jugable.** El Pentateuco está completo y ya puedes jugar los primeros 15 de los 30 niveles de Josué. El desarrollo continúa.
+
+## Recorrido visual
+
+<p align="center">
+  <a href="docs/readme/inicio.png"><img src="docs/readme/inicio.png" width="31%" alt="Inicio con los accesos a Aventura, Sala, Eventos, Mi clan, Recompensas y La Palabra"></a>
+  <a href="docs/readme/camino.png"><img src="docs/readme/camino.png" width="31%" alt="Peregrina en el nivel 4 del sendero de Génesis, junto al arca de Noé"></a>
+  <a href="docs/readme/jugar.png"><img src="docs/readme/jugar.png" width="31%" alt="Pregunta sobre Génesis 6 con cuatro respuestas posibles y ayudas de campaña"></a>
+</p>
+
+<p align="center"><strong>Inicio · El Camino · Una partida en Génesis</strong><br>
+<sub>Capturas a 390 × 844 px con un perfil de ejemplo. Toca una imagen para ampliarla.</sub></p>
+
+| Icono | Cómo se juega |
+| :---: | --- |
+| <img src="imgs/mobile/icons/path-v1.webp" width="52" alt=""> | **Aventura.** Gana hasta tres estrellas por nivel. El sendero se vuelve dorado al avanzar y puedes regresar a un nivel para mejorar tu marca. |
+| <img src="imgs/mobile/room-v2.webp" width="58" alt=""> | **Sala.** Crea una partida y comparte el código para que otras personas se unan desde sus dispositivos. |
+| <img src="imgs/mobile/icons/profile-v1.webp" width="48" alt=""> | **Personajes y encuentros.** Conoce la historia de cada personaje, consulta cómo conseguirlo y descubre encuentros en el mapa. |
+| <img src="imgs/mobile/icons/clan-v1.webp" width="46" alt=""> | **Comunidad.** Agrega amigos, funda un clan o únete a uno y sigue la clasificación de tu equipo. |
+| <img src="imgs/mobile/icons/bible-v1.webp" width="45" alt=""> | **La Palabra.** Desde Inicio puedes leer el versículo del día y consultar su referencia bíblica. |
+
+## Prueba un desafío
+
+<img align="right" src="imgs/mobile/icons/wisdom-bolt-v1.svg" width="52" alt="Rayo de Sabiduría">
+
+En el mapa, un rayo identifica los niveles con un **Desafío de Sabiduría**. Una de las diez preguntas te invita a conectar detalles de distintos pasajes. Este ejemplo pertenece al nivel 10 de Génesis.
+
+> **Génesis 11:31 destaca la iniciativa de Taré. ¿Qué añade Esteban al recordar ese viaje en Hechos 7:2-4?**
+
+- **A.** Taré había recibido en Ur la promesa de una nación para sí mismo.
+- **B.** La muerte de Taré en Ur había obligado a Abraham a emprender el viaje.
+- **C.** La familia había llegado a Canaán antes de recibir el llamado de Dios.
+- **D.** Dios ya se había dado a conocer a Abraham antes de que viviera en Harán.
+
+<details>
+<summary><strong>Descubrir la respuesta y su explicación</strong></summary>
+
+**D.** Génesis identifica a quien reúne a la familia para partir. Esteban se interesa por la iniciativa de Dios en Mesopotamia. Las dos perspectivas permiten distinguir quién encabezó el viaje familiar y a quién dirigió Dios su llamado.
+
+[Ver la pregunta GEN-10-09 en el banco de Génesis](php/api/questions/antiguo/genesis.json)
+
+</details>
+
+## Estado de la campaña
+
+**1.650 preguntas** en **165 niveles jugables**, con **17 desafíos de sabiduría** incluidos. La colección reúne **60 personajes publicados**.
+
+### Preguntas por libro
+
+| Libro | Niveles | Total |
+| --- | ---: | ---: |
+| Génesis | 1–30 | 300 |
+| Éxodo | 31–60 | 300 |
+| Levítico | 61–90 | 300 |
+| Números | 91–120 | 300 |
+| Deuteronomio | 121–150 | 300 |
+| Josué | 151–165 | 150 |
+
+La meta es cubrir **66 libros, 1.980 niveles y 19.800 preguntas**. Las cifras de esta edición proceden del [resumen de campaña](data/public-campaign.json) y del [catálogo de personajes](data/characters.json). Algunos personajes requieren completar libros que siguen en preparación.
+
+### Qué ganas al avanzar
+
+| Icono | Recurso y uso |
+| :---: | --- |
+| <img src="imgs/mobile/icons/ranking-v1.webp" width="50" alt=""> | **Puntos.** Determinan tu rango y tu puesto en el Salón de la Fama. |
+| <img src="imgs/mobile/victory/star-v1.webp" width="46" alt=""> | **Experiencia.** La XP desbloquea premios del Pase del Reino que puedes consultar y reclamar. |
+| <img src="imgs/mobile/vault/chest4.webp" width="58" alt=""> | **Sabiduría.** Con ella forjas llaves para abrir cofres. Cada cofre muestra sus posibles premios y probabilidades. |
+
+## Instalación
+
+### En el teléfono
+
+Desde el sitio donde esté alojado el juego, abre **Información → Instalar el juego**. En Android puedes usar el aviso de instalación del navegador. En iPhone, abre la página en Safari y elige **Compartir → Añadir a pantalla de inicio**. Al abrir la aplicación instalada verás el acceso a tu cuenta.
+
+La aplicación web progresiva (PWA) requiere HTTPS o `localhost`. Conserva una pantalla de reintento sin conexión. Para iniciar sesión, jugar y guardar el progreso necesitas conexión al servidor.
+
+### En un entorno de desarrollo
+
+> **Antes de empezar**<br>
+> Necesitas una base de datos compatible con el esquema del juego. El repositorio incluye migraciones incrementales y preguntas en JSON. Para reconstruir una instalación completa necesitas también una copia privada del esquema base o un respaldo autorizado.
+
+1. Prepara **Apache 2.4** con `mod_rewrite` y `AllowOverride All`, **PHP 8.2 o superior** con `mysqli`, `mysqlnd`, `mbstring` y `zlib`, y **MySQL o MariaDB**. El servidor integrado de PHP no procesa las reglas de Apache.
+2. Coloca el proyecto en la carpeta pública del servidor, por ejemplo `C:\xampp\htdocs\juego`. Conserva los archivos ocultos `.htaccess`.
+3. Importa el esquema en una base de pruebas. Revisa las [migraciones](php/migrations/) que correspondan a esa versión y haz un respaldo antes de aplicarlas.
+4. Configura `CAR_DB_HOST`, `CAR_DB_NAME`, `CAR_DB_USER` y `CAR_DB_PASSWORD` en el servidor. Si tu proveedor no admite estas variables, copia [db.example.php](php/includes/db.example.php) a `php/includes/db.local.php` y completa la copia con los datos de conexión. Usa una cuenta de base de datos exclusiva del juego.
+5. Abre `http://localhost/juego/info` para ver la presentación o `http://localhost/juego/` para iniciar sesión. Si eliges otra carpeta, ajusta la ruta.
+
+### Verificación
+
+Ejecuta desde la raíz del proyecto con Apache y la base de pruebas activos. En XAMPP puedes sustituir `php` por `C:\xampp\php\php.exe` si el ejecutable no está en el PATH.
+
+```sh
+php tests/routes.php http://localhost/juego/
+php tests/content_progress.php
+php tests/wisdom.php
+```
+
+Estas comprobaciones cubren rutas y permisos, contenido jugable y desafíos de sabiduría. Otras pruebas pueden cambiar datos. Ejecútalas en un entorno aislado.
+
+<details>
+<summary><strong>Publicar en hosting Apache y preparar el respaldo</strong></summary>
+
+1. Habilita la extensión ZIP de PHP y crea una carpeta de salida fuera del proyecto. Desde la raíz ejecuta `php tools/package-hosting.php "C:/ruta/de/salida"`.
+2. Extrae el contenido del ZIP en el dominio o subdirectorio elegido. Conserva la configuración privada del servidor en cada actualización y activa HTTPS.
+3. Traslada la base de datos por separado y comprueba los permisos de escritura que necesita el panel para catálogos, recursos de eventos y copias privadas de progreso.
+4. Sustituye la URL del comando de rutas por la de tu instalación. Comprueba también el acceso, la sesión guardada, el panel y la instalación en un teléfono.
+
+**Qué respaldar por separado.** Guarda una copia privada de la base de datos, la configuración local y el taller de arte `output/`. Las cuentas y partidas residen en la base de datos. El taller conserva originales y fuentes de diseño excluidos de Git y del ZIP.
+
+Antes de subir cambios, revisa `git status` y `git diff --cached`. Mantén fuera de Git las credenciales, los volcados y los datos de jugadores. El banco de preguntas incluye las soluciones. Si deseas reservarlas para el equipo editorial, mantén privado el repositorio.
+
+</details>
+
+## Arquitectura
+
+La aplicación sirve las páginas con PHP y usa JavaScript y CSS para la interfaz móvil. Apache dirige las rutas públicas al controlador de entrada. El servidor valida sesiones, permisos, progreso y recompensas.
+
+- [index.php](index.php) · [.htaccess](.htaccess) · [app/routes.php](app/routes.php) — Entrada HTTP, reescrituras y lista de páginas permitidas.
+- [app/pages/](app/pages/) · [app/eventos/](app/eventos/) · [includes/](includes/) — Pantallas, detalles de eventos, plantillas y barras del juego.
+- [admin/](admin/) — Gestión de jugadores, clanes, economía, eventos y contenido.
+- [php/api/](php/api/) · [php/includes/](php/includes/) — Operaciones del juego, preguntas y lógica del servidor.
+- [data/](data/) — Catálogos, configuración y avance editorial de la campaña.
+- [imgs/](imgs/) · [sonidos/](sonidos/) · [css/](css/) · [js/](js/) — Arte, audio, estilos e interacciones.
+- [manifest.webmanifest](manifest.webmanifest) · [service-worker.js](service-worker.js) — Identidad, inicio y caché de la PWA.
+- [sql/](sql/) · [php/migrations/](php/migrations/) — Cambios incrementales de base de datos.
+- [tests/](tests/) · [tools/](tools/) · [docs/](docs/) — Pruebas, empaquetado y guías del proyecto.
+
+<details>
+<summary><strong>Rutas y compatibilidad</strong></summary>
+
+Las rutas se resuelven respecto a la carpeta de instalación. La PWA arranca en `./` y conserva `./index.php` como identificador para instalaciones anteriores.
+
+| Área | Rutas |
 | --- | --- |
-| `index.php`, `.htaccess`, `app/routes.php` | Entrada HTTP, reescrituras de Apache y lista de páginas permitidas |
-| `app/pages/`, `app/eventos/` | Pantallas del jugador y detalle de los eventos |
-| `includes/` | Plantillas compartidas, acceso, ajustes y HUD |
-| `admin/` | Panel, controles, vistas previas y herramientas de administración |
-| `php/api/`, `php/includes/` | Operaciones del juego, banco de preguntas y lógica del servidor |
-| `data/` | Catálogos y configuración leídos por el servidor |
-| `imgs/`, `sonidos/`, `css/`, `js/` | Recursos de la aplicación |
-| `sql/`, `php/migrations/` | Migraciones de la base de datos |
-| `tests/`, `tools/`, `docs/` | Verificación, empaquetado y documentación |
+| Presentación y acceso | `info`, `descarga`, `entrar`, `registro` |
+| Jugador | `inicio`, `perfil`, `ajustes`, `premios` |
+| Partidas y comunidad | `camino`, `jugar`, `combate`, `clanes`, `comunidad`, `ranking`, `eventos`, `eventos/detalle?id=1` |
+| Administración | `admin/`, `admin/usuarios`, `admin/design-studio` |
 
-El taller local `output/` conserva originales, indicaciones de arte y utilidades históricas. Está excluido de Git y del paquete de hosting. Guarda una copia privada de ese directorio antes de mover el entorno de diseño.
+Las visitas GET a las páginas antiguas conservan la consulta al redirigirse. Los formularios antiguos conservan el cuerpo del POST. Para añadir una página, registra su ruta en `app/routes.php` y coloca la vista en `app/pages/`. Evita nombres de carpetas físicas y usa enlaces relativos sin barra inicial.
 
-## Direcciones
+</details>
 
-Las rutas son relativas al lugar de instalación. Para XAMPP en la carpeta `juego`, la raíz es `http://localhost/juego/`. Las páginas usan rutas como `info`, `descarga`, `entrar`, `registro`, `inicio`, `perfil`, `camino`, `jugar`, `eventos`, `eventos/detalle?id=1`, `comunidad`, `premios` y `admin/usuarios`. La PWA arranca en la raíz. Mantiene su identificador anterior para instalaciones existentes.
+## Documentación
 
-Las visitas GET a las páginas antiguas se redirigen conservando la consulta. Los formularios antiguos se procesan sin perder el cuerpo del POST. Los permisos siguen siendo responsabilidad del servidor. Las rutas internas de API conservan su compatibilidad. Para una página nueva, añadir su nombre a `app/routes.php` y el archivo a `app/pages/`. Evitar nombres de carpetas físicas y usar rutas relativas sin barra inicial.
+- **Contenido bíblico** · [Progreso editorial](docs/CONTENT_PROGRESS.md) · [Historias vivientes](docs/HISTORIAS_VIVIENTES.md) · [Resultados de nivel](docs/VICTORY_RESULTS.md)
+- **Diseño y sonido** · [Game UI Kit](docs/GAME_UI_KIT.md) · [Colección de personajes](docs/CHARACTER_COLLECTION_V2.md) · [Audio](docs/GAME_AUDIO_KIT.md) · [Voces](docs/VOICE_KIT.md)
+- **Progresión** · [Economía](docs/GAME_ECONOMY_PROGRESSION.md) · [Logros](docs/ACHIEVEMENTS.md) · [Premios](docs/REWARDS_V3.md) · [Tesoros de Sabiduría](docs/WISDOM_TREASURES.md)
+- **Administración** · [Jugadores](docs/PLAYER_CENTER.md) · [Clanes y economía](docs/CLANS_ECONOMY.md) · [Disciplina](docs/DISCIPLINE.md) · [Auditoría del repositorio](docs/AUDITORIA_REPOSITORIO.md)
 
-## Hosting Apache
+## Autoría
 
-1. Usar Apache 2.4 con `mod_rewrite`, `AllowOverride All` para esta carpeta, PHP 8.2 o posterior con mysqli, mysqlnd, mbstring y zlib. Servir el juego por HTTPS. Conservar el archivo oculto `.htaccess` en la raíz y en las carpetas que lo incluyen. El servidor integrado de PHP no procesa estas reescrituras.
-2. Preparar una base MySQL o MariaDB compatible con el esquema actual. Antes de migrar, guardar una copia privada y validar la importación en un entorno de prueba. El ZIP incluye las preguntas en JSON y los catálogos. Las cuentas, partidas y demás datos de la base se trasladan por separado. Los scripts de migración son incrementales y no equivalen a un volcado completo.
-3. Definir en el servidor `CAR_DB_HOST`, `CAR_DB_NAME`, `CAR_DB_USER` y `CAR_DB_PASSWORD`. Si el proveedor no ofrece variables, copiar `php/includes/db.example.php` como `php/includes/db.local.php` y completar el archivo solo en el servidor. Usar una cuenta específica del juego. Sin configuración propia se conservan los valores de desarrollo de XAMPP.
-4. Mantener los permisos de escritura estrictamente necesarios para las funciones de edición del panel, los catálogos, los recursos de eventos y las copias privadas de progreso. Revisar estas operaciones en pruebas antes de publicar.
-5. Para crear el paquete, ejecutar desde la raíz `php tools/package-hosting.php "C:/ruta/de/salida"` con una carpeta existente fuera del proyecto y la extensión ZIP habilitada. Extraer su contenido en la carpeta del dominio o subdirectorio. Conservar los archivos locales del servidor al actualizar.
-6. Ejecutar `php tests/routes.php https://dominio.example/juego/` con la dirección real. Comprobar acceso, sesión guardada, inicio, panel, recursos y descarga en una ventana normal. Para la campaña local ejecutar `php tests/content_progress.php` y `php tests/wisdom.php`. Otros ensayos pueden cambiar datos y requieren una base aislada.
+<div align="center">
 
-## Control de versiones
+<img src="imgs/mobile/icons/crown-v1.webp" width="62" alt="">
 
-Revisar `git status` antes de confirmar cambios. Las configuraciones privadas, respaldos, archivos generados y ZIP se excluyen mediante `.gitignore`. No subir credenciales, copias de la base ni datos de jugadores. Para nuevos elementos visuales consultar [Game UI Kit](docs/GAME_UI_KIT.md) y el Estudio de diseño.
+**DEKL4N dev**<br>
+Desarrollado por **Neyller Castro** · 2026
+
+[Versión 1.0.0](app/release.php) · Primer lanzamiento jugable
+
+[Volver al inicio](#camino-al-reino)
+
+</div>
