@@ -16,7 +16,7 @@
         <p class="admin-nav-group"><?= admin_escape($adminGroup) ?></p><?php endif; ?>
         <a class="admin-nav-link<?= $adminPageKey === $key ? ' is-active' : '' ?>" href="<?= $key ?>"
             <?= $adminPageKey === $key ? 'aria-current="page"' : '' ?>><img
-                src="../imgs/mobile/icons/<?= $section[2] ?>-v1.<?= in_array($key,['vibeswitch','discipline'],true) ? 'svg' : 'webp' ?>"
+                src="../imgs/mobile/icons/<?= $section[2] ?>-v1.<?= in_array($key,['vibeswitch','discipline','sala'],true) ? 'svg' : 'webp' ?>"
                 width="34" height="34" alt=""><span><?= admin_escape($section[0]) ?></span><span
                 class="admin-nav-chevron" aria-hidden="true">›</span></a>
         <?php endforeach; ?>
@@ -35,7 +35,7 @@
         id="admin-command-input" placeholder="Jugadores, crear evento, preguntas…" autocomplete="off">
     <div id="admin-command-results">
         <?php foreach ($adminSections as $key => $section): ?><a href="<?= $key ?>.php" data-command><img
-                src="../imgs/mobile/icons/<?= $section[2] ?>-v1.<?= in_array($key,['vibeswitch','discipline'],true) ? 'svg' : 'webp' ?>"
+                src="../imgs/mobile/icons/<?= $section[2] ?>-v1.<?= in_array($key,['vibeswitch','discipline','sala'],true) ? 'svg' : 'webp' ?>"
                 alt=""><span><strong><?= admin_escape($section[0]) ?></strong><small><?= admin_escape($section[1]) ?></small></span><span
                 aria-hidden="true">↗</span></a><?php endforeach; ?>
         <a href="usuarios?new=1" data-command><img src="../imgs/mobile/clans/invite-v1.webp"

@@ -1,59 +1,102 @@
 (() => {
   const data=document.getElementById('room-presentation');
   let state=data?JSON.parse(data.textContent):null,lastRoster='';
-  const ids={includes:id=>/^[a-z][a-z0-9_-]{1,39}$/.test(id)};
-  const asset=(id,type='still')=>`imgs/mobile/characters/${ids.includes(id)?id:'peregrino'}-${type}-v1.webp`;
-  const labels={mixto:'Mixto',historia:'Historia bíblica',personajes:'Personajes',doctrina:'Doctrina bíblica',versiculos:'Versículos',puntuacion:'Clásico',duelo:'Duelo',eliminacion:'Eliminación',rapido:'Rápida',cooperativo:'En equipo',completa:'Toda la Biblia',antiguo:'Antiguo Testamento',nuevo:'Nuevo Testamento',facil:'Fácil',media:'Media',dificil:'Difícil'};
+  const asset=(id,type='still')=>state.art[id]?.[type]||state.art.peregrino[type];
+  const byId=id=>document.getElementById(id);
+  const labels={mixto:'Preguntas mixtas',historia:'Historia bíblica',personajes:'Personajes',doctrina:'Doctrina bíblica',versiculos:'Versículos',completa:'Toda la Biblia',antiguo:'Antiguo Testamento',nuevo:'Nuevo Testamento',facil:'Fácil',media:'Media',dificil:'Difícil'};
+  const simulate=action=>window.parent.postMessage('rs-'+action,location.origin);
+  let lastRules='';
   function renderRules(config){
-    const el=document.getElementById('roomRules');if(!el)return;
     const mode=config.mode||config.modo||'puntuacion';
-    const rules=[labels[mode]||mode,labels[config.tematica||config.testament]||'Toda la Biblia',labels[config.tipo_preguntas]||'Mixto',`${mode==='duelo'?(config.num_rondas||5):(config.num_preguntas||10)} ${mode==='duelo'?'rondas':'preguntas'}`,`${config.tiempo_por_pregunta||30} s por pregunta`,`Dificultad ${labels[config.dificultad]?.toLowerCase()||'media'}`];
-    rules.push(config.bonus_velocidad?'10 pts + 5 por rapidez':'10 pts por acierto');
-    if(mode==='cooperativo')rules.push('Meta de equipo · '+config.objetivo_aciertos);
-    if(mode==='eliminacion'||config.sistema_vidas)rules.push((mode==='duelo'?config.vida_inicial:config.num_vidas)+' vidas');
-    el.replaceChildren(...rules.map(text=>{const item=document.createElement('span');item.textContent=text;return item;}));
+    const clan=state.room.clan;
+    const key=JSON.stringify([mode,config.tematica,config.tipo_preguntas,config.num_rondas,config.num_preguntas,config.dificultad,
+      config.tiempo_por_pregunta,config.sistema_vidas,config.num_vidas,config.vida_inicial,config.bonus_velocidad,
+      config.activar_poderes,config.objetivo_aciertos,clan]);
+    if(key===lastRules)return;
+    lastRules=key;
+    RoomStage.title(byId('roomModeTitle'),state.modes[mode]||'Sala');
+    RoomStage.clan(byId('roomClan'),clan);
+    byId('roomBook').textContent=labels[config.tematica||config.testament]||'Toda la Biblia';
+    byId('roomCategory').textContent=labels[config.tipo_preguntas]||labels.mixto;
+    const rounds=mode==='duelo'?config.num_rondas:config.num_preguntas;
+    const stats=[
+      ['achievements/quills',rounds||10,rounds===1?'Ronda':'Rondas'],
+      ['sala/clock',(config.tiempo_por_pregunta||30)+' s','Por ronda'],
+      ['achievements/stars',labels[config.dificultad]||labels.media,'Dificultad'],
+      ['achievements/points','10 pts','Por acierto']
+    ];
+    byId('roomRules').replaceChildren(...stats.map(([src,value,label])=>{
+      const item=document.createElement('div'),img=new Image(),dt=document.createElement('dt'),dd=document.createElement('dd');
+      img.src='imgs/mobile/'+src+'-v1.'+(src==='sala/clock'?'svg':'webp');img.alt='';
+      dt.textContent=label;dd.append(img,document.createTextNode(value));item.append(dt,dd);return item;
+    }));
+    const extras=[];
+    if(mode==='cooperativo')extras.push('Meta de clan · '+config.objetivo_aciertos+(Number(config.objetivo_aciertos)===1?' acierto':' aciertos'));
+    if(mode==='eliminacion'||config.sistema_vidas){
+      const lives=mode==='duelo'?config.vida_inicial:config.num_vidas;
+      extras.push(lives+(lives===1?' vida':' vidas'));
+    }
+    if(config.activar_poderes)extras.push('Ayudas');
+    if(config.bonus_velocidad)extras.push('+5 por rapidez');
+    byId('roomExtras').textContent=extras.join('  ·  ');
+    byId('roomExtras').hidden=!extras.length;
+  }
+  function seePlayer(player,index,mine){
+    const dialog=byId('roomPerson');
+    const kick=byId('roomRemove');
+    byId('roomPersonName').textContent=player.name;
+    byId('roomPersonArt').src=player.still;
+    byId('roomPersonRole').textContent=[index===0?'Anfitrión':(state.room.clan?.name||'Participante'),mine&&player.name!=='Tú'?'Tú':'',state.room.simulation?'Simulación':'ID '+player.player_id].filter(Boolean).join(' · ');
+    kick.hidden=!state.room.is_host||state.room.simulation||index===0;
+    kick.onclick=()=>{dialog.close();expulsarJugador(player.player_id,player.name);};
+    dialog.showModal();
+  }
+  if(state){
+    const demo=state.room.simulation;
+    byId('roomLeave').onclick=()=>demo?simulate('close'):state.room.is_host?closeRoom():leaveRoom();
+    if(byId('roomInvite'))byId('roomInvite').onclick=()=>demo?simulate('invite'):openInviteFriendsModal();
+    if(byId('roomAdjust'))byId('roomAdjust').onclick=()=>demo?simulate('adjust'):configurarSala();
   }
   function roster(players){
     if(!state)return;
-    const max=Math.max(2,Math.min(10,Number(state.room.config?.max_jugadores)||2));
-    const signature=JSON.stringify([players,max]);
-    const button=document.getElementById('startBtn');
-    if(button&&!button.dataset.starting)button.disabled=players.length<2;
-    const hint=document.getElementById('roomReadyHint');
-    if(hint)hint.textContent=state.room.is_host?(players.length<2?'Invita a alguien para empezar.':`${players.length} compañeros reunidos. ¡Todo listo para comenzar!`):'El anfitrión iniciará la partida cuando el equipo esté preparado.';
-    if(signature===lastRoster)return;lastRoster=signature;
-    const grid=document.querySelector('.players-grid');if(!grid)return;grid.replaceChildren();
-    players.forEach((player,index)=>{
-      const card=document.createElement('article');card.className='room-player';
-      const role=document.createElement('span');role.className='room-player-role';role.textContent=index===0?'ANFITRIÓN':player.player_id===state.playerId?'TÚ':'COMPAÑERO';
-      const img=new Image();img.src=asset(player.avatar);img.alt='';img.className='room-player-art';img.width=160;img.height=220;img.decoding='async';
-      const name=document.createElement('strong');name.className='room-player-name';name.textContent=player.name;
-      const status=document.createElement('small');status.textContent='ID '+player.player_id;
-      card.append(role,img,name,status);role.dataset.look=player.player_id;role.dataset.mini='1';
-      if(state.room.is_host&&index>0){const kick=document.createElement('button');kick.type='button';kick.className='room-kick';kick.textContent='×';kick.setAttribute('aria-label',`Expulsar a ${player.name}`);kick.onclick=()=>expulsarJugador(player.player_id,player.name);card.append(kick);}
-      grid.append(card);
-    });
-    if(players.length<max){
-      const empty=document.createElement(state.room.is_host?'button':'div');if(state.room.is_host){empty.type='button';empty.onclick=()=>openInviteFriendsModal();}empty.className='room-player room-player-empty';
-      const art=new Image();art.src='imgs/mobile/icons/clan-v1.webp';art.alt='';
-      const text=document.createElement('strong');text.textContent=state.room.is_host?'Invita a un amigo':'Un lugar para tu equipo';
-      const detail=document.createElement('small');detail.textContent=`${max-players.length} ${max-players.length===1?'lugar disponible':'lugares disponibles'}`;empty.append(art,text,detail);grid.append(empty);
+    const {is_host:owner,simulation:demo,config}=state.room;
+    const max=Math.max(2,Math.min(10,Number(config.max_jugadores)||2)),count=players.length;
+    const begin=byId('startBtn'),invite=byId('roomInvite');
+    if(begin&&!begin.dataset.starting)begin.disabled=count<2;
+    // La primera carga y la API pueden ordenar las propiedades de forma distinta.
+    const signature=JSON.stringify([players.map(p=>[p.player_id,p.name,p.avatar,p.still]),max,config.mode,owner]);
+    if(signature===lastRoster)return;
+    lastRoster=signature;
+    if(byId('roomPerson').open)byId('roomPerson').close();
+    byId('roomCapacity').textContent=count+' / '+max;
+    if(invite){
+      invite.disabled=count>=max;
+      invite.querySelector('.room-short').textContent=invite.disabled?'Llena':demo?'Añadir':'Invitar';
+      invite.querySelector('span').textContent=invite.disabled?'Sala llena':demo?'Añadir rival':'Invitar amigos';
     }
-    const title=document.querySelector('.players-list h3');if(title)title.textContent=`COMPAÑEROS · ${players.length} / ${max}`;
+    const hint=byId('roomReadyHint');
+    hint.textContent=owner?(count<2?'Necesitas otro jugador para comenzar.':''):'El anfitrión dará inicio a la partida.';
+    hint.hidden=!hint.textContent;
+    const cast=players.map(p=>({...p,still:p.still||asset(p.avatar)}));
+    RoomStage.lineup(byId('roomCast'),cast,state.playerId,config.mode,seePlayer,owner&&count<max?()=>invite.click():null);
   }
   function describeBank(){
     const form=document.getElementById('configForm'),out=document.getElementById('roomBankSize');
     if(!form||!out)return;
-    const total=Number(out.dataset.topics)*(form.tematica.value==='completa'?2:1)*(form.tipo_preguntas.value==='mixto'?Number(out.dataset.categories):1);
+    const {counts,rules}=JSON.parse(document.getElementById('roomPolicy').textContent);
+    const books=form.tematica.value==='completa'?rules.books:[form.tematica.value];
+    const types=form.tipo_preguntas.value==='mixto'?rules.types:[form.tipo_preguntas.value];
+    let total=0;
+    for(const b of books)for(const t of types)total+=counts[b]?.[t]||0;
     out.textContent=total.toLocaleString('es-CO')+' preguntas disponibles · 10 puntos por acierto'+(form.bonus_velocidad.checked?' y 5 extra en la primera mitad del tiempo.':'.');
   }
   document.getElementById('configForm')?.addEventListener('change',describeBank);
   describeBank();
   window.RoomPresentation={
-    describeBank,
+    describeBank,asset,
+    hasPlayer:id=>state?.room.players.some(p=>String(p.player_id)===String(id)),
     config:()=>state?.room.config||null,
-    update(room){if(!state)return;state.room=room;renderRules(room.config||{});roster(room.players||[]);},
-    players:roster
+    update(room){if(!state)return;state.room=room;renderRules(room.config||{});roster(room.players||[]);}
   };
   if(state)RoomPresentation.update(state.room);
   document.querySelectorAll('.room-config-sheet').forEach(dialog=>{

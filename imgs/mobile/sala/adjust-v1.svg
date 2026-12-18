@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+ <defs>
+  <linearGradient id="brass" x2=".25" y2="1"><stop stop-color="#fffcd2"/><stop offset=".4" stop-color="#ffdf42"/><stop offset="1" stop-color="#ff9214"/></linearGradient>
+  <path id="wheel" d="M26 3h12l2 7 4 2 7-3 7 9-4 6 1 4 6 4-3 11h-7l-4 4 1 7-10 5-5-5h-3l-5 5-10-5 1-7-4-4H6L3 32l6-4 1-4-4-6 7-9 7 3 4-2Z"/>
+ </defs>
+ <g stroke-width="3" stroke-linejoin="round" stroke="#793800">
+  <use href="#wheel" fill="#b8560c" y="2"/><use href="#wheel" fill="url(#brass)"/>
+  <circle cx="32" cy="31" r="15" fill="#ffc739" stroke="#fff5a4"/>
+  <circle cx="32" cy="31" r="10" fill="#0969b5"/><path d="M26 30q4-7 9-5" stroke-linecap="round" stroke="#b2f6ff" fill="none"/>
+ </g>
+</svg>

@@ -20,7 +20,7 @@ function room_settings(array $raw): array {
     foreach (['num_rondas'=>5,'num_preguntas'=>10,'num_vidas'=>3,'vida_inicial'=>1,'objetivo_aciertos'=>15,'tiempo_por_pregunta'=>30] as $key=>$fallback) {
         $settings[$key] = max($key==='tiempo_por_pregunta'?5:1, min(100, (int)($raw[$key] ?? $fallback)));
     }
-    $settings['max_jugadores'] = $settings['mode']==='duelo' ? 2 : min(10,max(2,(int)($raw['max_jugadores']??2)));
+    $settings['max_jugadores'] = in_array($settings['mode'],['duelo','rapido'],true) ? 2 : min(10,max(2,(int)($raw['max_jugadores']??2)));
     $settings['objetivo_aciertos'] = min($settings['num_preguntas'],$settings['objetivo_aciertos']);
     return $settings;
 }
@@ -35,19 +35,26 @@ function room_bank(string $testament): array {
 
 // Una sola perspectiva de cada escena por partida. Rotar los cuatro tipos
 // independientemente en cada testamento evita agotar un grupo antes que otro.
-function room_questions(array $config): array {
+function room_questions(array $config, ?array $studio=null): array {
     $cfg = room_settings($config);
     $limit = $cfg['mode']==='duelo' ? $cfg['num_rondas'] : $cfg['num_preguntas'];
     $books = $cfg['tematica']==='completa' ? ['antiguo','nuevo'] : [$cfg['tematica']];
     $types = $cfg['tipo_preguntas']==='mixto' ? array_keys(ROOM_CATEGORIES) : [$cfg['tipo_preguntas']];
+    if ($studio!==null) {
+        $books=array_values(array_intersect($books,$studio['rules']['books']));
+        $types=array_values(array_intersect($types,$studio['rules']['types']));
+        if(!$books||!$types)throw new DomainException('Esta selección está en pausa.');
+        $available=rs_banks($studio);
+    }
     shuffle($types);
     shuffle($books);
     $banks = $queues = $out = [];
     foreach ($books as $book) {
-        $banks[$book] = room_bank($book);
+        $banks[$book] = $available[$book] ?? room_bank($book);
         foreach ($types as $type) {
             $queues[$book][$type] = [];
             foreach ($banks[$book] as $id=>$topic) {
+                if(!isset($topic[$type]))continue;
                 $grade = $topic[$type]['dificultad'];
                 $weight = $cfg['dificultad']===$grade ? 3 : ($grade==='media'||$cfg['dificultad']==='media'?2:1);
                 $queues[$book][$type][$id] = (random_int(1,100000)/100000) ** (1/$weight);
@@ -57,7 +64,8 @@ function room_questions(array $config): array {
     }
     for ($i=0;$i<$limit;$i++) {
         $book = $books[$i % count($books)];
-        $type = $types[(intdiv($i,count($books)) + ($i % count($books))*2) % count($types)];
+        $rotation=count($types)===3 ? $i : intdiv($i,count($books))+($i%count($books))*intdiv(count($types),2);
+        $type = $types[$rotation % count($types)];
         $id = array_key_last($queues[$book][$type]);
         if ($id===null) throw new RuntimeException('Banco de Sala incompleto');
         foreach ($types as $t) unset($queues[$book][$t][$id]);

@@ -1,5 +1,17 @@
 # Camino al Reino Game UI Kit
 
+## Centro de Sala · Vista interactiva
+
+[Centro de Sala](../admin/sala.php) comparte [la espera](../includes/room-lobby.php) y [el combate](../includes/room-arena.php) con el juego. El simulador usa la portada de Sala, el escudo VS y los retratos de `data/characters.json`. En grupos, las tarjetas se distribuyen en filas y el marcador destaca la posición propia o la meta de clan. Comprueba el caso de dos y el de diez participantes en el selector de 320, 390 y 430 px. [Reglas y controles](SALA.md#centro-de-sala).
+
+### Patio y presentación de participantes
+
+[RoomStage](../js/room-stage.js) y [sus estilos](../css/room-stage.css) componen la cinta con título curvo, el distintivo de clan y las formaciones de la espera y la cuenta atrás. Usan el jardín de personajes, el salón del ranking, la cinta de victoria y el cuerpo completo del catálogo de personajes. La corona identifica al anfitrión y la placa dorada al jugador actual. Las animaciones de entrada y de invitación respetan el movimiento reducido.
+
+Los cinco [SVG de Sala](../imgs/mobile/sala/) son dibujos vectoriales originales con fondo transparente. Cada archivo es la fuente editable y también el recurso de producción. `plinth-v1` sostiene al personaje, `copy-v1` permite reconocer el código, `adjust-v1` identifica los ajustes, `clock-v1` indica la duración y `laurel-v1` enmarca la cuenta atrás. Se pueden inspeccionar en **Estudio de diseño → Patrones en contexto**.
+
+La espera mide el espacio entre las dos barras del juego. Usa una fila hasta cuatro participantes y dos filas centradas entre cinco y diez. En pantallas bajas compacta los controles de grupo. En duelo comprueba que el escudo VS queda entre los personajes. Para la prueba de clan revisa también la meta del equipo al iniciar.
+
 ## Sala · Marcador y respuestas
 
 El [escudo VS](../imgs/mobile/icons/duel-v1.svg) es un dibujo vectorial original de estrella, alas doradas y esmalte azul. El SVG transparente es la fuente editable y el recurso final. Comparte su uso entre el acceso a Duelo y el centro del marcador. En cooperativo se sustituye por el estandarte de clan. Los retratos se resuelven desde el catálogo de personajes.

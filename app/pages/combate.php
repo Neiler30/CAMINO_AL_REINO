@@ -2,6 +2,7 @@
 require_once dirname(__DIR__, 2).'/php/includes/characters.php';
 if (!session_id()) session_start();
 include_once 'php/includes/db.php';
+require_once dirname(__DIR__,2).'/php/includes/room_studio.php';
 
 if (!isset($_SESSION['user_id'])) {
     header('Location: ./');
@@ -118,6 +119,7 @@ $buildRoomData = function (mysqli $conn, int $userId, string $roomCode): array {
             'players' => $players,
             'is_host' => ($hostId === $userId),
             'config'  => $config,
+            'clan'    => rs_room_clan($conn,$hostId,$config),
         ],
     ];
 };
@@ -154,79 +156,15 @@ $isHost = (bool)$roomData['room']['is_host'];
 <link rel="stylesheet" href="css/kingdom-mobile.css?v=9">
 <meta name="theme-color" content="#153d53">
 <link rel="stylesheet" href="css/realm-cartoon.css?v=14">
-<link rel="stylesheet" href="css/combat-mobile.css?v=3">
+<link rel="stylesheet" href="css/combat-mobile.css?v=6">
+<link rel="stylesheet" href="css/room-stage.css?v=2">
 </head>
 <body class="kingdom-page kingdom-combat game-shared-page">
 <div class="game-container">
     <?php $gameHudActive = 'home'; include dirname(__DIR__, 2) . '/includes/game_hud.php'; ?>
 
-    <main class="combat-layout" data-room="<?=htmlspecialchars($currentRoom)?>" data-player="<?=identity_public_id($conn,$userId)?>" data-host="<?=$isHost?1:0?>">
-        <section class="arena-banner" aria-label="Marcador de la sala">
-            <div id="playersRoster" class="combat-roster"></div>
-        </section>
-        <div class="round-strip">
-            <strong id="roundText">Preparando…</strong>
-            <span id="stageLabel">En juego</span>
-            <time id="seconds" role="timer">—</time>
-            <div class="timer-wrapper"><div id="timerBar"></div></div>
-        </div>
-        <section class="question-card">
-            <div class="subject"><span id="category"></span><span id="difficulty"><i aria-hidden="true"></i><b></b></span></div>
-            <p id="qText">¡Prepárate!</p></section>
-        <section id="review" role="status" hidden>
-            <header><strong id="verdict"></strong><b id="award"></b></header>
-            <div id="mistake"></div>
-            <div id="solution"></div>
-            <p id="reason"></p>
-            <div class="citation"><img src="imgs/mobile/icons/bible-v1.webp" alt=""><span id="passage"></span></div>
-        </section>
-        <div class="round-feedback">
-            <div id="statusText" role="status"></div>
-            <button id="dismiss" type="button" aria-label="Cerrar aviso de oportunidad" hidden>×</button>
-        </div>
-        <div id="answers"></div>
-        <footer class="combat-footer">
-            <div id="powers" hidden>
-                <button id="hintBtn"><img src="imgs/mobile/icons/bible-v1.webp" alt="">Pista</button>
-                <button id="halfBtn">50/50</button>
-            </div>
-            <button id="exitBtn"><?=$isHost?'Cerrar sala':'Salir del reto'?></button>
-        </footer>
-    </main>
-</div>
-<div id="loadingOverlay" class="overlay-full">
-    <div class="arena-scene">
-        <div class="arena-kicker" id="matchType">Sala</div>
-        <h2 class="arena-ribbon" id="loadingTitle">¡Prepárate!</h2>
-        <div class="countdown-big" role="timer"><span id="loadingCount">…</span></div>
-        <div class="room-countdown-team">
-            <?php foreach (array_slice($roomData['room']['players'],0,4) as $companion): ?>
-                <div><img src="<?=htmlspecialchars(character_asset($companion['avatar']))?>" alt="">
-                <strong><?=htmlspecialchars($companion['name'])?></strong></div>
-            <?php endforeach; ?>
-        </div>
-        <p id="loadingSub">Reuniendo a los jugadores…</p>
-    </div>
-</div>
-
-<div id="resultOverlay" class="overlay-full" role="dialog" aria-modal="true" aria-labelledby="resultTitle" hidden>
-    <div class="arena-scene">
-        <div class="arena-kicker" id="resultKicker"></div>
-        <h2 class="arena-ribbon" id="resultTitle"></h2>
-        <div class="champions" id="champions"></div>
-        <div id="resultLead"></div>
-        <section class="standings">
-            <h3>Resultados de la sala</h3>
-            <ol id="places"></ol>
-            <div class="earnings">
-                <strong id="resultText"></strong>
-                <span id="breakdown"></span>
-            </div>
-        </section>
-        <button id="resultBtn">Volver a la sala</button>
-    </div>
-</div>
-
-<script src="js/room-combat.js?v=2" defer></script>
+    <?php $combatPlayerId=identity_public_id($conn,$userId); include dirname(__DIR__,2).'/includes/room-arena.php'; ?>
+<script src="js/room-stage.js?v=2" defer></script>
+<script src="js/room-combat.js?v=5" defer></script>
 </body>
 </html>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 56">
+ <defs><linearGradient id="vellum" x2="0" y2="1"><stop stop-color="#fffbe3"/><stop offset="1" stop-color="#ffc759"/></linearGradient></defs>
+ <g stroke="#6b3009" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+  <rect width="30" height="37" x="5" y="6" rx="5" fill="#efa137" transform="rotate(-9 20 20)"/>
+  <path fill="url(#vellum)" d="M19 13h23l8 9v24q0 5-5 5H19q-5 0-5-5V18q0-5 5-5Z"/>
+  <path d="M41 14v9h8" fill="#f49723"/>
+  <path d="M22 28h19M22 35h16M22 42h9" stroke="#ad5e19"/>
+ </g>
+</svg>

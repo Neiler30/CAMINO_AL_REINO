@@ -34,7 +34,7 @@
 .duel-mark{flex:0 0 19%;aspect-ratio:1;filter:drop-shadow(0 3px 2px #20103c78);background:url('../imgs/mobile/icons/duel-v1.svg') center/contain no-repeat;font-size:0}
 .coop .duel-mark{background-image:url('../imgs/mobile/icons/clan-v1.webp')}
 .arena-banner:has(.coop):before,.arena-banner:has(.many):before{background:linear-gradient(125deg,#0440a8ee,#007892e0)}
-.many{overflow-x:auto;justify-content:flex-start}
+.many{display:grid;grid-template-columns:repeat(var(--columns),minmax(0,1fr))}
 .many .fighter{display:flex;flex-direction:column;flex:1 0 84px}
 .many .fighter>*{align-self:center;max-width:84px}
 .many .portrait{width:42px}
@@ -131,11 +131,8 @@
 .countdown-big{position:relative;border-radius:50%;width:clamp(120px,20dvh,164px);aspect-ratio:1;display:grid;place-items:center;background:conic-gradient(#fff29a,#ffad14 var(--turn,1turn),#063a74 0);box-shadow:0 5px #a45119,0 10px 28px #12234c61;border:3px solid #fff6c3;margin:2vh auto}
 .countdown-big:before{content:'';position:absolute;inset:7%;background:radial-gradient(circle at 45% 25%,#219dfa,#03387c 76%);border-radius:50%;box-shadow:inset 0 3px 5px #00224696}
 #loadingCount{position:relative;font:1000 clamp(57px,11dvh,85px)/1 'Trebuchet MS',sans-serif;color:#fff9cf;text-shadow:0 4px #b25a0a,0 7px #622e14}
-.room-countdown-team,.champions{display:flex;align-items:end;justify-content:center;position:relative;gap:2%;width:100%}
-.room-countdown-team>div{width:43%;min-width:0}
-.room-countdown-team img,.champions img{display:block;width:100%;height:clamp(145px,32dvh,265px);object-fit:contain;object-position:bottom;filter:drop-shadow(0 6px 2px #4e351745)}
-.room-countdown-team strong{display:block;text-overflow:ellipsis;overflow:hidden;white-space:nowrap;background:#0b4b88;border:2px solid #ffdb81;border-radius:18px;padding:6px;margin-top:4px;box-shadow:0 3px #964c17}
-.room-countdown-team>div:nth-child(even) strong{background:#91244b}
+.champions{display:flex;align-items:end;justify-content:center;position:relative;gap:2%;width:100%}
+.champions img{display:block;width:100%;height:clamp(145px,32dvh,265px);object-fit:contain;object-position:bottom;filter:drop-shadow(0 6px 2px #4e351745)}
 #loadingSub,#resultLead{max-width:100%;margin:14px auto 0;background:#06254fdb;color:#fff5d5;font-size:16px;border-radius:22px;padding:10px 18px;text-wrap:balance;overflow-wrap:anywhere}
 .champions{margin-top:22px;isolation:isolate}
 .champions:after{content:'';position:absolute;inset:-12% 0 -6%;background:radial-gradient(ellipse closest-side,#fff6c9d9,transparent);z-index:-1}
@@ -179,4 +176,22 @@
   #review,.arena-ribbon,.standings{animation:round-pop .28s ease-out}
   .champions img{animation:round-pop .4s ease-out}
   @keyframes round-pop{from{opacity:.15;transform:translateY(8px) scale(.95)}}
+}
+
+#groupRank{display:block;text-align:center;padding:5px 4px 0;color:#ffedb0;font-size:11px;letter-spacing:.4px}
+.combat-roster.many{padding:5px 4px 7px;gap:2px}
+.many .fighter{padding:3px 1px;border-radius:14px}
+.many .fighter.mine{background:#ffffff20;box-shadow:inset 0 0 0 1px #ffe689}
+.many .fighter strong{font-size:11px;max-width:100%}
+.many .fighter .score{font-size:11px;padding:2px 4px}
+@media(max-height:670px){.many .portrait{width:30px}.combat-roster.many{padding-block:3px}}
+
+.many .fighter .score{max-width:100%;font-size:clamp(9px,2.8vw,12px);white-space:nowrap;padding-inline:2px}
+.crowded .portrait{width:clamp(26px,4dvh,34px);border-width:2px}
+.crowded .fighter{gap:1px;padding:1px}
+@media(max-height:860px){
+  .combat-layout:has(.many) #answers{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px 7px}
+  .combat-layout:has(.many) .answer-btn{padding:6px;gap:5px;font-size:clamp(13px,3.6vw,16px)}
+  .combat-layout:has(.many) .answer-btn span{overflow-wrap:anywhere}
+  .combat-layout:has(.many) .letter{width:23px;height:23px}
 }

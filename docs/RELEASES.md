@@ -4,6 +4,9 @@ La [Guía del Reino](../app/pages/documentation.php) se abre en `documentacion`.
 
 ## Cambios locales pendientes de publicación
 
+- [Sala de espera](SALA.md#sala-de-espera) · 18/12/2026. Nueva presentación de los jugadores y las reglas, invitaciones filtradas, fichas de participantes y controles adaptados a la altura disponible. El contador y el marcador cooperativo identifican al clan. La vista previa administrativa comparte la presentación del juego.
+- [Centro de Sala](SALA.md#centro-de-sala) · Simulador privado para administración, edición del banco, reglas por modalidad y consulta de ocupación. Duelo y Rápida son 1 vs 1. Desafío entre amigos y Eliminación admiten grupos con marcador individual. Cooperativo valida el clan activo. La sala de espera, el contador y el marcador de grupo muestran hasta diez participantes. La tabla `room_studio` se inicializa al abrir el panel.
+
 - [Sala](SALA.md) · 400 preguntas adicionales con cita y explicación. Cada categoría incorpora 50 del Antiguo Testamento y 50 del Nuevo. El selector cuenta 1.200 en total. La explicación permanece 10 segundos tras cerrar la ronda y la cuenta atrás inicial sigue en 5. No modifica el catálogo de campaña.
 
 ## Punto de partida

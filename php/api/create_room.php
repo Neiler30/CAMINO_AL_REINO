@@ -58,24 +58,15 @@ while ($result->num_rows > 0) {
 }
 $stmt->close();
 
-// Get config from POST and store as JSON in config field (for now, until DB is updated)
-require_once __DIR__.'/../includes/room_questions.php';
-$config = room_settings([
-    'mode' => $_POST['modo'] ?? 'puntuacion',
-    'tematica' => $_POST['tematica'] ?? 'completa',
-    'tipo_preguntas' => $_POST['tipo_preguntas'] ?? 'mixto',
-    'dificultad' => $_POST['dificultad'] ?? 'media',
-    'num_preguntas' => (int)($_POST['num_preguntas'] ?? 10),
-    'tiempo_por_pregunta' => (int)($_POST['tiempo_por_pregunta'] ?? 30),
-    'max_jugadores' => (int)($_POST['max_jugadores'] ?? 2),
-    'num_vidas' => (int)($_POST['num_vidas'] ?? 3),
-    'num_rondas' => (int)($_POST['num_rondas'] ?? 5),
-    'vida_inicial' => (int)($_POST['vida_inicial'] ?? 1),
-    'objetivo_aciertos' => (int)($_POST['objetivo_aciertos'] ?? 15),
-    'activar_poderes' => isset($_POST['activar_poderes']),
-    'bonus_velocidad' => isset($_POST['bonus_velocidad']),
-    'sistema_vidas' => isset($_POST['sistema_vidas'])
-]);
+
+require_once __DIR__.'/../includes/room_studio.php';
+require_once __DIR__.'/../includes/discipline.php';
+if(ds_block($conn,(int)$user_id,'room')){echo json_encode(['success'=>false,'message'=>'Tienes un descanso temporal en Sala.']);exit;}
+try {
+    $config=rs_post_config($conn,(int)$user_id,$_POST);
+} catch(DomainException $e){
+    echo json_encode(['success'=>false,'message'=>$e->getMessage()]);exit;
+}
 $config_json = json_encode($config);
 
 // Insert new room

@@ -3,6 +3,7 @@
   const byId = id => document.getElementById(id);
   const layout = document.querySelector('.combat-layout');
   const {room:code, player:myId, host} = layout.dataset;
+  const demo=window.SalaSimulation;
   const lobby = 'jugar?modo=sala';
   const playerIsMe = p => String(p.player_id) === myId;
   const answerButtons = () => Array.from(byId('answers').children);
@@ -23,6 +24,8 @@
     const roster = byId('playersRoster');
     roster.classList.toggle('coop',cooperative);
     roster.classList.toggle('many',players.length>2);
+    roster.classList.toggle('crowded',players.length>5);
+    roster.style.setProperty('--columns',players.length>5?Math.ceil(players.length/2):players.length);
     const cards = players.map(p => {
       const card = node('article','fighter');
       const img = node('img','portrait');
@@ -31,6 +34,7 @@
       const name = node('strong','',p.name);
       name.title = p.name;
       const score = node('span','score',p.score+' pts'+(p.lives==null?'':' · ♥ '+p.lives));
+      card.classList.toggle('mine',playerIsMe(p));
       card.dataset.player=p.player_id;
       card.dataset.result = p.last_correct===null?'':p.last_correct?'win':'miss';
       card.append(img,name,score);
@@ -38,6 +42,15 @@
     });
     if (players.length===2) cards.splice(1,0,node('div','duel-mark',cooperative?'+':'VS'));
     roster.replaceChildren(...cards);
+    const label=byId('groupRank');
+    if(label&&(players.length>2||cooperative)){
+      const mine=players.find(playerIsMe);
+      const ahead=players.filter(p=>Number(p.lives===0)<Number(mine.lives===0)||
+        ((p.lives===0)===(mine.lives===0)&&p.score>mine.score)).length;
+      label.hidden=false;
+      label.textContent=cooperative?'Meta · '+snapshot.room.config.hits+' / '+snapshot.room.config.objetivo_aciertos+(snapshot.room.config.objetivo_aciertos===1?' acierto':' aciertos'):
+        'Tu puesto · '+(ahead+1)+' de '+players.length;
+    }else if(label)label.hidden=true;
   }
 
   const motion = matchMedia('(prefers-reduced-motion: no-preference)');
@@ -131,7 +144,9 @@
     if (room.status==='loading') {
       loadingEnd = performance.now()+room.countdown.remaining_ms-latency;
       byId('matchType').textContent=c.total_questions+(c.total_questions===1?' ronda':' rondas')+' · '+cfg.tiempo_por_pregunta+' s por pregunta';
-      byId('loadingSub').textContent = room.countdown.remaining_ms>5000?'Reuniendo a los jugadores…':coop?'Consigan juntos '+cfg.objetivo_aciertos+' aciertos.':'El primer acierto gana la ronda.';
+      byId('loadingSub').textContent=room.countdown.remaining_ms>5000?'Reuniendo a los jugadores…':
+        coop?'Meta del clan · '+cfg.objetivo_aciertos+(cfg.objetivo_aciertos===1?' acierto':' aciertos'):
+        cfg.mode==='eliminacion'?'Cuida tus vidas. Cada fallo cuesta una.':'El primer acierto gana la ronda.';
       byId('loadingOverlay').hidden=false;
       return tick();
     }
@@ -166,7 +181,7 @@
     const blocked = locked || out || me.has_answered || sending===key;
     const canDismiss = !blocked && failed && !dismissed;
     const status = byId('statusText');
-    const prompt = coop?'Equipo · '+cfg.hits+' de '+cfg.objetivo_aciertos+' aciertos':
+    const prompt = coop?'Cada acierto acerca al clan a la meta':
       cfg.bonus_velocidad?'10 puntos · +5 por rapidez':'El primer acierto suma 10 puntos';
     let text = prompt, tone='neutral';
     byId('review').hidden=!locked;
@@ -209,6 +224,7 @@
 
   async function sync() {
     if (finished) return;
+    if (demo) return draw(demo.state(),0);
     if (pending) {repeat=true;return;}
     pending=true;
     const start=performance.now();
@@ -232,6 +248,7 @@
     answerButtons().forEach(b=>b.disabled=true);
     byId('dismiss').hidden=true;
     try {
+      if(demo){demo.answer(answer);return;}
       const res=await fetch('php/api/submit_answer.php',{method:'POST',headers:{'Content-Type':'application/json'},
         body:JSON.stringify({room_code:code,answer,index:snapshot.combat.question.index,match_id:snapshot.room.config.match_id}),
         signal:AbortSignal.timeout(7000)});
@@ -267,7 +284,7 @@
       img.alt=p.name;
       return img;
     }));
-    byId('resultLead').textContent=team?cfg.hits+' de '+cfg.objetivo_aciertos+' aciertos':
+    byId('resultLead').textContent=team?cfg.hits+' de '+cfg.objetivo_aciertos+(cfg.objetivo_aciertos===1?' acierto':' aciertos'):
       (heroes.length>3?heroes.length+' jugadores':heroes.map(p=>p.name).join(' y '))+' · '+best.score+' pts';
     let place=0;
     byId('places').replaceChildren(...ordered.map((p,index)=>{
@@ -278,7 +295,7 @@
       portrait.src=p.portrait;
       portrait.alt='';
       const label=node('div','');
-      const name=node('strong','',p.name+(playerIsMe(p)?' (tú)':''));
+      const name=node('strong','',p.name+(playerIsMe(p)&&!demo?' (tú)':''));
       const {hits,bonus}=p.totals;
       label.append(name,node('small','',hits+(hits===1?' acierto':' aciertos')+(bonus?' · +'+bonus+' por rapidez':'')+(p.lives===0?' · Sin vidas':'')));
       row.append(node('b','',team?'':place+'º'),portrait,label,node('strong','','+'+p.score+' pts'));
@@ -286,12 +303,17 @@
     }));
     byId('resultText').textContent=me.score?'Añadido a tu cuenta':'Esta vez no sumaste puntos';
     byId('breakdown').textContent=me.score?'+'+me.score+' puntos · +'+me.totals.wisdom+' de sabiduría':'¡Vuelve a intentarlo en la sala!';
+    if(demo){
+      byId('resultText').textContent='Resultado de prueba · Sin abono';
+      byId('breakdown').textContent=me.score+' puntos simulados';
+    }
     document.querySelector('.game-container').inert=true;
     byId('resultOverlay').hidden=false;
     byId('resultBtn').focus({preventScroll:true});
   }
 
   async function leave(target) {
+    if(demo){finished=true;clearInterval(clock);clearInterval(poll);return demo.back();}
     if (leaving) return;
     if (finished) return location.assign(target);
     const owner=host==='1';
@@ -310,7 +332,7 @@
 
   window.requestGameNavigation=leave;
   byId('exitBtn').onclick=()=>leave(lobby);
-  byId('resultBtn').onclick=()=>location.assign(lobby+'&room='+encodeURIComponent(code));
+  byId('resultBtn').onclick=()=>demo?demo.back():location.assign(lobby+'&room='+encodeURIComponent(code));
   byId('dismiss').onclick=()=>{dismissed=true;byId('dismiss').hidden=true;byId('statusText').textContent='¡Elige tu respuesta!';};
   byId('hintBtn').onclick=()=>GameDialog.alert(snapshot.combat.question.hint,'Pista bíblica');
   byId('halfBtn').onclick=()=>{

@@ -1,4 +1,5 @@
 <section class="room-entry">
+    <?php if(!empty($_GET['error'])): ?><p role="alert" class="room-error"><?=htmlspecialchars((string)$_GET['error'])?></p><?php endif; ?>
     <header class="room-welcome">
         <div class="room-welcome-copy"><span>MEJOR EN COMPAÑÍA</span><h1>Una sala.<br>Muchas historias.</h1><p>Reúne a tus amigos y descubran cuánto saben de la Biblia.</p></div>
         <img class="room-welcome-art" src="imgs/mobile/room-v2.webp" alt="Compañeros de aventura" width="230" height="230">
@@ -10,7 +11,7 @@
         <div class="room-quick-modes" aria-label="Preparaciones rápidas">
             <button type="button" onclick="crearSala('duel')"><img src="imgs/mobile/icons/ranking-v1.webp" alt="">Duelo</button>
             <button type="button" onclick="crearSala('quick')"><img src="imgs/xp.png" alt="">Rápida</button>
-            <button type="button" onclick="crearSala('coop')"><img src="imgs/mobile/icons/clan-v1.webp" alt="">En equipo</button>
+            <button type="button" onclick="crearSala('friends')"><img src="imgs/mobile/icons/clan-v1.webp" alt="">Amigos</button>
         </div>
     </section>
     <section class="room-join-card">

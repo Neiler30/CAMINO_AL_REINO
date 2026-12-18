@@ -8,6 +8,7 @@ if (__FILE__ === ($_SERVER['SCRIPT_FILENAME'] ?? '') && !isset($_SERVER['HTTP_X_
 
 require_once __DIR__ . '/../includes/db.php';
 require_once __DIR__ . '/../includes/combat_room_helpers.php';
+require_once __DIR__.'/../includes/room_studio.php';
 
 if (!isset($_SESSION['user_id'])) {
     echo json_encode(['success' => false, 'message' => 'Usuario no autenticado']);
@@ -105,6 +106,7 @@ echo json_encode([
         'host' => $hostName,
         'players' => $players,
         'is_host' => ($host_id === $user_id),
+        'clan' => rs_room_clan($conn,$host_id,$config),
         'config' => room_public_config($roomSync['config']),
         'countdown' => $roomSync['countdown'],
     ],

@@ -5,7 +5,7 @@ session_start();
 // Incluir conexion a base de datos
 include_once 'php/includes/db.php';
 require_once 'php/includes/user_badge.php';
-require_once __DIR__.'/../../php/includes/room_questions.php';
+require_once __DIR__.'/../../php/includes/room_studio.php';
 
 // Verificar si el usuario esta logueado
 if (!isset($_SESSION['user_id'])) {
@@ -49,118 +49,11 @@ $displayUserName = user_badge_render_name($userName, $isAdminUser, ['glow' => tr
 if ($modo === 'sala') {
     $roomParam = $roomParam !== null ? strtoupper(trim((string)$roomParam)) : null;
 
-    $findActiveRoomForUser = function (mysqli $conn, int $userId): ?string {
-        $stmt = $conn->prepare("
-            SELECT gs.room_code
-            FROM game_sessions gs
-            LEFT JOIN game_session_players gsp
-                ON gs.id = gsp.session_id
-               AND gsp.user_id = ?
-            WHERE gs.status IN ('waiting', 'complete', 'loading', 'in_game')
-              AND (gsp.user_id IS NOT NULL OR gs.host_id = ?)
-            ORDER BY gs.id DESC
-            LIMIT 1
-        ");
-        $stmt->bind_param("ii", $userId, $userId);
-        $stmt->execute();
-        $result = $stmt->get_result();
-        $roomCode = $result->num_rows > 0 ? (string)$result->fetch_assoc()['room_code'] : null;
-        $stmt->close();
-        return $roomCode;
-    };
-
-    $joinRoomForUser = function (mysqli $conn, int $userId, string $roomCode) use ($findActiveRoomForUser): array {
-        if (!preg_match('/^[A-Z0-9]{6}$/', $roomCode)) {
-            return ['success' => false, 'message' => 'Codigo de sala invalido'];
-        }
-
-        $activeRoom = $findActiveRoomForUser($conn, $userId);
-        if ($activeRoom !== null && $activeRoom !== $roomCode) {
-            return ['success' => false, 'message' => 'Ya tienes una sala activa'];
-        }
-
-        $stmt = $conn->prepare("SELECT id, host_id, status, config FROM game_sessions WHERE room_code = ? LIMIT 1");
-        $stmt->bind_param("s", $roomCode);
-        $stmt->execute();
-        $result = $stmt->get_result();
-        if ($result->num_rows === 0) {
-            $stmt->close();
-            return ['success' => false, 'message' => 'Sala no encontrada'];
-        }
-
-        $room = $result->fetch_assoc();
-        $stmt->close();
-
-        $sessionId = (int)$room['id'];
-        $hostId = (int)$room['host_id'];
-        $status = (string)$room['status'];
-        $config = json_decode((string)($room['config'] ?? '{}'), true);
-        if (!is_array($config)) {
-            $config = [];
-        }
-        $maxPlayers = max(1, (int)($config['max_jugadores'] ?? 4));
-
-        $stmt = $conn->prepare("SELECT id FROM game_session_players WHERE session_id = ? AND user_id = ?");
-        $stmt->bind_param("ii", $sessionId, $userId);
-        $stmt->execute();
-        $alreadyInRoom = $stmt->get_result()->num_rows > 0;
-        $stmt->close();
-        if ($alreadyInRoom) {
-            $_SESSION['room_id'] = $sessionId;
-            return ['success' => true];
-        }
-
-        if ($hostId === $userId) {
-            $stmt = $conn->prepare("
-                INSERT INTO game_session_players (session_id, user_id, ready)
-                SELECT ?, ?, 1
-                FROM DUAL
-                WHERE NOT EXISTS (
-                    SELECT 1 FROM game_session_players WHERE session_id = ? AND user_id = ?
-                )
-            ");
-            $stmt->bind_param("iiii", $sessionId, $userId, $sessionId, $userId);
-            $stmt->execute();
-            $stmt->close();
-
-            $_SESSION['room_id'] = $sessionId;
-            return ['success' => true];
-        }
-
-        if ($status !== 'waiting') {
-            return ['success' => false, 'message' => 'Sala no disponible'];
-        }
-
-        $stmt = $conn->prepare("SELECT COUNT(*) AS player_count FROM game_session_players WHERE session_id = ?");
-        $stmt->bind_param("i", $sessionId);
-        $stmt->execute();
-        $playerCount = (int)$stmt->get_result()->fetch_assoc()['player_count'];
-        $stmt->close();
-
-        if ($playerCount >= $maxPlayers) {
-            return ['success' => false, 'message' => 'Sala llena'];
-        }
-
-        $stmt = $conn->prepare("INSERT INTO game_session_players (session_id, user_id, ready) VALUES (?, ?, 1)");
-        $stmt->bind_param("ii", $sessionId, $userId);
-        $ok = $stmt->execute();
-        $stmt->close();
-        if (!$ok) {
-            return ['success' => false, 'message' => 'Error al unirse a la sala'];
-        }
-
-        if (($playerCount + 1) >= $maxPlayers) {
-            $stmt = $conn->prepare("UPDATE game_sessions SET status = 'complete' WHERE id = ?");
-            $stmt->bind_param("i", $sessionId);
-            $stmt->execute();
-            $stmt->close();
-        }
-
-        $_SESSION['room_id'] = $sessionId;
-        return ['success' => true];
-    };
-
-    // FIX: incluir user_id en el listado de jugadores para poder expulsar por id (seguridad)
+    require_once dirname(__DIR__,2).'/php/includes/room_join.php';
+    $studio=rs_read($conn);
+    $rules=$studio['rules'];
+    $counts=rs_count(rs_banks($studio));
+    $hasClan=rs_clan($conn,(int)$userId)>0;
     $buildRoomDataForUser = function (mysqli $conn, int $userId, string $roomCode): array {
         $stmt = $conn->prepare("SELECT id, host_id, status, config FROM game_sessions WHERE room_code = ? LIMIT 1");
         $stmt->bind_param("s", $roomCode);
@@ -235,6 +128,7 @@ if ($modo === 'sala') {
                 'code'      => $roomCode,
                 'status'    => (string)$room['status'],
                 'host'      => $hostName,
+                'clan'      => rs_room_clan($conn,$hostId,$config),
                 'players'   => $players,
                 'is_host'   => ($hostId === $userId),
                 'config'    => $config,
@@ -243,18 +137,18 @@ if ($modo === 'sala') {
     };
 
     if (!$roomParam) {
-        $currentRoom = $findActiveRoomForUser($conn, $userId);
+        $currentRoom = room_active_code($conn, $userId);
     } else {
-        $activeRoom = $findActiveRoomForUser($conn, $userId);
+        $activeRoom = room_active_code($conn, $userId);
         if ($activeRoom !== null && $activeRoom !== $roomParam) {
             header('Location: jugar?modo=sala&room=' . urlencode($activeRoom));
             exit;
         }
 
-        $joinResult = $joinRoomForUser($conn, $userId, $roomParam);
+        $joinResult = room_join($conn, $userId, $roomParam);
         if (($joinResult['success'] ?? false) !== true) {
-            $fallbackRoom = $findActiveRoomForUser($conn, $userId);
-            if ($fallbackRoom !== null) {
+            $fallbackRoom = room_active_code($conn, $userId);
+            if ($fallbackRoom !== null && $fallbackRoom!==$roomParam) {
                 header('Location: jugar?modo=sala&room=' . urlencode($fallbackRoom));
                 exit;
             }
@@ -624,23 +518,6 @@ $jsPlayerNames = isset($roomData['room']['players'])
 
         .invite-friend-sub { font-size: 0.85em; color: #2E8B57; font-weight: bold; }
 
-        .invite-plus-btn {
-            width: 36px; height: 36px;
-            border-radius: 50%;
-            border: none;
-            background: #2E8B57;
-            color: #fff;
-            font-size: 1.4em;
-            line-height: 1;
-            cursor: pointer;
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            flex-shrink: 0;
-        }
-
-        .invite-plus-btn[disabled] { opacity: 0.6; cursor: default; }
-
         .game-start-overlay {
             position: fixed;
             inset: 0;
@@ -918,8 +795,10 @@ $jsPlayerNames = isset($roomData['room']['players'])
 <meta name="theme-color" content="#153d53">
 <link rel="stylesheet" href="css/realm-cartoon.css?v=14">
 <?php if ($section === 'game' && $modo === 'aventura'): ?><link rel="stylesheet" href="css/adventure-mobile.css?v=1"><meta name="story-token" content="<?= identity_csrf() ?>"><link rel="stylesheet" href="css/stories.css?v=4"><script defer src="js/stories.js?v=7"></script><link rel="stylesheet" href="css/wisdom.css?v=1"><script defer src="js/wisdom.js?v=1"></script><?php endif; ?>
-<link rel="stylesheet" href="css/room-mobile.css?v=1">
-<script src="js/room-presentation.js?v=6" defer></script>
+<link rel="stylesheet" href="css/room-mobile.css?v=4">
+<link rel="stylesheet" href="css/room-stage.css?v=2">
+<script src="js/room-stage.js?v=2" defer></script>
+<script src="js/room-presentation.js?v=10" defer></script>
 <link rel="stylesheet" href="css/character-select.css?v=4"><link rel="stylesheet" href="css/victory-results.css?v=5"><script>window.victoryReady=import("./js/victory-results.js?v=8");</script>
 <?php if ($section === 'game' && $modo === 'aventura'): ?><link rel="stylesheet" href="css/level-entry.css?v=1"><?php endif; ?>
 </head>
@@ -1695,69 +1574,59 @@ $jsPlayerNames = isset($roomData['room']['players'])
             <div class="demo-overlay">Modo Demo - Registrate para responder y ganar puntos</div>
         <?php endif; ?>
 
-        <!-- MODAL CONFIGURACION / CREAR SALA -->
+        <?php $rules??=rs_default_rules();$counts??=[];$hasClan??=false; ?>
+        <script type="application/json" id="roomPolicy"><?=json_encode(compact('rules','counts','hasClan')+['modes'=>ROOM_MODES],JSON_HEX_TAG)?></script>
         <dialog id="configModal" class="room-config-sheet" aria-labelledby="room-config-title">
             <div class="config-modal">
-                <span class="room-sheet-handle" aria-hidden="true"></span><h2 id="room-config-title">Prepara el desafío</h2>
-
-                <p style="text-align:center; color:#666; font-size:0.9em; margin-bottom:10px;">Elige cómo quieren jugar</p>
+                <span class="room-sheet-handle" aria-hidden="true"></span>
+                <h2 id="room-config-title"><img src="imgs/mobile/sala/adjust-v1.svg" alt="">Prepara el desafío</h2>
                 <div class="preset-container">
-                    <button class="preset-btn" type="button" onclick="applyPreset('quick')"><img src="imgs/xp.png" alt="">Rápida</button>
+                    <button class="preset-btn" type="button" onclick="applyPreset('quick')"><img src="imgs/mobile/sala/clock-v1.svg" alt="">Rápida</button>
                     <button class="preset-btn" type="button" onclick="applyPreset('duel')"><img src="imgs/mobile/icons/duel-v1.svg" alt="">Duelo</button>
                     <button class="preset-btn" type="button" onclick="applyPreset('study')"><img src="imgs/mobile/icons/bible-v1.webp" alt="">Estudio</button>
-                    <button class="preset-btn" type="button" onclick="applyPreset('coop')"><img src="imgs/mobile/icons/clan-v1.webp" alt="">Equipo</button>
+                    <button class="preset-btn" type="button" onclick="applyPreset('friends')"><img src="imgs/mobile/achievements/social-v1.webp" alt="">Amigos</button>
                 </div>
 
                 <form id="configForm">
                     <div class="config-group">
-                        <label><i class="fas fa-trophy"></i> Modo de Juego</label>
-                        <select name="modo" id="modoSelect">
-                            <option value="puntuacion">Puntuación (Clásico)</option>
-                            <option value="duelo">Duelo (1 vs 1)</option>
-                            <option value="eliminacion">Eliminación (Vidas)</option>
-                            <option value="rapido">Rápido (Reflejos)</option>
-                            <option value="cooperativo">Cooperativo</option>
+                        <label>Modalidad</label>
+                        <select name="modo" id="modoSelect" required>
+                            <?php foreach(ROOM_MODES as $id=>$m)if($rules['modes'][$id]['open']): ?>
+                            <option value="<?=$id?>" <?=$id==='cooperativo'&&!$hasClan?'disabled':''?>><?=$m[0]?><?=$id==='cooperativo'&&!$hasClan?' · Requiere clan':''?></option>
+                            <?php endif; ?>
                         </select>
                     </div>
                     <div class="config-group">
-                        <label><i class="fas fa-book"></i> Temática bíblica</label>
+                        <label>Temática bíblica</label>
                         <select name="tematica">
-                            <option value="completa">Toda la Biblia</option>
-                            <option value="antiguo">Antiguo Testamento</option>
-                            <option value="nuevo">Nuevo Testamento</option>
-                            
+                            <?php if(count($rules['books'])===2): ?><option value="completa">Toda la Biblia</option><?php endif; ?>
+                            <?php foreach($rules['books'] as $id): ?><option value="<?=$id?>"><?=ROOM_BOOKS[$id]?></option><?php endforeach; ?>
                         </select>
                     </div>
                     <div class="config-group">
-                        <label><i class="fas fa-brain"></i> Tipo de Preguntas</label>
+                        <label>Categoría</label>
                         <select name="tipo_preguntas">
                             <option value="mixto">Mixto</option>
-                            <option value="historia">Historia bíblica</option>
-                            <option value="personajes">Personajes</option>
-                            <option value="versiculos">Versículos</option>
-                            <option value="doctrina">Doctrina bíblica</option>
+                            <?php foreach($rules['types'] as $id): ?><option value="<?=$id?>"><?=ROOM_CATEGORIES[$id]?></option><?php endforeach; ?>
                         </select>
                     </div>
-                    <p id="roomBankSize" data-topics="<?=ROOM_TOPICS_PER_TESTAMENT?>" data-categories="<?=count(ROOM_CATEGORIES)?>" class="room-sheet-intro" aria-live="polite"></p><div id="dynamicFields"></div>
+                    <p id="roomBankSize" class="room-sheet-intro" aria-live="polite"></p><div id="dynamicFields"></div>
                     <div class="config-group">
-                        <label><i class="fas fa-signal"></i> Dificultad preferida</label>
+                        <label>Dificultad preferida</label>
                         <select name="dificultad">
                             <option value="facil">Fácil</option>
                             <option value="media" selected>Media</option>
                             <option value="dificil">Difícil</option>
                         </select>
                     </div>
-                    <div class="config-group" style="background:#f9f9f9; padding:10px; border-radius:10px;">
-                        <label><i class="fas fa-plus-circle"></i> Opciones Extra</label>
-                        <div style="display:grid; grid-template-columns: 1fr 1fr; gap:5px;">
-                            <label style="font-weight:normal; font-size:0.85em;"><input type="checkbox" name="activar_poderes"> Poderes</label>
-                            <label style="font-weight:normal; font-size:0.85em;"><input type="checkbox" name="bonus_velocidad"> Velocidad +5</label>
-                            <label style="font-weight:normal; font-size:0.85em;"><input type="checkbox" name="sistema_vidas"> Usar Vidas</label>
-                        </div>
+                    <div class="room-modifiers">
+                        <label><input type="checkbox" name="activar_poderes"><img src="imgs/mobile/achievements/lamp-v1.webp" alt="">Ayudas</label>
+                        <label><input type="checkbox" name="bonus_velocidad"><img src="imgs/mobile/icons/wisdom-bolt-v1.svg" alt="">Rapidez +5</label>
+                        <label><input type="checkbox" name="sistema_vidas"><img src="imgs/mobile/icons/heart-v1.webp" alt="">Vidas</label>
                     </div>
-                    <p id="roomConfigFeedback" class="room-config-feedback" role="status"></p><div class="config-group room-config-actions" style="display: flex; gap: 10px; margin-top: 20px;">
-                        <button type="button" class="btn btn-secondary" onclick="cerrarConfig()" style="flex:1;">Cancelar</button>
-                        <button type="submit" class="btn btn-primary" style="flex:2;" id="roomConfigSubmit">Crear sala</button>
+                    <p id="roomConfigFeedback" class="room-config-feedback" role="status"></p><div class="config-group room-config-actions">
+                        <button type="button" class="room-action" onclick="cerrarConfig()">Cancelar</button>
+                        <button type="submit" class="room-action room-play" id="roomConfigSubmit">Crear sala</button>
                     </div>
                 </form>
             </div>
@@ -1803,6 +1672,7 @@ $jsPlayerNames = isset($roomData['room']['players'])
             document.getElementById('roomConfigSubmit').textContent = isEditing ? 'Guardar ajustes' : 'Crear sala';
             document.getElementById('roomConfigFeedback').textContent = '';
             document.getElementById('configModal').showModal();
+            document.getElementById('configModal').scrollTop=0;
         }
 
         function configurarSala() {
@@ -1812,6 +1682,7 @@ $jsPlayerNames = isset($roomData['room']['players'])
             document.getElementById('roomConfigSubmit').textContent = isEditing ? 'Guardar ajustes' : 'Crear sala';
             document.getElementById('roomConfigFeedback').textContent = '';
             document.getElementById('configModal').showModal();
+            document.getElementById('configModal').scrollTop=0;
         }
 
         function cerrarConfig() {
@@ -1830,49 +1701,58 @@ $jsPlayerNames = isset($roomData['room']['players'])
             form.bonus_velocidad.checked = !!cfg.bonus_velocidad;
             form.sistema_vidas.checked = !!cfg.sistema_vidas;
             document.querySelectorAll('.preset-btn').forEach(b=>{b.classList.remove('is-selected');b.setAttribute('aria-pressed','false');});
+            for(const field of [form.modo,form.tematica,form.tipo_preguntas]){
+                if(!field.value||field.selectedOptions[0]?.disabled)field.value=[...field.options].find(o=>!o.disabled)?.value||'';
+            }
             showModeOptions(cfg);
         }
 
         function applyPreset(preset) {
             const f = document.getElementById('configForm');
             document.querySelectorAll('.preset-btn').forEach(b=>{const active=b.getAttribute('onclick').includes("'"+preset+"'");b.classList.toggle('is-selected',active);b.setAttribute('aria-pressed',String(active));});
-            if (preset === 'quick') {
-                f.modo.value = 'rapido';      f.dificultad.value = 'media';
-                showModeOptions({ num_preguntas: 8, tiempo_por_pregunta: 8 });
-            } else if (preset === 'duel') {
-                f.modo.value = 'duelo';       f.dificultad.value = 'media';
-                showModeOptions({ num_rondas: 5, tiempo_por_pregunta: 20 });
-            } else if (preset === 'study') {
-                f.modo.value = 'puntuacion';  f.dificultad.value = 'facil';
-                showModeOptions({ num_preguntas: 20, tiempo_por_pregunta: 45 });
-            } else if (preset === 'coop') {
-                f.modo.value = 'cooperativo'; f.dificultad.value = 'media';
-                showModeOptions({ num_preguntas: 20, objetivo_aciertos: 15, tiempo_por_pregunta: 30 });
-            }
+            f.modo.value = presetMode[preset] || 'puntuacion';
+            showModeOptions(preset==='study'?{dificultad:'facil',num_preguntas:20,tiempo_por_pregunta:45}:{});
         }
 
-        function showModeOptions(defaults = {}) {
-            const mode = document.getElementById('modoSelect').value;
-            const container = document.getElementById('dynamicFields');
-            const t = (name, label, val, min = 1, max = 100) => `
-                <div class="config-group">
-                    <label for="config-${name}">${label}</label>
-                    <input type="number" id="config-${name}" name="${name}" value="${defaults[name] !== undefined ? defaults[name] : val}" min="${min}" max="${max}">
-                </div>`;
-            let html = '';
-            if (mode === 'duelo') {
-                html += t('num_rondas','Número de Rondas',5) + t('tiempo_por_pregunta','Segundos por Pregunta',20) + t('vida_inicial','Vidas si las activas',1);
-            } else if (mode === 'eliminacion') {
-                html += t('num_vidas','Vidas totales',3) + t('max_jugadores','Máximo de Jugadores',4,2,10) + t('tiempo_por_pregunta','Segundos por Pregunta',25);
-            } else if (mode === 'puntuacion') {
-                html += t('num_preguntas','Total de Preguntas',10) + t('tiempo_por_pregunta','Segundos por Pregunta',30) + t('max_jugadores','Máximo de Jugadores',4,2,10);
-            } else if (mode === 'rapido') {
-                html += t('num_preguntas','Total de Preguntas',10) + t('tiempo_por_pregunta','Segundos (¡muy rápido!)',10);
-            } else if (mode === 'cooperativo') {
-                html += t('num_preguntas','Total de Preguntas',20) + t('objetivo_aciertos','Objetivo de Aciertos',15) + t('tiempo_por_pregunta','Segundos por Pregunta',30);
+        const roomPolicy=JSON.parse(document.getElementById('roomPolicy').textContent);
+        const presetMode={friends:'puntuacion',study:'puntuacion',quick:'rapido',duel:'duelo'};
+        for(const [preset,mode] of Object.entries(presetMode)){
+            if(!roomPolicy.rules.modes[mode].open){
+                document.querySelectorAll('.preset-btn,.room-quick-modes button').forEach(b=>{
+                    if(b.getAttribute('onclick').includes("'"+preset+"'")) b.remove();
+                });
             }
-            container.innerHTML = html;
-            container.querySelector('[name=tiempo_por_pregunta]').min=5;
+        }
+        function showModeOptions(defaults = {}) {
+            const mode=document.getElementById('modoSelect').value;
+            const container=document.getElementById('dynamicFields');
+            const policy=roomPolicy.rules.modes[mode];
+            const ok=policy?.open && (mode!=='cooperativo'||roomPolicy.hasClan);
+            document.getElementById('roomConfigSubmit').disabled=!ok;
+            container.replaceChildren();
+            const info=document.createElement('p');
+            info.className='room-sheet-intro';
+            info.classList.add('room-mode-summary');
+            info.textContent=ok?roomPolicy.modes[mode][4]+(policy.limit===2?' Solo 2 jugadores.':' De 2 a '+policy.limit+' jugadores.'):'Selecciona una modalidad disponible.';
+            container.append(info);
+            const lives=document.getElementById('configForm').sistema_vidas;
+            if(lives.disabled)lives.checked=!!defaults.sistema_vidas;
+            lives.disabled=mode==='eliminacion';
+            if(lives.disabled)lives.checked=true;
+            if(!ok)return;
+            document.getElementById('configForm').dificultad.value=defaults.dificultad||policy.grade||'media';
+            function field(name,label,value,min=1,max=100){
+                const box=document.createElement('div'),l=document.createElement('label'),n=document.createElement('input');
+                box.className='config-group';l.textContent=label;n.type='number';n.id=l.htmlFor='config-'+name;n.name=name;
+                n.min=min;n.max=max;n.required=true;n.value=Math.min(max,defaults[name]??value);
+                box.append(l,n);container.append(box);
+            }
+            field(mode==='duelo'?'num_rondas':'num_preguntas','Rondas',policy.rounds);
+            field('tiempo_por_pregunta','Segundos',policy.seconds,5);
+            if(policy.limit>2)field('max_jugadores','Jugadores',4,2,policy.limit);
+            if(mode==='cooperativo')field('objetivo_aciertos','Aciertos meta',Math.min(15,policy.rounds));
+            if(mode==='duelo')field('vida_inicial','Vidas iniciales',1);
+            if(mode==='eliminacion')field('num_vidas','Vidas por jugador',3);
             window.RoomPresentation?.describeBank();
         }
 
@@ -1900,7 +1780,10 @@ $jsPlayerNames = isset($roomData['room']['players'])
         document.addEventListener('DOMContentLoaded', function () {
             const modoSelect = document.getElementById('modoSelect');
             if (modoSelect) {
-                modoSelect.addEventListener('change', () => showModeOptions());
+                modoSelect.addEventListener('change', () => {
+                    document.querySelectorAll('.preset-btn').forEach(b=>{b.classList.remove('is-selected');b.setAttribute('aria-pressed','false');});
+                    showModeOptions();
+                });
                 showModeOptions();
             }
         });
@@ -1979,8 +1862,12 @@ $jsPlayerNames = isset($roomData['room']['players'])
         function loadOnlineFriendsForInvite() {
             const list = document.getElementById('inviteFriendsList');
             if (!list) return;
-            list.innerHTML = '<div style="text-align:center;color:#666;padding:20px;">Cargando amigos online...</div>';
-            fetch('php/api/get_friends.php?type=aceptada')
+            const clan = RoomPresentation.config()?.mode === 'cooperativo';
+            document.getElementById('roomInviteHint').textContent = clan
+                ? 'Amigos de tu clan que están conectados y pueden unirse.'
+                : 'Amigos conectados que pueden unirse a la sala.';
+            list.innerHTML = '<p class="room-sheet-intro">Buscando amigos…</p>';
+            fetch('php/api/get_friends.php?type=aceptada' + (clan ? '&solo_clan=1' : ''))
                 .then(r => r.json())
                 .then(data => {
                     if (!data.success) {
@@ -1988,26 +1875,25 @@ $jsPlayerNames = isset($roomData['room']['players'])
                         return;
                     }
                     const allFriends    = data?.data?.friends || [];
-                    const onlineFriends = allFriends.filter(f => !!f.is_online);
+                    const onlineFriends = allFriends.filter(f => f.is_online && !RoomPresentation.hasPlayer(f.player_id));
                     if (!onlineFriends.length) {
-                        list.innerHTML = '<div style="text-align:center;color:#666;padding:20px;">No tienes amigos online ahora mismo.</div>';
+                        list.innerHTML = '<p class="room-sheet-intro">Por ahora no hay amigos disponibles. Puedes compartir el código de la sala.</p>';
                         return;
                     }
                     list.innerHTML = onlineFriends.map(friend => {
-                        const avatar = `imgs/mobile/characters/${/^[a-z][a-z0-9_-]{1,39}$/.test(friend.avatar)?friend.avatar:'peregrino'}-portrait-v1.webp`;
+                        const avatar = RoomPresentation.asset(friend.avatar,'portrait');
                         const username = escapeHtml(friend.username || 'Amigo');
                         return `
                             <div class="invite-friend-item">
-                                <img loading="lazy" decoding="async" class="invite-friend-avatar" src="${avatar}" alt="${username}"
-                                     onerror="this.src='imgs/personajes/perfil_peregrino.png'">
+                                <img loading="lazy" decoding="async" class="invite-friend-avatar" src="${avatar}" alt="">
                                 <div class="invite-friend-meta">
                                     <div class="invite-friend-name">${username}</div>
-                                    <div class="invite-friend-sub">ID ${friend.player_id} · Online</div>
+                                    <div class="invite-friend-sub">${escapeHtml(clan ? friend.clan_name : "En línea")}</div>
                                 </div>
-                                <button class="invite-plus-btn"
+                                <button type="button" class="room-action"
                                     data-user-id="${friend.player_id}"
                                     data-username="${encodeURIComponent(friend.username || 'Amigo')}"
-                                    onclick="inviteFriendToRoom(this)">+</button>
+                                    onclick="inviteFriendToRoom(this)">Invitar</button>
                             </div>`;
                     }).join('');
                 })
@@ -2029,7 +1915,7 @@ $jsPlayerNames = isset($roomData['room']['players'])
             .then(r => r.json())
             .then(data => {
                 if (data.success) {
-                    button.textContent = '✓';
+                    button.textContent = 'Enviada';
                     showNotification(data.message || ('Invitacion enviada a ' + friendName));
                 } else {
                     button.disabled = false;
@@ -2140,8 +2026,6 @@ $jsPlayerNames = isset($roomData['room']['players'])
                     if (data.success && data.room) {
                         window.RoomPresentation?.update(data.room);
                         syncRoomPlayers(data.room.players || []);
-                        if (typeof updatePlayerList === 'function') updatePlayerList(data.room.players || []);
-                        if (typeof updateStatus    === 'function') updateStatus(data.room.status);
 
                         const status    = data.room.status;
                         if (status === 'loading') {
@@ -2338,29 +2222,6 @@ $jsPlayerNames = isset($roomData['room']['players'])
             });
         }
 
-        // FIX: updatePlayerList corregida - condicion de inicio basada solo en cantidad (>= 2)
-        // no en que todos esten "ready", consistente con la logica PHP
-        <?php if ($currentRoom): ?>
-        function updatePlayerList(players) { window.RoomPresentation?.players(players); }
-
-        function updateStatus(status) {
-            const statusEl = document.querySelector('.status-text');
-            if (!statusEl) return;
-            const labels = { waiting: 'Esperando', complete: 'Completa', loading: 'Iniciando', in_game: 'En Juego' };
-            const colors = {
-                waiting:  { bg: '#fff3cd', text: '#856404' },
-                complete: { bg: '#d4edda', text: '#155724' },
-                loading:  { bg: '#fff0c2', text: '#7a5a00' },
-                in_game:  { bg: '#cce5ff', text: '#004085' },
-            };
-            statusEl.textContent = status === 'waiting' ? 'Esperando al equipo' : (labels[status] || 'En juego');
-            if (colors[status]) {
-                statusEl.style.background = colors[status].bg;
-                statusEl.style.color      = colors[status].text;
-            }
-        }
-        <?php endif; ?>
-
         // =====================================================================
         // EXPULSAR JUGADOR
         // FIX: ahora recibe user_id (numero) ademas del nombre
@@ -2385,8 +2246,8 @@ $jsPlayerNames = isset($roomData['room']['players'])
         }
 
         function copiarCodigo(codigo) {
-            navigator.clipboard.writeText(codigo)
-                .then(() => showNotification('Codigo copiado'))
+            Promise.resolve().then(()=>navigator.clipboard.writeText(codigo))
+                .then(() => showNotification('Código copiado'))
                 .catch(() => {
                     const ta = document.createElement('textarea');
                     ta.value = codigo;
@@ -2394,7 +2255,7 @@ $jsPlayerNames = isset($roomData['room']['players'])
                     ta.select();
                     document.execCommand('copy');
                     document.body.removeChild(ta);
-                    showNotification('Codigo copiado');
+                    showNotification('Código copiado');
                 });
         }
 

@@ -79,7 +79,15 @@ $config = json_decode((string)($room['config'] ?? '{}'), true);
 if (!is_array($config)) {
     $config = [];
 }
-$max_jugadores = max(1, (int)($config['max_jugadores'] ?? 4));
+require_once __DIR__.'/../includes/room_studio.php';
+try {
+    $config=rs_validate_config($config,rs_read($conn)['rules']);
+    if($config['mode']==='cooperativo')rs_check_clan($conn,$host_id,[$target_user_id]);
+} catch(DomainException $e){
+    echo json_encode(['success'=>false,'message'=>$e->getMessage()]);
+    exit;
+}
+$max_jugadores = $config['max_jugadores'];
 
 $stmt = $conn->prepare("SELECT COUNT(*) AS player_count FROM game_session_players WHERE session_id = ?");
 $stmt->bind_param("i", $session_id);

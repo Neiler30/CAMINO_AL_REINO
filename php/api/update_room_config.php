@@ -32,34 +32,17 @@ if (!$room) {
 }
 $stmt->close();
 
-require_once __DIR__.'/../includes/room_questions.php';
-$config = room_settings([
-    'mode' => $_POST['modo'] ?? 'puntuacion',
-    'tematica' => $_POST['tematica'] ?? 'completa',
-    'tipo_preguntas' => $_POST['tipo_preguntas'] ?? 'mixto',
-    'dificultad' => $_POST['dificultad'] ?? 'media',
-    'num_preguntas' => (int)($_POST['num_preguntas'] ?? 10),
-    'tiempo_por_pregunta' => (int)($_POST['tiempo_por_pregunta'] ?? 30),
-    'max_jugadores' => (int)($_POST['max_jugadores'] ?? 2),
-    'num_vidas' => (int)($_POST['num_vidas'] ?? 3),
-    'num_rondas' => (int)($_POST['num_rondas'] ?? 5),
-    'vida_inicial' => (int)($_POST['vida_inicial'] ?? 1),
-    'objetivo_aciertos' => (int)($_POST['objetivo_aciertos'] ?? 15),
-    'activar_poderes' => isset($_POST['activar_poderes']),
-    'bonus_velocidad' => isset($_POST['bonus_velocidad']),
-    'sistema_vidas' => isset($_POST['sistema_vidas'])
-]);
-$config['max_jugadores'] = max(2, min(10, $config['max_jugadores']));
-$sessionId = (int)$room['id'];
-$countStmt = $conn->prepare('SELECT COUNT(*) AS total FROM game_session_players WHERE session_id = ?');
-$countStmt->bind_param('i', $sessionId);
-$countStmt->execute();
-$playerCount = (int)$countStmt->get_result()->fetch_assoc()['total'];
-$countStmt->close();
-if ($config['max_jugadores'] < $playerCount) {
+require_once __DIR__.'/../includes/room_studio.php';
+$sessionId=(int)$room['id'];
+$stmt=$conn->prepare('SELECT user_id FROM game_session_players WHERE session_id=?');
+$stmt->execute([$sessionId]);
+$members=array_column($stmt->get_result()->fetch_all(MYSQLI_ASSOC),'user_id');
+$playerCount=count($members);
+try {
+    $config=rs_post_config($conn,(int)$user_id,$_POST,$members);
+} catch(DomainException $e){
     $conn->rollback();
-    echo json_encode(['success'=>false, 'message'=>'La capacidad no puede ser menor que el equipo que ya está en la sala.']);
-    exit;
+    echo json_encode(['success'=>false,'message'=>$e->getMessage()]);exit;
 }
 $nextStatus = $playerCount >= $config['max_jugadores'] ? 'complete' : 'waiting';
 $config_json = json_encode($config);

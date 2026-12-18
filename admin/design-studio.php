@@ -522,7 +522,15 @@ $assets=[];$root=realpath(__DIR__.'/../imgs/mobile');foreach(new RecursiveIterat
                 <section id="patterns">
                     <h2>Patrones en contexto</h2>
                     <div class="studio-patterns">
+                        <a href="sala"><img src="../imgs/mobile/icons/duel-v1.svg" width="74" height="74" alt="">Centro de Sala · Probar</a>
                         <a href="../jugar?modo=sala"><img src="../imgs/mobile/icons/duel-v1.svg" width="74" height="74" alt="">Sala · Duelo</a>
+                        <article>
+                            <h3>Patio de Sala</h3>
+                            <?php foreach (['plinth'=>'Pedestal','copy'=>'Copiar código','adjust'=>'Ajustar','clock'=>'Reloj','laurel'=>'Laureles'] as $symbol=>$label): ?>
+                                <img src="../imgs/mobile/sala/<?= $symbol ?>-v1.svg" width="44" height="44" alt="<?= $label ?>" title="<?= $label ?>" loading="lazy">
+                            <?php endforeach; ?>
+                            <p>La corona distingue al anfitrión. La placa dorada identifica a quien juega. En cooperativo, el escudo y el nombre del clan acompañan al grupo.</p>
+                        </article>
                         <article><h3>Marcador de Sala</h3><p>Cuenta atrás de cinco segundos, categoría, dificultad y reloj compartido. Tras cada ronda se muestra la explicación bíblica y los puntos vuelan al marcador. La cinta y la corona destacan al ganador sobre la clasificación.</p></article>
                     </div>
                     <div class="studio-patterns">

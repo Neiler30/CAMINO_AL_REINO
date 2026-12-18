@@ -6,7 +6,7 @@ header('Content-Type: application/json');
 
 require_once __DIR__ . '/../includes/db.php';
 require_once __DIR__ . '/../includes/combat_room_helpers.php';
-require_once __DIR__ . '/../includes/room_questions.php';
+require_once __DIR__ . '/../includes/room_studio.php';
 
 if (!isset($_SESSION['user_id'])) {
     echo json_encode(['success' => false, 'message' => 'Usuario no autenticado']);
@@ -103,8 +103,19 @@ if (!isset($conn) || $conn->connect_error) {
     exit;
 }
 
-$config = room_settings($config);
-$questions = room_questions($config);
+try {
+    $studio=rs_read($conn);
+    $config=rs_validate_config($config,$studio['rules'],$totalPlayers);
+    if($config['mode']==='cooperativo'){
+        $stmt=$conn->prepare('SELECT user_id FROM game_session_players WHERE session_id=?');
+        $stmt->execute([$session_id]);
+        rs_check_clan($conn,$host_id,array_column($stmt->get_result()->fetch_all(MYSQLI_ASSOC),'user_id'));
+    }
+    $questions=room_questions($config,$studio);
+} catch(DomainException $e){
+    $conn->rollback();
+    echo json_encode(['success'=>false,'message'=>$e->getMessage()]);exit;
+}
 $config['num_preguntas'] = count($questions);
 $config['match_id'] = bin2hex(random_bytes(8));
 $config['hits'] = 0;

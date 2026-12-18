@@ -8,7 +8,7 @@
 .kingdom-play .room-welcome h1{display:block;font:900 29px/1.04 'Trebuchet MS',sans-serif;letter-spacing:-.8px;margin:9px 0 11px;color:#185477!important;text-shadow:0 2px #fff6df}
 .room-welcome-copy p{font:700 12px/1.45 'Trebuchet MS',sans-serif;margin:0;max-width:145px}
 .room-welcome-art{position:absolute;right:-23px;bottom:0;width:64%;height:auto;z-index:1;filter:drop-shadow(0 5px 2px #6d592633)}
-.room-create-card,.room-join-card,.room-rules-card{padding:16px;border:2px solid #fff7dc;border-radius:22px;background:linear-gradient(#fff7e5,#f5e1be);box-shadow:0 4px 0 #ad86553b;color:#284d62}
+.room-create-card,.room-join-card{padding:16px;border:2px solid #fff7dc;border-radius:22px;background:linear-gradient(#fff7e5,#f5e1be);box-shadow:0 4px 0 #ad86553b;color:#284d62}
 .room-section-title{display:flex;align-items:center;gap:10px}
 .room-section-title img{object-fit:contain;flex:none}
 .room-section-title span{font-size:8px;color:#8f6a39;letter-spacing:1px}
@@ -25,33 +25,6 @@
 .room-join-card input{box-sizing:border-box;width:auto;flex:1;min-width:0;min-height:48px;border:2px solid #c5ad82;border-radius:14px;background:#fffdf2;color:#174b70;font:900 23px 'Trebuchet MS',sans-serif;letter-spacing:4px;text-align:center;padding:8px}
 .room-join-card input::placeholder{color:#aaac9e}.room-join-card .btn{flex:none;width:auto!important;margin:0;min-height:48px;padding:8px 19px;font-size:15px!important}
 .room-error{color:#a94b36!important;font-size:12px}
-.kingdom-play .lobby-container.room-lobby{padding:0!important;margin:0;max-width:none;background:transparent!important;border:0!important;box-shadow:none!important;display:flex;flex-direction:column;gap:12px}
-.room-lobby-header{text-align:center;margin:0;color:#285778}
-.room-eyebrow{font-size:8px;color:#5c755b}
-.room-lobby-header h1{font:900 30px 'Trebuchet MS',sans-serif!important;color:#19587f!important;margin:3px 0;text-shadow:0 2px #fff5d7}
-.room-lobby-header>p{font:700 12px 'Trebuchet MS',sans-serif;color:#365b68;margin:5px 0 12px}
-.room-code{display:grid;grid-template-columns:1fr auto;gap:2px 18px;align-items:center;margin:0 auto;padding:9px 20px;min-width:230px;background:linear-gradient(#2388c0,#125a8a);color:#fff5d7;border:2px solid #a6dcec;border-radius:18px;box-shadow:0 4px 0 #154a6b;font-family:'Trebuchet MS',sans-serif;cursor:pointer}
-.room-code>span{font-size:8px;letter-spacing:1.6px;font-weight:800;grid-column:1;text-align:left}
-.room-code strong{grid-column:1;letter-spacing:5px;font-size:26px;line-height:1.2;text-align:left}
-.room-code small{grid-column:2;grid-row:1/3;max-width:45px;font-size:9px;line-height:1.3}.room-code small span{display:block;font-size:21px}
-.room-status{display:inline-block;font:800 10px 'Trebuchet MS',sans-serif;margin:10px 0 0;background:#e2edd2;color:#4e714c;border-radius:20px;padding:4px 12px}
-.room-team-stage{position:relative;border-radius:25px;overflow:hidden;background:#a8d7cd url('../imgs/mobile/characters/garden-v1.webp') center 68%/cover;border:2px solid #ffedb7;box-shadow:0 4px 0 #9b78573b;margin:0!important;padding:10px 8px 12px!important}
-.room-team-stage h3{font:900 9px 'Trebuchet MS',sans-serif;letter-spacing:1.3px;text-align:center;color:#28586d;margin:0 0 9px;text-shadow:0 1px #fff8dc}
-.room-team-stage .players-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:0}
-.room-player{position:relative;display:flex;flex-direction:column;align-items:center;min-width:0;padding:0 3px;color:#23536c;min-height:218px}
-.room-player-role{font:900 8px 'Trebuchet MS',sans-serif;letter-spacing:1.2px;padding:4px 9px;border-radius:15px;background:#fff0c8e8;color:#775728;min-height:18px;z-index:1}
-.room-player-art{display:block;width:100%;height:174px;object-fit:contain;filter:drop-shadow(0 4px 2px #654a3438)}
-.room-player-name{max-width:100%;font:900 13px 'Trebuchet MS',sans-serif;text-align:center;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;text-shadow:0 1px #fff7d6;background:#fff2d6dc;padding:4px 10px;border-radius:15px}
-.room-player>small{font:800 9px 'Trebuchet MS',sans-serif;color:#305c45;margin-top:4px;text-shadow:0 1px #fff7d6}
-.room-player-empty{justify-content:center;gap:10px;border:0;background:#e5f2e356;border-radius:22px;cursor:pointer;font:800 12px 'Trebuchet MS',sans-serif}
-.room-player-empty>img{width:85px;height:85px;object-fit:contain;opacity:.75}.room-player-empty strong{font-size:12px;text-shadow:0 1px #fff1d0}
-.room-kick{position:absolute;right:0;top:22px;min-width:38px;min-height:38px;border:2px solid #fff3d2;border-radius:50%;background:#ad6045;color:#fff7df;font:900 22px 'Trebuchet MS',sans-serif;cursor:pointer}
-.room-rules-card{padding:11px 13px}.room-rules-card h2{font-size:18px}.room-text-action{margin-left:auto;border:0;background:transparent;color:#2275a0;font:900 12px 'Trebuchet MS',sans-serif;min-height:44px;padding:4px 8px;cursor:pointer}
-.room-rules{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.room-rules span{padding:5px 9px;border-radius:10px;background:#e8d7b6;color:#63583f;font:800 10px 'Trebuchet MS',sans-serif}
-.room-tools{display:flex;gap:8px;justify-content:space-around;align-items:center}.room-tools button{display:flex;align-items:center;gap:7px;min-height:44px;background:none;border:0;font:900 12px 'Trebuchet MS',sans-serif;color:#285673;cursor:pointer}.room-tools img{width:33px;height:33px;object-fit:contain}.room-tools p{font-size:12px;max-width:55%;color:#285673}
-.room-lobby .room-ready-bar{position:sticky;bottom:-24px;z-index:4;display:flex;flex-direction:column;gap:8px;flex-wrap:nowrap;margin:0 -2px;padding:12px 8px 16px;background:linear-gradient(#fff3db,#eed4ad);border-radius:21px 21px 0 0;border:2px solid #fff7da;border-bottom:0}
-.room-ready-bar p{margin:0;text-align:center;color:#665638;font:800 11px/1.35 'Trebuchet MS',sans-serif}.room-ready-bar .btn{width:100%;min-height:50px;font-size:17px!important}.room-ready-bar .btn:disabled{filter:grayscale(.65);opacity:.65;cursor:not-allowed}
-.room-waiting{display:flex;align-items:center;justify-content:center;gap:8px;min-height:44px;color:#255b72;font:900 14px 'Trebuchet MS',sans-serif}.room-waiting i{width:8px;height:8px;border-radius:50%;background:#55a279;animation:room-wait 1.8s ease-in-out infinite alternate}
 .room-config-sheet{position:fixed;inset:auto 0 0;margin:0 auto;padding:0;width:min(100%,480px);max-width:100%;max-height:91dvh;border:0;border-radius:28px 28px 0 0;background:#fff1d7;overflow-y:auto;overscroll-behavior:contain;color:#27536b;box-shadow:0 -8px 35px #17324944}
 .room-config-sheet::backdrop{background:#112d49a3;backdrop-filter:blur(5px)}
 .room-config-sheet .config-modal{box-sizing:border-box;position:relative;width:100%;max-width:none;max-height:none;border-radius:28px 28px 0 0;background:linear-gradient(#fff9e9,#f5dfb9);padding:30px 18px calc(16px + env(safe-area-inset-bottom));overflow:visible;animation:game-sheet-rise .24s ease-out}
@@ -61,9 +34,46 @@
 .room-config-sheet .config-group{margin:0 0 13px}.room-config-sheet .config-group>label{display:block;font:900 12px 'Trebuchet MS',sans-serif;color:#3b5e69;margin:0 0 6px}.room-config-sheet .config-group select,.room-config-sheet .config-group input[type=number]{box-sizing:border-box;width:100%;min-height:46px;padding:10px 12px;border:2px solid #c6ba94;border-radius:12px;background:#fffdf5;color:#38546a;font:700 14px 'Trebuchet MS',sans-serif}
 .room-config-sheet #dynamicFields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 10px}.room-config-sheet #dynamicFields label{min-height:28px;display:flex;align-items:end}
 .room-config-actions{position:sticky;bottom:-17px;background:#f5dfb9;margin:15px -5px -5px!important;padding:12px 5px 8px;z-index:2}.room-config-actions .btn{min-height:48px;font-size:14px!important}
-.room-sheet-close{width:100%;margin-top:15px;min-height:46px}.room-config-sheet .invite-friends-list{max-height:none}.room-config-sheet .invite-friend-item{background:#fffaed;border:1px solid #d5c19a;border-radius:15px}.room-config-sheet .invite-plus-btn{min-width:44px;min-height:44px}
+.room-sheet-close{width:100%;margin-top:15px;min-height:46px}.room-config-sheet .invite-friends-list{max-height:none}.room-config-sheet .invite-friend-item{background:#fffaed;border:1px solid #d5c19a;border-radius:15px}
 .room-config-feedback{font:800 12px/1.4 'Trebuchet MS',sans-serif;color:#a05235;min-height:17px;text-align:center}
 @keyframes room-wait{to{opacity:.35}}
-@media(max-width:350px){.kingdom-play .sala-scene{padding-left:10px!important;padding-right:10px!important}.kingdom-play .room-welcome h1{font-size:25px}.room-welcome{min-height:218px;padding:18px 13px}.room-welcome-art{right:-27px;width:66%}.room-section-title h2{font-size:18px}.room-player-art{height:150px}.room-player{min-height:195px}}
+@media(max-width:350px){.kingdom-play .sala-scene{padding-left:10px!important;padding-right:10px!important}.kingdom-play .room-welcome h1{font-size:25px}.room-welcome{min-height:218px;padding:18px 13px}.room-welcome-art{right:-27px;width:66%}.room-section-title h2{font-size:18px}}
+.room-config-sheet .preset-container,.room-quick-modes{grid-template-columns:repeat(auto-fit,minmax(55px,1fr))}
 @media(prefers-reduced-motion:reduce){.room-config-sheet .config-modal,.room-waiting i{animation:none!important}}
-@media(max-height:700px){.room-lobby-header>p,.room-lobby-header .room-eyebrow{display:none}.room-lobby-header h1{font-size:24px!important;margin-bottom:10px}.room-code{padding:6px 18px}.room-code strong{font-size:23px}.room-player-art{height:132px}.room-player{min-height:174px}.room-player-empty>img{width:64px;height:64px}.room-ready-bar p{font-size:10px}.room-lobby .room-ready-bar{padding-top:8px;padding-bottom:10px}}
+
+/* El editor y las invitaciones utilizan las mismas acciones que el patio. */
+#configModal{max-height:94dvh;scrollbar-width:thin;scroll-padding-bottom:80px}
+#configModal .config-modal{padding:21px 15px calc(10px + env(safe-area-inset-bottom));border:0!important;box-shadow:none!important}
+#room-config-title{display:flex;align-items:center;justify-content:center;gap:7px;font-size:22px;letter-spacing:-.4px}
+#room-config-title img{width:30px;height:30px}
+#configModal .preset-container{margin:3px 0 12px}
+#configModal .preset-container:empty{display:none}
+#configModal .preset-btn{min-height:57px;background:linear-gradient(#278cd0,#075396);border-color:#a6e6ff;color:white;box-shadow:0 3px #193c66;gap:3px;padding:4px 5px}
+#configModal .preset-btn.is-selected{background:linear-gradient(#ffec9d,#ffb82b);border-color:#fffaba;color:#703817;box-shadow:0 3px #b35d0d}
+#configModal .preset-btn img{width:29px;height:29px}
+#configForm{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px 8px;align-items:end;margin:0}
+#configForm>*{grid-column:1/-1;min-width:0}
+#configForm .config-group{margin:0}
+#configForm>.config-group:nth-child(2),#configForm>.config-group:nth-child(3){grid-column:auto}
+#configForm .config-group>label{display:block;font-size:12px;margin:0 0 3px;min-height:auto}
+#configForm .config-group :is(select,input){background:#fffdf6;border-color:#dcc59b;padding:7px 6px;min-height:44px;font-size:14px;font-weight:800;color:#19486b}
+#configForm .config-group input{text-align:center;font-size:16px}
+#configForm #dynamicFields{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+#configForm #dynamicFields:has(>div:nth-of-type(4)){grid-template-columns:repeat(2,minmax(0,1fr))}
+#configForm #dynamicFields:has(>div:only-of-type),#configForm #dynamicFields:not(:has(>div:nth-of-type(3))){grid-template-columns:repeat(2,minmax(0,1fr))}
+#configForm :is(.room-mode-summary,#roomBankSize){font-size:12px;line-height:1.32;grid-column:1/-1;margin:0}
+#configForm .room-mode-summary{padding:8px 12px;border-radius:13px;color:#234967;background:#fffbef;box-shadow:0 1px #ceac79}
+#configForm .room-modifiers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.room-modifiers label{display:flex;align-items:center;justify-content:center;gap:4px;font:800 12px 'Trebuchet MS',sans-serif;border:1px solid #d7b271;color:#784220;min-height:44px;background:#fffae9;border-radius:12px;cursor:pointer}
+.room-modifiers input{width:16px;height:16px;accent-color:#11755b;margin:0}
+.room-modifiers img{width:20px;height:21px;object-fit:contain}
+.room-modifiers label:has(:checked){border-color:#62ae85;background:#e5f7d7;color:#155344}
+.room-config-feedback:empty{display:none}
+#configForm .room-config-actions{display:grid;grid-template-columns:1fr 1.5fr;gap:8px;margin:0 -3px!important;padding:6px 3px calc(8px + env(safe-area-inset-bottom));bottom:calc(-10px - env(safe-area-inset-bottom));background:linear-gradient(#f4dfbd,#efd6b3);border-radius:12px 12px 0 0!important}
+.room-config-actions .room-action{font-size:15px;min-height:46px}
+.room-config-actions .room-play:after{display:none}
+@media(max-width:395px){
+  #configForm .config-group select{font-size:13px}
+  .room-modifiers img{display:none}
+  #configForm #dynamicFields label{font-size:11px}
+}

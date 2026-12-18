@@ -33,8 +33,15 @@ if ($type === 'aceptada') {
         AND f.status = 'aceptada'
     ";
     
+    if (($_GET['solo_clan'] ?? '') === '1') {
+        $sql .= " AND EXISTS (SELECT 1 FROM group_members own_member WHERE own_member.group_id = g.id AND own_member.user_id = ?)";
+    }
     $stmt = $conn->prepare($sql);
-    $stmt->bind_param("iii", $user_id, $user_id, $user_id);
+    if ($stmt->param_count === 4) {
+        $stmt->bind_param("iiii", $user_id, $user_id, $user_id, $user_id);
+    } else {
+        $stmt->bind_param("iii", $user_id, $user_id, $user_id);
+    }
     $stmt->execute();
     $result = $stmt->get_result();
     

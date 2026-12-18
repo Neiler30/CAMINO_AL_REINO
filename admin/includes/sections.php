@@ -10,6 +10,7 @@ $adminSections = [
     'dashboard' => ['Resumen', 'Tu centro de gestión. Toda la aventura, en un solo lugar.', 'ranking', 'GENERAL'],
     'usuarios' => ['Jugadores', 'Busca jugadores y gestiona sus perfiles, progreso y personajes.', 'profile', 'COMUNIDAD'],
     'discipline' => ['Disciplina y sanciones', 'Descansos temporales, advertencias y recuperación.', '../discipline/lock', 'COMUNIDAD'],
+    'sala' => ['Centro de Sala', 'Preguntas, modalidades, cupos y partidas de prueba.', 'duel', 'COMUNIDAD'],
     'clanes' => ['Clanes', 'Gestiona clanes, líderes, recursos, solicitudes e invitaciones.', 'clan', 'COMUNIDAD'],
     'content-progress' => ['Progreso de contenido bíblico', 'gestion de  la producción de preguntas y la publicación de la campaña.', 'path', 'CONTENIDO'],
     'preguntas' => ['Preguntas', 'Crea niveles, importa preguntas y revisa el contenido de cada libro.', 'bible', 'CONTENIDO'],
