@@ -55,7 +55,15 @@ En la primera entrega de un histórico, usa `allow_trailing_empty_levels: true` 
 
 ### Josué · secuencia de lectura
 
-Los niveles 1–15 cubren la entrada y las campañas hasta el recuento del capítulo 12. Del 16 al 30 se propone la siguiente guía de producción. Los temas previstos no cuentan como preguntas publicadas.
+Josué está completo en local. Los niveles 1–15 cubren la entrada y las campañas hasta el recuento del capítulo 12. Los niveles 16–30 recorren el reparto, las ciudades de refugio, la crisis del altar, la renovación del pacto y las tres sepulturas. La segunda tanda añade 147 preguntas con pista y tres desafíos avanzados sin pista. La validación local del 17/12/2026 registró seis libros completos, 180 niveles, 1.800 preguntas jugables y 20 desafíos. La revisión pública se actualiza al desplegar.
+
+| Desafío de la segunda tanda | Lectura principal | Relación que debe explicar el jugador |
+|---|---|---|
+| 168 · JOS-18-08 | Josué 14:6-14 | La herencia de Caleb y la responsabilidad de Josué según Números 14:22-24 y Deuteronomio 1:35-38 |
+| 174 · JOS-24-09 | Josué 21:43-45 | El cumplimiento de la promesa, la ocupación pendiente de 13:1 y la advertencia de 23:15-16 |
+| 180 · JOS-30-07 | Josué 24:32 | La esperanza de José en Génesis 50:24-25, el traslado de sus restos en Éxodo 13:19 y la lectura de Hebreos 11:22 |
+
+Para la segunda tanda se consultaron el [panorama de Indubiblia](https://www.indubiblia.org/antiguo-testamento-1/josue-1/lectura-de-jos), el relato del [reparto](https://www.biblegateway.com/passage/?search=Josu%C3%A9%2013-21&version=RVR1960) y el [cierre del libro](https://www.biblegateway.com/passage/?search=Josu%C3%A9%2022-24&version=RVR1960). En las preguntas de interpretación se distingue entre la afirmación directa del pasaje, una inferencia y la lectura de un texto bíblico posterior.
 
 | Local | Campaña | Josué | Eje de lectura |
 |---:|---:|---|---|
@@ -100,3 +108,7 @@ Para revisar la estructura, consulta la [guía de Josué](https://bibleproject.c
 4. Abre el resumen o usa **Actualizar estadísticas**. Para archivos sustituidos conservando tamaño y fecha, o una modificación SQL externa sin marca de tiempo, usa **Reescanear**.
 5. En **Validación**, selecciona campaña, Testamento, colección, libro o nivel y pulsa **Validar**. Revisa los resultados y abre las fichas para contrastar las fuentes. Verifica el estado de publicación y el historial.
 6. Desde la raíz, ejecuta `php tests/content_progress.php` con MySQL disponible y `php tests/wisdom.php`. Las pruebas contrastan los niveles publicados desde Génesis hasta Josué con el cargador real y verifican la distribución de los desafíos sin modificar las preguntas.
+
+### Indicador de campaña
+
+La cabecera muestra el porcentaje de preguntas válidas sobre la capacidad de la campaña con dos decimales. Se comparte entre Resumen, Contenido y la respuesta al actualizar las estadísticas. Para verificar una publicación, comprobar el porcentaje y la barra en las tres vistas con los filtros habituales del navegador activos.

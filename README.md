@@ -8,7 +8,7 @@
 
 Una aventura de preguntas bíblicas para móvil. Recorre el mapa, descubre qué pistas ofrece cada pasaje y comparte el desafío con tu grupo.
 
-<p><img src="docs/readme/estado.svg" width="572" alt="Versión 1.1.4 · Jugable · PWA instalable · En desarrollo"></p>
+<p><img src="docs/readme/estado.svg" width="572" alt="Versión 1.2.0 · Jugable · PWA instalable · En desarrollo"></p>
 
 [El juego](#sobre-el-juego) · [Galería](#recorrido-visual) · [Desafío](#prueba-un-desafío) · [Campaña](#estado-de-la-campaña) · [Instalación](#instalación) · [Documentación](#documentación) · [Autoría](#autoría)
 
@@ -21,6 +21,8 @@ Una aventura de preguntas bíblicas para móvil. Recorre el mapa, descubre qué 
 **Camino al Reino** sigue el orden de los libros de la Biblia. Peregrino o Peregrina te acompaña desde Génesis. En cada nivel respondes diez preguntas y, después de cada respuesta, recibes una explicación que te ayuda a volver al texto y entender por qué una opción encaja mejor que las demás.
 
 Puedes jugar a tu ritmo, repasar en familia o abrir una sala para tu grupo de jóvenes. Una buena forma de empezar en grupo es leer juntos el pasaje, responder por separado y comparar las pistas que encontró cada persona.
+
+**La versión 1.2.0** renueva [Sala](docs/SALA.md) con 800 preguntas propias, duelos con reloj compartido y explicaciones bíblicas. Los aciertos suman puntos a tu cuenta y el marcador final detalla lo que ganaste.
 
 **El parche 1.1.4** muestra los avisos activos en cada entrada al juego con un acceso directo a su detalle. El parche 1.1.3 permite pausar y ampliar los avisos de versiones desde Administración. El parche 1.1.2 incorpora el avance automático de los tutoriales y reinicia sus explicaciones para todas las cuentas. La [versión 1.1.0](docs/RELEASES.md) incorporó la Guía del Reino y los avisos de publicación.
 
@@ -69,7 +71,7 @@ En el mapa, un rayo identifica los niveles con un **Desafío de Sabiduría**. Un
 
 ## Estado de la campaña
 
-**1.650 preguntas** en **165 niveles jugables**, con **17 desafíos de sabiduría** incluidos. La colección reúne **60 personajes publicados**.
+**1.800 preguntas** en **180 niveles jugables**, con **20 desafíos de sabiduría** incluidos. La colección reúne **60 personajes publicados**.
 
 ### Preguntas por libro
 
@@ -80,7 +82,7 @@ En el mapa, un rayo identifica los niveles con un **Desafío de Sabiduría**. Un
 | Levítico | 61–90 | 300 |
 | Números | 91–120 | 300 |
 | Deuteronomio | 121–150 | 300 |
-| Josué | 151–165 | 150 |
+| Josué | 151–180 | 300 |
 
 La meta es cubrir **66 libros, 1.980 niveles y 19.800 preguntas**. Las cifras de esta edición proceden del [resumen de campaña](data/public-campaign.json) y del [catálogo de personajes](data/characters.json). Algunos personajes requieren completar libros que siguen en preparación.
 
@@ -191,7 +193,7 @@ La [Guía del Reino](app/pages/documentation.php) está en `/documentacion` dent
 **DEKL4N dev**<br>
 Desarrollado por **Neyller Castro** · 2026
 
-[Versión 1.1.4](data/releases.json) · Guía y novedades del Reino
+[Versión 1.2.0](data/releases.json) · Guía y novedades del Reino
 
 [Volver al inicio](#camino-al-reino)
 

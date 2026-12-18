@@ -8,6 +8,10 @@
     font:16px/1.4 "Trebuchet MS",Arial,sans-serif; text-align:center;
 }
 .dispatch * { box-sizing:border-box }
+.dispatch.manual-notice :is(h2,p) { overflow-wrap:anywhere; white-space:pre-line }
+.dispatch.manual-notice p { margin-bottom:18px }
+.dispatch.manual-notice .dispatch-accept { font-weight:900 }
+.dispatch.manual-notice .dispatch-cover span { max-width:92%; text-overflow:ellipsis; overflow:hidden }
 .dispatch::backdrop { background:#041f43ba; backdrop-filter:blur(4px) }
 body:has(.dispatch[open]) { overflow:hidden }
 .dispatch button { cursor:pointer; font:inherit; font-weight:900; touch-action:manipulation }

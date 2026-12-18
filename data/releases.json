@@ -212,5 +212,38 @@
         },
         "questions": 1650,
         "challenges": 17
+    },
+    {
+        "id": 7,
+        "version": "1.2.0",
+        "revision": 2,
+        "type": "minor",
+        "date": "2026-12-17",
+        "title": "¡Reta a tus amigos en Sala!",
+        "summary": "Comparte tu código y juega con 800 preguntas de ambos testamentos. ¡Los puntos que ganes se suman a tu cuenta!",
+        "image": "imgs/mobile/dispatch-sala-v1.webp",
+        "changes": [
+            "Elige historia bíblica, personajes, versículos o doctrina y ajusta la dificultad.",
+            "Si alguien falla, los demás pueden responder. Al cerrar la ronda verás la explicación y la cita durante 5 segundos.",
+            "El primer acierto suma 10 puntos. Activa el bono de rapidez para ganar 5 más. Al final podrás comparar los resultados."
+        ],
+        "components": [
+            "rooms",
+            "economy",
+            "design",
+            "docs",
+            "pwa",
+            "campaign"
+        ],
+        "books": {
+            "Génesis": 30,
+            "Éxodo": 30,
+            "Levítico": 30,
+            "Números": 30,
+            "Deuteronomio": 30,
+            "Josué": 30
+        },
+        "questions": 1800,
+        "challenges": 20
     }
 ]

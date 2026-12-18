@@ -14,8 +14,7 @@ if (!isset($_SESSION['user_id'])) {
 require_once 'php/includes/release_notifications.php';
 require_once 'php/includes/player_identity.php';
 $dispatches = release_sync($conn, (int)$_SESSION['user_id']);
-modales_ensure_schema($conn);
-$modalGlobalActivo = modales_get_activo_para_sesion($conn, (int)$_SESSION['user_id']);
+$manualNotices = modales_pending($conn, (int)$_SESSION['user_id']);
 
 // Obtener informaciÃ³n del usuario
 $userId = $_SESSION['user_id'];
@@ -183,9 +182,7 @@ $displayUserName = user_badge_render_name($userName, $isAdminUser, ['glow' => tr
             border-radius: 12px;
             box-shadow: 0 20px 50px rgba(0,0,0,0.5);
         }
-        #modalGlobalContent:hover {
-            transform: translateY(-2px) scale(1.01);
-        }
+
         /* Home: jerarquía de app, progreso agrupado y accesos dentro del flujo. */
         .home-scene { justify-content: flex-start; padding: 10px 16px 18px; }
         .home-hub { width: 100%; max-width: 420px; margin: auto; display: grid; gap: 12px; }
@@ -355,7 +352,7 @@ $displayUserName = user_badge_render_name($userName, $isAdminUser, ['glow' => tr
 <link rel="stylesheet" href="css/daily-rewards.css?v=1">
 <link rel="stylesheet" href="css/daily-word.css?v=1">
 <script src="js/daily-word.js?v=1" defer></script>
-<?php if ($dispatches): ?><link rel="stylesheet" href="css/release-dialog.css?v=2"><?php endif ?>
+<?php if ($dispatches || $manualNotices): ?><link rel="stylesheet" href="css/release-dialog.css?v=3"><?php endif ?>
 </head>
 <body class="kingdom-page kingdom-home home-page game-shared-page">
     <div class="game-container">
@@ -450,21 +447,6 @@ $displayUserName = user_badge_render_name($userName, $isAdminUser, ['glow' => tr
             <button type="button" class="home-logout-button" onclick="logout()"><img loading="lazy" decoding="async" src="imgs/hud_salir-ui.webp" alt=""> Cerrar sesión</button>
         </section>
     </div>
-    <div id="modalGlobalOverlay" style="position:fixed;inset:0;background:rgba(0,0,0,.78);display:none;align-items:center;justify-content:center;z-index:6000;">
-        <div id="modalGlobalContent" style="position:relative;width:min(92vw,560px);background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 20px 45px rgba(0,0,0,.45);cursor:pointer;transition:transform .18s ease;">
-            <button id="modalGlobalClose" type="button" style="position:absolute;top:10px;right:10px;background:#ef4444;color:#fff;border:none;border-radius:999px;width:32px;height:32px;font-weight:700;cursor:pointer;">&times;</button>
-            <?php if (!empty($modalGlobalActivo['imagen'])): ?>
-                <img loading="lazy" decoding="async" src="<?= htmlspecialchars($modalGlobalActivo['imagen']) ?>" alt="<?= htmlspecialchars($modalGlobalActivo['titulo']) ?>" loading="lazy" style="width:100%;max-height:260px;object-fit:cover;">
-            <?php endif; ?>
-            <div style="padding:18px;">
-                <h3 style="margin:0 0 8px;color:#0f172a;"><?= htmlspecialchars($modalGlobalActivo['titulo'] ?? 'Información') ?></h3>
-                <p style="margin:0;color:#334155;line-height:1.45;"><?= nl2br(htmlspecialchars($modalGlobalActivo['mensaje'] ?? '')) ?></p>
-                <?php if (!empty($modalGlobalActivo['evento_id'])): ?>
-                    <a href="eventos/detalle?id=<?= (int)$modalGlobalActivo['evento_id'] ?>" onclick="event.stopPropagation()" style="display:block;margin-top:12px;border-radius:16px;padding:12px;background:linear-gradient(#ffe984,#ffb124);box-shadow:0 4px #ac5c0e;color:#683400;font-weight:900;text-decoration:none;">Ver detalle</a>
-                <?php endif; ?>
-            </div>
-        </div>
-    </div>
     <style>
         .hud-top { background: #4682B4 !important; backdrop-filter: none !important; box-shadow: 0 2px 10px rgba(0,0,0,0.2); }
         <?= user_badge_render_styles() ?>
@@ -511,17 +493,8 @@ $displayUserName = user_badge_render_name($userName, $isAdminUser, ['glow' => tr
     </div>
 
     <script src="js/loader.js"></script>
-    <script>
-        window.MODAL_GLOBAL_ACTIVO = <?= json_encode($modalGlobalActivo ? [
-            'id' => (int)$modalGlobalActivo['id'],
-            'titulo' => $modalGlobalActivo['titulo'],
-            'mensaje' => $modalGlobalActivo['mensaje'],
-            'imagen' => $modalGlobalActivo['imagen'],
-            'evento_id' => $modalGlobalActivo['evento_id'] !== null ? (int)$modalGlobalActivo['evento_id'] : null
-        ] : null, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES) ?>;
-    </script>
-    <script src="js/modales.js"></script>
-    <?php if ($dispatches) {
+
+    <?php if ($dispatches || $manualNotices) {
         $dispatchCsrf = identity_csrf();
         include dirname(__DIR__, 2).'/includes/release-dialog.php';
     } ?>

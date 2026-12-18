@@ -15,7 +15,6 @@ if (!isset($_SESSION['user_id'])) {
 }
 
 $user_id = (int)$_SESSION['user_id'];
-$serverNowMs = (int)round(microtime(true) * 1000);
 
 $data = json_decode(file_get_contents('php://input'), true);
 if (!is_array($data)) {
@@ -35,7 +34,7 @@ $hasLastAnswerText = game_session_players_has_last_answer_text($conn);
 try {
     $conn->begin_transaction();
 
-    $stmt = $conn->prepare('SELECT id, status, config, current_question_index, questions_json FROM game_sessions WHERE room_code = ? LIMIT 1 FOR UPDATE');
+    $stmt = $conn->prepare('SELECT id, status, config, current_question_index, questions_json, question_start_time FROM game_sessions WHERE room_code = ? LIMIT 1 FOR UPDATE');
     if (!$stmt) {
         throw new RuntimeException('No se pudo bloquear la sala');
     }
@@ -57,18 +56,27 @@ try {
     $questionsJson = (string)($row['questions_json'] ?? '');
 
     if ($roomStatus !== 'in_game') {
-        throw new RuntimeException('El juego no esta activo');
+        throw new RuntimeException('La partida ya terminó.');
     }
 
+    $serverNowMs = (int)round(microtime(true)*1000);
+    $start = (int)$row['question_start_time'];
+    $duration = max(1,(int)($config['tiempo_por_pregunta']??20))*1000;
+    if (($data['match_id']??null)!==($config['match_id']??'') || ($data['index']??null)!==$currentQuestionIndex) {
+        throw new RuntimeException('La ronda ya cambió.');
+    }
+    if (!$start || $serverNowMs >= $start+$duration || isset($config['round_end'])) {
+        throw new RuntimeException('Se acabó el tiempo.');
+    }
     if ($questionsJson === '') {
         throw new RuntimeException('No hay preguntas disponibles');
     }
 
     if (is_question_resolved_by_correct_answer($config, $currentQuestionIndex)) {
-        throw new RuntimeException('Tu rival ya respondio correctamente');
+        throw new RuntimeException('Tu rival ya acertó.');
     }
 
-    $stmt = $conn->prepare('SELECT has_answered_current_question, score FROM game_session_players WHERE session_id = ? AND user_id = ? LIMIT 1 FOR UPDATE');
+    $stmt = $conn->prepare('SELECT has_answered_current_question, score, lives FROM game_session_players WHERE session_id = ? AND user_id = ? LIMIT 1 FOR UPDATE');
     if (!$stmt) {
         throw new RuntimeException('No se pudo bloquear al jugador');
     }
@@ -83,6 +91,9 @@ try {
     $playerRow = $playerResult->fetch_assoc();
     $stmt->close();
 
+    if ($playerRow['lives']!==null && (int)$playerRow['lives']<=0) throw new RuntimeException('No te quedan vidas.');
+    $rivals = gp_rows($conn,'SELECT COUNT(*) n FROM game_session_players WHERE session_id=? AND user_id<>?',[$session_id,$user_id]);
+    if (!(int)$rivals[0]['n']) throw new RuntimeException('La partida ya terminó.');
     $hasAnswered = (bool)$playerRow['has_answered_current_question'];
     $currentScore = (int)$playerRow['score'];
 
@@ -101,8 +112,11 @@ try {
         throw new RuntimeException('La pregunta no tiene una respuesta valida');
     }
 
+    if (!in_array($answer,$currentQuestion['opciones'],true)) throw new RuntimeException('Opción no válida.');
     $isCorrect = ($answer === $correctAnswer);
-    $newScore = $currentScore + ($isCorrect ? 10 : 0);
+    $fast = !empty($config['bonus_velocidad']) && ($serverNowMs-$start)*2<$duration;
+    $award = $isCorrect ? ($fast ? 15 : 10) : 0;
+    $newScore = $currentScore + $award;
     $correctValue = $isCorrect ? 1 : 0;
 
     $updateSql = $hasLastAnswerText
@@ -127,16 +141,27 @@ try {
     $stmt->close();
 
     if ($isCorrect) {
+        $config['award'] = $award;
+        $config['hits'] = 1 + ($config['hits']??0);
         $config = mark_question_resolved($config, $currentQuestionIndex, $user_id, $serverNowMs);
+        $sabiduriaCorrecta = economia_get_config($conn, 'sabiduria_respuesta_correcta', 2);
+        ach_q($conn,'SELECT id FROM users WHERE id=? FOR UPDATE',[$user_id]);
+        $used=(int)gp_rows($conn,"SELECT SUM(delta) n FROM growth_log WHERE user_id=? AND source='room' AND resource='sabiduria' AND created_at>=CURRENT_DATE",[$user_id])[0]['n'];
+        $GLOBALS['gp_operation']="room-{$config['match_id']}-$currentQuestionIndex";
+        gp_change($conn,$user_id,'points',$award,'room',"Sala $room_code · Ronda ".($currentQuestionIndex+1),null,$GLOBALS['gp_operation']);
+        $wisdom = max(0,min($sabiduriaCorrecta,economia_get_config($conn,'sala_tope',20)-$used));
+        if (!ganarSabiduria($conn,$user_id,$wisdom,'Respuesta correcta en sala '.$room_code)) $wisdom = 0;
+        $totals = $config['totals'][$user_id] ?? ['hits'=>0,'bonus'=>0,'wisdom'=>0];
+        $totals['hits']++;
+        $totals['bonus'] += $award - 10;
+        $totals['wisdom'] += $wisdom;
+        $config['totals'][$user_id] = $totals;
         if (!persist_room_config($conn, $session_id, $config)) {
             throw new RuntimeException('No se pudo cerrar la pregunta');
         }
 
-        $sabiduriaCorrecta = economia_get_config($conn, 'sabiduria_respuesta_correcta', 2);
-        ach_q($conn,'SELECT id FROM users WHERE id=? FOR UPDATE',[$user_id]);
-        $used=(int)gp_rows($conn,"SELECT SUM(delta) n FROM growth_log WHERE user_id=? AND source='room' AND resource='sabiduria' AND created_at>=CURRENT_DATE",[$user_id])[0]['n'];
-        $GLOBALS['gp_operation']="room-$session_id-$currentQuestionIndex";
-        ganarSabiduria($conn,$user_id,min($sabiduriaCorrecta,economia_get_config($conn,'sala_tope',20)-$used),'Respuesta correcta en sala '.$room_code);
+    } elseif ($playerRow['lives']!==null) {
+        ach_q($conn,'UPDATE game_session_players SET lives=GREATEST(0,lives-1) WHERE session_id=? AND user_id=?',[$session_id,$user_id]);
     }
 
     $conn->commit();
@@ -144,9 +169,8 @@ try {
     echo json_encode([
         'success' => true,
         'correct' => $isCorrect,
-        'correct_answer' => $correctAnswer,
+        'award' => $award,
         'score' => $newScore,
-        'justification' => (string)($currentQuestion['justificacion'] ?? ''),
         'question_locked' => $isCorrect,
         'winner_player_id' => $isCorrect ? identity_public_id($conn,$user_id) : null,
     ]);

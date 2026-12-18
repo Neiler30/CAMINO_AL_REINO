@@ -1,6 +1,6 @@
 <?php
 require_once __DIR__.'/player_identity.php';
-function room_public_config(array $config): array { unset($config['resolved_by_user_id']);return $config; }
+function room_public_config(array $config): array { unset($config['resolved_by_user_id'], $config['arrivals'], $config['totals']);return $config; }
 
 
 function decode_room_config($rawConfig): array
@@ -67,6 +67,7 @@ function is_question_resolved_by_correct_answer(array $config, int $questionInde
 
 function clear_question_resolution(array $config): array
 {
+    unset($config['round_end'], $config['award']);
     $config['resolved_question_index'] = -1;
     $config['resolved_by_user_id'] = 0;
     $config['resolved_at_ms'] = 0;

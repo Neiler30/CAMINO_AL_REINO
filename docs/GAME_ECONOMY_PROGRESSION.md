@@ -6,7 +6,7 @@ El HUD muestra el nivel de campaña. El número del nivel identifica una etapa d
 
 | Recurso | Obtención | Uso |
 | --- | --- | --- |
-| Puntos | Campaña, regalos diarios, eventos y premios configurados | Clasificación y rango actuales. Pueden bajar por abandono |
+| Puntos | Campaña, sala, regalos diarios, eventos y premios configurados | Clasificación y rango actuales. Pueden bajar por abandono |
 | XP | Estrellas de campaña, calendario, eventos y logros configurados | Alcanzar metas permanentes. Reclamar conserva la XP |
 | Sabiduría | Avances, desafíos, rachas, sala, encuentros, pase y premios | Intercambio por ayudas. La cantidad histórica obtenida se conserva |
 | Ayudas | Bolsa compartida por encuentros, pase, prestigio y Tesoros | Aventura. El consumo queda en story_ledger |
@@ -59,7 +59,7 @@ La posición es la identidad permanente del premio. Al editar el umbral o el con
 
 [Catálogo](../rewards.php#treasures). 50/50 cuesta 40, Pergamino 50, Segunda oportunidad 75 y Escudo 100 de Sabiduría. Con 12 de Sabiduría por victoria perfecta básica se necesitan cuatro primeras victorias para la ayuda más barata. El catálogo admite paquetes, vigencia, requisito de XP, límite por jugador y tope de almacenamiento para intercambios. Se verifica la cantidad, precio efectivo, disponibilidad, fondos y espacio al confirmar. El identificador único de orden impide el doble cargo. En Aventura se permiten normalmente dos ayudas por nivel y una por pregunta. En desafíos se restringen la pista y 50/50. El escudo depende de las reglas del desafío.
 
-El calendario entrega en una semana completa 695 puntos, 149 XP y 5 de Sabiduría incluido el extra por siete días. La sala otorga puntuación local y 2 de Sabiduría por respuesta ganadora hasta 20 diarios por defecto. Los encuentros, eventos y logros usan sus propios catálogos y recibos. Las recompensas de campaña se calculan en el servidor. La pantalla de resultados solo las presenta y reproduce los avisos de rango antes de navegar.
+El calendario entrega en una semana completa 695 puntos, 149 XP y 5 de Sabiduría incluido el extra por siete días. En [Sala](SALA.md), el primer acierto de cada ronda suma 10 puntos a la cuenta. Con velocidad activada se añaden 5 si se acierta antes de la mitad del tiempo. También se reciben por defecto 2 de Sabiduría por acierto ganador hasta 20 diarios. Los encuentros, eventos y logros usan sus propios catálogos y recibos. Las recompensas de campaña se calculan en el servidor. La pantalla de resultados solo las presenta y reproduce los avisos de rango antes de navegar.
 
 La campaña prevista de 66 libros contiene 1.980 niveles y 5.940 estrellas. Con los valores iniciales, una campaña perfecta sin abandonos aporta 198.000 puntos y 89.100 XP. Las 1.239 preguntas de desafío previstas, los libros, el oro y las rachas llevan la Sabiduría de campaña a 35.235. Los siete rangos añaden 140 y el pase hasta 75.000 XP añade 120 si se reclama todo lo disponible. La última meta requiere 900 XP de otras fuentes. Es una proyección del plan completo, sujeta a publicación de contenido y a los valores del servidor.
 

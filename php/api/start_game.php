@@ -6,7 +6,7 @@ header('Content-Type: application/json');
 
 require_once __DIR__ . '/../includes/db.php';
 require_once __DIR__ . '/../includes/combat_room_helpers.php';
-require_once __DIR__ . '/../includes/questions_repository.php';
+require_once __DIR__ . '/../includes/room_questions.php';
 
 if (!isset($_SESSION['user_id'])) {
     echo json_encode(['success' => false, 'message' => 'Usuario no autenticado']);
@@ -25,7 +25,8 @@ if ($room_code === '') {
     exit;
 }
 
-$stmt = $conn->prepare('SELECT id, host_id, status, config FROM game_sessions WHERE room_code = ? LIMIT 1');
+$conn->begin_transaction();
+$stmt = $conn->prepare('SELECT id, host_id, status, config FROM game_sessions WHERE room_code = ? LIMIT 1 FOR UPDATE');
 $stmt->bind_param('s', $room_code);
 $stmt->execute();
 $result = $stmt->get_result();
@@ -83,21 +84,6 @@ $stmtFixHost->bind_param('iiii', $session_id, $user_id, $session_id, $user_id);
 $stmtFixHost->execute();
 $stmtFixHost->close();
 
-if ($status === 'in_game') {
-    echo json_encode(['success' => false, 'message' => 'La partida ya esta en curso']);
-    exit;
-}
-
-if ($status === 'loading') {
-    echo json_encode(['success' => false, 'message' => 'La partida ya se esta iniciando']);
-    exit;
-}
-
-if ($status !== 'waiting' && $status !== 'complete') {
-    echo json_encode(['success' => false, 'message' => 'La sala no esta lista para iniciar']);
-    exit;
-}
-
 // Verificar que hay al menos 2 jugadores
 $stmtPlayers = $conn->prepare("SELECT COUNT(DISTINCT user_id) AS total_players FROM game_session_players WHERE session_id = ?");
 $stmtPlayers->bind_param('i', $session_id);
@@ -117,25 +103,13 @@ if (!isset($conn) || $conn->connect_error) {
     exit;
 }
 
-// Cargar preguntas desde base de datos
-$level = isset($config['nivel']) ? (int)$config['nivel'] : 1;
-$numQuestions = isset($config['num_preguntas']) ? (int)$config['num_preguntas'] : 10;
-$numQuestions = max(1, $numQuestions);
-
-questions_ensure_schema($conn);
-questions_seed_books($conn);
-
-$questions = [];
-[$bookEntry, $relativeLevel] = questions_map_global_level_to_book($level);
-$book = questions_get_book_by_slug($conn, (string)$bookEntry['slug']);
-if ($book) {
-    $questions = questions_fetch_for_game_with_fallback($conn, (string)$book['slug'], (int)$book['id'], $relativeLevel, $numQuestions);
-}
-
-if (count($questions) === 0) {
-    echo json_encode(['success' => false, 'message' => 'No hay preguntas disponibles']);
-    exit;
-}
+$config = room_settings($config);
+$questions = room_questions($config);
+$config['num_preguntas'] = count($questions);
+$config['match_id'] = bin2hex(random_bytes(8));
+$config['hits'] = 0;
+$initialLives = $config['mode']==='eliminacion' || !empty($config['sistema_vidas'])
+    ? ($config['mode']==='duelo' ? $config['vida_inicial'] : $config['num_vidas']) : null;
 
 // Marcar todos los jugadores como "ready" automáticamente
 $stmtMarkReady = $conn->prepare("UPDATE game_session_players SET ready = 1 WHERE session_id = ?");
@@ -159,28 +133,27 @@ $serverNowMs = (int)round(microtime(true) * 1000);
 // Resetear estado de jugadores
 $hasLastAnswerText = game_session_players_has_last_answer_text($conn);
 $resetSql = $hasLastAnswerText
-    ? "UPDATE game_session_players SET score = 0, has_answered_current_question = 0, last_answer_correct = NULL, last_answer_text = NULL WHERE session_id = ?"
-    : "UPDATE game_session_players SET score = 0, has_answered_current_question = 0, last_answer_correct = NULL WHERE session_id = ?";
+    ? "UPDATE game_session_players SET score = 0, lives = ?, has_answered_current_question = 0, last_answer_correct = NULL, last_answer_text = NULL WHERE session_id = ?"
+    : "UPDATE game_session_players SET score = 0, lives = ?, has_answered_current_question = 0, last_answer_correct = NULL WHERE session_id = ?";
 
 $stmtReset = $conn->prepare($resetSql);
 if (!$stmtReset) {
     echo json_encode(['success' => false, 'message' => 'Error preparing reset: ' . $conn->error]);
     exit;
 }
-$stmtReset->bind_param('i', $session_id);
+$stmtReset->bind_param('ii', $initialLives, $session_id);
 $stmtReset->execute();
 $stmtReset->close();
 
-// Cambiar estado del juego a 'loading' para iniciar countdown
-// Preparar valores de countdown en config para sincronizar clientes y evitar condiciones de carrera
-$countdownDuration = isset($config['countdown_duration_ms']) ? (int)$config['countdown_duration_ms'] : 5000;
-if ($countdownDuration <= 0) $countdownDuration = 5000;
-$config['countdown_started_at_ms'] = $serverNowMs;
-$config['countdown_duration_ms'] = $countdownDuration;
-$config['countdown_end_at_ms'] = $serverNowMs + $countdownDuration;
+// Dar margen para llegar desde el vestíbulo. El último en llegar adelanta el inicio.
+$config['arrivals'] = [];
+$config['totals'] = [];
+$config['countdown_started_at_ms'] = $serverNowMs + 3500;
+$config['countdown_duration_ms'] = 5000;
+$config['countdown_end_at_ms'] = $config['countdown_started_at_ms'] + $config['countdown_duration_ms'];
 $config = clear_question_resolution($config);
 
-$stmt = $conn->prepare("UPDATE game_sessions SET status = 'loading', current_question_index = 0, questions_json = ?, combat_start_time = ?, config = ? WHERE id = ?");
+$stmt = $conn->prepare("UPDATE game_sessions SET status = 'loading', current_question_index = 0, question_start_time = NULL, questions_json = ?, combat_start_time = ?, config = ? WHERE id = ?");
 if (!$stmt) {
     echo json_encode(['success' => false, 'message' => 'Error preparing update: ' . $conn->error]);
     exit;
@@ -188,7 +161,8 @@ if (!$stmt) {
 $configJson = json_encode($config, JSON_UNESCAPED_UNICODE);
 $stmt->bind_param('sisi', $questionsJson, $serverNowMs, $configJson, $session_id);
 if ($stmt->execute()) {
-    error_log("start_game: session_id={$session_id} set to loading with countdown_end=" . ($serverNowMs + $countdownDuration));
+    $conn->commit();
+    error_log("start_game: session_id={$session_id} set to loading with countdown_end=" . $config['countdown_end_at_ms']);
     echo json_encode([
         'success' => true,
         'message' => 'Partida iniciada'

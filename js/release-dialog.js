@@ -23,7 +23,13 @@
     });
   });
 
-  document.querySelectorAll('.dispatch').forEach(dialog => {
+  document.querySelectorAll('dialog.dispatch:not([data-studio])').forEach(dialog => {
+    const art = dialog.querySelector('.dispatch-cover img');
+    if (dialog.dataset.kind === 'manual') {
+      const fallback = () => { art.src = 'imgs/mobile/dispatch-dove-v1.webp'; };
+      art.addEventListener('error', fallback, {once:true});
+      if (art.complete && !art.naturalWidth) fallback();
+    }
     dialog.querySelectorAll('[data-close]').forEach(btn => btn.addEventListener('click', () => dialog.close()));
     const link = dialog.querySelector('a.dispatch-accept');
     if (!dialog.dataset.pending) {
@@ -34,7 +40,7 @@
     const acknowledge = () => fetch('php/api/release_seen.php', {
       method: 'POST', keepalive: true, cache: 'no-store',
       headers: { 'X-CSRF-Token': dialog.dataset.token },
-      body: new URLSearchParams({ id: dialog.dataset.pending })
+      body: new URLSearchParams({ id: dialog.dataset.pending, kind: dialog.dataset.kind || 'release' })
     }).catch(() => {});
     let goingToHistory = false;
     dialog.addEventListener('close', () => {
@@ -42,7 +48,7 @@
       acknowledge();
       next();
     }, {once: true});
-    link.addEventListener('click', event => {
+    link?.addEventListener('click', event => {
       if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
       event.preventDefault();
       if (goingToHistory) return;

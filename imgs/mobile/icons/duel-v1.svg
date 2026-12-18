@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+<defs>
+<linearGradient id="gold" x2="0" y2="1"><stop stop-color="#fffdd2"/><stop offset=".36" stop-color="#ffda42"/><stop offset=".63" stop-color="#f79415"/><stop offset="1" stop-color="#ffdc52"/></linearGradient>
+<linearGradient id="sea" x2="0" y2="1"><stop stop-color="#1772c4"/><stop offset=".5" stop-color="#113c84"/><stop offset="1" stop-color="#101e51"/></linearGradient>
+<path id="wing" d="M47 56Q17 50 3 34Q1 47 12 58L6 57Q8 67 20 73L15 73Q24 88 43 84Z" fill="url(#gold)" stroke="#863d14" stroke-width="3" stroke-linejoin="round"/>
+</defs>
+<use href="#wing"/><use href="#wing" transform="translate(120) scale(-1 1)"/>
+<path d="M60 15L101 35Q103 94 60 112Q17 94 19 35Z" stroke="#7d390e" stroke-width="5" fill="url(#gold)"/>
+<path d="M60 22L94 39Q95 86 60 103Q25 86 26 39Z" stroke="#fff6af" stroke-width="2" fill="url(#sea)"/>
+<path d="M60 4L66 16L80 18L70 28L72 42L60 35L48 42L50 28L40 18L54 16Z" fill="url(#gold)" stroke="#a6530e" stroke-width="3" stroke-linejoin="round"/>
+<path d="M34 47H45L48 68L57 47H68L51 81H39ZM88 50L84 58Q71 53 73 59Q91 69 79 79Q70 85 56 78L61 70Q72 76 73 71Q52 58 69 48Q76 44 88 50" fill="#fff5cf" stroke="#0e1a4f" stroke-width="2" stroke-linejoin="round"/>
+</svg>

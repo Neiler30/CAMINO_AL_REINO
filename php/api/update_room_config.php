@@ -32,7 +32,8 @@ if (!$room) {
 }
 $stmt->close();
 
-$config = [
+require_once __DIR__.'/../includes/room_questions.php';
+$config = room_settings([
     'mode' => $_POST['modo'] ?? 'puntuacion',
     'tematica' => $_POST['tematica'] ?? 'completa',
     'tipo_preguntas' => $_POST['tipo_preguntas'] ?? 'mixto',
@@ -47,7 +48,7 @@ $config = [
     'activar_poderes' => isset($_POST['activar_poderes']),
     'bonus_velocidad' => isset($_POST['bonus_velocidad']),
     'sistema_vidas' => isset($_POST['sistema_vidas'])
-];
+]);
 $config['max_jugadores'] = max(2, min(10, $config['max_jugadores']));
 $sessionId = (int)$room['id'];
 $countStmt = $conn->prepare('SELECT COUNT(*) AS total FROM game_session_players WHERE session_id = ?');

@@ -32,10 +32,6 @@ foreach (array_slice($books,0,6) as $b) {
     $db=questions_get_book_by_slug($conn,$b['slug']);
     $entry=questions_book_catalog()[$b['order']-1];
     foreach ($b['levels'] as $l) {
-        if ($b['order']===6 && $l['n']>15 && !$l['valid']) {
-            expect_content(!$l['live'] && !$l['active'], 'Nivel pendiente publicado en '.$l['global']);
-            continue;
-        }
         $checked++;
         $questions=questions_fetch_for_game_with_fallback($conn,$b['slug'],(int)$db['id'],$l['n'],10,$b['order']===1 && $l['n']>=3);
         wisdom_annotate($conn,$entry,$l['n'],$questions);
@@ -67,9 +63,9 @@ expect_content($pentateuch['done']===5 && $pentateuch['complete']===150 && $pent
     $pentateuch['live']===1500 && $pentateuch['active']===15 && $pentateuch['errors']===0,'Cierre del Pentateuco');
 $deuteronomy=array_values(array_filter($books[4]['levels'],fn($l)=>$l['active']>0));
 expect_content(array_column($deuteronomy,'global')===[130,140,150],'Desafíos de Deuteronomio');
-$joshua=array_slice($books[5]['levels'],0,15);
-expect_content(array_column(array_filter($joshua,fn($l)=>$l['active']>0),'global')===[156,162],'Primera tanda de Josué');
-expect_content(array_sum(array_column($joshua,'live'))===150 && !$books[5]['errors'],'Publicación de Josué');
+$joshua=$books[5]['levels'];
+expect_content(array_column(array_filter($joshua,fn($l)=>$l['active']>0),'global')===[156,162,168,174,180],'Desafíos de Josué');
+expect_content(array_sum(array_column($joshua,'live'))===300 && !$books[5]['errors'],'Cierre de Josué');
 
 $entry=questions_book_catalog()[0];
 $notes=[];

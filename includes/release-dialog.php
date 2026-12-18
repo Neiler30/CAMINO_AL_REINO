@@ -3,6 +3,14 @@
 $preview = empty($dispatchCsrf);
 $dispatchEscape = static fn(string $value) => htmlspecialchars($value, ENT_QUOTES, 'UTF-8');
 ?>
+<?php if (!$preview && !empty($manualNotices)):
+    require_once __DIR__.'/modal-card.php';
+    foreach ($manualNotices as $notice): ?>
+<dialog class="dispatch manual-notice" data-kind="manual" data-pending="<?= (int)$notice['id'] ?>"
+    data-token="<?= $dispatchEscape($dispatchCsrf) ?>" aria-label="<?= $dispatchEscape($notice['titulo']) ?>">
+    <?php modal_card($notice); ?>
+</dialog>
+<?php endforeach; endif ?>
 <?php foreach ($dispatches as $id => $news):
     $openGuide = ($news['destination'] ?? '') === 'guide';
     $fragment = $openGuide ? '#guia' : '#publicacion-'.$id;
@@ -26,4 +34,4 @@ $dispatchEscape = static fn(string $value) => htmlspecialchars($value, ENT_QUOTE
     </div>
 </dialog>
 <?php endforeach ?>
-<script src="<?= $dispatchEscape($dispatchBase ?? '') ?>js/release-dialog.js?v=2" defer></script>
+<script src="<?= $dispatchEscape($dispatchBase ?? '') ?>js/release-dialog.js?v=3" defer></script>

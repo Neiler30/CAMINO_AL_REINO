@@ -6,7 +6,7 @@ $fmt = fn($v) => number_format($v, 0, ',', '.');
 <section class="cp cp-hero" aria-label="Progreso de contenido bíblico">
   <?php if (isset($cp['stale'])): ?>
     <p class="cp-caution" role="alert"><?= admin_escape($cp['stale']) ?></p><?php endif; ?>
-  <div class="cp-banner">
+  <div class="cp-campaign-overview">
     <img src="../imgs/mobile/icons/bible-v1.webp" width="76" height="80" alt="">
     <div><small>CAMPAÑA PRINCIPAL</small>
       <h2>Progreso de contenido bíblico</h2>

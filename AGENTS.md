@@ -8,4 +8,9 @@ No retirar personajes adquiridos ni progreso real. Los permisos de administrador
 
 ## Publicaciones
 
-Trabajar en local hasta que el usuario pida desplegar. Para cada publicación autorizada, seguir `docs/RELEASES.md`, actualizar la documentación y preparar una entrada con ilustración, aviso del servidor y secciones afectadas. Las tandas de preguntas tienen revisión editorial independiente. Conservar la 1.0.0 como primer lanzamiento y el historial de envíos. Activar el registro de publicaciones al final del despliegue.
+Trabajar en local hasta que el usuario pida desplegar. Seguir `docs/RELEASES.md` y documentar todos los cambios.
+
+- Para ajustes menores, correcciones visuales y mantenimiento interno, registrar el cambio únicamente en la documentación. No crear una entrada en `data/releases.json`, ilustración, modal ni notificación.
+- Reservar los avisos para novedades importantes para los jugadores, como un libro completado, una ampliación significativa de la campaña o una mecánica nueva. Agruparlas en una entrada con ilustración y secciones afectadas. Activar el registro al final del despliegue autorizado.
+
+Las tandas de preguntas tienen revisión editorial independiente. Conservar la 1.0.0 como primer lanzamiento y el historial de envíos.

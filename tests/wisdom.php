@@ -170,8 +170,8 @@ $jos = json_decode(file_get_contents(wisdom_path($joshua)), true, 512, JSON_THRO
 $audit = wisdom_audit($joshua, $jos);
 check_wisdom(!$audit['errors'], implode("\n", $audit['errors']));
 $published = count(array_filter($jos['levels'], fn($level) => !empty($level['questions'])));
-check_wisdom(in_array($published, [15,30], true), 'Tanda de Josué incompleta');
-check_wisdom($audit['special'] === array_filter(content_plan(6), fn($n) => $n <= $published, ARRAY_FILTER_USE_KEY), 'Plan de Josué');
+check_wisdom($published === 30 && empty($jos['allow_trailing_empty_levels']), 'Josué debe estar completo');
+check_wisdom($audit['special'] === content_plan(6), 'Plan de Josué');
 $seen = [];
 for ($n = 1; $n <= $published; $n++) {
     [$entry, $local] = questions_map_global_level_to_book(150 + $n);

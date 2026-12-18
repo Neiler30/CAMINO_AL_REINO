@@ -59,7 +59,8 @@ while ($result->num_rows > 0) {
 $stmt->close();
 
 // Get config from POST and store as JSON in config field (for now, until DB is updated)
-$config = [
+require_once __DIR__.'/../includes/room_questions.php';
+$config = room_settings([
     'mode' => $_POST['modo'] ?? 'puntuacion',
     'tematica' => $_POST['tematica'] ?? 'completa',
     'tipo_preguntas' => $_POST['tipo_preguntas'] ?? 'mixto',
@@ -74,7 +75,7 @@ $config = [
     'activar_poderes' => isset($_POST['activar_poderes']),
     'bonus_velocidad' => isset($_POST['bonus_velocidad']),
     'sistema_vidas' => isset($_POST['sistema_vidas'])
-];
+]);
 $config_json = json_encode($config);
 
 // Insert new room

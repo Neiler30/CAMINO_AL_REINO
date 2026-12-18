@@ -5,6 +5,7 @@ session_start();
 // Incluir conexion a base de datos
 include_once 'php/includes/db.php';
 require_once 'php/includes/user_badge.php';
+require_once __DIR__.'/../../php/includes/room_questions.php';
 
 // Verificar si el usuario esta logueado
 if (!isset($_SESSION['user_id'])) {
@@ -918,7 +919,7 @@ $jsPlayerNames = isset($roomData['room']['players'])
 <link rel="stylesheet" href="css/realm-cartoon.css?v=14">
 <?php if ($section === 'game' && $modo === 'aventura'): ?><link rel="stylesheet" href="css/adventure-mobile.css?v=1"><meta name="story-token" content="<?= identity_csrf() ?>"><link rel="stylesheet" href="css/stories.css?v=4"><script defer src="js/stories.js?v=7"></script><link rel="stylesheet" href="css/wisdom.css?v=1"><script defer src="js/wisdom.js?v=1"></script><?php endif; ?>
 <link rel="stylesheet" href="css/room-mobile.css?v=1">
-<script src="js/room-presentation.js?v=4" defer></script>
+<script src="js/room-presentation.js?v=6" defer></script>
 <link rel="stylesheet" href="css/character-select.css?v=4"><link rel="stylesheet" href="css/victory-results.css?v=5"><script>window.victoryReady=import("./js/victory-results.js?v=8");</script>
 <?php if ($section === 'game' && $modo === 'aventura'): ?><link rel="stylesheet" href="css/level-entry.css?v=1"><?php endif; ?>
 </head>
@@ -1699,10 +1700,10 @@ $jsPlayerNames = isset($roomData['room']['players'])
             <div class="config-modal">
                 <span class="room-sheet-handle" aria-hidden="true"></span><h2 id="room-config-title">Prepara el desafío</h2>
 
-                <p style="text-align:center; color:#666; font-size:0.9em; margin-bottom:10px;">Elige cómo quieren jugar:</p>
+                <p style="text-align:center; color:#666; font-size:0.9em; margin-bottom:10px;">Elige cómo quieren jugar</p>
                 <div class="preset-container">
                     <button class="preset-btn" type="button" onclick="applyPreset('quick')"><img src="imgs/xp.png" alt="">Rápida</button>
-                    <button class="preset-btn" type="button" onclick="applyPreset('duel')"><img src="imgs/mobile/icons/ranking-v1.webp" alt="">Duelo</button>
+                    <button class="preset-btn" type="button" onclick="applyPreset('duel')"><img src="imgs/mobile/icons/duel-v1.svg" alt="">Duelo</button>
                     <button class="preset-btn" type="button" onclick="applyPreset('study')"><img src="imgs/mobile/icons/bible-v1.webp" alt="">Estudio</button>
                     <button class="preset-btn" type="button" onclick="applyPreset('coop')"><img src="imgs/mobile/icons/clan-v1.webp" alt="">Equipo</button>
                 </div>
@@ -1734,12 +1735,12 @@ $jsPlayerNames = isset($roomData['room']['players'])
                             <option value="historia">Historia bíblica</option>
                             <option value="personajes">Personajes</option>
                             <option value="versiculos">Versículos</option>
-                            <option value="doctrina">Doctrina básica</option>
+                            <option value="doctrina">Doctrina bíblica</option>
                         </select>
                     </div>
-                    <div id="dynamicFields"></div>
+                    <p id="roomBankSize" data-topics="<?=ROOM_TOPICS_PER_TESTAMENT?>" data-categories="<?=count(ROOM_CATEGORIES)?>" class="room-sheet-intro" aria-live="polite"></p><div id="dynamicFields"></div>
                     <div class="config-group">
-                        <label><i class="fas fa-signal"></i> Dificultad</label>
+                        <label><i class="fas fa-signal"></i> Dificultad preferida</label>
                         <select name="dificultad">
                             <option value="facil">Fácil</option>
                             <option value="media" selected>Media</option>
@@ -1750,7 +1751,7 @@ $jsPlayerNames = isset($roomData['room']['players'])
                         <label><i class="fas fa-plus-circle"></i> Opciones Extra</label>
                         <div style="display:grid; grid-template-columns: 1fr 1fr; gap:5px;">
                             <label style="font-weight:normal; font-size:0.85em;"><input type="checkbox" name="activar_poderes"> Poderes</label>
-                            <label style="font-weight:normal; font-size:0.85em;"><input type="checkbox" name="bonus_velocidad"> Bonus Vel.</label>
+                            <label style="font-weight:normal; font-size:0.85em;"><input type="checkbox" name="bonus_velocidad"> Velocidad +5</label>
                             <label style="font-weight:normal; font-size:0.85em;"><input type="checkbox" name="sistema_vidas"> Usar Vidas</label>
                         </div>
                     </div>
@@ -1860,7 +1861,7 @@ $jsPlayerNames = isset($roomData['room']['players'])
                 </div>`;
             let html = '';
             if (mode === 'duelo') {
-                html += t('num_rondas','Número de Rondas',5) + t('tiempo_por_pregunta','Segundos por Pregunta',20) + t('vida_inicial','Vidas iniciales',1);
+                html += t('num_rondas','Número de Rondas',5) + t('tiempo_por_pregunta','Segundos por Pregunta',20) + t('vida_inicial','Vidas si las activas',1);
             } else if (mode === 'eliminacion') {
                 html += t('num_vidas','Vidas totales',3) + t('max_jugadores','Máximo de Jugadores',4,2,10) + t('tiempo_por_pregunta','Segundos por Pregunta',25);
             } else if (mode === 'puntuacion') {
@@ -1871,6 +1872,8 @@ $jsPlayerNames = isset($roomData['room']['players'])
                 html += t('num_preguntas','Total de Preguntas',20) + t('objetivo_aciertos','Objetivo de Aciertos',15) + t('tiempo_por_pregunta','Segundos por Pregunta',30);
             }
             container.innerHTML = html;
+            container.querySelector('[name=tiempo_por_pregunta]').min=5;
+            window.RoomPresentation?.describeBank();
         }
 
         // FIX: UN SOLO listener para el formulario de configuracion/creacion
@@ -2304,7 +2307,7 @@ $jsPlayerNames = isset($roomData['room']['players'])
                                 btn.textContent = String(opt);
                                 btn.disabled = false;
                                 btn.onclick = function () {
-                                    submitAnswer(opt);
+                                    submitAnswer(opt, q.index, data.room.config.match_id);
                                 };
                                 optionsContainer.appendChild(btn);
                             });
@@ -2317,7 +2320,7 @@ $jsPlayerNames = isset($roomData['room']['players'])
                 .catch(err => console.error('Error fetching combat state:', err));
         }
 
-        function submitAnswer(answer) {
+        function submitAnswer(answer, index, match_id) {
             if (!currentRoomCode) return;
             // Bloquear respuestas hasta recibir confirmacion
             const buttons = document.querySelectorAll('#optionsContainer .combat-option-btn');
@@ -2325,7 +2328,7 @@ $jsPlayerNames = isset($roomData['room']['players'])
             fetch('php/api/submit_answer.php', {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json' },
-                body: JSON.stringify({ room_code: currentRoomCode, answer: answer })
+                body: JSON.stringify({ room_code: currentRoomCode, answer, index, match_id })
             }).then(r => r.json()).then(data => {
                 // refrescar estado inmediatamente
                 fetchCombatState();

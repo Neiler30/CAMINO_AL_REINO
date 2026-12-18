@@ -1,7 +1,6 @@
 {
     "book": "josue",
     "testament": "antiguo",
-    "allow_trailing_empty_levels": true,
     "levels": {
         "1": {
             "topic": "El relevo de Moisés · Valor para vivir la Ley",
@@ -2331,64 +2330,2332 @@
             ]
         },
         "16": {
-            "topic": "Nivel 16",
-            "questions": []
+            "topic": "Tierra por poseer · La herencia de Leví",
+            "questions": [
+                {
+                    "referencia": "JOS-16-01",
+                    "referencia_biblica": "Josué 13:1",
+                    "academic_discipline": "Literatura y géneros bíblicos",
+                    "pregunta": "Al oír que Josué ha envejecido, podríamos esperar su despedida. ¿Qué encargo vuelve urgente esa noticia? (Jos 13:1)",
+                    "opciones": [
+                        "Dejar distribuida la tierra cuya ocupación sigue pendiente.",
+                        "Nombrar al caudillo que decidirá después los límites tribales.",
+                        "Reunir otra vez al ejército para repetir la campaña del norte.",
+                        "Revisar las concesiones que hizo Moisés antes del cruce."
+                    ],
+                    "respuesta_correcta": "Dejar distribuida la tierra cuya ocupación sigue pendiente.",
+                    "justificacion": "La edad de Josué señala un límite a su servicio. Los versículos 6 y 7 le encomiendan una tarea que ordenará la vida de las tribus más allá de su muerte.",
+                    "pista": "Lee la primera observación a la luz del mandato del versículo 7."
+                },
+                {
+                    "referencia": "JOS-16-02",
+                    "referencia_biblica": "Josué 13:1-6",
+                    "academic_discipline": "Hermenéutica",
+                    "pregunta": "Una lectora cree que el descanso de Josué 11:23 supone el control de cada aldea. ¿Qué precisión exige este pasaje? (Jos 13:1-6)",
+                    "opciones": [
+                        "El fin de las grandes campañas admite territorios pendientes.",
+                        "La lista describe una reconquista tras la muerte de Josué.",
+                        "Las regiones pendientes quedaron fuera de la herencia de Israel.",
+                        "El descanso solo alcanzó a quienes vivían al este del Jordán."
+                    ],
+                    "respuesta_correcta": "El fin de las grandes campañas admite territorios pendientes.",
+                    "justificacion": "El narrador puede dar por terminada una etapa militar y enumerar enseguida zonas bajo otros gobernantes. Hay que preguntar qué ha terminado cuando habla de descanso.",
+                    "pista": "Compara el objeto de la palabra «descanso» con el de «poseer»."
+                },
+                {
+                    "referencia": "JOS-16-03",
+                    "referencia_biblica": "Josué 13:2-5",
+                    "academic_discipline": "Geografía bíblica",
+                    "pregunta": "Si marcas en un mapa las ciudades filisteas y luego el Líbano, ¿qué descubres sobre la tarea pendiente? (Jos 13:2-5)",
+                    "opciones": [
+                        "Se concentra en la ruta oriental que recorrió Israel desde Moab.",
+                        "Afecta principalmente al corredor montañoso entre Betel y Silo.",
+                        "Abarca el suroeste costero y también zonas del norte.",
+                        "Consiste en asegurar los dos accesos a la fortaleza de Jericó."
+                    ],
+                    "respuesta_correcta": "Abarca el suroeste costero y también zonas del norte.",
+                    "justificacion": "Gaza y Ascalón sitúan al lector junto al Mediterráneo meridional. El recorrido hasta el Líbano amplía considerablemente el horizonte del reparto.",
+                    "pista": "Ubica Gaza y el Hermón con respecto al centro de Canaán."
+                },
+                {
+                    "referencia": "JOS-16-04",
+                    "referencia_biblica": "Josué 13:3",
+                    "academic_discipline": "Exégesis",
+                    "pregunta": "El texto agrupa una región con Canaán y menciona allí cinco gobernantes filisteos. ¿Qué distinción permite hacer? (Jos 13:3)",
+                    "opciones": [
+                        "Los cinco gobernantes ejercían juntos el poder desde una capital.",
+                        "Un nombre regional puede abarcar varios dominios políticos.",
+                        "La mención de Canaán identifica el linaje de cada gobernante.",
+                        "El nombre de la región señala a qué tribu se entregó cada ciudad."
+                    ],
+                    "respuesta_correcta": "Un nombre regional puede abarcar varios dominios políticos.",
+                    "justificacion": "La descripción combina un marco geográfico amplio con una enumeración de poderes locales. Convertir una etiqueta del mapa en una genealogía excede los datos del versículo.",
+                    "pista": "¿Clasifica el versículo a la región o reconstruye el origen de sus habitantes?"
+                },
+                {
+                    "referencia": "JOS-16-05",
+                    "referencia_biblica": "Josué 13:6-7",
+                    "academic_discipline": "Teología bíblica",
+                    "pregunta": "Teológicamente, ¿qué expresa el cambio de «yo» a «tú» en las palabras dirigidas a Josué? (Jos 13:6-7)",
+                    "opciones": [
+                        "Dios reserva para sí el reparto y confía a Josué las campañas futuras.",
+                        "Dios compromete su acción futura y encarga a Josué repartir ahora.",
+                        "Dios pone en manos de Josué la elección de qué promesas conservar.",
+                        "Josué deberá concluir la expulsión antes de que Dios asigne la tierra."
+                    ],
+                    "respuesta_correcta": "Dios compromete su acción futura y encarga a Josué repartir ahora.",
+                    "justificacion": "El sujeto de la promesa es Dios. El imperativo dirigido al caudillo exige actuar sobre la base de esa palabra aun cuando queda trabajo por delante.",
+                    "pista": "Asigna un sujeto a cada verbo de la instrucción."
+                },
+                {
+                    "referencia": "JOS-16-06",
+                    "referencia_biblica": "Josué 13:6-8",
+                    "academic_discipline": "Intertextualidad",
+                    "pregunta": "Números 34:13-15 ya distinguía dos grupos de tribus. ¿Cómo ilumina esa orden el alcance del sorteo de Josué? (Jos 13:6-8)",
+                    "opciones": [
+                        "Cada tribu oriental debe volver a sortear su porción en Canaán.",
+                        "El acuerdo de Moab quedó suspendido hasta conquistar las costas.",
+                        "Manasés perdió su derecho a una porción por tener tierras en Basán.",
+                        "La concesión oriental sigue vigente al organizar el reparto occidental."
+                    ],
+                    "respuesta_correcta": "La concesión oriental sigue vigente al organizar el reparto occidental.",
+                    "justificacion": "Los dos pasajes cuentan nueve tribus y media porque reconocen una entrega anterior. La diferencia en el procedimiento responde a esa historia y no a grados de pertenencia.",
+                    "pista": "Busca en ambos textos quién ya había recibido su parte."
+                },
+                {
+                    "referencia": "JOS-16-07",
+                    "referencia_biblica": "Josué 13:8-12",
+                    "academic_discipline": "Literatura y géneros bíblicos",
+                    "pregunta": "¿Qué función cumple la vuelta a los días de Moisés justo cuando va a empezar el reparto de Josué? (Jos 13:8-12)",
+                    "opciones": [
+                        "Explicar por qué Moisés había preferido las tierras occidentales.",
+                        "Integrar en una sola historia las herencias de las dos orillas.",
+                        "Corregir el catálogo de reyes añadiendo una victoria olvidada.",
+                        "Presentar la campaña contra Og como primer acto de Josué en Canaán."
+                    ],
+                    "respuesta_correcta": "Integrar en una sola historia las herencias de las dos orillas.",
+                    "justificacion": "La narración retrocede para establecer qué quedó resuelto antes del cruce. El lector puede seguir el nuevo reparto sin perder de vista a los grupos asentados al este.",
+                    "pista": "Atiende al cambio de dirigente y de tiempo verbal."
+                },
+                {
+                    "referencia": "JOS-16-08",
+                    "referencia_biblica": "Josué 13:11-13",
+                    "academic_discipline": "Exégesis",
+                    "pregunta": "Gesur y Maaca aparecen al describir el territorio y enseguida se habla de sus habitantes. ¿Qué matiz aporta «hasta hoy»? (Jos 13:11-13)",
+                    "opciones": [
+                        "El acuerdo con ambos pueblos expiró al terminar las campañas.",
+                        "La expulsión se completó durante la generación que escribe.",
+                        "Las fronteras de Moisés se trazaron el día de la narración.",
+                        "La convivencia persistía en tiempos del narrador."
+                    ],
+                    "respuesta_correcta": "La convivencia persistía en tiempos del narrador.",
+                    "justificacion": "La fórmula acerca una situación del pasado al presente desde el que se cuenta. Por sí sola no permite fechar con precisión la redacción del libro.",
+                    "pista": "Distingue el tiempo de Moisés del tiempo de quien cuenta la historia."
+                },
+                {
+                    "referencia": "JOS-16-09",
+                    "referencia_biblica": "Josué 13:14",
+                    "academic_discipline": "Teología bíblica",
+                    "pregunta": "¿Qué significa para el sustento de Leví que las ofrendas se llamen su herencia? (Jos 13:14)",
+                    "opciones": [
+                        "Cada familia de Leví recibe el valor de las tierras que le habrían tocado.",
+                        "Los levitas administran en propiedad las cosechas de las otras tribus.",
+                        "El culto aporta recursos para una tribu sin territorio propio comparable.",
+                        "Las tierras de cada santuario pasan a constituir un dominio levítico."
+                    ],
+                    "respuesta_correcta": "El culto aporta recursos para una tribu sin territorio propio comparable.",
+                    "justificacion": "En una economía ligada a la tierra, la excepción plantea de qué vivirá Leví. La referencia a las ofrendas da una respuesta concreta ligada a su servicio.",
+                    "pista": "Piensa en qué sostiene normalmente a una familia que recibe campos."
+                },
+                {
+                    "referencia": "JOS-16-10",
+                    "referencia_biblica": "Josué 13:14",
+                    "academic_discipline": "Intertextualidad",
+                    "pregunta": "Deuteronomio 18:1-2 menciona tanto las ofrendas como al Señor. ¿Cómo prepara ese paralelo para leer Josué 13:33? (Jos 13:14)",
+                    "opciones": [
+                        "El Señor es la porción de Leví y dispone los medios para sostenerlo.",
+                        "El segundo enunciado revoca el acceso de Leví a las ofrendas.",
+                        "Las ofrendas corresponden al desierto y la tierra sustituye ese ingreso.",
+                        "Cada fórmula describe a una mitad distinta de la tribu de Leví."
+                    ],
+                    "respuesta_correcta": "El Señor es la porción de Leví y dispone los medios para sostenerlo.",
+                    "justificacion": "Deuteronomio mantiene juntas las dos fórmulas que Josué sitúa en ambos extremos del reparto oriental. Una expresa la relación con Dios y la otra su provisión material.",
+                    "pista": "Observa qué dos afirmaciones ya convivían en la Ley."
+                }
+            ]
         },
         "17": {
-            "topic": "Nivel 17",
-            "questions": []
+            "topic": "Al este del Jordán · De reinos a familias",
+            "questions": [
+                {
+                    "referencia": "JOS-17-01",
+                    "referencia_biblica": "Josué 13:15-23",
+                    "academic_discipline": "Contexto histórico y cultural",
+                    "pregunta": "¿Qué implica que Rubén reciba la tierra «conforme a sus familias»? (Jos 13:15-23)",
+                    "opciones": [
+                        "Cada vivienda constituye una tribu independiente ante Moisés.",
+                        "Los clanes participan en la herencia de la tribu.",
+                        "Solo los jefes militares adquieren derechos sobre las ciudades.",
+                        "Las familias reciben parcelas iguales en superficie y calidad."
+                    ],
+                    "respuesta_correcta": "Los clanes participan en la herencia de la tribu.",
+                    "justificacion": "La fórmula identifica unidades familiares dentro de la tribu. No detalla el tamaño de cada parcela ni reduce la herencia a quienes combatieron.",
+                    "pista": "Distingue el destinatario colectivo de sus divisiones internas."
+                },
+                {
+                    "referencia": "JOS-17-02",
+                    "referencia_biblica": "Josué 13:16-21",
+                    "academic_discipline": "Literatura y géneros bíblicos",
+                    "pregunta": "¿Qué efecto produce recordar a Sehón después de enumerar las ciudades de Rubén? (Jos 13:16-21)",
+                    "opciones": [
+                        "Explica el origen moabita de todas las familias que reciben la tierra.",
+                        "Presenta al rey de Hesbón como garante del reparto entre los clanes.",
+                        "Convierte la lista de ciudades en el itinerario que siguió Sehón.",
+                        "Permite reconocer el antiguo reino detrás del nuevo mapa familiar."
+                    ],
+                    "respuesta_correcta": "Permite reconocer el antiguo reino detrás del nuevo mapa familiar.",
+                    "justificacion": "Un mismo paisaje se describe según sus poblaciones y según el poder que antes lo dominaba. El cambio de marco hace visible la transformación política.",
+                    "pista": "Compara a quién pertenecía la región y quién recibe ahora sus ciudades."
+                },
+                {
+                    "referencia": "JOS-17-03",
+                    "referencia_biblica": "Josué 13:21-22",
+                    "academic_discipline": "Intertextualidad",
+                    "pregunta": "Al comparar con Números 31:7-8, ¿por qué encaja la mención de Balaam junto a los jefes madianitas? (Jos 13:21-22)",
+                    "opciones": [
+                        "Los jefes habían presenciado el primer encuentro de Balaam con Balac.",
+                        "Moisés les había confiado el trazado de la frontera de Rubén.",
+                        "El relato anterior ya había unido sus muertes en la misma campaña.",
+                        "El adivino había recibido una ciudad como príncipe de Madián."
+                    ],
+                    "respuesta_correcta": "El relato anterior ya había unido sus muertes en la misma campaña.",
+                    "justificacion": "Números nombra a los cinco reyes madianitas y a Balaam entre los muertos. Josué comprime esa memoria bélica en una noticia dentro del reparto.",
+                    "pista": "Compara los nombres que acompañan a Balaam en ambas listas."
+                },
+                {
+                    "referencia": "JOS-17-04",
+                    "referencia_biblica": "Josué 13:22",
+                    "academic_discipline": "Hermenéutica",
+                    "pregunta": "Balaam pronunció bendiciones en Números 23–24. ¿Qué cautela sugiere que aquí se lo recuerde como adivino? (Jos 13:22)",
+                    "opciones": [
+                        "Distinguir el origen del mensaje del carácter del mensajero.",
+                        "Entender su muerte como anulación de lo que había dicho sobre Israel.",
+                        "Tomar las bendiciones como prueba de su incorporación al sacerdocio.",
+                        "Leer sus oráculos como autorización para consultar a otros adivinos."
+                    ],
+                    "respuesta_correcta": "Distinguir el origen del mensaje del carácter del mensajero.",
+                    "justificacion": "La eficacia de la bendición dependía de quien puso la palabra en su boca. El relato posterior no convierte por ello su oficio en modelo de fidelidad.",
+                    "pista": "Recuerda quién controlaba el contenido del oráculo en Números 23:5."
+                },
+                {
+                    "referencia": "JOS-17-05",
+                    "referencia_biblica": "Josué 13:23-28",
+                    "academic_discipline": "Geografía bíblica",
+                    "pregunta": "Rubén y Gad tienen al Jordán por límite. ¿Por qué eso no obliga a superponer sus territorios? (Jos 13:23-28)",
+                    "opciones": [
+                        "La descripción de Gad reemplaza una asignación provisional a Rubén.",
+                        "Una de las dos tribus se asentó al oeste frente a la otra.",
+                        "El río designa dos cursos de agua distintos según el clan.",
+                        "Sus tierras lindan con distintos tramos de la misma orilla."
+                    ],
+                    "respuesta_correcta": "Sus tierras lindan con distintos tramos de la misma orilla.",
+                    "justificacion": "Gad se extiende hacia Cineret, mientras la descripción de Rubén parte del Arnón. Una frontera larga puede servir a más de un territorio contiguo.",
+                    "pista": "Busca los puntos de referencia al norte y al sur."
+                },
+                {
+                    "referencia": "JOS-17-06",
+                    "referencia_biblica": "Josué 13:21-27",
+                    "academic_discipline": "Exégesis",
+                    "pregunta": "¿Qué dato obliga a matizar la idea de que un antiguo reino equivale exactamente a una nueva tribu? (Jos 13:21-27)",
+                    "opciones": [
+                        "La llanura entera se reserva a los príncipes madianitas.",
+                        "La mitad de Manasés recibe las ciudades del Arnón.",
+                        "También Gad recibe parte del antiguo dominio de Sehón.",
+                        "Los hijos de Rubén administran dos capitales de Og."
+                    ],
+                    "respuesta_correcta": "También Gad recibe parte del antiguo dominio de Sehón.",
+                    "justificacion": "El versículo 27 menciona un resto del reino de Sehón en la sección de Gad. Hay que leer la expresión amplia del versículo 21 junto con esa precisión.",
+                    "pista": "Sigue la segunda aparición del rey de Hesbón."
+                },
+                {
+                    "referencia": "JOS-17-07",
+                    "referencia_biblica": "Josué 13:29-31",
+                    "academic_discipline": "Contexto histórico y cultural",
+                    "pregunta": "Al pasar de Manasés a Maquir, ¿qué gana la descripción de Basán y Galaad? (Jos 13:29-31)",
+                    "opciones": [
+                        "Introduce una tribu que ocupará el lugar de Manasés.",
+                        "Traslada la herencia de un clan de Efraín a otro de José.",
+                        "Precisa qué rama familiar participa en la herencia oriental.",
+                        "Identifica a los descendientes de Og que conservaron tierras."
+                    ],
+                    "respuesta_correcta": "Precisa qué rama familiar participa en la herencia oriental.",
+                    "justificacion": "Maquir es hijo de Manasés. La genealogía permite especificar destinatarios dentro de una tribu repartida a ambos lados del río.",
+                    "pista": "Fíjate en cómo el texto enlaza los dos nombres."
+                },
+                {
+                    "referencia": "JOS-17-08",
+                    "referencia_biblica": "Josué 13:30-31",
+                    "academic_discipline": "Intertextualidad",
+                    "pregunta": "¿Qué aclara Deuteronomio 3:13-15 sobre los nombres de Jair y Maquir en esta lista? (Jos 13:30-31)",
+                    "opciones": [
+                        "Señalan los dos turnos de servicio en el santuario de Silo.",
+                        "Recuerdan cómo se ocuparon y repartieron esas tierras.",
+                        "Designan a los gobernantes que firmaron la paz con Og.",
+                        "Son los jueces que resuelven después el litigio por las aldeas."
+                    ],
+                    "respuesta_correcta": "Recuerdan cómo se ocuparon y repartieron esas tierras.",
+                    "justificacion": "Deuteronomio relaciona las poblaciones de Basán con Jair y la entrega de Galaad con Maquir. Los topónimos conservan parte de esa historia.",
+                    "pista": "Observa qué acciones acompañan a cada nombre en Deuteronomio."
+                },
+                {
+                    "referencia": "JOS-17-09",
+                    "referencia_biblica": "Josué 13:32",
+                    "academic_discipline": "Literatura y géneros bíblicos",
+                    "pregunta": "¿Para qué volver a los llanos de Moab al cerrar tres listas territoriales? (Jos 13:32)",
+                    "opciones": [
+                        "Situar las concesiones bajo Moisés en el tiempo anterior al cruce.",
+                        "Fijar en Moab la asamblea que sorteará las tierras occidentales.",
+                        "Indicar que las tres tribus regresaron juntas para elegir a Josué.",
+                        "Señalar que cada ciudad recibida quedaba en esos mismos llanos."
+                    ],
+                    "respuesta_correcta": "Situar las concesiones bajo Moisés en el tiempo anterior al cruce.",
+                    "justificacion": "El lugar del acto de reparto es distinto de la extensión de las tierras entregadas. La nota concluye el recuerdo del ministerio de Moisés.",
+                    "pista": "Diferencia dónde se decidió de qué regiones se dispuso."
+                },
+                {
+                    "referencia": "JOS-17-10",
+                    "referencia_biblica": "Josué 13:32-33",
+                    "academic_discipline": "Teología bíblica",
+                    "pregunta": "Leví vuelve a aparecer justo después del resumen. ¿Qué idea de herencia se ensancha con ese cierre? (Jos 13:32-33)",
+                    "opciones": [
+                        "El servicio del santuario depende de renunciar a toda residencia estable.",
+                        "La pertenencia al pueblo del pacto admite una provisión distinta del territorio.",
+                        "La pertenencia depende de residir en un dominio tribal autónomo.",
+                        "La falta de tierras orientales anticipa un reino levítico en el oeste."
+                    ],
+                    "respuesta_correcta": "La pertenencia al pueblo del pacto admite una provisión distinta del territorio.",
+                    "justificacion": "La fórmula final apela a lo que Dios había dicho a Leví. La excepción territorial forma parte de la promesa y permite entender las ciudades de Josué 21.",
+                    "pista": "Vuelve a la excepción que abre la sección en 13:14."
+                }
+            ]
         },
         "18": {
-            "topic": "Nivel 18",
-            "questions": []
+            "topic": "Caleb en Gilgal · Una palabra que atraviesa generaciones",
+            "questions": [
+                {
+                    "referencia": "JOS-18-01",
+                    "referencia_biblica": "Josué 14:1-2",
+                    "academic_discipline": "Contexto histórico y cultural",
+                    "pregunta": "Si el sorteo determina la heredad, ¿para qué nombrar a Eleazar, Josué y los jefes de familia? (Jos 14:1-2)",
+                    "opciones": [
+                        "Para distinguir tres sorteos sucesivos de las mismas tierras.",
+                        "Para dar al sacerdote el derecho de cambiar cualquier resultado.",
+                        "Para asignar a cada jefe la propiedad de lo que salga en suerte.",
+                        "Para identificar a quienes deben aplicar la orden."
+                    ],
+                    "respuesta_correcta": "Para identificar a quienes deben aplicar la orden.",
+                    "justificacion": "El procedimiento reúne autoridad sacerdotal, dirección del pueblo y representación tribal. La suerte opera dentro de una responsabilidad compartida.",
+                    "pista": "Observa quiénes reparten y de quién procede la instrucción."
+                },
+                {
+                    "referencia": "JOS-18-02",
+                    "referencia_biblica": "Josué 14:3-5",
+                    "academic_discipline": "Exégesis",
+                    "pregunta": "¿Cómo se sostiene el reparto entre doce unidades territoriales si Leví no recibe una región? (Jos 14:3-5)",
+                    "opciones": [
+                        "La familia de Caleb recibe el lugar que deja vacante Leví.",
+                        "Las ciudades levíticas forman juntas la duodécima región.",
+                        "Cada mitad de Manasés se convierte en una tribu adicional.",
+                        "Efraín y Manasés cuentan por separado como hijos de José."
+                    ],
+                    "respuesta_correcta": "Efraín y Manasés cuentan por separado como hijos de José.",
+                    "justificacion": "El narrador explica su propia cuenta. Al distinguir dos tribus en José puede mantener doce porciones tribales sin asignar una comparable a Leví.",
+                    "pista": "Busca la explicación genealógica entre las dos menciones de Leví."
+                },
+                {
+                    "referencia": "JOS-18-03",
+                    "referencia_biblica": "Josué 14:4",
+                    "academic_discipline": "Hermenéutica",
+                    "pregunta": "Un alumno interpreta «sin herencia» como «sin dónde vivir». ¿Qué detalle corrige su lectura? (Jos 14:4)",
+                    "opciones": [
+                        "Los sacerdotes heredan las fortalezas de las fronteras.",
+                        "Hay ciudades para habitar y pastos para sus animales.",
+                        "Las familias levíticas ocupan por turnos la casa de Josué.",
+                        "Leví recibe derechos de residencia solo al este del río."
+                    ],
+                    "respuesta_correcta": "Hay ciudades para habitar y pastos para sus animales.",
+                    "justificacion": "La ausencia de una región tribal continua es compatible con el uso estable de ciudades y terrenos circundantes. El propio versículo delimita la expresión.",
+                    "pista": "Lee hasta el final la frase sobre Leví."
+                },
+                {
+                    "referencia": "JOS-18-04",
+                    "referencia_biblica": "Josué 14:6-9",
+                    "academic_discipline": "Literatura y géneros bíblicos",
+                    "pregunta": "¿Qué consigue Caleb al empezar su petición con «tú sabes» ante Josué? (Jos 14:6-9)",
+                    "opciones": [
+                        "Acepta que Josué desconoce lo ocurrido en Cades-barnea.",
+                        "Entrega a los hombres de Judá el juicio sobre su informe.",
+                        "Pide que Josué revele el resultado secreto del sorteo.",
+                        "Apela a una memoria que comparte con quien debe decidir."
+                    ],
+                    "respuesta_correcta": "Apela a una memoria que comparte con quien debe decidir.",
+                    "justificacion": "Ambos estuvieron ligados a la exploración. Ante los de Judá, Caleb remite a Josué a una palabra anterior que este puede reconocer.",
+                    "pista": "¿Qué experiencia une al solicitante con su interlocutor?"
+                },
+                {
+                    "referencia": "JOS-18-05",
+                    "referencia_biblica": "Josué 14:7-8",
+                    "academic_discipline": "Exégesis",
+                    "pregunta": "Caleb contrapone lo que llevaba en el corazón al efecto que sus compañeros causaron en el pueblo. ¿Dónde radica el contraste? (Jos 14:7-8)",
+                    "opciones": [
+                        "En su conocimiento del mapa frente a la inexperiencia de los demás.",
+                        "En su decisión de ocultar las murallas para mantener alta la moral.",
+                        "En la convicción con que informó frente al desaliento que otros difundieron.",
+                        "En que solo él llegó a ver las ciudades que describió la expedición."
+                    ],
+                    "respuesta_correcta": "En la convicción con que informó frente al desaliento que otros difundieron.",
+                    "justificacion": "Caleb reconoce en el versículo 12 las fortificaciones. Su fidelidad consiste en cómo valoró el peligro a la luz de la palabra recibida.",
+                    "pista": "Compara su primer informe con lo que ahora admite acerca del monte."
+                },
+                {
+                    "referencia": "JOS-18-06",
+                    "referencia_biblica": "Josué 14:9-11",
+                    "academic_discipline": "Teología bíblica",
+                    "pregunta": "¿Qué significado teológico da Caleb a los cuarenta y cinco años transcurridos? (Jos 14:9-11)",
+                    "opciones": [
+                        "Su resistencia física demuestra que Israel evitó el juicio del desierto.",
+                        "El tiempo de espera aumentó la extensión de lo que podía reclamar.",
+                        "Su vida preservada da continuidad a la promesa hecha en el desierto.",
+                        "Su edad le concede por costumbre el derecho a la mejor parcela."
+                    ],
+                    "respuesta_correcta": "Su vida preservada da continuidad a la promesa hecha en el desierto.",
+                    "justificacion": "Caleb atribuye a Dios haber llegado vivo a ese día. El plazo une la palabra jurada, la espera de toda una generación y la posibilidad de recibirla.",
+                    "pista": "Identifica a quién atribuye el hablante su supervivencia."
+                },
+                {
+                    "referencia": "JOS-18-07",
+                    "referencia_biblica": "Josué 14:11-12",
+                    "academic_discipline": "Hermenéutica",
+                    "pregunta": "Al pedir una región fortificada, ¿qué evita que la confianza de Caleb se confunda con autosuficiencia? (Jos 14:11-12)",
+                    "opciones": [
+                        "Espera que Judá ocupe el monte antes de entregárselo.",
+                        "Vincula el desenlace a que el Señor lo acompañe.",
+                        "Considera que los anaceos ya han abandonado sus ciudades.",
+                        "Interpreta el vigor de su juventud como garantía de éxito."
+                    ],
+                    "respuesta_correcta": "Vincula el desenlace a que el Señor lo acompañe.",
+                    "justificacion": "Su fuerza le permite afrontar la tarea. La esperanza de vencer descansa en la presencia divina y reconoce un riesgo real.",
+                    "pista": "Compara la afirmación sobre sus fuerzas con la condición de su petición."
+                },
+                {
+                    "referencia": "JOS-18-08",
+                    "referencia_biblica": "Josué 14:6-14",
+                    "academic_discipline": "Intertextualidad",
+                    "difficulty": "advanced",
+                    "is_wisdom_challenge": true,
+                    "pregunta": "Números 14:22-24 exceptúa a Caleb del juicio. Deuteronomio 1:35-38 también menciona a Josué. ¿Qué explica que aquí Caleb reclame una tierra concreta mientras Josué la concede? (Jos 14:6-14)",
+                    "opciones": [
+                        "A Caleb se le prometió una tierra por su fidelidad y a Josué se le confió dirigir el reparto.",
+                        "La comisión de Josué sustituyó la promesa de tierra a Caleb por el derecho a participar en un sorteo general.",
+                        "La excepción de Caleb lo convirtió en sucesor de Moisés y Josué ejecuta ahora una decisión de su superior.",
+                        "Ambos recibieron el mismo título sobre Hebrón y Josué cede su mitad al reconocer la edad de Caleb."
+                    ],
+                    "respuesta_correcta": "A Caleb se le prometió una tierra por su fidelidad y a Josué se le confió dirigir el reparto.",
+                    "justificacion": "Deuteronomio distingue la tierra pisada por Caleb de la misión de Josué de hacer heredar a Israel. La bendición en Gilgal reúne las dos palabras sin intercambiar a sus destinatarios."
+                },
+                {
+                    "referencia": "JOS-18-09",
+                    "referencia_biblica": "Josué 14:13-14",
+                    "academic_discipline": "Exégesis",
+                    "pregunta": "El narrador repite en tercera persona una afirmación de Caleb sobre sí mismo. ¿Qué cambia con esa repetición? (Jos 14:13-14)",
+                    "opciones": [
+                        "La petición individual se convierte en norma para futuros sorteos.",
+                        "La voz narrativa atribuye la herencia a la antigüedad de su familia.",
+                        "La voz narrativa respalda su fidelidad como explicación de la concesión.",
+                        "La bendición de Josué queda presentada como una preferencia privada."
+                    ],
+                    "respuesta_correcta": "La voz narrativa respalda su fidelidad como explicación de la concesión.",
+                    "justificacion": "En el versículo 8 habla Caleb. En el 14 el narrador adopta esa evaluación y la vincula a la permanencia de Hebrón como herencia.",
+                    "pista": "¿Quién pronuncia la valoración al principio y quién al final?"
+                },
+                {
+                    "referencia": "JOS-18-10",
+                    "referencia_biblica": "Josué 14:15",
+                    "academic_discipline": "Literatura y géneros bíblicos",
+                    "pregunta": "¿Qué añade el antiguo nombre de Hebrón al final del episodio? (Jos 14:15)",
+                    "opciones": [
+                        "Evoca la fama de los anaceos que deberá afrontar Caleb.",
+                        "Identifica la ciudad como sede previa del santuario de Eleazar.",
+                        "Explica por qué se excluyó el monte del territorio de Judá.",
+                        "Recuerda que la ciudad fue fundada durante el viaje desde Egipto."
+                    ],
+                    "respuesta_correcta": "Evoca la fama de los anaceos que deberá afrontar Caleb.",
+                    "justificacion": "El nombre Quiriat-arba trae a la memoria a un personaje destacado entre los anaceos. La nota refuerza el peso de la petición del versículo 12.",
+                    "pista": "Relaciona la explicación del nombre con los habitantes del monte."
+                }
+            ]
         },
         "19": {
-            "topic": "Nivel 19",
-            "questions": []
+            "topic": "Judá · Los manantiales de Acsa y los límites de la herencia",
+            "questions": [
+                {
+                    "referencia": "JOS-19-01",
+                    "referencia_biblica": "Josué 15:1-5",
+                    "academic_discipline": "Geografía bíblica",
+                    "pregunta": "¿Cómo habría podido una familia reconocer el límite sur de Judá a partir del relato? (Jos 15:1-5)",
+                    "opciones": [
+                        "Trazando una recta entre las dos ciudades más pobladas.",
+                        "Siguiendo el orden de campamentos de la marcha por el desierto.",
+                        "Midiendo distancias iguales desde la capital de la tribu.",
+                        "Siguiendo una secuencia de accidentes naturales y poblaciones."
+                    ],
+                    "respuesta_correcta": "Siguiendo una secuencia de accidentes naturales y poblaciones.",
+                    "justificacion": "La frontera gira, asciende y pasa por lugares reconocibles hasta el arroyo de Egipto. El lenguaje invita a recorrer el terreno.",
+                    "pista": "Fíjate en los verbos que describen el límite."
+                },
+                {
+                    "referencia": "JOS-19-02",
+                    "referencia_biblica": "Josué 15:7-9",
+                    "academic_discipline": "Hermenéutica",
+                    "pregunta": "Un mapa coloca Jerusalén bajo dominio pleno de Judá porque aparece en su frontera. ¿Qué se pasó por alto? (Jos 15:7-9)",
+                    "opciones": [
+                        "Marcar un límite junto a la ciudad no prueba que la dominaran.",
+                        "Las listas fronterizas describen solo el territorio tomado por Caleb.",
+                        "El valle de Hinom quedaba fuera del ámbito del reparto.",
+                        "Los nombres de la frontera designan siempre ciudades sin habitantes."
+                    ],
+                    "respuesta_correcta": "Marcar un límite junto a la ciudad no prueba que la dominaran.",
+                    "justificacion": "El trazado pasa junto al flanco meridional de la ciudad. El versículo 63 añade información sobre sus habitantes que una línea del mapa no ofrece.",
+                    "pista": "Distingue ubicación y dominio político."
+                },
+                {
+                    "referencia": "JOS-19-03",
+                    "referencia_biblica": "Josué 15:13-14",
+                    "academic_discipline": "Teología bíblica",
+                    "pregunta": "¿Cómo desarrolla el relato la petición «dame este monte» de Josué 14:12? (Jos 15:13-14)",
+                    "opciones": [
+                        "La concesión desemboca en la tarea de enfrentar a los anaceos.",
+                        "La bendición permite a Caleb abandonar la lucha por Hebrón.",
+                        "Judá compensa a Caleb con un territorio libre de oposición.",
+                        "La toma de la ciudad precede al primer anuncio de la promesa."
+                    ],
+                    "respuesta_correcta": "La concesión desemboca en la tarea de enfrentar a los anaceos.",
+                    "justificacion": "El narrador atribuye la concesión a la orden divina y después describe la actuación de Caleb. Recibir la herencia compromete al receptor.",
+                    "pista": "Sigue el orden de las acciones de Josué y Caleb."
+                },
+                {
+                    "referencia": "JOS-19-04",
+                    "referencia_biblica": "Josué 15:15-17",
+                    "academic_discipline": "Contexto histórico y cultural",
+                    "pregunta": "Al narrar la toma de Debir, ¿qué dos aspectos de la vida del clan se entrelazan? (Jos 15:15-17)",
+                    "opciones": [
+                        "La transmisión de primogenitura y la compra de una ciudad.",
+                        "La elección del sumo sacerdote y la división de las aldeas.",
+                        "La ocupación del territorio y las alianzas familiares.",
+                        "El pago de tributos y el rescate de un pariente endeudado."
+                    ],
+                    "respuesta_correcta": "La ocupación del territorio y las alianzas familiares.",
+                    "justificacion": "La oferta de Caleb relaciona la captura de una plaza con el matrimonio de Otoniel y Acsa. El relato describe esa práctica familiar sin establecer un mandato general.",
+                    "pista": "¿Qué sucede en la familia al cambiar de manos la ciudad?"
+                },
+                {
+                    "referencia": "JOS-19-05",
+                    "referencia_biblica": "Josué 15:18-19",
+                    "academic_discipline": "Exégesis",
+                    "pregunta": "¿Qué cambia en la presentación de Acsa cuando oímos directamente su voz? (Jos 15:18-19)",
+                    "opciones": [
+                        "Pasa de reclamar Debir para sí a cederla a su esposo.",
+                        "De ser parte de la oferta pasa a defender su propia petición.",
+                        "Abandona su petición de tierra para decidir quién dirigirá el clan.",
+                        "Renuncia a su parte para evitar una disputa con otros herederos."
+                    ],
+                    "respuesta_correcta": "De ser parte de la oferta pasa a defender su propia petición.",
+                    "justificacion": "Primero otros hablan de Acsa. Luego ella argumenta ante su padre y obtiene una respuesta que transforma las posibilidades de su hogar.",
+                    "pista": "Compara quién habla en el versículo 16 y en el 19."
+                },
+                {
+                    "referencia": "JOS-19-06",
+                    "referencia_biblica": "Josué 15:19",
+                    "academic_discipline": "Geografía bíblica",
+                    "pregunta": "¿Por qué los manantiales son una respuesta especialmente adecuada a la mención del Neguev? (Jos 15:19)",
+                    "opciones": [
+                        "El acceso al agua condiciona el uso de una parcela en una región seca.",
+                        "El reparto de Judá exige que todo lindero coincida con un cauce.",
+                        "Las fuentes son la única vía de transporte entre Debir y Hebrón.",
+                        "El agua establece por sí misma el derecho al liderazgo de la región."
+                    ],
+                    "respuesta_correcta": "El acceso al agua condiciona el uso de una parcela en una región seca.",
+                    "justificacion": "La petición relaciona el carácter de la tierra recibida con un recurso vital. Tener suelo y poder sostener allí una familia son cuestiones diferentes.",
+                    "pista": "¿Qué necesitará regularmente una casa en el sur árido?"
+                },
+                {
+                    "referencia": "JOS-19-07",
+                    "referencia_biblica": "Josué 15:19",
+                    "academic_discipline": "Hermenéutica",
+                    "pregunta": "Acsa pide una «bendición». ¿Qué lectura de esa palabra respeta mejor la respuesta de Caleb? (Jos 15:19)",
+                    "opciones": [
+                        "Aquí establece una norma sobre la prosperidad de cada creyente.",
+                        "Aquí nombra un juramento para confirmar la toma de Debir.",
+                        "Aquí designa un favor material que complementa lo recibido.",
+                        "Aquí equivale a una fórmula litúrgica para dedicar el terreno."
+                    ],
+                    "respuesta_correcta": "Aquí designa un favor material que complementa lo recibido.",
+                    "justificacion": "Caleb entrega fuentes superiores e inferiores. Su acción aclara qué pidió Acsa y delimita el alcance de la palabra en esta conversación.",
+                    "pista": "Deja que la respuesta aclare el sentido de la petición."
+                },
+                {
+                    "referencia": "JOS-19-08",
+                    "referencia_biblica": "Josué 15:20-62",
+                    "academic_discipline": "Literatura y géneros bíblicos",
+                    "pregunta": "¿Qué aportan las agrupaciones del sur, la llanura, la montaña y el desierto después de describir el perímetro? (Jos 15:20-62)",
+                    "opciones": [
+                        "Identifican las cuatro etapas de la peregrinación al santuario.",
+                        "Ordenan las campañas de Otoniel según su fecha de conquista.",
+                        "Clasifican a las familias según el tamaño de sus rebaños.",
+                        "Sitúan los asentamientos en las distintas regiones de Judá."
+                    ],
+                    "respuesta_correcta": "Sitúan los asentamientos en las distintas regiones de Judá.",
+                    "justificacion": "Los encabezados regionales organizan ciudades y aldeas por paisaje. El relato pasa del contorno exterior al espacio habitado.",
+                    "pista": "Compara la función de una frontera con la de un inventario regional."
+                },
+                {
+                    "referencia": "JOS-19-09",
+                    "referencia_biblica": "Josué 15:13-19",
+                    "academic_discipline": "Intertextualidad",
+                    "pregunta": "Jueces 1:10-15 vuelve a contar lo de Hebrón, Debir y Acsa. ¿Qué efecto tiene reconocer la escena al pasar de libro? (Jos 15:13-19)",
+                    "opciones": [
+                        "Obliga a contar dos matrimonios de Acsa con el mismo guerrero.",
+                        "Une el reparto de Judá con el relato de su ocupación en Jueces.",
+                        "Traslada el origen de la promesa de Caleb a la época de los jueces.",
+                        "Convierte a Otoniel en sucesor de Josué sobre las doce tribus."
+                    ],
+                    "respuesta_correcta": "Une el reparto de Judá con el relato de su ocupación en Jueces.",
+                    "justificacion": "La misma secuencia reaparece en el relato de las iniciativas tribales. Su repetición literaria crea continuidad sin exigir que cada acción ocurriera dos veces.",
+                    "pista": "Compara personajes, lugares y desenlace de ambos relatos."
+                },
+                {
+                    "referencia": "JOS-19-10",
+                    "referencia_biblica": "Josué 15:63",
+                    "academic_discipline": "Literatura y géneros bíblicos",
+                    "pregunta": "¿Qué efecto tiene terminar la extensa lista de Judá con una dificultad en Jerusalén? (Jos 15:63)",
+                    "opciones": [
+                        "Da por terminada la convivencia de Judá con los jebuseos.",
+                        "Explica que la lista incluye únicamente ciudades ya desiertas.",
+                        "Declara nula la concesión de las demás ciudades de la montaña.",
+                        "Introduce una nota de fragilidad tras la amplitud de la herencia."
+                    ],
+                    "respuesta_correcta": "Introduce una nota de fragilidad tras la amplitud de la herencia.",
+                    "justificacion": "El cierre deja al lector con una población que Judá no pudo desalojar. La magnitud de la lista no debe borrar ese límite explícito.",
+                    "pista": "¿Qué situación queda abierta al final del capítulo?"
+                }
+            ]
         },
         "20": {
-            "topic": "Nivel 20",
-            "questions": []
+            "topic": "La casa de José · Las hijas de Zelofehad y el monte",
+            "questions": [
+                {
+                    "referencia": "JOS-20-01",
+                    "referencia_biblica": "Josué 16:1-5",
+                    "academic_discipline": "Literatura y géneros bíblicos",
+                    "pregunta": "El relato comienza con la suerte de José y luego se concentra en Efraín. ¿Qué relación supone entre ambos nombres? (Jos 16:1-5)",
+                    "opciones": [
+                        "Un nombre antiguo del territorio desaparece al instalarse Efraín.",
+                        "Una asignación a José queda revocada al reconocer derechos a Efraín.",
+                        "La administración de Efraín absorbe la porción occidental de Manasés.",
+                        "La familia común da paso a dos herencias distintas."
+                    ],
+                    "respuesta_correcta": "La familia común da paso a dos herencias distintas.",
+                    "justificacion": "El versículo 4 identifica a Manasés y Efraín como hijos de José. El relato puede hablar del conjunto antes de precisar cada parte.",
+                    "pista": "Lee el versículo que sirve de puente entre las dos descripciones."
+                },
+                {
+                    "referencia": "JOS-20-02",
+                    "referencia_biblica": "Josué 16:9-10",
+                    "academic_discipline": "Exégesis",
+                    "pregunta": "¿En qué difieren las ciudades efraimitas dentro de Manasés y la presencia cananea en Gezer? (Jos 16:9-10)",
+                    "opciones": [
+                        "Las primeras pagan tributo y la segunda pertenece al santuario.",
+                        "Ambas corresponden a derechos heredados de la tribu de José.",
+                        "Ambas son concesiones de autonomía acordadas en el sorteo.",
+                        "Las primeras se asignaron a Efraín. En Gezer permanecieron cananeos que Efraín no expulsó."
+                    ],
+                    "respuesta_correcta": "Las primeras se asignaron a Efraín. En Gezer permanecieron cananeos que Efraín no expulsó.",
+                    "justificacion": "Los dos versículos describen poblaciones dentro de otro territorio, pero indican causas distintas. En Gezer el texto añade la subordinación del cananeo.",
+                    "pista": "Compara «se apartaron» con «no arrojaron»."
+                },
+                {
+                    "referencia": "JOS-20-03",
+                    "referencia_biblica": "Josué 17:1-4",
+                    "academic_discipline": "Contexto histórico y cultural",
+                    "pregunta": "¿Por qué importa que los nombres de las hijas de Zelofehad aparezcan en una genealogía de Manasés? (Jos 17:1-4)",
+                    "opciones": [
+                        "Identifica la rama que corría el riesgo de perder su parte.",
+                        "Demuestra que pertenecen a la rama que ya recibió Basán.",
+                        "Determina el orden de edad para entregar todo a la mayor.",
+                        "Establece que son descendientes de una tribu ajena a Manasés."
+                    ],
+                    "respuesta_correcta": "Identifica la rama que corría el riesgo de perder su parte.",
+                    "justificacion": "El vínculo de Zelofehad con Hefer explica dónde debe hacerse efectiva la herencia. Las cinco mujeres comparecen como miembros de esa familia.",
+                    "pista": "Sigue el nombre de Hefer desde la lista de clanes."
+                },
+                {
+                    "referencia": "JOS-20-04",
+                    "referencia_biblica": "Josué 17:3-4",
+                    "academic_discipline": "Intertextualidad",
+                    "pregunta": "En Números 27:1-11 las hermanas plantearon su caso a Moisés. ¿Qué cambia cuando acuden a Eleazar y Josué? (Jos 17:3-4)",
+                    "opciones": [
+                        "Piden ampliar una concesión que solo beneficiaba a la primogénita.",
+                        "Solicitan revisar el dictamen que había favorecido a sus tíos.",
+                        "Piden que se aplique un derecho ya reconocido.",
+                        "Proponen que la herencia pase al clan de cada esposo."
+                    ],
+                    "respuesta_correcta": "Piden que se aplique un derecho ya reconocido.",
+                    "justificacion": "Moisés había llevado la cuestión ante Dios. Ahora las hermanas citan la orden y las autoridades les asignan herencia entre los hermanos de su padre.",
+                    "pista": "Distingue entre resolver un caso nuevo y ejecutar una resolución."
+                },
+                {
+                    "referencia": "JOS-20-05",
+                    "referencia_biblica": "Josué 17:4-6",
+                    "academic_discipline": "Hermenéutica",
+                    "pregunta": "¿Qué conclusión sobre la herencia femenina puede defenderse a partir de este caso y Números 27:8? (Jos 17:4-6)",
+                    "opciones": [
+                        "Toda hija recibe necesariamente la misma cuota que un hermano varón.",
+                        "Una hija puede suceder a su padre cuando este muere sin hijo varón.",
+                        "Las hijas adquieren tierras solo si también faltan los tíos paternos.",
+                        "La tribu administra la parcela de las hijas hasta hallar un heredero varón."
+                    ],
+                    "respuesta_correcta": "Una hija puede suceder a su padre cuando este muere sin hijo varón.",
+                    "justificacion": "La ley precisa el supuesto que el relato ilustra. El caso reconoce derechos efectivos y no resuelve por sí solo todos los escenarios sucesorios.",
+                    "pista": "Identifica la circunstancia familiar que el narrador se detiene a explicar."
+                },
+                {
+                    "referencia": "JOS-20-06",
+                    "referencia_biblica": "Josué 17:5-6",
+                    "academic_discipline": "Literatura y géneros bíblicos",
+                    "pregunta": "¿Por qué explica el narrador las diez porciones precisamente después de la petición de las hermanas? (Jos 17:5-6)",
+                    "opciones": [
+                        "Para descontar de su parte las ciudades concedidas antes a Maquir.",
+                        "Para mostrar que su reconocimiento repercutió en el reparto efectivo.",
+                        "Para incluir dentro de las diez partes las dos regiones orientales.",
+                        "Para explicar que cada hija recibió dos parcelas por línea materna."
+                    ],
+                    "respuesta_correcta": "Para mostrar que su reconocimiento repercutió en el reparto efectivo.",
+                    "justificacion": "El versículo 6 relaciona la cuenta con la participación de las hijas. Las tierras de Galaad y Basán se mencionan aparte.",
+                    "pista": "Busca la razón que sigue a la cifra."
+                },
+                {
+                    "referencia": "JOS-20-07",
+                    "referencia_biblica": "Josué 17:8-10",
+                    "academic_discipline": "Geografía bíblica",
+                    "pregunta": "La tierra de Tapúa pertenece a Manasés, pero la ciudad se atribuye a Efraín. ¿Qué necesita distinguir un cartógrafo? (Jos 17:8-10)",
+                    "opciones": [
+                        "El lugar de residencia y el origen ancestral de los habitantes.",
+                        "Los límites de invierno y los caminos pastoriles de verano.",
+                        "El campo circundante y la adscripción de su núcleo urbano.",
+                        "La ciudad antes de la conquista y su nuevo nombre hebreo."
+                    ],
+                    "respuesta_correcta": "El campo circundante y la adscripción de su núcleo urbano.",
+                    "justificacion": "La frontera permite diferenciar el distrito de la localidad. El pasaje vuelve a mencionar ciudades de Efraín entre las de Manasés.",
+                    "pista": "Observa cuándo aparece «tierra de» delante del nombre propio."
+                },
+                {
+                    "referencia": "JOS-20-08",
+                    "referencia_biblica": "Josué 17:12-13",
+                    "academic_discipline": "Exégesis",
+                    "pregunta": "¿Qué cambio introduce la frase «cuando los hijos de Israel fueron lo suficientemente fuertes»? (Jos 17:12-13)",
+                    "opciones": [
+                        "La superioridad cananea forzó a Israel a pagar por permanecer allí.",
+                        "La capacidad de imponer trabajo coexistió con la permanencia cananea.",
+                        "El aumento de fuerza hizo innecesario recaudar tributo.",
+                        "El crecimiento de Israel terminó por vaciar las ciudades mencionadas."
+                    ],
+                    "respuesta_correcta": "La capacidad de imponer trabajo coexistió con la permanencia cananea.",
+                    "justificacion": "Al principio se destaca la resistencia de los habitantes. Con el cambio de fuerzas llega la imposición de tributo y continúa la presencia que el relato señala.",
+                    "pista": "Separa el cambio en las relaciones de poder del cambio en la población."
+                },
+                {
+                    "referencia": "JOS-20-09",
+                    "referencia_biblica": "Josué 17:14-15",
+                    "academic_discipline": "Teología bíblica",
+                    "pregunta": "Los hijos de José ven su gran número como bendición. ¿Cómo reorienta Josué ese argumento? (Jos 17:14-15)",
+                    "opciones": [
+                        "Ve en su gran número la fuerza para despejar el bosque.",
+                        "Les pide interpretar el crecimiento como una amenaza al pacto.",
+                        "Concluye que la bendición les da preferencia sobre las demás tribus.",
+                        "Acepta repetir el sorteo en proporción al aumento de la población."
+                    ],
+                    "respuesta_correcta": "Ve en su gran número la fuerza para despejar el bosque.",
+                    "justificacion": "Josué toma la propia premisa de sus interlocutores y extrae otra consecuencia. La bendición que justifica su queja también les proporciona brazos para afrontar la tarea.",
+                    "pista": "Fíjate en cómo Josué les devuelve la expresión «gran pueblo»."
+                },
+                {
+                    "referencia": "JOS-20-10",
+                    "referencia_biblica": "Josué 17:16-18",
+                    "academic_discipline": "Hermenéutica",
+                    "pregunta": "¿Cuál sería una paráfrasis fiel de la respuesta final sobre el bosque y los carros de hierro? (Jos 17:16-18)",
+                    "opciones": [
+                        "Hay espacio por habilitar y fuerza para enfrentar una resistencia real.",
+                        "El valle se descarta y el bosque será el límite definitivo de la tribu.",
+                        "Los carros prueban que el primer reparto debe anularse por injusto.",
+                        "La tribu recibirá campos preparados después de que otras despejen el monte."
+                    ],
+                    "respuesta_correcta": "Hay espacio por habilitar y fuerza para enfrentar una resistencia real.",
+                    "justificacion": "La respuesta aborda los dos obstáculos en sus propios términos. Contempla desmontar el bosque y afrontar a quienes dominan el llano pese a su ventaja militar.",
+                    "pista": "Relaciona cada objeción del versículo 16 con un verbo de la respuesta."
+                }
+            ]
         },
         "21": {
-            "topic": "Nivel 21",
-            "questions": []
+            "topic": "Silo · De la demora al reparto de Benjamín",
+            "questions": [
+                {
+                    "referencia": "JOS-21-01",
+                    "referencia_biblica": "Josué 18:1-3",
+                    "academic_discipline": "Exégesis",
+                    "pregunta": "Si la tierra estaba sometida, ¿por qué reprocha Josué la demora de siete tribus? (Jos 18:1-3)",
+                    "opciones": [
+                        "El tabernáculo seguía sin levantarse por falta de cooperación.",
+                        "Habían desobedecido una orden de abandonar las tierras orientales.",
+                        "Habían recibido sus ciudades y rehusaban cederlas a los levitas.",
+                        "La victoria común todavía debía traducirse en posesión tribal."
+                    ],
+                    "respuesta_correcta": "La victoria común todavía debía traducirse en posesión tribal.",
+                    "justificacion": "La reunión en Silo presupone una situación nueva. Siete grupos siguen sin recibir su parte y Josué reclama iniciativa para resolverlo.",
+                    "pista": "¿Qué carencia precisa el versículo 2?"
+                },
+                {
+                    "referencia": "JOS-21-02",
+                    "referencia_biblica": "Josué 18:1-6",
+                    "academic_discipline": "Teología bíblica",
+                    "pregunta": "¿Qué representa teológicamente que el reparto se haga donde está el tabernáculo? (Jos 18:1-6)",
+                    "opciones": [
+                        "La proximidad al santuario determina el valor espiritual de cada tribu.",
+                        "Las decisiones sobre la tierra se toman ante el Dios que la concede.",
+                        "Habitar en Silo se convierte en condición para participar del pacto.",
+                        "El santuario recibe el dominio civil de cada ciudad inventariada."
+                    ],
+                    "respuesta_correcta": "Las decisiones sobre la tierra se toman ante el Dios que la concede.",
+                    "justificacion": "La repetición de «delante de Jehová» vincula una decisión territorial a la presencia de Dios entre su pueblo. El texto conserva a las tribus como destinatarias.",
+                    "pista": "Observa qué relación hay entre el lugar de reunión y el acto final."
+                },
+                {
+                    "referencia": "JOS-21-03",
+                    "referencia_biblica": "Josué 18:3-4",
+                    "academic_discipline": "Hermenéutica",
+                    "pregunta": "¿Qué respuesta práctica da Josué a la demora que acaba de denunciar? (Jos 18:3-4)",
+                    "opciones": [
+                        "Encarga a Judá distribuir el territorio entre sus vecinos.",
+                        "Pide esperar en Silo hasta que las fronteras sean reveladas.",
+                        "Convoca representantes para conocer la tierra antes de asignarla.",
+                        "Ordena a cada tribu instalarse primero y registrar su elección después."
+                    ],
+                    "respuesta_correcta": "Convoca representantes para conocer la tierra antes de asignarla.",
+                    "justificacion": "El reproche va seguido de una tarea realizable y de personas responsables. La orden de poseer comienza aquí por reconocer y describir.",
+                    "pista": "Busca la primera acción encomendada después de la pregunta de Josué."
+                },
+                {
+                    "referencia": "JOS-21-04",
+                    "referencia_biblica": "Josué 18:4-6",
+                    "academic_discipline": "Exégesis",
+                    "pregunta": "¿Qué autoridad reciben realmente los hombres que recorren la tierra? (Jos 18:4-6)",
+                    "opciones": [
+                        "Describir los lotes sin asignarlos a las tribus.",
+                        "Determinar por votación la tribu que elegirá primero.",
+                        "Asignar cada parcela y pedir después a Josué que la ratifique.",
+                        "Modificar las concesiones anteriores a Judá y a José."
+                    ],
+                    "respuesta_correcta": "Describir los lotes sin asignarlos a las tribus.",
+                    "justificacion": "Los enviados delimitan siete partes. Josué reserva para el regreso el sorteo que vincula cada territorio con sus destinatarios.",
+                    "pista": "¿Qué debe suceder una vez entregada la descripción?"
+                },
+                {
+                    "referencia": "JOS-21-05",
+                    "referencia_biblica": "Josué 18:5-7",
+                    "academic_discipline": "Literatura y géneros bíblicos",
+                    "pregunta": "¿Por qué vuelve el relato a Judá, José, Leví y las tribus orientales antes de mandar a los enviados? (Jos 18:5-7)",
+                    "opciones": [
+                        "Para ordenar a los grupos ya instalados que elijan de nuevo.",
+                        "Para indicar las siete secciones en que se dividirá Canaán.",
+                        "Para delimitar qué queda fuera del nuevo reparto y por qué.",
+                        "Para enumerar las tribus que enviarán representantes en lugar de las siete."
+                    ],
+                    "respuesta_correcta": "Para delimitar qué queda fuera del nuevo reparto y por qué.",
+                    "justificacion": "Unos conservan su territorio, otros recibieron el suyo de Moisés y Leví tiene el sacerdocio como herencia. La enumeración acota la tarea.",
+                    "pista": "Agrupa los nombres según la razón que el texto ofrece para cada uno."
+                },
+                {
+                    "referencia": "JOS-21-06",
+                    "referencia_biblica": "Josué 18:7",
+                    "academic_discipline": "Intertextualidad",
+                    "pregunta": "¿Cómo complementa el «sacerdocio» de este versículo las «ofrendas» de Josué 13:14? (Jos 18:7)",
+                    "opciones": [
+                        "Establece que cada levita ejercerá como sumo sacerdote.",
+                        "Relaciona la provisión de Leví con la función a la que está dedicado.",
+                        "Convierte el servicio del santuario en propiedad de una región.",
+                        "Anuncia que el culto dejará de sostener a las familias de Leví."
+                    ],
+                    "respuesta_correcta": "Relaciona la provisión de Leví con la función a la que está dedicado.",
+                    "justificacion": "Las dos expresiones enfocan aspectos distintos de la misma excepción. Josué 21:4 distingue además a los descendientes de Aarón dentro de Leví.",
+                    "pista": "Compara el recurso que se recibe con el servicio al que está ligado."
+                },
+                {
+                    "referencia": "JOS-21-07",
+                    "referencia_biblica": "Josué 18:8-10",
+                    "academic_discipline": "Contexto histórico y cultural",
+                    "pregunta": "Se registra la tierra por ciudades en un libro. ¿Qué utilidad tiene ese escrito dentro del procedimiento? (Jos 18:8-10)",
+                    "opciones": [
+                        "Registra el impuesto que cada población pagará a sus nuevos dueños.",
+                        "Sirve de título individual definitivo antes de efectuar el sorteo.",
+                        "Permite consultar en Silo lo observado por los enviados.",
+                        "Sustituye la Ley de Moisés como documento del pacto en Silo."
+                    ],
+                    "respuesta_correcta": "Permite consultar en Silo lo observado por los enviados.",
+                    "justificacion": "El documento viaja con los enviados y precede al sorteo. El relato explica su contenido sin precisar la forma gráfica del registro.",
+                    "pista": "Distingue lo que ya se conoce al escribir del resultado que aún falta."
+                },
+                {
+                    "referencia": "JOS-21-08",
+                    "referencia_biblica": "Josué 18:11-16",
+                    "academic_discipline": "Geografía bíblica",
+                    "pregunta": "Judá queda al sur y José al norte en el versículo 5. ¿Cómo ayuda esto a leer la primera suerte? (Jos 18:11-16)",
+                    "opciones": [
+                        "Benjamín se sitúa entre dos porciones ya fijadas.",
+                        "Benjamín recibe el extremo septentrional más allá de José.",
+                        "La nueva frontera divide a Judá en dos mitades separadas.",
+                        "La nueva porción se extiende al oriente frente a ambas tribus."
+                    ],
+                    "respuesta_correcta": "Benjamín se sitúa entre dos porciones ya fijadas.",
+                    "justificacion": "La ubicación relativa explica por qué el lector vuelve a encontrar lugares que ya conoce de otras descripciones fronterizas.",
+                    "pista": "Compara la orientación del versículo 5 con la del 11."
+                },
+                {
+                    "referencia": "JOS-21-09",
+                    "referencia_biblica": "Josué 18:14-19",
+                    "academic_discipline": "Intertextualidad",
+                    "pregunta": "En Josué 15:5-9 se avanza desde el Jordán hacia la zona de Jerusalén. Aquí se vuelve hacia el Jordán. ¿Qué explica el orden inverso? (Jos 18:14-19)",
+                    "opciones": [
+                        "El recorrido registra un traslado de Jerusalén al valle del Jordán.",
+                        "Se recorre desde el otro extremo un límite compartido por dos tribus.",
+                        "La segunda descripción corrige el rumbo equivocado de los enviados.",
+                        "Se comparan dos caminos de peregrinación que conducen a Silo."
+                    ],
+                    "respuesta_correcta": "Se recorre desde el otro extremo un límite compartido por dos tribus.",
+                    "justificacion": "La fuente de Neftoa, Hinom y En-rogel reaparecen en sentido contrario. El norte de Judá corresponde al sur de Benjamín.",
+                    "pista": "Busca referencias repetidas en ambos recorridos y ordénalas en un mapa."
+                },
+                {
+                    "referencia": "JOS-21-10",
+                    "referencia_biblica": "Josué 18:25-28",
+                    "academic_discipline": "Intertextualidad",
+                    "pregunta": "¿Qué permite afirmar la inclusión de Gabaón entre las ciudades de Benjamín a la luz de Josué 9:18-21? (Jos 18:25-28)",
+                    "opciones": [
+                        "La asignación de la ciudad anuló el compromiso previo de los dirigentes.",
+                        "Los gabaonitas se convirtieron por juramento en descendientes de Benjamín.",
+                        "El servicio de los gabaonitas quedó reservado a una sola familia benjamita.",
+                        "La asignación territorial es compatible con respetar el juramento."
+                    ],
+                    "respuesta_correcta": "La asignación territorial es compatible con respetar el juramento.",
+                    "justificacion": "La lista informa dónde se cuenta la ciudad. El pacto del capítulo 9 responde a otra cuestión, la vida de quienes la habitaban.",
+                    "pista": "¿Qué protege el juramento y qué describe la lista?"
+                }
+            ]
         },
         "22": {
-            "topic": "Nivel 22",
-            "questions": []
+            "topic": "Las últimas suertes · La ciudad que pidió Josué",
+            "questions": [
+                {
+                    "referencia": "JOS-22-01",
+                    "referencia_biblica": "Josué 19:1-9",
+                    "academic_discipline": "Exégesis",
+                    "pregunta": "¿Qué razón ofrece el narrador para ubicar a Simeón dentro de Judá? (Jos 19:1-9)",
+                    "opciones": [
+                        "Las familias de Simeón habían pasado a formar parte de Judá.",
+                        "La porción asignada a Judá excedía sus necesidades.",
+                        "Los límites del sur aún carecían de una descripción escrita.",
+                        "Simeón había perdido por juicio el derecho al sorteo."
+                    ],
+                    "respuesta_correcta": "La porción asignada a Judá excedía sus necesidades.",
+                    "justificacion": "El versículo 9 hace explícita la proporción entre el pueblo y el territorio. La segunda suerte sigue reconociendo a Simeón como destinatario.",
+                    "pista": "Busca el comentario que explica la lista después de las ciudades."
+                },
+                {
+                    "referencia": "JOS-22-02",
+                    "referencia_biblica": "Josué 19:2-9",
+                    "academic_discipline": "Intertextualidad",
+                    "pregunta": "Beerseba aparece en Josué 15:28 y vuelve a figurar aquí. ¿Cómo evaluar la aparente duplicación? (Jos 19:2-9)",
+                    "opciones": [
+                        "La nueva lista detalla qué recibió Simeón dentro del marco anterior.",
+                        "Las listas narran dos conquistas sucesivas de la misma fortaleza.",
+                        "El nombre repetido obliga a identificar dos poblaciones distantes.",
+                        "El segundo pasaje corrige el nombre que había recibido la ciudad."
+                    ],
+                    "respuesta_correcta": "La nueva lista detalla qué recibió Simeón dentro del marco anterior.",
+                    "justificacion": "La explicación del reparto dentro de Judá da sentido a la coincidencia. Antes de proponer dos ciudades hay que considerar la relación entre las listas.",
+                    "pista": "Vuelve al encabezado de la segunda suerte."
+                },
+                {
+                    "referencia": "JOS-22-03",
+                    "referencia_biblica": "Josué 19:1-9",
+                    "academic_discipline": "Hermenéutica",
+                    "pregunta": "Génesis 49:5-7 habla de dispersión para Simeón y Leví. ¿Cómo relacionarlo con esta herencia sin borrar lo propio de Josué? (Jos 19:1-9)",
+                    "opciones": [
+                        "Concluir que Simeón recibió el mismo ministerio del altar que Leví.",
+                        "Presentar las palabras de Jacob como el argumento citado por los repartidores.",
+                        "Advertir un posible eco sin omitir la razón del reparto que da Josué.",
+                        "Entender que las dos tribus carecieron por igual de ciudades familiares."
+                    ],
+                    "respuesta_correcta": "Advertir un posible eco sin omitir la razón del reparto que da Josué.",
+                    "justificacion": "Es legítimo apreciar una correspondencia al leer ambos libros. En Josué la razón declarada es la amplitud de Judá y Simeón sí recibe una herencia tribal.",
+                    "pista": "Distingue un eco entre libros de una causa expresamente nombrada."
+                },
+                {
+                    "referencia": "JOS-22-04",
+                    "referencia_biblica": "Josué 19:10-16",
+                    "academic_discipline": "Geografía bíblica",
+                    "pregunta": "Al encontrar «Belén» en la lista de Zabulón, ¿qué criterio evita confundirla con la de Rut 1:1? (Jos 19:10-16)",
+                    "opciones": [
+                        "Tomar la lista de Zabulón como itinerario de una familia de Belén.",
+                        "Usar el nombre más conocido para interpretar cada mención posterior.",
+                        "Situar cada localidad en su marco tribal antes de identificarla.",
+                        "Suponer que la tribu de Zabulón tenía una colonia dentro de Judá."
+                    ],
+                    "respuesta_correcta": "Situar cada localidad en su marco tribal antes de identificarla.",
+                    "justificacion": "Rut especifica Belén de Judá. La lista de Zabulón proporciona otro marco geográfico para un nombre que se repite.",
+                    "pista": "¿Qué información añade Rut al nombre de la población?"
+                },
+                {
+                    "referencia": "JOS-22-05",
+                    "referencia_biblica": "Josué 19:17-31",
+                    "academic_discipline": "Literatura y géneros bíblicos",
+                    "pregunta": "Isacar y Aser reciben descripciones de distinta extensión, pero con cierres semejantes. ¿Qué destaca esa coincidencia? (Jos 19:17-31)",
+                    "opciones": [
+                        "Las tribus contiguas comparten una única administración urbana.",
+                        "Se reconocen ciudades y aldeas como herencia familiar.",
+                        "El orden de las suertes determina el tamaño de las heredades.",
+                        "Los dos grupos obtienen el mismo número de asentamientos."
+                    ],
+                    "respuesta_correcta": "Se reconocen ciudades y aldeas como herencia familiar.",
+                    "justificacion": "Los cierres de los versículos 23 y 31 mantienen la misma categoría de herencia aunque varían el inventario y las fronteras.",
+                    "pista": "Compara lo que permanece igual cuando cambian las cifras."
+                },
+                {
+                    "referencia": "JOS-22-06",
+                    "referencia_biblica": "Josué 19:24-34",
+                    "academic_discipline": "Geografía bíblica",
+                    "pregunta": "Aser llega a Zabulón y Neftalí limita con ambos. ¿Qué permiten reconstruir esos datos antes de localizar cada aldea? (Jos 19:24-34)",
+                    "opciones": [
+                        "El orden en que las familias emigraron a la región.",
+                        "La dependencia política de ambas tribus respecto de Zabulón.",
+                        "La extensión exacta de cada parcela de las tres tribus.",
+                        "Una red de vecindades orientada por los límites de Neftalí."
+                    ],
+                    "respuesta_correcta": "Una red de vecindades orientada por los límites de Neftalí.",
+                    "justificacion": "El versículo 34 orienta a Zabulón al sur y a Aser al oeste de Neftalí. Las relaciones espaciales ya ofrecen información aunque falten coordenadas.",
+                    "pista": "Dibuja tres nombres y únelos siguiendo las orientaciones del texto."
+                },
+                {
+                    "referencia": "JOS-22-07",
+                    "referencia_biblica": "Josué 19:40-48",
+                    "academic_discipline": "Literatura y géneros bíblicos",
+                    "pregunta": "¿Qué introduce el episodio de Lesem en medio de una serie de límites y ciudades? (Jos 19:40-48)",
+                    "opciones": [
+                        "La norma que determina cuánto terreno corresponde a cada hijo.",
+                        "El itinerario seguido por quienes trazaron las siete porciones.",
+                        "Una disputa judicial por la prioridad de la séptima suerte.",
+                        "El origen de un asentamiento y de su nuevo nombre."
+                    ],
+                    "respuesta_correcta": "El origen de un asentamiento y de su nuevo nombre.",
+                    "justificacion": "La lista se interrumpe con verbos de acción. El nuevo nombre vincula el asentamiento con el antepasado de Dan y conserva la memoria del cambio.",
+                    "pista": "¿Qué información perderías si solo conservaras el nombre final?"
+                },
+                {
+                    "referencia": "JOS-22-08",
+                    "referencia_biblica": "Josué 19:47",
+                    "academic_discipline": "Intertextualidad",
+                    "pregunta": "Jueces 18:27-31 amplía la historia de la ciudad llamada Dan. ¿Qué cuidado exige esa comparación? (Jos 19:47)",
+                    "opciones": [
+                        "Atribuir a Josué el encargo de instalar allí la imagen del grupo.",
+                        "Leer el éxito militar como aprobación del santuario descrito en Jueces.",
+                        "Suponer que el cambio de nombre hizo de la ciudad una sede levítica.",
+                        "Distinguir la ocupación de la ciudad del culto que narra Jueces."
+                    ],
+                    "respuesta_correcta": "Distinguir la ocupación de la ciudad del culto que narra Jueces.",
+                    "justificacion": "Josué registra la ocupación y el nombre. Jueces narra además la instalación de una imagen, cuya valoración exige atender al contexto de ese libro.",
+                    "pista": "¿Qué dimensión aparece al continuar después del cambio de nombre en Jueces?"
+                },
+                {
+                    "referencia": "JOS-22-09",
+                    "referencia_biblica": "Josué 19:49-50",
+                    "academic_discipline": "Teología bíblica",
+                    "pregunta": "¿Qué imagen del liderazgo ofrece el momento en que Josué recibe Timnat-sera? (Jos 19:49-50)",
+                    "opciones": [
+                        "Quien dirigió el reparto recibe al final una heredad entre su pueblo.",
+                        "El servicio de Josué le da la misma forma de herencia que a Leví.",
+                        "La autoridad del sucesor de Moisés excluye pedir una ciudad concreta.",
+                        "El jefe conserva un dominio propio por encima de las porciones tribales."
+                    ],
+                    "respuesta_correcta": "Quien dirigió el reparto recibe al final una heredad entre su pueblo.",
+                    "justificacion": "Los israelitas le entregan la ciudad pedida conforme a la palabra divina. El orden narrativo resalta su lugar entre los demás herederos.",
+                    "pista": "Presta atención a «después» y a «en medio de ellos»."
+                },
+                {
+                    "referencia": "JOS-22-10",
+                    "referencia_biblica": "Josué 19:51",
+                    "academic_discipline": "Literatura y géneros bíblicos",
+                    "pregunta": "¿Qué función cumple la reaparición de Eleazar, Josué y los jefes de Josué 14:1? (Jos 19:51)",
+                    "opciones": [
+                        "Anuncia una revisión de los lotes que quedaron sin ratificar.",
+                        "Señala el comienzo de una nueva campaña al mando de Eleazar.",
+                        "Cierra el reparto con los responsables que lo iniciaron.",
+                        "Indica que los jefes recibirán una octava porción en Silo."
+                    ],
+                    "respuesta_correcta": "Cierra el reparto con los responsables que lo iniciaron.",
+                    "justificacion": "Los responsables del comienzo reaparecen al cierre. La mención del tabernáculo integra en ese marco lo sucedido en Silo desde el capítulo 18.",
+                    "pista": "Busca los mismos actores a ambos extremos de los capítulos 14–19."
+                }
+            ]
         },
         "23": {
-            "topic": "Nivel 23",
-            "questions": []
+            "topic": "Ciudades de refugio · Proteger la vida y juzgar con justicia",
+            "questions": [
+                {
+                    "referencia": "JOS-23-01",
+                    "referencia_biblica": "Josué 20:1-3",
+                    "academic_discipline": "Intertextualidad",
+                    "pregunta": "¿Qué paso se da aquí respecto de la instrucción de Números 35:9-15? (Jos 20:1-3)",
+                    "opciones": [
+                        "Dar ubicación concreta a los refugios previstos por la Ley.",
+                        "Ampliar el refugio por primera vez a quien no nació en Israel.",
+                        "Sustituir el juicio de la asamblea por la decisión de un sacerdote.",
+                        "Trasladar a Canaán las ciudades que ya existían al este."
+                    ],
+                    "respuesta_correcta": "Dar ubicación concreta a los refugios previstos por la Ley.",
+                    "justificacion": "Números prevé seis ciudades y define su finalidad. Ahora se señalan lugares por nombre en las regiones donde vive el pueblo.",
+                    "pista": "Compara lo que se ordena preparar con lo que aparece en Josué 20:7-8."
+                },
+                {
+                    "referencia": "JOS-23-02",
+                    "referencia_biblica": "Josué 20:3-5",
+                    "academic_discipline": "Hermenéutica",
+                    "pregunta": "Un leñador hiere mortalmente a un compañero al soltarse el hierro del hacha, como en Deuteronomio 19:4-5. ¿Qué respalda su petición de refugio? (Jos 20:3-5)",
+                    "opciones": [
+                        "El parentesco entre ambos y la posibilidad de reparar el daño.",
+                        "La muerte inmediata de la víctima y la presencia de testigos.",
+                        "Fue un accidente y no había enemistad entre ellos.",
+                        "La naturaleza del trabajo y la propiedad común del bosque."
+                    ],
+                    "respuesta_correcta": "Fue un accidente y no había enemistad entre ellos.",
+                    "justificacion": "El ejemplo de Deuteronomio ilustra los dos rasgos que interesan aquí. Se produjo una muerte, pero importa discernir si hubo voluntad de causarla.",
+                    "pista": "Separa el resultado de la acción de la intención del leñador."
+                },
+                {
+                    "referencia": "JOS-23-03",
+                    "referencia_biblica": "Josué 20:4",
+                    "academic_discipline": "Contexto histórico y cultural",
+                    "pregunta": "¿Qué revela sobre la acogida del fugitivo el hecho de que deba hablar ante los ancianos a la puerta de la ciudad? (Jos 20:4)",
+                    "opciones": [
+                        "La puerta marca el lugar donde los parientes negocian el precio del perdón.",
+                        "La seguridad depende de entrar sin que nadie conozca su identidad.",
+                        "La entrada exige presentar primero una ofrenda dirigida por sacerdotes.",
+                        "La acogida comienza con una exposición pública ante autoridades locales."
+                    ],
+                    "respuesta_correcta": "La acogida comienza con una exposición pública ante autoridades locales.",
+                    "justificacion": "En relatos como Rut 4:1-2 la puerta sirve de lugar de deliberación. Aquí los ancianos escuchan y proveen un espacio para vivir.",
+                    "pista": "¿Quién escucha al recién llegado antes de que se le dé alojamiento?"
+                },
+                {
+                    "referencia": "JOS-23-04",
+                    "referencia_biblica": "Josué 20:4-6",
+                    "academic_discipline": "Exégesis",
+                    "pregunta": "Los ancianos han admitido al acusado. ¿Qué quedaría pendiente si alguien quisiera cerrar allí el caso? (Jos 20:4-6)",
+                    "opciones": [
+                        "El juramento del sumo sacerdote sobre la inocencia del acusado.",
+                        "La comparecencia ante la congregación para el juicio.",
+                        "La designación del vengador por parte de los ancianos.",
+                        "La compra de una parcela a nombre de la familia afectada."
+                    ],
+                    "respuesta_correcta": "La comparecencia ante la congregación para el juicio.",
+                    "justificacion": "El relato distingue la acogida de la decisión judicial. La protección inicial hace posible que el caso llegue a la asamblea.",
+                    "pista": "Compara las funciones de los versículos 4 y 6."
+                },
+                {
+                    "referencia": "JOS-23-05",
+                    "referencia_biblica": "Josué 20:5",
+                    "academic_discipline": "Contexto histórico y cultural",
+                    "pregunta": "Según Números 35:19-25, ¿qué papel se limita al ordenar que no se entregue al refugiado al vengador de la sangre? (Jos 20:5)",
+                    "opciones": [
+                        "La facultad de los levitas de alojar a un extranjero.",
+                        "La capacidad de los ancianos de oír a ambas familias.",
+                        "La competencia de la congregación para discernir lo sucedido.",
+                        "La respuesta del pariente que reclama la sangre de la víctima."
+                    ],
+                    "respuesta_correcta": "La respuesta del pariente que reclama la sangre de la víctima.",
+                    "justificacion": "En ese marco de parentesco, el vengador actúa por la persona muerta. La ciudad impide que su acción sustituya el discernimiento comunitario en una muerte accidental.",
+                    "pista": "Distingue a quien persigue del grupo que juzga."
+                },
+                {
+                    "referencia": "JOS-23-06",
+                    "referencia_biblica": "Josué 20:5-6",
+                    "academic_discipline": "Intertextualidad",
+                    "pregunta": "La asamblea concluye que una emboscada se preparó por odio. ¿Cómo afecta Deuteronomio 19:11-13 a la solicitud de refugio? (Jos 20:5-6)",
+                    "opciones": [
+                        "La protección prevista para el accidente no ampara ese homicidio deliberado.",
+                        "La entrada previa en la ciudad impide revisar la intención del agresor.",
+                        "La ausencia de enemistad posterior al hecho basta para mantener la acogida.",
+                        "El acusado conserva el refugio si acepta vivir allí de por vida."
+                    ],
+                    "respuesta_correcta": "La protección prevista para el accidente no ampara ese homicidio deliberado.",
+                    "justificacion": "Deuteronomio considera expresamente al que acecha, mata y huye. Haber llegado a una ciudad no transforma la naturaleza del acto.",
+                    "pista": "¿Qué condición de Josué 20:5 contradice el resultado del juicio?"
+                },
+                {
+                    "referencia": "JOS-23-07",
+                    "referencia_biblica": "Josué 20:6",
+                    "academic_discipline": "Hermenéutica",
+                    "pregunta": "Algunos ven en la muerte del sumo sacerdote una expiación. ¿Qué afirma directamente este versículo sobre esa muerte? (Jos 20:6)",
+                    "opciones": [
+                        "Ordena celebrar entonces el primer juicio del fugitivo.",
+                        "Declara que el sacerdote sufrió la pena jurídica del acusado.",
+                        "Describe un sacrificio ofrecido por el sacerdote al morir.",
+                        "Marca cuándo puede volver a casa el refugiado protegido."
+                    ],
+                    "respuesta_correcta": "Marca cuándo puede volver a casa el refugiado protegido.",
+                    "justificacion": "El texto fija el momento del retorno. Una interpretación sobre el mecanismo espiritual de esa liberación necesita argumentos adicionales y debe presentarse como tal.",
+                    "pista": "Busca la consecuencia que sigue a «entonces»."
+                },
+                {
+                    "referencia": "JOS-23-08",
+                    "referencia_biblica": "Josué 20:7-8",
+                    "academic_discipline": "Geografía bíblica",
+                    "pregunta": "¿Qué sentido práctico cobra la distribución a ambos lados del Jordán al leer Deuteronomio 19:3-6? (Jos 20:7-8)",
+                    "opciones": [
+                        "Evitar que una ciudad de refugio quede dentro de una herencia tribal.",
+                        "Reducir el trayecto de huida de quienes necesitan protección.",
+                        "Concentrar los juicios junto a los pasos que comunican con Silo.",
+                        "Reservar cada orilla a personas con distinta condición jurídica."
+                    ],
+                    "respuesta_correcta": "Reducir el trayecto de huida de quienes necesitan protección.",
+                    "justificacion": "Deuteronomio menciona caminos y el riesgo de que el trayecto resulte demasiado largo. La distribución territorial responde a un problema de acceso.",
+                    "pista": "Piensa en el tiempo que necesita quien huye."
+                },
+                {
+                    "referencia": "JOS-23-09",
+                    "referencia_biblica": "Josué 20:9",
+                    "academic_discipline": "Teología bíblica",
+                    "pregunta": "¿Qué dimensión de la justicia del pacto destaca la inclusión del extranjero residente? (Jos 20:9)",
+                    "opciones": [
+                        "Recibe una inmunidad más amplia por carecer de parientes locales.",
+                        "Su caso permanece bajo la autoridad de su pueblo de origen.",
+                        "Su vida también merece protección mientras se esclarece el caso.",
+                        "Debe incorporarse antes a un linaje para poder comparecer."
+                    ],
+                    "respuesta_correcta": "Su vida también merece protección mientras se esclarece el caso.",
+                    "justificacion": "El cierre menciona a israelitas y residentes extranjeros bajo el mismo supuesto de muerte accidental. La protección procesal cruza la línea de ascendencia.",
+                    "pista": "Identifica a quiénes abarca una misma cláusula de finalidad."
+                },
+                {
+                    "referencia": "JOS-23-10",
+                    "referencia_biblica": "Josué 20:3-9",
+                    "academic_discipline": "Literatura y géneros bíblicos",
+                    "pregunta": "El capítulo empieza con el peligro de la venganza y termina con la comparecencia ante la congregación. ¿Qué título recoge mejor ese recorrido? (Jos 20:3-9)",
+                    "opciones": [
+                        "Un lugar seguro para que la justicia pueda escuchar.",
+                        "El santuario que determina la intención del fugitivo.",
+                        "El destierro definitivo de quien causó una muerte.",
+                        "La reconciliación privada que sustituye a los jueces."
+                    ],
+                    "respuesta_correcta": "Un lugar seguro para que la justicia pueda escuchar.",
+                    "justificacion": "El inicio identifica una amenaza y el final explica hasta qué instancia debe quedar a salvo quien huye. Entre ambos se describen responsabilidades concretas de la ciudad.",
+                    "pista": "Relaciona el peligro inmediato con la finalidad de la última frase."
+                }
+            ]
         },
         "24": {
-            "topic": "Nivel 24",
-            "questions": []
+            "topic": "Ciudades de Leví · Ninguna promesa quedó sin cumplir",
+            "questions": [
+                {
+                    "referencia": "JOS-24-01",
+                    "referencia_biblica": "Josué 21:1-3",
+                    "academic_discipline": "Intertextualidad",
+                    "pregunta": "¿Qué tienen en común la solicitud de los levitas y la de las hijas de Zelofehad en Josué 17:3-4? (Jos 21:1-3)",
+                    "opciones": [
+                        "Ambos necesitan conservar la parcela de un padre sin descendiente varón.",
+                        "Los dos apelan a una orden que Dios comunicó a Moisés.",
+                        "Los dos piden sustituir una herencia oriental por ciudades de Canaán.",
+                        "Los dos solicitan otra oportunidad después de un sorteo desfavorable."
+                    ],
+                    "respuesta_correcta": "Los dos apelan a una orden que Dios comunicó a Moisés.",
+                    "justificacion": "Distintos destinatarios y necesidades producen escenas semejantes. Quienes deben recibir lo dispuesto llevan esa palabra a los encargados de aplicarla.",
+                    "pista": "Compara la razón que da cada grupo al tomar la palabra."
+                },
+                {
+                    "referencia": "JOS-24-02",
+                    "referencia_biblica": "Josué 21:2-3",
+                    "academic_discipline": "Teología bíblica",
+                    "pregunta": "¿Qué matiz añade «de su propia herencia» a la idea de tierra como don de Dios? (Jos 21:2-3)",
+                    "opciones": [
+                        "Los levitas deben devolver ciudades equivalentes a cada donante.",
+                        "La provisión depende de conquistar primero una región adicional.",
+                        "Las tribus pueden decidir si cumplen la petición de Leví.",
+                        "Quienes reciben el don participan en la provisión para otros."
+                    ],
+                    "respuesta_correcta": "Quienes reciben el don participan en la provisión para otros.",
+                    "justificacion": "El mandato se cumple mediante bienes ya distribuidos. El disfrute de una herencia incluye responsabilidades hacia quienes sirven en medio de las tribus.",
+                    "pista": "Pregunta de dónde salen las ciudades una vez concluido el sorteo general."
+                },
+                {
+                    "referencia": "JOS-24-03",
+                    "referencia_biblica": "Josué 21:4-5",
+                    "academic_discipline": "Exégesis",
+                    "pregunta": "Se habla de los hijos de Aarón y enseguida de «los otros hijos de Coat». ¿Qué relación expresa esa secuencia? (Jos 21:4-5)",
+                    "opciones": [
+                        "Los coatitas entran en Leví por adopción de la familia de Aarón.",
+                        "La división corresponde a dos nombres sucesivos de una misma familia.",
+                        "Los descendientes de Aarón forman un grupo dentro de los coatitas.",
+                        "Los hijos de Coat son los sacerdotes que sucedieron a la casa de Aarón."
+                    ],
+                    "respuesta_correcta": "Los descendientes de Aarón forman un grupo dentro de los coatitas.",
+                    "justificacion": "El versículo 10 precisa la relación de inclusión. Pertenecer a Leví no equivale automáticamente a pertenecer a la línea sacerdotal de Aarón.",
+                    "pista": "Observa qué grupo más amplio permite hablar de «los otros»."
+                },
+                {
+                    "referencia": "JOS-24-04",
+                    "referencia_biblica": "Josué 21:6-8",
+                    "academic_discipline": "Geografía bíblica",
+                    "pregunta": "Ciudades de una familia levítica proceden de varias tribus. ¿Qué tipo de mapa resulta de este arreglo? (Jos 21:6-8)",
+                    "opciones": [
+                        "Un dominio situado al este para evitar dividir las tierras de Canaán.",
+                        "Una red de asentamientos distribuidos entre heredades tribales.",
+                        "Una franja continua que separa a las tribus del norte y del sur.",
+                        "Un conjunto de aldeas concentradas alrededor del tabernáculo."
+                    ],
+                    "respuesta_correcta": "Una red de asentamientos distribuidos entre heredades tribales.",
+                    "justificacion": "Los gersonitas reciben ciudades incluso en Basán además de localidades occidentales. La unidad de parentesco no exige continuidad territorial.",
+                    "pista": "Sigue las procedencias de las ciudades de una sola familia."
+                },
+                {
+                    "referencia": "JOS-24-05",
+                    "referencia_biblica": "Josué 21:11-13",
+                    "academic_discipline": "Exégesis",
+                    "pregunta": "Una inscripción llama a Hebrón «herencia de Caleb» y otra «ciudad sacerdotal». ¿Qué dato permite leer ambas sin descartar una? (Jos 21:11-13)",
+                    "opciones": [
+                        "La concesión hecha a Caleb expiró cuando se instaló el santuario.",
+                        "El texto distingue ciudad y pastos de campo y aldeas dependientes.",
+                        "Caleb vendió su herencia a los sacerdotes antes de instalarse.",
+                        "Una segunda Hebrón fue fundada por los levitas en el valle."
+                    ],
+                    "respuesta_correcta": "El texto distingue ciudad y pastos de campo y aldeas dependientes.",
+                    "justificacion": "El versículo 12 conserva para Caleb el campo y las aldeas. El entorno rural y la ciudad con sus ejidos se especifican por separado.",
+                    "pista": "Lee la precisión que interrumpe la entrega de Hebrón."
+                },
+                {
+                    "referencia": "JOS-24-06",
+                    "referencia_biblica": "Josué 21:13-21",
+                    "academic_discipline": "Intertextualidad",
+                    "pregunta": "¿Por qué Hebrón y Siquem vuelven a aparecer después de la lista de Josué 20:7? (Jos 21:13-21)",
+                    "opciones": [
+                        "Son lugares de refugio y de residencia levítica a la vez.",
+                        "Las ciudades cambian de orilla al cambiar sus administradores.",
+                        "Todo asentamiento sacerdotal adquiere por ello derecho de refugio.",
+                        "El nuevo reparto reemplaza los lugares de asilo por sedes de culto."
+                    ],
+                    "respuesta_correcta": "Son lugares de refugio y de residencia levítica a la vez.",
+                    "justificacion": "Números 35:6 incluye seis ciudades de refugio dentro de las asignadas a Leví. La coincidencia es prevista y no hace de todas ellas lugares de asilo.",
+                    "pista": "Compara el conjunto mayor con el grupo de seis."
+                },
+                {
+                    "referencia": "JOS-24-07",
+                    "referencia_biblica": "Josué 21:41-42",
+                    "academic_discipline": "Contexto histórico y cultural",
+                    "pregunta": "¿Qué dice la repetición de los ejidos al cerrar el inventario de cuarenta y ocho ciudades? (Jos 21:41-42)",
+                    "opciones": [
+                        "Las ciudades se contaron aparte de las destinadas a refugio.",
+                        "Las tierras de cultivo de cada tribu pasaron a ser pastos comunes de Leví.",
+                        "Cada familia recibió una ciudad amurallada con tierras de labranza idénticas.",
+                        "La asignación contemplaba también espacio para mantener animales."
+                    ],
+                    "respuesta_correcta": "La asignación contemplaba también espacio para mantener animales.",
+                    "justificacion": "El cierre retoma la necesidad formulada en el versículo 2. Alrededor de cada población quedaba un recurso ligado al sustento de sus habitantes.",
+                    "pista": "Vuelve al propósito explícito de la solicitud inicial."
+                },
+                {
+                    "referencia": "JOS-24-08",
+                    "referencia_biblica": "Josué 21:43-45",
+                    "academic_discipline": "Literatura y géneros bíblicos",
+                    "pregunta": "Después de tantas listas, ¿qué hace el narrador al repetir que el Señor dio tierra, reposo y victoria? (Jos 21:43-45)",
+                    "opciones": [
+                        "Interpreta el conjunto del reparto a la luz del juramento a los antepasados.",
+                        "Sustituye a los jefes tribales por sacerdotes como autoridades militares.",
+                        "Resume exclusivamente lo que las familias de Leví recibieron en Silo.",
+                        "Presenta tres acontecimientos nuevos posteriores a la entrega de las ciudades."
+                    ],
+                    "respuesta_correcta": "Interpreta el conjunto del reparto a la luz del juramento a los antepasados.",
+                    "justificacion": "El sujeto reiterado y la referencia a los padres amplían la mirada desde el último inventario hasta la historia de la promesa a Israel.",
+                    "pista": "Identifica el destinatario del versículo 43 y compáralo con el del 41."
+                },
+                {
+                    "referencia": "JOS-24-09",
+                    "referencia_biblica": "Josué 21:43-45",
+                    "academic_discipline": "Teología bíblica",
+                    "difficulty": "advanced",
+                    "is_wisdom_challenge": true,
+                    "pregunta": "¿Cómo sostener a la vez el cumplimiento de Josué 21, las zonas pendientes de 13:1 y la advertencia de perder la tierra en 23:15-16? (Jos 21:43-45)",
+                    "opciones": [
+                        "Dios cumplió al dar tierra y reposo. A Israel aún le tocaba ocupar ciertas zonas y guardar el pacto para permanecer allí.",
+                        "La declaración final certifica que ya no quedaban poblaciones ajenas y que el pacto impedía cualquier pérdida posterior.",
+                        "Las zonas pendientes demuestran que la primera promesa caducó y fue reemplazada por otra que se limita a las ciudades de Leví.",
+                        "El cumplimiento se refiere solo a la futura generación que completará el dominio del país y todavía no alcanza a los oyentes de Josué."
+                    ],
+                    "respuesta_correcta": "Dios cumplió al dar tierra y reposo. A Israel aún le tocaba ocupar ciertas zonas y guardar el pacto para permanecer allí.",
+                    "justificacion": "El capítulo 21 mira atrás y atribuye a Dios una entrega efectiva. El 13 distingue lo que queda por poseer y el 23 mira hacia la continuidad del pueblo en esa tierra. La advertencia se apoya precisamente en la fidelidad de Dios a su palabra."
+                },
+                {
+                    "referencia": "JOS-24-10",
+                    "referencia_biblica": "Josué 21:44",
+                    "academic_discipline": "Intertextualidad",
+                    "pregunta": "Hebreos 4:7-11 habla de un reposo aún abierto después de Josué. ¿Qué relación guarda con el reposo narrado aquí? (Jos 21:44)",
+                    "opciones": [
+                        "Afirma que el descanso posterior consiste en recuperar las mismas fronteras.",
+                        "Limita la promesa posterior a los guerreros que volvieron al oriente.",
+                        "Reconoce un descanso histórico y argumenta que la invitación divina sigue abierta.",
+                        "Niega que Israel llegara a disfrutar seguridad en la tierra recibida."
+                    ],
+                    "respuesta_correcta": "Reconoce un descanso histórico y argumenta que la invitación divina sigue abierta.",
+                    "justificacion": "Josué describe seguridad frente a los enemigos. Hebreos razona desde el «hoy» posterior del Salmo 95 para mostrar que ese acontecimiento no agotó el alcance del reposo.",
+                    "pista": "Distingue qué amenaza cesa aquí y qué texto posterior cita Hebreos."
+                }
+            ]
         },
         "25": {
-            "topic": "Nivel 25",
-            "questions": []
+            "topic": "Regreso a Galaad · El altar que dividió a los hermanos",
+            "questions": [
+                {
+                    "referencia": "JOS-25-01",
+                    "referencia_biblica": "Josué 22:1-4",
+                    "academic_discipline": "Intertextualidad",
+                    "pregunta": "¿Qué condición de Josué 1:12-15 permite ahora el regreso de las tribus orientales? (Jos 22:1-4)",
+                    "opciones": [
+                        "Han renunciado a participar del botín obtenido en Canaán.",
+                        "La última familia levítica ha aprobado su petición de regreso.",
+                        "Sus hermanos han recibido el reposo por el que debían luchar juntos.",
+                        "Se ha terminado de construir un santuario en la orilla oriental."
+                    ],
+                    "respuesta_correcta": "Sus hermanos han recibido el reposo por el que debían luchar juntos.",
+                    "justificacion": "La orden inicial tenía un plazo definido por el bienestar de otros. El reposo anunciado al final del capítulo 21 hace posible la despedida.",
+                    "pista": "¿De quién dependía el descanso que marcaba el fin de la misión?"
+                },
+                {
+                    "referencia": "JOS-25-02",
+                    "referencia_biblica": "Josué 22:2-3",
+                    "academic_discipline": "Teología bíblica",
+                    "pregunta": "¿Cómo reconoce Josué en la conducta de los combatientes su obediencia al Señor? (Jos 22:2-3)",
+                    "opciones": [
+                        "La deduce del hecho de que ninguna batalla terminó en derrota.",
+                        "La identifica con abandonar definitivamente las tierras de Moisés.",
+                        "La ve en la constancia con que acompañaron a sus hermanos.",
+                        "La mide por la cantidad de bienes que llevan de vuelta a casa."
+                    ],
+                    "respuesta_correcta": "La ve en la constancia con que acompañaron a sus hermanos.",
+                    "justificacion": "El discurso une tres referencias a la obediencia con una conducta verificable durante mucho tiempo, permanecer junto al resto de Israel.",
+                    "pista": "Busca la acción que aparece entre los elogios a la obediencia."
+                },
+                {
+                    "referencia": "JOS-25-03",
+                    "referencia_biblica": "Josué 22:5-6",
+                    "academic_discipline": "Intertextualidad",
+                    "pregunta": "Al oír «corazón» y «alma» junto al mandato de amar, ¿qué continuidad con Deuteronomio 10:12-13 se percibe? (Jos 22:5-6)",
+                    "opciones": [
+                        "La distancia del santuario permite cambiar las obligaciones recibidas.",
+                        "La bendición final reemplaza los mandamientos de la generación anterior.",
+                        "La dedicación que se exigía en el desierto queda ahora limitada al culto.",
+                        "El fin de la campaña deja en pie la exigencia de amar y obedecer."
+                    ],
+                    "respuesta_correcta": "El fin de la campaña deja en pie la exigencia de amar y obedecer.",
+                    "justificacion": "El vocabulario de amar, andar, guardar y servir acompaña a las familias de regreso. Termina una misión concreta y permanece el llamado del pacto.",
+                    "pista": "Compara los verbos de ambos discursos."
+                },
+                {
+                    "referencia": "JOS-25-04",
+                    "referencia_biblica": "Josué 22:7-9",
+                    "academic_discipline": "Exégesis",
+                    "pregunta": "¿Qué impide interpretar la separación de Silo como abandono de Israel? (Jos 22:7-9)",
+                    "opciones": [
+                        "El regreso cumple una concesión reconocida y va acompañado de bendición.",
+                        "Las tres agrupaciones se trasladaban juntas a una zona sin repartir.",
+                        "La autorización dependía de establecer un altar antes de llegar a casa.",
+                        "La partida estaba destinada a conquistar por primera vez Galaad."
+                    ],
+                    "respuesta_correcta": "El regreso cumple una concesión reconocida y va acompañado de bendición.",
+                    "justificacion": "El narrador recuerda la orden transmitida por Moisés y las dos mitades de Manasés. La distancia geográfica no equivale aquí a una ruptura del pacto.",
+                    "pista": "¿Cómo justifica el narrador la posesión oriental antes de contar la crisis?"
+                },
+                {
+                    "referencia": "JOS-25-05",
+                    "referencia_biblica": "Josué 22:8",
+                    "academic_discipline": "Contexto histórico y cultural",
+                    "pregunta": "Si uno de los guerreros afirmara que todo lo obtenido le pertenece por haber combatido, ¿qué cuestionaría su argumento? (Jos 22:8)",
+                    "opciones": [
+                        "La exigencia de depositar los metales en el tesoro de Jericó.",
+                        "La indicación de compartir el botín con sus hermanos.",
+                        "La reserva de todo el ganado para las ciudades de Leví.",
+                        "La obligación de vender los bienes antes de cruzar el río."
+                    ],
+                    "respuesta_correcta": "La indicación de compartir el botín con sus hermanos.",
+                    "justificacion": "La enumeración de riquezas desemboca en una instrucción distributiva. El beneficio de la campaña alcanza a otros sin que aquí se establezcan porcentajes.",
+                    "pista": "Fíjate en la última orden después del inventario."
+                },
+                {
+                    "referencia": "JOS-25-06",
+                    "referencia_biblica": "Josué 22:10-12",
+                    "academic_discipline": "Literatura y géneros bíblicos",
+                    "pregunta": "Detén el relato cuando la congregación se reúne para la guerra. ¿Qué conoce ya el lector y qué se le ha ocultado? (Jos 22:10-12)",
+                    "opciones": [
+                        "Conoce el rito celebrado e ignora a qué tribu pertenecen los oficiantes.",
+                        "Conoce la sentencia divina e ignora si las tribus van a obedecerla.",
+                        "Conoce el aspecto imponente del altar e ignora para qué fue construido.",
+                        "Conoce la intención de los constructores e ignora dónde se reunió Israel."
+                    ],
+                    "respuesta_correcta": "Conoce el aspecto imponente del altar e ignora para qué fue construido.",
+                    "justificacion": "El narrador describe el objeto y la reacción a la noticia antes de dar voz a sus autores. Esa demora abre espacio para una interpretación equivocada.",
+                    "pista": "Separa lo visto junto al río de lo que se deduce en Silo."
+                },
+                {
+                    "referencia": "JOS-25-07",
+                    "referencia_biblica": "Josué 22:13-16",
+                    "academic_discipline": "Contexto histórico y cultural",
+                    "pregunta": "¿Qué comunica la composición de la delegación que parte hacia Galaad? (Jos 22:13-16)",
+                    "opciones": [
+                        "El asunto concierne al culto y al conjunto de las tribus representadas.",
+                        "Se busca designar a Finees como gobernador de las tribus orientales.",
+                        "Se trata de una inspección reservada a la familia sacerdotal.",
+                        "Se negocia el reparto de tierras entre los jefes de dos clanes vecinos."
+                    ],
+                    "respuesta_correcta": "El asunto concierne al culto y al conjunto de las tribus representadas.",
+                    "justificacion": "El hijo de Eleazar viaja con diez dirigentes y el mensaje se presenta en nombre de la congregación. La sospecha afecta a la comunidad entera.",
+                    "pista": "Compara quiénes viajan con el sujeto que habla en el versículo 16."
+                },
+                {
+                    "referencia": "JOS-25-08",
+                    "referencia_biblica": "Josué 22:16-18",
+                    "academic_discipline": "Intertextualidad",
+                    "pregunta": "¿Por qué pesa especialmente la memoria de Peor en una delegación encabezada por Finees? (Jos 22:16-18)",
+                    "opciones": [
+                        "Números 25 lo presenta como fundador de un santuario para los que vivían lejos.",
+                        "Según Números 25 intervino cuando la infidelidad puso en peligro al pueblo.",
+                        "En Peor había aprendido que un delito de culto solo afecta a quien lo comete.",
+                        "En Peor había repartido por primera vez los territorios de las tribus orientales."
+                    ],
+                    "respuesta_correcta": "Según Números 25 intervino cuando la infidelidad puso en peligro al pueblo.",
+                    "justificacion": "Finees intervino durante la plaga. Al invocar Peor, la delegación trae al presente la memoria de una crisis de culto con consecuencias colectivas.",
+                    "pista": "Recuerda el papel del hijo de Eleazar en Números 25:7-13."
+                },
+                {
+                    "referencia": "JOS-25-09",
+                    "referencia_biblica": "Josué 22:19",
+                    "academic_discipline": "Teología bíblica",
+                    "pregunta": "¿Qué precio estarían dispuestos a pagar los acusadores para mantener unida a la comunidad? (Jos 22:19)",
+                    "opciones": [
+                        "Permitir que cada familia determine el lugar de sus ofrendas.",
+                        "Conceder un segundo centro de sacrificios bajo autoridad de Finees.",
+                        "Trasladar el tabernáculo a Galaad y abandonar la reunión en Silo.",
+                        "Compartir su propio territorio si la otra tierra se considera impura."
+                    ],
+                    "respuesta_correcta": "Compartir su propio territorio si la otra tierra se considera impura.",
+                    "justificacion": "La oferta deja abierta una explicación posible del altar. Para evitar una ruptura los occidentales contemplan ceder espacio dentro de su propia posesión.",
+                    "pista": "Distingue la solución territorial que ofrecen de la práctica que rechazan."
+                },
+                {
+                    "referencia": "JOS-25-10",
+                    "referencia_biblica": "Josué 22:20",
+                    "academic_discipline": "Hermenéutica",
+                    "pregunta": "¿Hasta dónde ayuda el precedente de Acán a evaluar el nuevo altar? (Jos 22:20)",
+                    "opciones": [
+                        "Demuestra que el altar contiene bienes tomados del botín prohibido.",
+                        "Justifica la preocupación colectiva sin probar la acusación.",
+                        "Confirma que se debe ejecutar la sentencia antes de escuchar a las tribus.",
+                        "Establece que basta castigar a un jefe para resolver cualquier crisis."
+                    ],
+                    "respuesta_correcta": "Justifica la preocupación colectiva sin probar la acusación.",
+                    "justificacion": "Josué 7 da fundamento al temor por todo Israel. La analogía aporta una advertencia, pero la intención detrás del altar necesita todavía investigación.",
+                    "pista": "¿Qué pregunta del caso actual no puede responder una historia pasada?"
+                }
+            ]
         },
         "26": {
-            "topic": "Nivel 26",
-            "questions": []
+            "topic": "El altar testigo · Dos orillas, un mismo pueblo",
+            "questions": [
+                {
+                    "referencia": "JOS-26-01",
+                    "referencia_biblica": "Josué 22:21-23",
+                    "academic_discipline": "Literatura y géneros bíblicos",
+                    "pregunta": "¿Qué fuerza tiene la repetición del nombre divino al iniciar la defensa? (Jos 22:21-23)",
+                    "opciones": [
+                        "Anuncia la fórmula que deberá pronunciarse al ofrecer un sacrificio.",
+                        "Enumera las divinidades que las tribus rechazaron al llegar a Galaad.",
+                        "Reclama que el nuevo altar lleve un nombre distinto al de Silo.",
+                        "Invoca como juez a quien conoce el motivo que los demás ignoran."
+                    ],
+                    "respuesta_correcta": "Invoca como juez a quien conoce el motivo que los demás ignoran.",
+                    "justificacion": "Los acusados apelan al conocimiento de Dios y desean que Israel también sepa la verdad. La invocación introduce una defensa solemne.",
+                    "pista": "Observa qué sabe Dios y qué necesita saber Israel."
+                },
+                {
+                    "referencia": "JOS-26-02",
+                    "referencia_biblica": "Josué 22:22-23",
+                    "academic_discipline": "Exégesis",
+                    "pregunta": "¿Qué arriesgan los constructores al pedir que Dios les pida cuentas si levantaron el altar para sacrificar? (Jos 22:22-23)",
+                    "opciones": [
+                        "Solicitan que Dios juzgue a los enviados por haberlos acusado.",
+                        "Se someten al juicio divino si la acusación es cierta.",
+                        "Proponen una prueba ritual que se celebrará en el nuevo altar.",
+                        "Reconocen una falta y ofrecen compensarla con ganado."
+                    ],
+                    "respuesta_correcta": "Se someten al juicio divino si la acusación es cierta.",
+                    "justificacion": "La condición tiene el peso de un juramento. No se confiesa el uso sacrificial, sino que se admite la gravedad que tendría tal conducta.",
+                    "pista": "Distingue una afirmación de una frase introducida por «si»."
+                },
+                {
+                    "referencia": "JOS-26-03",
+                    "referencia_biblica": "Josué 22:24-25",
+                    "academic_discipline": "Geografía bíblica",
+                    "pregunta": "¿Cómo podría convertirse el Jordán en un argumento contra los hijos de las tribus orientales? (Jos 22:24-25)",
+                    "opciones": [
+                        "El cambio del cauce podría borrar los títulos de propiedad de Galaad.",
+                        "La crecida anual impediría mantener los rebaños que sostienen el culto.",
+                        "Podrían confundir una frontera con la exclusión del pacto.",
+                        "La falta de un vado podría obligar a todas las familias a dejar la región."
+                    ],
+                    "respuesta_correcta": "Podrían confundir una frontera con la exclusión del pacto.",
+                    "justificacion": "El peligro imaginado toma forma en palabras de exclusión. El río podría emplearse para negar a los descendientes una participación que sus padres ya tienen.",
+                    "pista": "¿Qué dirían los hijos de una orilla a los de la otra?"
+                },
+                {
+                    "referencia": "JOS-26-04",
+                    "referencia_biblica": "Josué 22:24-27",
+                    "academic_discipline": "Teología bíblica",
+                    "pregunta": "¿Cuál es la ironía central del conflicto al comparar la acusación del versículo 16 con la defensa? (Jos 22:24-27)",
+                    "opciones": [
+                        "El gesto que parece abandonar al Señor buscaba evitar que los hijos dejaran de temerle.",
+                        "Ambos grupos querían ofrecer sacrificios allí pero discutían quién debía presidir.",
+                        "Los acusados querían independizarse y los acusadores insistían en darles otro altar.",
+                        "Ambos rechazaban el culto en Silo por considerarlo una amenaza a la unidad."
+                    ],
+                    "respuesta_correcta": "El gesto que parece abandonar al Señor buscaba evitar que los hijos dejaran de temerle.",
+                    "justificacion": "Los dos grupos temen una ruptura de fidelidad. Uno la ve en el monumento presente y el otro en la posible exclusión futura.",
+                    "pista": "Compara los dos futuros que cada grupo intenta impedir."
+                },
+                {
+                    "referencia": "JOS-26-05",
+                    "referencia_biblica": "Josué 22:26-29",
+                    "academic_discipline": "Exégesis",
+                    "pregunta": "Si el altar se parece al del tabernáculo, ¿qué diferencia resulta decisiva para Finees? (Jos 22:26-29)",
+                    "opciones": [
+                        "El tamaño menor de la réplica permite ofrecer solo sacrificios familiares.",
+                        "El altar del Jordán se usará cuando el principal necesite reparaciones.",
+                        "La réplica se reserva a las ofrendas de las dos tribus y media.",
+                        "La copia da testimonio y el culto sacrificial sigue en el santuario."
+                    ],
+                    "respuesta_correcta": "La copia da testimonio y el culto sacrificial sigue en el santuario.",
+                    "justificacion": "La defensa distingue semejanza visible y función. Los constructores excluyen reiteradamente el uso sacrificial que había provocado la alarma.",
+                    "pista": "Separa la forma del objeto de lo que se pretende hacer sobre él."
+                },
+                {
+                    "referencia": "JOS-26-06",
+                    "referencia_biblica": "Josué 22:27-28",
+                    "academic_discipline": "Intertextualidad",
+                    "pregunta": "Tanto aquí como en Josué 4:6-7 los hijos podrían preguntar por un monumento. ¿Qué diferencia hay en la respuesta prevista? (Jos 22:27-28)",
+                    "opciones": [
+                        "Ambos sirven para decidir quién tendrá acceso al agua del Jordán.",
+                        "Ambos monumentos conservan el mismo relato sobre la caída de Jericó.",
+                        "Las piedras certifican herencias individuales y la réplica señala un vado.",
+                        "Las piedras evocan el cruce y la réplica la pertenencia compartida."
+                    ],
+                    "respuesta_correcta": "Las piedras evocan el cruce y la réplica la pertenencia compartida.",
+                    "justificacion": "Los dos signos requieren una explicación transmitida entre generaciones. Cada uno preserva un aspecto distinto de la relación de Israel con el Señor.",
+                    "pista": "Imagina la pregunta a la que responde cada objeto."
+                },
+                {
+                    "referencia": "JOS-26-07",
+                    "referencia_biblica": "Josué 22:29-31",
+                    "academic_discipline": "Teología bíblica",
+                    "pregunta": "Finees concluye que el Señor está en medio de ellos. ¿Qué hecho sostiene aquí esa confesión? (Jos 22:29-31)",
+                    "opciones": [
+                        "Ha comprendido que no se cometió la infidelidad que temían.",
+                        "Ha visto fuego divino consumir una ofrenda junto al río.",
+                        "Ha obtenido el traslado de las tribus al lado del tabernáculo.",
+                        "Ha recibido el compromiso de destruir el monumento al amanecer."
+                    ],
+                    "respuesta_correcta": "Ha comprendido que no se cometió la infidelidad que temían.",
+                    "justificacion": "La convicción de Finees sigue a la escucha de la defensa. La presencia divina se reconoce al quedar descartada la rebelión imputada.",
+                    "pista": "Busca la razón que acompaña a «hoy hemos entendido»."
+                },
+                {
+                    "referencia": "JOS-26-08",
+                    "referencia_biblica": "Josué 22:31",
+                    "academic_discipline": "Hermenéutica",
+                    "pregunta": "¿Qué significa en contexto que los orientales hayan librado a Israel «de la mano» del Señor? (Jos 22:31)",
+                    "opciones": [
+                        "Su defensa obliga a trasladar el juicio a los dirigentes de Silo.",
+                        "Su victoria militar ha dejado a Israel libre de obedecer el pacto.",
+                        "Queda descartada la falta que exponía a todos al juicio.",
+                        "Su altar absorbe la pena que correspondía a los culpables de Peor."
+                    ],
+                    "respuesta_correcta": "Queda descartada la falta que exponía a todos al juicio.",
+                    "justificacion": "El temor expresado en 22:18 era que Dios se airara contra todos. Finees responde a ese riesgo una vez esclarecido el propósito del altar.",
+                    "pista": "Lee la expresión junto al peligro anunciado en el versículo 18."
+                },
+                {
+                    "referencia": "JOS-26-09",
+                    "referencia_biblica": "Josué 22:32-33",
+                    "academic_discipline": "Literatura y géneros bíblicos",
+                    "pregunta": "¿Por qué importa narrar el regreso de la delegación si Finees ya aceptó la explicación? (Jos 22:32-33)",
+                    "opciones": [
+                        "El pueblo debe escoger una sanción menor tras descartar la guerra.",
+                        "La comunidad que se había movilizado también debe conocer la respuesta.",
+                        "La aprobación de Finees exige un segundo sorteo en el santuario.",
+                        "El juicio debe repetirse sin la presencia de los acusados."
+                    ],
+                    "respuesta_correcta": "La comunidad que se había movilizado también debe conocer la respuesta.",
+                    "justificacion": "El movimiento de la información invierte el inicio del conflicto. Primero una noticia reúne a Israel para luchar y después otra desactiva esa decisión.",
+                    "pista": "Compara el efecto de lo oído en 22:11-12 y en 22:33."
+                },
+                {
+                    "referencia": "JOS-26-10",
+                    "referencia_biblica": "Josué 22:34",
+                    "academic_discipline": "Literatura y géneros bíblicos",
+                    "pregunta": "¿Qué transformación experimenta el altar entre su aparición y la última frase del capítulo? (Jos 22:34)",
+                    "opciones": [
+                        "De frontera entre dos tribus pasa a determinar el reparto de toda la nación.",
+                        "De memorial del éxodo pasa a funcionar como centro alternativo de peregrinación.",
+                        "De indicio de rebelión pasa a expresar una confesión común acerca de Dios.",
+                        "De señal privada de los jefes pasa a ser propiedad sacerdotal de Finees."
+                    ],
+                    "respuesta_correcta": "De indicio de rebelión pasa a expresar una confesión común acerca de Dios.",
+                    "justificacion": "El desenlace interpreta el objeto mediante la palabra «testimonio». Su significado final recoge el propósito explicado y aceptado en el diálogo.",
+                    "pista": "Relaciona lo que el altar parecía anunciar con lo que finalmente atestigua."
+                }
+            ]
         },
         "27": {
-            "topic": "Nivel 27",
-            "questions": []
+            "topic": "La despedida de Josué · Permanecer fieles en la tierra",
+            "questions": [
+                {
+                    "referencia": "JOS-27-01",
+                    "referencia_biblica": "Josué 23:1-3",
+                    "academic_discipline": "Literatura y géneros bíblicos",
+                    "pregunta": "¿Qué efecto produce que el anciano Josué inicie su balance con lo que sus oyentes han visto hacer a Dios? (Jos 23:1-3)",
+                    "opciones": [
+                        "Presenta su avanzada edad como prueba de superioridad sobre Moisés.",
+                        "Invita a comparar su carrera militar con la de cada jefe de tribu.",
+                        "Limita la experiencia de la campaña a quienes ocuparon cargos públicos.",
+                        "Orienta la memoria de los dirigentes hacia quien sostuvo las victorias."
+                    ],
+                    "respuesta_correcta": "Orienta la memoria de los dirigentes hacia quien sostuvo las victorias.",
+                    "justificacion": "El orador anuncia que envejece y desplaza la atención a la acción del Señor. Su partida no deja al pueblo sin el fundamento de su confianza.",
+                    "pista": "Compara el sujeto de «he envejecido» con el de «ha peleado»."
+                },
+                {
+                    "referencia": "JOS-27-02",
+                    "referencia_biblica": "Josué 23:4-5",
+                    "academic_discipline": "Exégesis",
+                    "pregunta": "¿Qué se aprende al comparar «he repartido» con la expectativa de que «poseeréis»? (Jos 23:4-5)",
+                    "opciones": [
+                        "El sorteo definitivo ocurrirá después de la muerte de Josué.",
+                        "Una asignación ya hecha puede incluir territorio que falta ocupar.",
+                        "El futuro se refiere solo a las familias que volvieron a Galaad.",
+                        "Toda asignación anterior queda anulada mientras queden habitantes."
+                    ],
+                    "respuesta_correcta": "Una asignación ya hecha puede incluir territorio que falta ocupar.",
+                    "justificacion": "Josué incluye en el reparto a las naciones que quedan y a las ya vencidas. La diferencia de tiempos verbales permite entender la coexistencia de ambos datos.",
+                    "pista": "¿Qué dos categorías reúne el orador en el versículo 4?"
+                },
+                {
+                    "referencia": "JOS-27-03",
+                    "referencia_biblica": "Josué 23:6",
+                    "academic_discipline": "Intertextualidad",
+                    "pregunta": "En Josué 1:7 se dirige a un hombre la exhortación a esforzarse y guardar la Ley. ¿Qué cambia al reaparecer aquí? (Jos 23:6)",
+                    "opciones": [
+                        "El encargo personal de perseverar se extiende a la comunidad.",
+                        "La orden se reserva al jefe militar que tomará posesión del cargo.",
+                        "El valor exigido cambia de obediencia a habilidad en la guerra.",
+                        "La Ley escrita se sustituye por el recuerdo personal del caudillo."
+                    ],
+                    "respuesta_correcta": "El encargo personal de perseverar se extiende a la comunidad.",
+                    "justificacion": "La exhortación inicial reaparece en plural. El libro traslada a la comunidad una exigencia que había acompañado a Josué desde su comisión.",
+                    "pista": "Compara los destinatarios antes y después de las campañas."
+                },
+                {
+                    "referencia": "JOS-27-04",
+                    "referencia_biblica": "Josué 23:7-8",
+                    "academic_discipline": "Teología bíblica",
+                    "pregunta": "¿Qué significa «seguir» o «adherirse» al Señor en el contraste de estos versículos? (Jos 23:7-8)",
+                    "opciones": [
+                        "Depender de la mediación personal de Josué para toda oración.",
+                        "Conservar los límites de cada tribu sin modificar ningún asentamiento.",
+                        "Mantener la memoria de la conquista mediante juramentos a los antepasados.",
+                        "Mantener una lealtad incompatible con jurar y rendir culto a otros dioses."
+                    ],
+                    "respuesta_correcta": "Mantener una lealtad incompatible con jurar y rendir culto a otros dioses.",
+                    "justificacion": "La serie de acciones prohibidas pertenece al ámbito de la fidelidad religiosa. El versículo 8 ofrece la contrapartida positiva de esa lista.",
+                    "pista": "¿A quién irían dirigidos los juramentos y la adoración que se prohíben?"
+                },
+                {
+                    "referencia": "JOS-27-05",
+                    "referencia_biblica": "Josué 23:9-10",
+                    "academic_discipline": "Hermenéutica",
+                    "pregunta": "Un dirigente usa la imagen de uno persiguiendo a mil para garantizar que su grupo siempre vencerá. ¿Qué objeción plantea el contexto? (Jos 23:9-10)",
+                    "opciones": [
+                        "La cifra establece el mínimo legal para que Israel inicie una campaña.",
+                        "La frase compara la capacidad natural de dos clases de combatientes.",
+                        "La imagen explica la ayuda divina a Israel bajo una promesa concreta.",
+                        "El versículo atribuye la proporción a la estrategia personal de Josué."
+                    ],
+                    "respuesta_correcta": "La imagen explica la ayuda divina a Israel bajo una promesa concreta.",
+                    "justificacion": "La razón se da en el propio discurso, el Señor pelea por Israel conforme a lo prometido. Trasladar la cifra como garantía a cualquier empresa omite destinatario y causa.",
+                    "pista": "Observa la explicación que acompaña a la desproporción numérica."
+                },
+                {
+                    "referencia": "JOS-27-06",
+                    "referencia_biblica": "Josué 23:11-13",
+                    "academic_discipline": "Exégesis",
+                    "pregunta": "¿Qué relación tienen el llamado a cuidarse y el mandato de amar a Dios? (Jos 23:11-13)",
+                    "opciones": [
+                        "El cuidado personal sustituye la obediencia al terminar la guerra.",
+                        "La seguridad lograda hace espontánea la fidelidad de los descendientes.",
+                        "El amor requiere vigilar las lealtades que pueden apartar al pueblo.",
+                        "La preocupación por la tierra dispensa de examinar los vínculos de culto."
+                    ],
+                    "respuesta_correcta": "El amor requiere vigilar las lealtades que pueden apartar al pueblo.",
+                    "justificacion": "El mandato de amar desemboca en la descripción de una posible desviación. La vigilancia atañe a la dirección que toma la vida común.",
+                    "pista": "Relaciona el verbo del versículo 11 con el condicional que sigue."
+                },
+                {
+                    "referencia": "JOS-27-07",
+                    "referencia_biblica": "Josué 23:12-13",
+                    "academic_discipline": "Intertextualidad",
+                    "pregunta": "¿Qué peligro identifica Deuteronomio 7:3-4 al interpretar la advertencia sobre matrimonios en este discurso? (Jos 23:12-13)",
+                    "opciones": [
+                        "Que los hijos acaben sirviendo a otros dioses.",
+                        "Que la dote pase al territorio de otra tribu de Israel.",
+                        "Que un matrimonio altere el número de ciudades levíticas.",
+                        "Que una familia pierda su lugar en el turno del ejército."
+                    ],
+                    "respuesta_correcta": "Que los hijos acaben sirviendo a otros dioses.",
+                    "justificacion": "Deuteronomio ofrece una razón explícita vinculada al culto. El cierre de Josué 23 vuelve sobre el servicio a otros dioses, lo que impide convertirlo en una teoría de superioridad étnica.",
+                    "pista": "Lee la razón introducida en Deuteronomio 7:4."
+                },
+                {
+                    "referencia": "JOS-27-08",
+                    "referencia_biblica": "Josué 23:13",
+                    "academic_discipline": "Literatura y géneros bíblicos",
+                    "pregunta": "Trampas, azotes y espinas se acumulan en una sola advertencia. ¿Qué comunican esas imágenes? (Jos 23:13)",
+                    "opciones": [
+                        "Una alianza buscada como apoyo puede volverse causa de daño persistente.",
+                        "La lista identifica los métodos militares que Israel debe adoptar.",
+                        "Cada figura especifica la pena legal de una infracción matrimonial distinta.",
+                        "El lenguaje describe las dificultades agrícolas de poblar la montaña."
+                    ],
+                    "respuesta_correcta": "Una alianza buscada como apoyo puede volverse causa de daño persistente.",
+                    "justificacion": "Las imágenes convierten un riesgo futuro en experiencia corporal de captura y dolor. Se aplican a las consecuencias de abandonar la fidelidad.",
+                    "pista": "Identifica a quién se compara con los objetos que hieren."
+                },
+                {
+                    "referencia": "JOS-27-09",
+                    "referencia_biblica": "Josué 23:14",
+                    "academic_discipline": "Exégesis",
+                    "pregunta": "Josué dice que está por ir «por el camino de toda la tierra». ¿Qué pide examinar antes de partir? (Jos 23:14)",
+                    "opciones": [
+                        "Si sus descendientes tienen derecho a gobernar después de él.",
+                        "Si la asamblea desea modificar el reparto realizado en Silo.",
+                        "Si el lugar de su sepultura cuenta con testigos suficientes.",
+                        "Si alguna de las buenas palabras de Dios quedó incumplida."
+                    ],
+                    "respuesta_correcta": "Si alguna de las buenas palabras de Dios quedó incumplida.",
+                    "justificacion": "La cercanía de la muerte da solemnidad a una apelación a la conciencia de sus oyentes. Josué los llama a evaluar la experiencia que comparten.",
+                    "pista": "Busca qué deben reconocer con todo el corazón y el alma."
+                },
+                {
+                    "referencia": "JOS-27-10",
+                    "referencia_biblica": "Josué 23:14-16",
+                    "academic_discipline": "Teología bíblica",
+                    "pregunta": "¿Cómo puede el recuerdo de las promesas cumplidas dar fuerza a una advertencia de pérdida? (Jos 23:14-16)",
+                    "opciones": [
+                        "Los beneficios pasados permiten calcular cuántas faltas futuras serán toleradas.",
+                        "La fiabilidad de la palabra divina da peso también a las consecuencias anunciadas.",
+                        "Las bendiciones recibidas convierten la expulsión en una figura sin alcance territorial.",
+                        "La amenaza corrige una promesa anterior que Dios no consiguió cumplir."
+                    ],
+                    "respuesta_correcta": "La fiabilidad de la palabra divina da peso también a las consecuencias anunciadas.",
+                    "justificacion": "El argumento pasa de lo ya experimentado a lo que sucedería si quebrantaran el pacto. La misma tierra buena que recibieron es la que pueden perder.",
+                    "pista": "Sigue la comparación «así como… también»."
+                }
+            ]
         },
         "28": {
-            "topic": "Nivel 28",
-            "questions": []
+            "topic": "Siquem · La historia contada por el Dios que dio la tierra",
+            "questions": [
+                {
+                    "referencia": "JOS-28-01",
+                    "referencia_biblica": "Josué 24:1",
+                    "academic_discipline": "Intertextualidad",
+                    "pregunta": "¿Qué resonancia adquiere la reunión en Siquem cuando se recuerda Génesis 12:6-7? (Jos 24:1)",
+                    "opciones": [
+                        "El pueblo se reúne donde Abram distribuyó Canaán entre sus hijos.",
+                        "En el lugar de la promesa a Abram se reúnen ahora sus descendientes.",
+                        "Las tribus regresan al lugar donde Abram recibió la señal de la circuncisión.",
+                        "Los jefes vuelven al campo que Abram compró para sepultar a Sara."
+                    ],
+                    "respuesta_correcta": "En el lugar de la promesa a Abram se reúnen ahora sus descendientes.",
+                    "justificacion": "Génesis sitúa en Siquem la aparición y la promesa a Abram. El escenario permite leer la asamblea desde el largo camino entre aquella palabra y la tierra habitada.",
+                    "pista": "Busca en Génesis a quién se destina la tierra y quiénes están ahora reunidos."
+                },
+                {
+                    "referencia": "JOS-28-02",
+                    "referencia_biblica": "Josué 24:2-3",
+                    "academic_discipline": "Literatura y géneros bíblicos",
+                    "pregunta": "Si Josué está hablando, ¿por qué dice en primera persona que tomó a Abraham de más allá del río? (Jos 24:2-3)",
+                    "opciones": [
+                        "La asamblea recita una confesión en nombre de su antepasado.",
+                        "Un escriba interrumpe el discurso para explicar la ruta patriarcal.",
+                        "Josué adopta la voz de Taré para contar la historia de su casa.",
+                        "El discurso reproduce la palabra de Dios por medio de un portavoz."
+                    ],
+                    "respuesta_correcta": "El discurso reproduce la palabra de Dios por medio de un portavoz.",
+                    "justificacion": "La fórmula introductoria identifica al hablante citado. El cambio de voz permite oír la historia como relato de las intervenciones de Dios.",
+                    "pista": "Lee las palabras que introducen el relato antes de la mención de Taré."
+                },
+                {
+                    "referencia": "JOS-28-03",
+                    "referencia_biblica": "Josué 24:2-3",
+                    "academic_discipline": "Teología bíblica",
+                    "pregunta": "¿Qué implica comenzar la historia familiar con antepasados que servían a otros dioses? (Jos 24:2-3)",
+                    "opciones": [
+                        "El culto de Taré queda presentado como modelo para la asamblea.",
+                        "La identidad de Israel hunde sus raíces en la iniciativa de Dios con Abraham.",
+                        "La familia ya practicaba la fidelidad exclusiva que ahora se pide a Israel.",
+                        "El origen geográfico bastaba para garantizar la fidelidad de los descendientes."
+                    ],
+                    "respuesta_correcta": "La identidad de Israel hunde sus raíces en la iniciativa de Dios con Abraham.",
+                    "justificacion": "La secuencia va del entorno de culto ancestral a la acción de Dios que toma y guía a Abraham. La elección posterior en Siquem se entiende desde ese comienzo.",
+                    "pista": "Observa quién toma la iniciativa después de describirse la casa ancestral."
+                },
+                {
+                    "referencia": "JOS-28-04",
+                    "referencia_biblica": "Josué 24:4",
+                    "academic_discipline": "Exégesis",
+                    "pregunta": "¿Qué contraste abre la mención del monte de Seir justo antes de recordar Egipto? (Jos 24:4)",
+                    "opciones": [
+                        "Esaú recibe Seir mientras la familia de Jacob baja a Egipto.",
+                        "La familia de Esaú renuncia a su territorio para acompañar a Jacob.",
+                        "Jacob y Esaú reciben al mismo tiempo sus territorios definitivos.",
+                        "Ambas ramas salen de Canaán para reunirse en la misma heredad."
+                    ],
+                    "respuesta_correcta": "Esaú recibe Seir mientras la familia de Jacob baja a Egipto.",
+                    "justificacion": "El recorrido de los hermanos se separa. La línea de Jacob pasa por Egipto antes de llegar a la posesión que celebra la asamblea.",
+                    "pista": "Contrasta el verbo aplicado a Seir con el movimiento de Jacob y sus hijos."
+                },
+                {
+                    "referencia": "JOS-28-05",
+                    "referencia_biblica": "Josué 24:5-7",
+                    "academic_discipline": "Literatura y géneros bíblicos",
+                    "pregunta": "El discurso pasa de «vuestros padres» a «vosotros» al recordar el mar. ¿Qué logra con ese desplazamiento? (Jos 24:5-7)",
+                    "opciones": [
+                        "Separa a los descendientes de Jacob de la comunidad que cruzó.",
+                        "Exige que todos los oyentes fueran adultos cuando salieron de Egipto.",
+                        "Incorpora a los oyentes a la memoria colectiva del éxodo.",
+                        "Distingue a las tribus que vieron el mar de las que quedaron en Canaán."
+                    ],
+                    "respuesta_correcta": "Incorpora a los oyentes a la memoria colectiva del éxodo.",
+                    "justificacion": "El discurso interpela a Israel como pueblo a través de generaciones. Convertir cada pronombre en un dato de edad perdería esa función de la memoria.",
+                    "pista": "¿Puede una comunidad recordar como propia una experiencia de sus mayores?"
+                },
+                {
+                    "referencia": "JOS-28-06",
+                    "referencia_biblica": "Josué 24:7-8",
+                    "academic_discipline": "Literatura y géneros bíblicos",
+                    "pregunta": "Muchos días de desierto caben en una frase. ¿Qué criterio parece guiar la selección de episodios? (Jos 24:7-8)",
+                    "opciones": [
+                        "Destacar intervenciones que condujeron al pueblo hasta su herencia.",
+                        "Distribuir el relato según la duración de cada etapa del viaje.",
+                        "Conservar los nombres de todos los campamentos de la peregrinación.",
+                        "Enumerar ordenadamente las leyes recibidas antes de entrar en Canaán."
+                    ],
+                    "respuesta_correcta": "Destacar intervenciones que condujeron al pueblo hasta su herencia.",
+                    "justificacion": "La extensión de un episodio depende de su aporte al argumento. El rescate del mar y la entrega de tierra destacan a ambos lados de la breve mención del desierto.",
+                    "pista": "Compara el tiempo vivido con el espacio dedicado a contarlo."
+                },
+                {
+                    "referencia": "JOS-28-07",
+                    "referencia_biblica": "Josué 24:9-10",
+                    "academic_discipline": "Teología bíblica",
+                    "pregunta": "¿Qué añade al recuento de victorias la historia de Balac y Balaam? (Jos 24:9-10)",
+                    "opciones": [
+                        "La amenaza de Moab se resuelve con una alianza entre los dos reyes.",
+                        "La protección divina alcanza también el intento de maldecir al pueblo.",
+                        "La bendición se presenta como premio a la fidelidad personal de Balaam.",
+                        "La victoria depende de que Israel consiga contratar al mejor adivino."
+                    ],
+                    "respuesta_correcta": "La protección divina alcanza también el intento de maldecir al pueblo.",
+                    "justificacion": "Balac busca una palabra destructiva y el resultado es bendición reiterada. En el discurso Dios se atribuye haber frustrado esa intención.",
+                    "pista": "Compara lo que Balac pretendía obtener con lo que llegó a pronunciarse."
+                },
+                {
+                    "referencia": "JOS-28-08",
+                    "referencia_biblica": "Josué 24:11-12",
+                    "academic_discipline": "Hermenéutica",
+                    "pregunta": "El libro narró batallas. ¿Cómo entender ahora la expresión «no con tu espada, ni con tu arco»? (Jos 24:11-12)",
+                    "opciones": [
+                        "Corrige el relato anterior negando que los israelitas portaran armas.",
+                        "Afirma que los dos reyes se rindieron por un tratado con Josué.",
+                        "Anuncia la prohibición de usar armas en todas las campañas futuras.",
+                        "Cuestiona que Israel atribuya el resultado decisivo a su poder militar."
+                    ],
+                    "respuesta_correcta": "Cuestiona que Israel atribuya el resultado decisivo a su poder militar.",
+                    "justificacion": "La frase forma parte de una recapitulación de lo que Dios hizo por el pueblo. El mismo discurso habla de enfrentamientos y distingue combatir de procurarse la victoria por medios propios.",
+                    "pista": "Pregunta a quién se atribuye el desenlace de los combates."
+                },
+                {
+                    "referencia": "JOS-28-09",
+                    "referencia_biblica": "Josué 24:13",
+                    "academic_discipline": "Intertextualidad",
+                    "pregunta": "¿Qué peligro de Deuteronomio 6:10-12 vuelve a cobrar actualidad al hablar de casas y cultivos recibidos? (Jos 24:13)",
+                    "opciones": [
+                        "Que los habitantes deban abandonar las casas que no construyeron.",
+                        "Que las viñas sustituyan a los rebaños como sustento de los levitas.",
+                        "Que la abundancia lleve a olvidar a quien sacó al pueblo de Egipto.",
+                        "Que Israel confunda la cosecha ordinaria con el maná del desierto."
+                    ],
+                    "respuesta_correcta": "Que la abundancia lleve a olvidar a quien sacó al pueblo de Egipto.",
+                    "justificacion": "Moisés advirtió sobre el olvido cuando Israel disfrutara de bienes ya preparados. En Siquem esos bienes están ante los oyentes como realidad presente.",
+                    "pista": "Lee qué debía cuidar Israel una vez que comiera hasta saciarse."
+                },
+                {
+                    "referencia": "JOS-28-10",
+                    "referencia_biblica": "Josué 24:13-14",
+                    "academic_discipline": "Teología bíblica",
+                    "pregunta": "¿Qué orden entre don y respuesta establece el enlace «ahora, pues»? (Jos 24:13-14)",
+                    "opciones": [
+                        "El llamado a servir responde a una historia de bienes ya concedidos.",
+                        "El disfrute de la tierra reemplaza las obligaciones de la alianza.",
+                        "La elección del pueblo obliga a Dios a iniciar su relación con Abraham.",
+                        "El servicio prometido en Siquem obtiene por primera vez la salida de Egipto."
+                    ],
+                    "respuesta_correcta": "El llamado a servir responde a una historia de bienes ya concedidos.",
+                    "justificacion": "Antes del imperativo se acumulan acciones divinas desde Abraham hasta las viñas recibidas. Ese orden da a la obediencia el carácter de respuesta agradecida y comprometida.",
+                    "pista": "Localiza el giro que lleva de lo recibido a lo que ahora se pide."
+                }
+            ]
         },
         "29": {
-            "topic": "Nivel 29",
-            "questions": []
+            "topic": "Escogeos hoy · La palabra empeñada y la piedra testigo",
+            "questions": [
+                {
+                    "referencia": "JOS-29-01",
+                    "referencia_biblica": "Josué 24:14",
+                    "academic_discipline": "Exégesis",
+                    "pregunta": "¿Cómo concreta Josué el servicio «con integridad y en verdad» para quienes se reúnen en Siquem? (Jos 24:14)",
+                    "opciones": [
+                        "Les encarga repetir públicamente los nombres de sus antepasados.",
+                        "Les pide reservar para el santuario parte de las primeras cosechas.",
+                        "Les pide quitar los dioses a los que sirvieron sus antepasados.",
+                        "Les exige demostrar su origen mediante los registros de cada tribu."
+                    ],
+                    "respuesta_correcta": "Les pide quitar los dioses a los que sirvieron sus antepasados.",
+                    "justificacion": "La exhortación general desemboca en una ruptura concreta con otros cultos. La integridad atañe al objeto de la lealtad y no solo a la sinceridad del hablante.",
+                    "pista": "¿Qué deben quitar de en medio para que su confesión sea coherente?"
+                },
+                {
+                    "referencia": "JOS-29-02",
+                    "referencia_biblica": "Josué 24:15",
+                    "academic_discipline": "Hermenéutica",
+                    "pregunta": "Al citar «escogeos hoy», alguien concluye que para Josué todos los cultos valen lo mismo. ¿Qué elemento del discurso cuestiona esa lectura? (Jos 24:15)",
+                    "opciones": [
+                        "Los dioses de los amorreos se presentan como aliados del Dios de Israel.",
+                        "La exhortación previa a servir al Señor y la postura expresa de su casa.",
+                        "El pacto de Siquem aplaza toda decisión hasta una generación futura.",
+                        "La presencia de dirigentes impide que el pueblo responda por sí mismo."
+                    ],
+                    "respuesta_correcta": "La exhortación previa a servir al Señor y la postura expresa de su casa.",
+                    "justificacion": "La invitación fuerza a explicitar la lealtad. Está enmarcada por una exhortación definida y el compromiso personal de quien la formula.",
+                    "pista": "Lee la frase con la que empieza el versículo y la declaración que lo cierra."
+                },
+                {
+                    "referencia": "JOS-29-03",
+                    "referencia_biblica": "Josué 24:15",
+                    "academic_discipline": "Contexto histórico y cultural",
+                    "pregunta": "En boca de Josué, ¿qué alcance tiene «yo y mi casa» dentro de esta asamblea? (Jos 24:15)",
+                    "opciones": [
+                        "Dispensa a quienes habitan con él de las obligaciones acordadas en Siquem.",
+                        "Declara la lealtad de su hogar y deja que el pueblo responda.",
+                        "Convierte su residencia de Timnat-sera en el próximo santuario nacional.",
+                        "Otorga a su descendencia el oficio de gobernar después de su muerte."
+                    ],
+                    "respuesta_correcta": "Declara la lealtad de su hogar y deja que el pueblo responda.",
+                    "justificacion": "El hogar aparece como ámbito de compromiso y la asamblea conserva su propia voz. El pueblo tendrá que pronunciarse a continuación.",
+                    "pista": "Compara los sujetos que hablan en los versículos 15 y 16."
+                },
+                {
+                    "referencia": "JOS-29-04",
+                    "referencia_biblica": "Josué 24:16-18",
+                    "academic_discipline": "Literatura y géneros bíblicos",
+                    "pregunta": "¿Cómo responden los israelitas al relato que han oído en los versículos 2-13? (Jos 24:16-18)",
+                    "opciones": [
+                        "Basan su decisión en la promesa de recibir tierras aún más extensas.",
+                        "Recuerdan las leyes del Sinaí sin aludir a la experiencia del camino.",
+                        "Añaden las hazañas de Josué que faltaban en la lista de los patriarcas.",
+                        "Relatan como experiencia propia lo que Dios les recordó."
+                    ],
+                    "respuesta_correcta": "Relatan como experiencia propia lo que Dios les recordó.",
+                    "justificacion": "La salida, la protección y la entrega de la tierra reaparecen en voz de los beneficiarios. El pueblo hace suya la memoria que acaba de escuchar.",
+                    "pista": "Sigue el paso de «os» en el relato a «nos» en la respuesta."
+                },
+                {
+                    "referencia": "JOS-29-05",
+                    "referencia_biblica": "Josué 24:19-21",
+                    "academic_discipline": "Teología bíblica",
+                    "pregunta": "¿Por qué responde Josué «no podréis servir» después de haber pedido precisamente ese servicio? (Jos 24:19-21)",
+                    "opciones": [
+                        "Establece que solo los descendientes de Aarón pueden ser leales al Señor.",
+                        "Retira su invitación hasta que desaparezca la generación que vio el éxodo.",
+                        "Enfrenta una respuesta rápida con lo que exige un Dios santo.",
+                        "Anuncia que Dios ya ha rechazado al pueblo y da por terminada la asamblea."
+                    ],
+                    "respuesta_correcta": "Enfrenta una respuesta rápida con lo que exige un Dios santo.",
+                    "justificacion": "La advertencia especifica el peligro de abandonar al Señor por otros dioses. La insistencia posterior y la celebración del pacto impiden leerla como cancelación del llamado.",
+                    "pista": "Examina qué ocurriría según el versículo 20 y qué hace Josué después."
+                },
+                {
+                    "referencia": "JOS-29-06",
+                    "referencia_biblica": "Josué 24:19-20",
+                    "academic_discipline": "Teología bíblica",
+                    "pregunta": "¿Qué significa aquí llamar a Dios «celoso»? (Jos 24:19-20)",
+                    "opciones": [
+                        "Reclama una fidelidad que excluye el culto a otros dioses.",
+                        "Sugiere que Dios desconoce lo que el pueblo hará al salir de Siquem.",
+                        "Indica que el éxito de Israel pone en peligro la autoridad divina.",
+                        "Describe una rivalidad por obtener el territorio que ocupan otros pueblos."
+                    ],
+                    "respuesta_correcta": "Reclama una fidelidad que excluye el culto a otros dioses.",
+                    "justificacion": "El versículo siguiente explica en qué consiste la ruptura temida. El término debe interpretarse dentro de la alianza y de la demanda de culto exclusivo.",
+                    "pista": "Identifica la conducta que desencadena la advertencia."
+                },
+                {
+                    "referencia": "JOS-29-07",
+                    "referencia_biblica": "Josué 24:21-22",
+                    "academic_discipline": "Contexto histórico y cultural",
+                    "pregunta": "¿En qué sentido pueden los israelitas ser testigos «contra» sí mismos? (Jos 24:21-22)",
+                    "opciones": [
+                        "El testimonio permite revocar el pacto si todos cambian de opinión.",
+                        "Su propia palabra los compromete si después la niegan.",
+                        "Al declarar aceptan ya una sentencia por una infracción pasada.",
+                        "Cada familia queda autorizada para juzgar en secreto a las otras."
+                    ],
+                    "respuesta_correcta": "Su propia palabra los compromete si después la niegan.",
+                    "justificacion": "La asamblea confirma que ha elegido servir. La expresión jurídica subraya que su palabra pública podrá confrontarla en el futuro.",
+                    "pista": "¿Qué hecho reconocen como propio al responder «testigos somos»?"
+                },
+                {
+                    "referencia": "JOS-29-08",
+                    "referencia_biblica": "Josué 24:23-24",
+                    "academic_discipline": "Exégesis",
+                    "pregunta": "Quitar los dioses e inclinar el corazón aparecen juntos. ¿Qué lectura integra las dos órdenes? (Jos 24:23-24)",
+                    "opciones": [
+                        "El cambio visible hace innecesaria una decisión personal posterior.",
+                        "Las órdenes corresponden a dos grupos con obligaciones diferentes.",
+                        "La lealtad requiere tanto abandonar una práctica como orientar la voluntad.",
+                        "La disposición interior permite conservar intactos los objetos de culto."
+                    ],
+                    "respuesta_correcta": "La lealtad requiere tanto abandonar una práctica como orientar la voluntad.",
+                    "justificacion": "Ambos mandatos se dirigen al mismo pueblo. La respuesta añade que escuchar la voz divina forma parte de ese servicio.",
+                    "pista": "Observa quién recibe cada mandato y cómo contesta."
+                },
+                {
+                    "referencia": "JOS-29-09",
+                    "referencia_biblica": "Josué 24:25-27",
+                    "academic_discipline": "Literatura y géneros bíblicos",
+                    "pregunta": "¿Qué recurso literario permite decir que la piedra «ha oído» las palabras del Señor? (Jos 24:25-27)",
+                    "opciones": [
+                        "La personificación la presenta como testigo duradero de lo que se dijo.",
+                        "La metáfora la convierte en el texto escrito por Josué para los sacerdotes.",
+                        "La comparación atribuye a la encina la capacidad de dictar nuevas leyes.",
+                        "La ironía niega que la asamblea haya entendido el contenido del pacto."
+                    ],
+                    "respuesta_correcta": "La personificación la presenta como testigo duradero de lo que se dijo.",
+                    "justificacion": "El narrador distingue el registro escrito y la piedra levantada. Al hablar de ella como de un oyente, Josué dramatiza la permanencia del testimonio.",
+                    "pista": "Piensa qué función humana se atribuye a un objeto inanimado."
+                },
+                {
+                    "referencia": "JOS-29-10",
+                    "referencia_biblica": "Josué 24:26-28",
+                    "academic_discipline": "Intertextualidad",
+                    "pregunta": "Génesis 35:2-4 también menciona Siquem, un árbol y dioses ajenos. ¿Qué comparación respeta los límites de ambos textos? (Jos 24:26-28)",
+                    "opciones": [
+                        "Josué recupera los objetos enterrados por Jacob y los coloca debajo de la piedra.",
+                        "Jacob había levantado la misma piedra para dejar escrito el compromiso de sus hijos.",
+                        "Los dos pasajes establecen el árbol como destinatario de la adoración familiar.",
+                        "Siquem evoca en ambos casos el abandono de otros dioses sin identificar el árbol."
+                    ],
+                    "respuesta_correcta": "Siquem evoca en ambos casos el abandono de otros dioses sin identificar el árbol.",
+                    "justificacion": "Jacob entierra los objetos que le entregan. Josué pide quitar los dioses en 24:23 y coloca una piedra como testigo. El eco narrativo no demuestra identidad física.",
+                    "pista": "Distingue la semejanza del escenario de la acción que realiza cada dirigente."
+                }
+            ]
         },
         "30": {
-            "topic": "Nivel 30",
-            "questions": []
+            "topic": "Tres sepulturas · La promesa y la generación que sigue",
+            "questions": [
+                {
+                    "referencia": "JOS-30-01",
+                    "referencia_biblica": "Josué 24:29",
+                    "academic_discipline": "Literatura y géneros bíblicos",
+                    "pregunta": "Al comienzo Josué era ayudante de Moisés. ¿Qué reconoce el cierre al aplicarle el título «siervo de Jehová» de Josué 1:1? (Jos 24:29)",
+                    "opciones": [
+                        "La expresión indica que al morir obtuvo el sacerdocio de Eleazar.",
+                        "El título lo identifica como autor de todas las leyes que había recibido.",
+                        "El título inicial de Moisés reconoce ahora el servicio de Josué.",
+                        "El narrador declara que sus hijos heredarán la autoridad de Moisés."
+                    ],
+                    "respuesta_correcta": "El título inicial de Moisés reconoce ahora el servicio de Josué.",
+                    "justificacion": "El mismo título aparece en las noticias de muerte de ambos líderes. La correspondencia reconoce el servicio de Josué sin borrar la diferencia entre sus misiones.",
+                    "pista": "Compara a quién se aplica la expresión en la primera frase del libro y en la despedida."
+                },
+                {
+                    "referencia": "JOS-30-02",
+                    "referencia_biblica": "Josué 24:29-32",
+                    "academic_discipline": "Intertextualidad",
+                    "pregunta": "Génesis 50:26 y Josué 24:29 mencionan vidas de ciento diez años. ¿Qué contraste narrativo acompaña la coincidencia? (Jos 24:29-32)",
+                    "opciones": [
+                        "Ambos mueren fuera de Canaán dejando a otros la tarea de cruzar el Jordán.",
+                        "Ambos reciben sepultura inmediata en el campo adquirido por Jacob.",
+                        "José muere en Egipto esperando la salida y Josué muere en la tierra ya repartida.",
+                        "José vive para ver el reparto mientras Josué solo anticipa la salida de Egipto."
+                    ],
+                    "respuesta_correcta": "José muere en Egipto esperando la salida y Josué muere en la tierra ya repartida.",
+                    "justificacion": "Génesis termina con un ataúd en Egipto. Josué relata una sepultura en la herencia recibida y recupera enseguida los restos de José. La correspondencia se aprecia sin asignar un código a la cifra.",
+                    "pista": "Mira dónde queda el cuerpo de cada uno al morir."
+                },
+                {
+                    "referencia": "JOS-30-03",
+                    "referencia_biblica": "Josué 24:30",
+                    "academic_discipline": "Intertextualidad",
+                    "pregunta": "¿Qué cierra la mención de Timnat-sera si volvemos a Josué 19:49-50? (Jos 24:30)",
+                    "opciones": [
+                        "El lugar donde había servido como sacerdote se vuelve propiedad de Leví.",
+                        "La capital que fundó para las doce tribus pierde su rango al morir él.",
+                        "La ciudad que pidió, reconstruyó y habitó llega a ser su sepultura.",
+                        "La ciudad que cedió a Caleb vuelve a los descendientes de Josué."
+                    ],
+                    "respuesta_correcta": "La ciudad que pidió, reconstruyó y habitó llega a ser su sepultura.",
+                    "justificacion": "La sepultura remite a una concesión concreta al final del reparto. Quien hizo heredar a Israel también descansa en su herencia.",
+                    "pista": "Busca qué relación personal tenía Josué con la ciudad antes de morir."
+                },
+                {
+                    "referencia": "JOS-30-04",
+                    "referencia_biblica": "Josué 24:31",
+                    "academic_discipline": "Exégesis",
+                    "pregunta": "¿Qué impide afirmar que la fidelidad de Israel terminó el mismo día que murió Josué? (Jos 24:31)",
+                    "opciones": [
+                        "La piedra de Siquem garantiza que los descendientes cumplirán el pacto.",
+                        "El texto anuncia que Finees gobernará durante toda la siguiente generación.",
+                        "La muerte de Eleazar se sitúa expresamente antes de la de Josué.",
+                        "Incluye a los ancianos que le sobrevivieron y conocían la obra de Dios."
+                    ],
+                    "respuesta_correcta": "Incluye a los ancianos que le sobrevivieron y conocían la obra de Dios.",
+                    "justificacion": "El versículo amplía el período más allá de una vida y lo vincula a otros portadores de memoria. Tampoco promete fidelidad indefinida.",
+                    "pista": "Fíjate en el segundo tramo de tiempo incluido en la evaluación."
+                },
+                {
+                    "referencia": "JOS-30-05",
+                    "referencia_biblica": "Josué 24:31",
+                    "academic_discipline": "Intertextualidad",
+                    "pregunta": "Jueces 2:7-10 retoma esta evaluación y después habla de otra generación. ¿Qué pregunta deja abierta el final de Josué? (Jos 24:31)",
+                    "opciones": [
+                        "Cuándo se repetirá el sorteo para los ancianos sobrevivientes.",
+                        "Cómo transmitir a los hijos lo que no presenciaron.",
+                        "Quién llevará los restos de José desde Egipto hasta la frontera.",
+                        "Qué tribu deberá conseguir por primera vez las tablas de la Ley."
+                    ],
+                    "respuesta_correcta": "Cómo transmitir a los hijos lo que no presenciaron.",
+                    "justificacion": "Los ancianos de Josué conocen esas obras. Jueces presenta después una generación caracterizada por desconocerlas. La yuxtaposición vuelve decisiva la transmisión de la memoria.",
+                    "pista": "Compara el verbo «conocer» en la descripción de las dos generaciones."
+                },
+                {
+                    "referencia": "JOS-30-06",
+                    "referencia_biblica": "Josué 24:32",
+                    "academic_discipline": "Exégesis",
+                    "pregunta": "¿Por qué mencionar la compra de Jacob al precisar dónde se enterró a José? (Jos 24:32)",
+                    "opciones": [
+                        "Enlaza la compra ancestral con la herencia de la familia de José.",
+                        "Establece que José compró personalmente el terreno al salir de Egipto.",
+                        "Explica el impuesto que debían pagar los levitas de Siquem.",
+                        "Identifica el lugar con la cueva de Macpela adquirida por Abraham."
+                    ],
+                    "respuesta_correcta": "Enlaza la compra ancestral con la herencia de la familia de José.",
+                    "justificacion": "La noticia enlaza tres generaciones familiares mediante una parcela. Génesis 33:18-20 narra su adquisición en Siquem y Génesis 23 sitúa la compra de Abraham en otro lugar.",
+                    "pista": "Distingue al comprador, al sepultado y a quienes reciben la propiedad."
+                },
+                {
+                    "referencia": "JOS-30-07",
+                    "referencia_biblica": "Josué 24:32",
+                    "academic_discipline": "Intertextualidad",
+                    "difficulty": "advanced",
+                    "is_wisdom_challenge": true,
+                    "pregunta": "Un lector sostiene que la sepultura de José es un recuerdo familiar sin relación con la promesa. ¿Qué lectura conjunta de Génesis 50:24-25, Éxodo 13:19 y Hebreos 11:22 responde mejor? (Jos 24:32)",
+                    "opciones": [
+                        "José pidió sepultura inmediata como Jacob. Hebreos elogia la fe de Moisés al aplazar el traslado hasta el éxodo.",
+                        "José actuó por fe en la salida prometida. Moisés llevó los huesos y el entierro cerró el viaje que José había previsto.",
+                        "Moisés llevó los restos para reclamar Siquem. Hebreos vincula la fe de José con el derecho de su familia a ese campo.",
+                        "José condicionó la salida a que sus restos llegaran antes a Canaán. Moisés los envió por delante para que Israel pudiera salir."
+                    ],
+                    "respuesta_correcta": "José actuó por fe en la salida prometida. Moisés llevó los huesos y el entierro cerró el viaje que José había previsto.",
+                    "justificacion": "Génesis une la futura visita de Dios al juramento de llevar los huesos. Éxodo identifica a Moisés como quien los sacó y Josué registra el entierro. Hebreos interpreta la disposición de José como fe en una salida que aún no veía."
+                },
+                {
+                    "referencia": "JOS-30-08",
+                    "referencia_biblica": "Josué 24:32",
+                    "academic_discipline": "Hermenéutica",
+                    "pregunta": "¿Qué se puede afirmar sobre la fecha del entierro de José a partir de su lugar en el epílogo? (Jos 24:32)",
+                    "opciones": [
+                        "El entierro debió esperar hasta que murieron todos los ancianos mencionados.",
+                        "La compra del campo y el entierro tuvieron lugar durante la misma asamblea.",
+                        "La posición del versículo demuestra que ocurrió al día siguiente de la muerte de Josué.",
+                        "El texto lo incluye en el cierre sin precisar cuánto tiempo lo separa de la muerte de Josué."
+                    ],
+                    "respuesta_correcta": "El texto lo incluye en el cierre sin precisar cuánto tiempo lo separa de la muerte de Josué.",
+                    "justificacion": "El cierre reúne noticias unidas por la tierra y la memoria. El orden de las noticias por sí solo no proporciona los intervalos entre ellas.",
+                    "pista": "Busca si aparece una indicación temporal que permita calcular un plazo."
+                },
+                {
+                    "referencia": "JOS-30-09",
+                    "referencia_biblica": "Josué 24:33",
+                    "academic_discipline": "Literatura y géneros bíblicos",
+                    "pregunta": "Eleazar apareció junto a Josué en el reparto de 14:1. ¿Qué aporta cerrar con su sepultura en la propiedad de Finees? (Jos 24:33)",
+                    "opciones": [
+                        "Declara que el sacerdocio termina con la generación del reparto.",
+                        "Traslada a la familia de Eleazar la parcela de los descendientes de José.",
+                        "Presenta a Finees como nuevo caudillo militar de todas las tribus.",
+                        "Incluye a la casa sacerdotal en el relevo generacional ligado a la herencia."
+                    ],
+                    "respuesta_correcta": "Incluye a la casa sacerdotal en el relevo generacional ligado a la herencia.",
+                    "justificacion": "El sacerdote que ayudó a distribuir la tierra queda sepultado en una posesión de su hijo. La última noticia recuerda a la vez el fin de un ministerio y la continuidad familiar.",
+                    "pista": "Relaciona el oficio de quien muere con el parentesco del propietario."
+                },
+                {
+                    "referencia": "JOS-30-10",
+                    "referencia_biblica": "Josué 24:29-33",
+                    "academic_discipline": "Teología bíblica",
+                    "pregunta": "Si tuvieras que explicar por qué un libro sobre una promesa termina con tres sepulturas, ¿qué síntesis integra mejor las tres noticias? (Jos 24:29-33)",
+                    "opciones": [
+                        "Los servidores mueren y sus sepulturas atestiguan que el don permanece.",
+                        "La muerte de los dirigentes indica que la tierra prometida debía devolverse a sus ocupantes anteriores.",
+                        "Las tumbas fijan tres centros de culto que reemplazan al tabernáculo para la siguiente generación.",
+                        "La reunión de los muertos en un solo campo expresa que desaparecen las diferencias entre las tribus."
+                    ],
+                    "respuesta_correcta": "Los servidores mueren y sus sepulturas atestiguan que el don permanece.",
+                    "justificacion": "Josué descansa en su porción, José en Siquem y Eleazar en tierra de su hijo. Los lugares concretos enlazan mortalidad, cumplimiento y la responsabilidad de quienes siguen viviendo allí.",
+                    "pista": "Pregunta qué tienen en común los tres lugares aunque sean distintos."
+                }
+            ]
         }
     }
 }

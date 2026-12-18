@@ -23,7 +23,7 @@ $metrics=[['Jugadores',$totals['players'],'profile','usuarios.php'],['Clanes act
     <link rel="icon" href="../imgs/icon-192.png">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css">
     <link rel="stylesheet" href="css/admin-shell.css?v=2">
-    <link rel="stylesheet" href="css/content-progress.css?v=1">
+    <link rel="stylesheet" href="css/content-progress.css?v=2">
 </head>
 
 <body class="admin-app" data-admin-page="dashboard">

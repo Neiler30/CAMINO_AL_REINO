@@ -1,5 +1,19 @@
 # Camino al Reino Game UI Kit
 
+## Sala · Marcador y respuestas
+
+El [escudo VS](../imgs/mobile/icons/duel-v1.svg) es un dibujo vectorial original de estrella, alas doradas y esmalte azul. El SVG transparente es la fuente editable y el recurso final. Comparte su uso entre el acceso a Duelo y el centro del marcador. En cooperativo se sustituye por el estandarte de clan. Los retratos se resuelven desde el catálogo de personajes.
+
+[Combate](../app/pages/combate.php) combina el salón ilustrado y los dos colores de equipo con tarjetas de pergamino. El tiempo lleva un valor numérico y una barra. Los aciertos y fallos usan símbolo y color. La franja de oportunidad se cierra sin tapar las respuestas. A poca altura, las opciones se reparten en dos columnas. Al pedir movimiento reducido se omiten las animaciones del emblema, los botones y el reloj. La cuenta atrás y los resultados usan el [salón](../imgs/mobile/ranking/hall-v1.webp), la [cinta](../imgs/mobile/victory/ribbon-v1.webp) y las figuras del catálogo. La dificultad combina nombre, color y barras. La tarjeta de explicación compara la elección con la respuesta correcta y muestra el pasaje. El indicador de [puntos](../imgs/puntos-ui.webp) viaja hasta el marcador una vez por ronda. Con movimiento reducido solo cambian las cifras y los estados. [Reglas de Sala](SALA.md).
+
+[Portada del anuncio de Sala](../imgs/mobile/dispatch-sala-v1.webp) · Encuadre panorámico de los dos peregrinos, la estrella y el libro. [Fuente y prompt](RELEASES.md#120--sala--r002--publicación-7).
+
+## Tablón del Reino · Administración → Avisos y mensajes
+
+El [editor de modales](../admin/modales.php) comparte la tarjeta de Inicio mediante `includes/modal-card.php` y `css/release-dialog.css`. La vista previa es local y nunca registra cierres. Se usan portadas del catálogo con recorte central panorámico, etiqueta azul, botón dorado y cierre independiente. El texto largo se desplaza dentro del diálogo. La animación de entrada respeta la preferencia de movimiento reducido.
+
+Las ocho plantillas están en `admin/includes/notice_studio.php`. Reutilizan las ilustraciones de escriba, jardín, cámara, guías, campamento, salón, libro y paloma. Hay dos portadas adicionales para bienvenida y mensaje general. Las cargas propias se convierten a WebP de hasta 1200 px. Las portadas en uso se pueden reutilizar. Conservar `imgs/mobile/notices/` al desplegar. [Funcionamiento y pruebas](RELEASES.md#tablón-del-reino).
+
 ## Guía del Reino y anuncios de versión
 
 - La guía en `documentacion` usa el encabezado público, la paloma mensajera, navegación fija por secciones, búsqueda y preguntas desplegables. Las ilustraciones de cada grupo proceden de los iconos del juego. En el Estudio de diseño, Avisos del Reino enlaza con la última publicación.
@@ -451,3 +465,7 @@ La cuadrícula de Administración → Avisos reutiliza el diálogo real en vista
 ### Detalle de avisos · 1.1.4
 
 El diálogo compartido de Inicio, Avisos y la Guía del Reino usa un botón dorado Ver detalle y una X de cierre independiente. La imagen de la publicación #6 es `imgs/mobile/dispatch-book-v1.webp`, con fuente PNG y prompt en RELEASES.md.
+
+### Indicador de campaña · 17/12/2026
+
+Resumen y Contenido emplean la cabecera compartida `cp-campaign-overview` en `admin/includes/content-card.php`. Mantener juntos el porcentaje, la barra de preguntas válidas y el libro en producción. Ilustración de novedades `imgs/mobile/dispatch-scribe-v1.webp`, con original PNG y prompt en RELEASES.md.

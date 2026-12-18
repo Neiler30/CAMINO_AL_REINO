@@ -2,6 +2,10 @@
 
 La [Guía del Reino](../app/pages/documentation.php) se abre en `documentacion`. Contiene el manual, la campaña jugable, el historial de versiones y la vista previa del mismo aviso que se muestra en Inicio. Se puede consultar sin iniciar sesión. Las cuentas, las cifras de destinatarios y las herramientas de administración quedan fuera de esta página.
 
+## Cambios locales pendientes de publicación
+
+- [Sala](SALA.md) · 400 preguntas adicionales con cita y explicación. Cada categoría incorpora 50 del Antiguo Testamento y 50 del Nuevo. El selector cuenta 1.200 en total. La explicación permanece 10 segundos tras cerrar la ronda y la cuenta atrás inicial sigue en 5. No modifica el catálogo de campaña.
+
 ## Punto de partida
 
 - **1.0.0 · R001 · #1** reúne todo el desarrollo anterior al lanzamiento y los ajustes iniciales de instalación y espacio móvil. Es la primera versión jugable. No reconstruimos fechas ni versiones intermedias que no se publicaron.
@@ -18,7 +22,26 @@ La [Guía del Reino](../app/pages/documentation.php) se abre en `documentacion`.
 
 El número de publicación es correlativo y permanente. Cada fila de `data/releases.json` guarda una fotografía de la campaña, título, resumen, lista de cambios, arte y secciones afectadas. La página muestra la última versión publicada que tocó cada sección usando `CAR_COMPONENTS` en `app/release.php`. La revisión de caché del service worker, los sufijos de recursos y las ediciones internas de diseño son independientes de la versión pública.
 
-## Flujo de trabajo
+## Cuándo avisar a los jugadores
+
+Documentar todos los cambios. Antes de preparar un aviso, evaluar qué cambia para quien juega.
+
+- **Solo documentación.** Para retoques visuales, erratas, mantenimiento y ajustes internos del panel, anotar la fecha, el área, el cambio y su verificación en el documento correspondiente. Probar y desplegar únicamente los archivos necesarios cuando se autorice. Conservar el historial público y omitir el flujo de anuncios. Cada entrada nueva en `data/releases.json` activa la distribución de avisos, incluso si se trata de un parche.
+- **Aviso de novedades.** Reservarlo para cambios de impacto importante, como completar un libro, ampliar significativamente la campaña, incorporar un modo de juego o corregir un problema que impedía jugar. Agrupar las novedades relacionadas en un único anuncio con su ilustración, modal y mensaje en la campana.
+
+## Tablón del Reino
+
+17/12/2026 · Mejora administrativa documentada sin aviso automático. El panel de Avisos separa tres operaciones.
+
+- **Modales.** Crear desde cero o elegir una plantilla editable. Configurar la portada, el texto, el botón y la vigencia en hora de Bogotá. Sin inicio se activa al publicar y sin cierre continúa hasta que se pause. Los accesos de 24 horas, 4 y 7 días calculan el cierre desde el inicio futuro o desde ahora. Guardar pausado también desactiva un aviso que estaba activo. Probar no registra cierres. Al duplicar se obtiene otro identificador con fechas nuevas por definir.
+- **Versiones.** La vigencia de los anuncios publicados y los envíos a la campana conservan su historial independiente.
+- **Comunicados.** Permite enviar o programar texto o imágenes para una cuenta o para las cuentas existentes. Cada imagen es un mensaje independiente. Enviar no crea un modal global.
+
+Los modales manuales preceden a los de versión en Inicio. Cada cierre se cuenta una sola vez por cuenta e identificador. La frecuencia «Cada entrada» usa la sesión para ocultar el aviso hasta el siguiente ingreso. «Una vez por cuenta» conserva el cierre aunque se cambie de dispositivo. Editar mantiene el historial. Para comunicar una novedad independiente, duplicar. No se reconstruyen cierres anteriores a la incorporación del registro.
+
+La actualización amplía `modales_globales` sin reemplazar filas y crea `global_modal_seen` al abrir el módulo. Los horarios manuales se comparan con la hora de Colombia. Dar permiso de escritura en `imgs/mobile/notices/` para portadas propias. Verificar con `php tests/notice_studio.php --database` y `php tests/releases.php --database` en una instancia local con permisos para bases desechables.
+
+## Flujo de trabajo para publicaciones con aviso
 
 1. Trabajar en local. Actualizar la documentación del sistema que cambió, el manual de jugadores en `app/guide.php` si corresponde y el [Game UI Kit](GAME_UI_KIT.md) para arte e interfaz. No desplegar ni avisar a jugadores hasta que el titular pida publicar.
 2. Al preparar el despliegue autorizado, revisar la diferencia con la última publicación. Definir las áreas de `CAR_COMPONENTS` y reunir los cambios en un solo aviso. Redactar texto comprensible para jugadores, sin nombres, datos internos ni credenciales. Crear el arte con ImageGen al preparar el anuncio. La aplicación sirve el archivo estático, sin usar servicios de generación en los teléfonos.
@@ -110,3 +133,31 @@ Ilustración `imgs/mobile/dispatch-book-v1.webp` con fuente PNG. Prompt de Image
 New panoramic 2.4:1 illustration for Camino al Reino, a mobile biblical adventure game's news banner. An inviting big leather-bound blue and gold chronicle book open on a wooden desk, with thick parchment pages depicting a tiny colorful map of ancient Judea, a golden star and a few simple dotted paths, no letters. A red bookmark is dangling. Magnifying glass with chunky wooden handle over one page, small glowing oil lamp beside it. Through the sandstone window a blue Mediterranean lake, olive tree, little biblical hillside village and sailing boat at sunset. Polished bright 2.5D animated cartoon aesthetic, oversized rounded proportions and sculpted shapes, hand painted highlights, saturated teal sky and honey amber sunlight, no realism. Cinematic close-up with the book and magnifying glass prominently framed at center height. No logos, no text, no numbers, no UI, no watermark, no humans.
 
 Comprobación en producción el 17/12/2026. Inicio mostró el aviso #5 pese a su cierre histórico. Ver detalle abrió su publicación y al regresar apareció el #4. Tras activar el registro, se verificó la publicación #6, su enlace, las seis tarjetas activas y cuatro envíos de la versión 1.1.4. Se probó el reingreso con cuenta guardada en una base local aislada.
+
+## 17/12/2026 · Contador de contenido bíblico · Solo documentación
+
+Resumen y Contenido comparten el encabezado de campaña con una clase específica para evitar que se oculte como un anuncio. Ambas vistas solicitan la revisión 2 de la hoja de estilos. Se conserva el cálculo de preguntas válidas sobre la capacidad total. No hay migración ni cambios de niveles.
+
+Verificado en producción con Brave. La cabecera de Contenido muestra el 8,33 % de avance, con 1.650 preguntas válidas de 19.800. La última publicación pública sigue siendo la #6, versión 1.1.4.
+
+Ilustración de reserva `imgs/mobile/dispatch-scribe-v1.webp`, original PNG y prompt de ImageGen
+
+Panoramic extra wide 2.4:1 announcement artwork for Camino al Reino, a cheerful cartoon biblical mobile adventure game. A gorgeous ancient scribe's workshop overlooking sunny leafy hills above a tiny sandstone village, a neat little stack of colorful royal blue, crimson and emerald leather bound manuscript books with gold details, a tall plump white quill in a round cobalt blue inkpot, a cream scroll with a red ribbon, on a rustic desk near the center. A little curious brown sparrow perched on the books looking toward the quill. Sunbeams and soft shade from olive branches. Charming bright chunky 2.5D cartoon shapes, crisp hand-painted textures, golden light and saturated blues. Large focal objects grouped in middle 65 percent of image. Landscape. No text, no letters, no numbers, no UI, no people, no watermark, not photorealistic.
+
+## 1.2.0 · Sala · R002 · Publicación #7
+
+17/12/2026 · [Reglas y mantenimiento de Sala](SALA.md). La partida comienza con una cuenta atrás sincronizada de cinco segundos. Cada ronda muestra categoría, testamento, dificultad y reloj. Tras un fallo, los demás pueden contestar. El cierre muestra la solución, su explicación y la referencia bíblica durante cinco segundos.
+
+El primer acierto suma 10 puntos a la cuenta y el bono opcional de rapidez añade 5. El resumen distingue victoria, empate y objetivo compartido. El servidor acredita puntos y sabiduría durante la ronda, con control de intentos y sin repetir el abono al abrir los resultados. No hay migración de cuentas. Caché de la PWA v86.
+
+El banco de Sala tiene 800 preguntas independientes. R002 recoge el estado ya visible de la campaña en producción, con Josué completo, 180 niveles, 1.800 preguntas y 20 desafíos. El despliegue de Sala conserva esos archivos y no anuncia otra vez la ampliación de Josué.
+
+Un único aviso de versión enlaza a la publicación #7 desde Inicio y la campana. El modal se mantiene durante las primeras 96 horas y se puede gestionar en Administración → Avisos y mensajes → Versiones.
+
+Verificación de producción del 17/12/2026. La sala mostró 800 preguntas y 100 al combinar Nuevo Testamento con Doctrina bíblica. Se comprobaron los dos bancos en el alojamiento, la carga de la portada y el acceso a [la publicación #7](https://caminoalreino.gt.tc/documentacion#publicacion-7) desde el modal y la campana. El panel registró cinco envíos para cinco cuentas sin duplicarlos al volver a Inicio. El cierre de prueba corresponde a la cuenta administradora. Vigencia inicial hasta el 21/12/2026 a las 22:04 de Bogotá, ajustable en [Avisos y mensajes](https://caminoalreino.gt.tc/admin/modales#publicaciones). El aviso manual de Josué conserva prioridad.
+
+El modal se revisó en escritorio y en 320, 390 y 430 px. El duelo de dos jugadores, los puntos y las reglas de Sala se probaron en una base local aislada. No se otorgaron puntos de prueba en producción.
+
+Ilustración `imgs/mobile/dispatch-sala-v1.webp`. Fuente PNG del mismo nombre. Prompt de ImageGen
+
+Original wide panoramic 2.4:1 update banner for Camino al Reino, a polished youth mobile Bible quiz game. Two friendly youthful ancient biblical pilgrims with warm olive skin, facing each other in friendly competition, smiling: curly dark brown haired young man in sapphire blue mantle on left and girl with long chestnut hair and red shawl over cream tunic on right. They lean towards a big open golden edged Bible at bottom center, a single bright gold star floating over its pages centered between them. Behind, sunny ancient stone courtyard, distant olive hills, Mediterranean turquoise sky, blue and red pennants. Cheerful stylized 2.5D casual cartoon game art, big expressive eyes, chunky proportions, painterly highlights, honey amber and royal blue. Keep faces and star within the central horizontal band for a wide crop. No text, no letters, no numbers, no UI, no watermark, no realism.

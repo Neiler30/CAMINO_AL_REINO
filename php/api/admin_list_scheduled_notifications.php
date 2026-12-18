@@ -20,7 +20,7 @@ $sql = "
         COUNT(*) AS recipients_count
     FROM notifications n
     WHERE n.scheduled_at IS NOT NULL
-      AND n.scheduled_at > NOW()
+      AND n.scheduled_at > ?
       AND n.is_read = 0
       AND n.type IN ('admin_alert', 'info')
     GROUP BY n.type, n.message, n.scheduled_at
@@ -28,7 +28,9 @@ $sql = "
     LIMIT 200
 ";
 
-$result = $conn->query($sql);
+$stmt = $conn->prepare($sql);
+$stmt->execute([date('Y-m-d H:i:s')]);
+$result = $stmt->get_result();
 if (!$result) {
     echo json_encode(['success' => false, 'message' => 'Error de Base de Datos: ' . $conn->error]);
     exit;

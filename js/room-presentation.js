@@ -3,11 +3,14 @@
   let state=data?JSON.parse(data.textContent):null,lastRoster='';
   const ids={includes:id=>/^[a-z][a-z0-9_-]{1,39}$/.test(id)};
   const asset=(id,type='still')=>`imgs/mobile/characters/${ids.includes(id)?id:'peregrino'}-${type}-v1.webp`;
-  const labels={puntuacion:'Clásico',duelo:'Duelo',eliminacion:'Eliminación',rapido:'Rápida',cooperativo:'En equipo',completa:'Toda la Biblia',antiguo:'Antiguo Testamento',nuevo:'Nuevo Testamento',facil:'Fácil',media:'Media',dificil:'Difícil'};
+  const labels={mixto:'Mixto',historia:'Historia bíblica',personajes:'Personajes',doctrina:'Doctrina bíblica',versiculos:'Versículos',puntuacion:'Clásico',duelo:'Duelo',eliminacion:'Eliminación',rapido:'Rápida',cooperativo:'En equipo',completa:'Toda la Biblia',antiguo:'Antiguo Testamento',nuevo:'Nuevo Testamento',facil:'Fácil',media:'Media',dificil:'Difícil'};
   function renderRules(config){
     const el=document.getElementById('roomRules');if(!el)return;
     const mode=config.mode||config.modo||'puntuacion';
-    const rules=[labels[mode]||mode,labels[config.tematica||config.testament]||'Toda la Biblia',`${mode==='duelo'?(config.num_rondas||5):(config.num_preguntas||10)} ${mode==='duelo'?'rondas':'preguntas'}`,`${config.tiempo_por_pregunta||30} s por pregunta`,`Dificultad ${labels[config.dificultad]?.toLowerCase()||'media'}`];
+    const rules=[labels[mode]||mode,labels[config.tematica||config.testament]||'Toda la Biblia',labels[config.tipo_preguntas]||'Mixto',`${mode==='duelo'?(config.num_rondas||5):(config.num_preguntas||10)} ${mode==='duelo'?'rondas':'preguntas'}`,`${config.tiempo_por_pregunta||30} s por pregunta`,`Dificultad ${labels[config.dificultad]?.toLowerCase()||'media'}`];
+    rules.push(config.bonus_velocidad?'10 pts + 5 por rapidez':'10 pts por acierto');
+    if(mode==='cooperativo')rules.push('Meta de equipo · '+config.objetivo_aciertos);
+    if(mode==='eliminacion'||config.sistema_vidas)rules.push((mode==='duelo'?config.vida_inicial:config.num_vidas)+' vidas');
     el.replaceChildren(...rules.map(text=>{const item=document.createElement('span');item.textContent=text;return item;}));
   }
   function roster(players){
@@ -38,7 +41,16 @@
     }
     const title=document.querySelector('.players-list h3');if(title)title.textContent=`COMPAÑEROS · ${players.length} / ${max}`;
   }
+  function describeBank(){
+    const form=document.getElementById('configForm'),out=document.getElementById('roomBankSize');
+    if(!form||!out)return;
+    const total=Number(out.dataset.topics)*(form.tematica.value==='completa'?2:1)*(form.tipo_preguntas.value==='mixto'?Number(out.dataset.categories):1);
+    out.textContent=total.toLocaleString('es-CO')+' preguntas disponibles · 10 puntos por acierto'+(form.bonus_velocidad.checked?' y 5 extra en la primera mitad del tiempo.':'.');
+  }
+  document.getElementById('configForm')?.addEventListener('change',describeBank);
+  describeBank();
   window.RoomPresentation={
+    describeBank,
     config:()=>state?.room.config||null,
     update(room){if(!state)return;state.room=room;renderRules(room.config||{});roster(room.players||[]);},
     players:roster

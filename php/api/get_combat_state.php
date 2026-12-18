@@ -6,6 +6,8 @@ header('Content-Type: application/json');
 
 require_once __DIR__ . '/../includes/db.php';
 require_once __DIR__ . '/../includes/combat_room_helpers.php';
+require_once __DIR__.'/../includes/characters.php';
+require_once __DIR__.'/../includes/room_questions.php';
 
 if (!isset($_SESSION['user_id'])) {
     echo json_encode(['success' => false, 'message' => 'Usuario no autenticado']);
@@ -21,7 +23,8 @@ if ($room_code === '') {
     exit;
 }
 
-$stmt = $conn->prepare('SELECT id, host_id, status, config, current_question_index, questions_json, combat_start_time, question_start_time FROM game_sessions WHERE room_code = ? LIMIT 1');
+$conn->begin_transaction();
+$stmt = $conn->prepare('SELECT id, host_id, status, config, current_question_index, questions_json, combat_start_time, question_start_time FROM game_sessions WHERE room_code = ? LIMIT 1 FOR UPDATE');
 $stmt->bind_param('s', $room_code);
 $stmt->execute();
 $result = $stmt->get_result();
@@ -66,6 +69,21 @@ if (!$isMember) {
 $_SESSION['room_id'] = $session_id;
 
 $config = decode_room_config($row['config'] ?? '{}');
+$serverNowMs = (int)round(microtime(true)*1000);
+// La fila de la sala está bloqueada. Cada jugador se cuenta una vez, incluso con varias pestañas.
+if ($roomStatus==='loading' && isset($config['arrivals']) && !isset($config['arrivals'][$user_id])) {
+    $config['arrivals'][$user_id] = true;
+    $members = $conn->prepare('SELECT COUNT(*) FROM game_session_players WHERE session_id=?');
+    $members->execute([$session_id]);
+    $expected = (int)$members->get_result()->fetch_row()[0];
+    $members->close();
+    if (count($config['arrivals']) >= $expected || $serverNowMs >= $config['countdown_started_at_ms']) {
+        unset($config['arrivals']);
+        $config['countdown_started_at_ms'] = min($config['countdown_started_at_ms'], $serverNowMs);
+        $config['countdown_end_at_ms'] = $config['countdown_started_at_ms'] + $config['countdown_duration_ms'];
+    }
+    persist_room_config($conn,$session_id,$config);
+}
 $roomSync = sync_room_loading_state($conn, $session_id, $roomStatus, $config, $serverNowMs);
 $roomStatus = $roomSync['status'];
 $config = $roomSync['config'];
@@ -101,10 +119,14 @@ $stmt->bind_param('ii', $session_id, $user_id);
 $stmt->execute();
 $playersResult = $stmt->get_result();
 $players = [];
+$art = array_column(character_catalog(),'assets','id');
 while ($player = $playersResult->fetch_assoc()) {
     $players[] = [
         'player_id' => $player['player_id'],
         'name' => (string)$player['username'],
+        'portrait' => $art[$player['avatar']]['portrait'] ?? $art['peregrino']['portrait'],
+        'still' => $art[$player['avatar']]['still'] ?? $art['peregrino']['still'],
+        'totals' => $config['totals'][$player['user_id']] ?? ['hits'=>0,'bonus'=>0,'wisdom'=>0],
         'avatar' => ($player['avatar'] ?? 'peregrino'),
         'score' => (int)$player['score'],
         'has_answered' => (bool)$player['has_answered_current_question'],
@@ -130,118 +152,83 @@ if (!is_array($decodedQuestions)) {
     $decodedQuestions = [];
 }
 
-$configuredTotalQuestions = isset($config['num_preguntas']) ? (int)$config['num_preguntas'] : 10;
-$totalQuestions = max(count($decodedQuestions), max(1, $configuredTotalQuestions));
-
+$reviewMs = 10000;
+$totalQuestions = count($decodedQuestions);
 $currentQuestion = null;
 $answersLocked = false;
 $winnerUserId = 0;
 $resolvedAtMs = 0;
 $timeRemainingMs = 0;
+$canPlay = static fn($p)=>$p['lives']===null || $p['lives']>0;
 
-if ($roomStatus === 'in_game' && !empty($decodedQuestions) && $currentQuestionIndex < count($decodedQuestions)) {
-    $questionRow = $decodedQuestions[$currentQuestionIndex];
-    $currentQuestion = [
-        'index' => $currentQuestionIndex,
-        'total' => $totalQuestions,
-        'question' => (string)($questionRow['pregunta'] ?? ''),
-        'options' => (array)($questionRow['opciones'] ?? []),
-        'correct_answer' => (string)($questionRow['respuesta_correcta'] ?? ''),
-        'justification' => (string)($questionRow['justificacion'] ?? ''),
-    ];
-
-    if ($questionStartTime === null || $questionStartTime <= 0) {
+if ($roomStatus==='in_game' && isset($decodedQuestions[$currentQuestionIndex])) {
+    if (!$questionStartTime) {
         $questionStartTime = $serverNowMs;
-        $stmt = $conn->prepare('UPDATE game_sessions SET question_start_time = ? WHERE id = ?');
-        if ($stmt) {
-            $stmt->bind_param('ii', $questionStartTime, $session_id);
-            $stmt->execute();
-            $stmt->close();
-        }
+        $conn->prepare('UPDATE game_sessions SET question_start_time=? WHERE id=?')->execute([$questionStartTime,$session_id]);
     }
-
-    $questionEndTime = $questionStartTime + $questionTimeLimitMs;
-    $timeRemainingMs = max(0, $questionEndTime - $serverNowMs);
-
-    $winnerUserId = get_resolved_by_user_id($config, $currentQuestionIndex);
-    $resolvedAtMs = isset($config['resolved_at_ms']) ? (int)$config['resolved_at_ms'] : 0;
-    $questionResolvedByCorrect = ($winnerUserId > 0);
-    $answersLocked = $questionResolvedByCorrect;
-
-    $allAnswered = true;
-    foreach ($players as $player) {
-        if (!$player['has_answered']) {
-            $allAnswered = false;
-            break;
-        }
+    $timeRemainingMs = max(0,$questionStartTime+$questionTimeLimitMs-$serverNowMs);
+    $winnerUserId = get_resolved_by_user_id($config,$currentQuestionIndex);
+    $active = array_filter($players,$canPlay);
+    $pending = array_filter($active,static fn($p)=>!$p['has_answered']);
+    $alone = count($players)<2;
+    // Un fallo deja a los demás el tiempo restante, incluso con una sola vida rival.
+    $answersLocked = $winnerUserId || !$pending || !$timeRemainingMs || $alone || isset($config['round_end']);
+    if ($answersLocked && !isset($config['round_end'])) {
+        $config['round_end'] = $alone ? 'left' : ($winnerUserId ? 'hit' : ($pending ? 'timeout':'miss'));
+        $config['resolved_at_ms'] = $serverNowMs;
+        persist_room_config($conn,$session_id,$config);
     }
-
-    $shouldAdvanceQuestion = false;
-
-    if ($questionResolvedByCorrect) {
-        // Mantener la ronda visible y bloqueada hasta que el contador termine
-        // para que todos alcancen a ver quien acerto y los puntos ganados.
-        $shouldAdvanceQuestion = ($timeRemainingMs <= 0);
-    } elseif ($allAnswered || $timeRemainingMs <= 0) {
-        $shouldAdvanceQuestion = true;
-    }
-
-    if ($shouldAdvanceQuestion) {
-        $answersLocked = true;
-        $nextIndex = $currentQuestionIndex + 1;
-
-        $stmt = $conn->prepare('UPDATE game_sessions SET current_question_index = ?, question_start_time = NULL WHERE id = ?');
-        if ($stmt) {
-            $stmt->bind_param('ii', $nextIndex, $session_id);
-            $stmt->execute();
-            $stmt->close();
-        }
-
-        $config = clear_question_resolution($config);
-        persist_room_config($conn, $session_id, $config);
-
-        $resetPlayersSql = $hasLastAnswerText
-            ? 'UPDATE game_session_players SET has_answered_current_question = 0, last_answer_correct = NULL, last_answer_text = NULL WHERE session_id = ?'
-            : 'UPDATE game_session_players SET has_answered_current_question = 0, last_answer_correct = NULL WHERE session_id = ?';
-
-        $stmt = $conn->prepare($resetPlayersSql);
-        if ($stmt) {
-            $stmt->bind_param('i', $session_id);
-            $stmt->execute();
-            $stmt->close();
-        }
-
-        foreach ($players as &$player) {
-            $player['has_answered'] = false;
-            $player['last_correct'] = null;
-            $player['last_answer_text'] = null;
-        }
-        unset($player);
-
-        if ($nextIndex >= count($decodedQuestions) || $nextIndex >= $totalQuestions) {
-            $stmt = $conn->prepare("UPDATE game_sessions SET status = 'complete' WHERE id = ?");
-            if ($stmt) {
-                $stmt->bind_param('i', $session_id);
-                $stmt->execute();
-                $stmt->close();
-            }
+    $resolvedAtMs = (int)($config['resolved_at_ms']??0);
+    if ($answersLocked && $serverNowMs >= $resolvedAtMs+$reviewMs) {
+        $currentQuestionIndex++;
+        $goal = ($config['mode']??'')==='cooperativo' && ($config['hits']??0)>=$config['objetivo_aciertos'];
+        if ($currentQuestionIndex >= $totalQuestions || $goal || count($active)<2) {
             $roomStatus = 'complete';
+            $conn->prepare("UPDATE game_sessions SET status='complete',current_question_index=?,question_start_time=NULL WHERE id=?")
+                ->execute([$currentQuestionIndex,$session_id]);
+        } else {
+            $config = clear_question_resolution($config);
+            $conn->prepare('UPDATE game_sessions SET current_question_index=?,question_start_time=?,config=? WHERE id=?')
+                ->execute([$currentQuestionIndex,$serverNowMs,json_encode($config,JSON_THROW_ON_ERROR),$session_id]);
+            $reset = 'UPDATE game_session_players SET has_answered_current_question=0,last_answer_correct=NULL';
+            if ($hasLastAnswerText) $reset .= ',last_answer_text=NULL';
+            $conn->prepare($reset.' WHERE session_id=?')->execute([$session_id]);
+            foreach ($players as &$p) {
+                $p['has_answered']=false;
+                $p['last_correct']=$p['last_answer_text']=null;
+            }
+            unset($p);
+            $winnerUserId = $resolvedAtMs = 0;
+            $answersLocked = false;
+            $questionStartTime = $serverNowMs;
+            $timeRemainingMs = $questionTimeLimitMs;
         }
-
-        $currentQuestionIndex = $nextIndex;
-        $currentQuestion = null;
-        $questionStartTime = null;
-        $winnerUserId = 0;
     }
-} elseif ($roomStatus === 'in_game' && $currentQuestionIndex >= $totalQuestions) {
-    $stmt = $conn->prepare("UPDATE game_sessions SET status = 'complete' WHERE id = ?");
-    if ($stmt) {
-        $stmt->bind_param('i', $session_id);
-        $stmt->execute();
-        $stmt->close();
+    if ($roomStatus==='in_game') {
+        $q = $decodedQuestions[$currentQuestionIndex];
+        $currentQuestion = [
+            'index'=>$currentQuestionIndex,'total'=>$totalQuestions,'question'=>$q['pregunta'],'options'=>$q['opciones'],
+            'difficulty'=>$q['dificultad']??'media',
+            'category'=>ROOM_CATEGORIES[$q['tipo']??'']??'Sala','testament'=>($q['testamento']??'')==='nuevo'?'NT':'AT',
+        ];
+        if ($answersLocked) {
+            $currentQuestion['correct_answer']=$q['respuesta_correcta'];
+            $currentQuestion['justification']=$q['justificacion']??'';
+            $currentQuestion['reference']=$q['referencia']??'';
+        } elseif (!empty($config['activar_poderes'])) {
+            // La ayuda es estable si se recarga la página.
+            $others = array_values(array_diff($q['opciones'],[$q['respuesta_correcta']]));
+            $keep = $others[crc32($config['match_id'].'-'.$currentQuestionIndex)%count($others)];
+            $currentQuestion['half']=array_values(array_diff($others,[$keep]));
+            $currentQuestion['hint']=isset($q['formato'])
+                ? 'La respuesta empieza por «'.mb_strtoupper(mb_substr($q['respuesta_correcta'],0,1)).'».'
+                : (($q['tipo']??'')==='versiculos'
+                ? 'Busca el capítulo '.preg_replace('/.* (\d+):.*/','$1',$q['referencia'])
+                : 'Lee '.($q['referencia']??'el pasaje'));
+        }
     }
-    $roomStatus = 'complete';
 }
+$conn->commit();
 
 echo json_encode([
     'success' => true,
@@ -261,6 +248,7 @@ echo json_encode([
         'question_time_limit_ms' => $questionTimeLimitMs,
         'time_remaining_ms' => $timeRemainingMs,
         'answers_locked' => $answersLocked,
+        'review_ms' => $reviewMs,
         'winner_player_id' => $winnerUserId ? identity_public_id($conn,$winnerUserId) : null,
         'resolved_at_ms' => $resolvedAtMs,
     ],

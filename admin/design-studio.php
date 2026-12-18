@@ -73,6 +73,7 @@ $assets=[];$root=realpath(__DIR__.'/../imgs/mobile');foreach(new RecursiveIterat
                             <h2>Avisos del Reino</h2>
                             <p><?= htmlspecialchars($status, ENT_QUOTES, 'UTF-8') ?></p></div>
                         <a class="pc-btn gold" href="../documentacion#publicacion-<?= $publication['id'] ?>">Vista previa</a>
+                        <a class="pc-btn" href="modales">Plantillas de avisos</a>
                     </div>
                 </section>
                 <section id="principles">
@@ -520,6 +521,10 @@ $assets=[];$root=realpath(__DIR__.'/../imgs/mobile');foreach(new RecursiveIterat
                 </section>
                 <section id="patterns">
                     <h2>Patrones en contexto</h2>
+                    <div class="studio-patterns">
+                        <a href="../jugar?modo=sala"><img src="../imgs/mobile/icons/duel-v1.svg" width="74" height="74" alt="">Sala · Duelo</a>
+                        <article><h3>Marcador de Sala</h3><p>Cuenta atrás de cinco segundos, categoría, dificultad y reloj compartido. Tras cada ronda se muestra la explicación bíblica y los puntos vuelan al marcador. La cinta y la corona destacan al ganador sobre la clasificación.</p></article>
+                    </div>
                     <div class="studio-patterns">
                         <?php foreach(['home'=>'Inicio y HUD','profile'=>'Perfil y selección','camino'=>'Mundo ilustrado','eventos'=>'Eventos','clanes'=>'Campamento de clanes','rewards'=>'Premios'] as $page=>$name):?><a
                             href="../<?= $page ?>.php"><img
