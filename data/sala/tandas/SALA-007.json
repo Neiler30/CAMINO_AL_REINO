@@ -1,0 +1,1494 @@
+[
+    {
+        "id": "sala-007-001",
+        "tema": 451,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "1 Crónicas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Rubén",
+            "José",
+            "Judá",
+            "herencia"
+        ],
+        "disciplina": "Historia del derecho",
+        "pregunta": "¿Cómo distribuye Crónicas el orden de nacimiento, los derechos de primogenitura y la jefatura entre los hijos de Jacob?",
+        "opciones": [
+            "Judá reunió ambos derechos al reconocer Jacob a los hijos de José",
+            "Rubén nació primero, José recibió la primogenitura y Judá la jefatura",
+            "José recibió la jefatura y Judá los derechos perdidos por Rubén",
+            "Rubén retuvo su herencia doble y José quedó al frente de las tribus"
+        ],
+        "correcta": 1,
+        "referencia": "1 Crónicas 5:1-2",
+        "complementarias": [
+            "Génesis 48:5-6",
+            "Génesis 49:3-4",
+            "Génesis 49:8-10"
+        ],
+        "justificacion": "Jacob cuenta como propios a dos hijos de José. Crónicas distingue esa primogenitura del liderazgo ejercido por Judá.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-007-002",
+        "tema": 452,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "1 Crónicas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Transjordania",
+            "agarenos",
+            "deportación"
+        ],
+        "disciplina": "Teología de la historia",
+        "pregunta": "¿Cómo explica el cronista que las tribus orientales ocuparan tierras de los agarenos y acabaran ellas mismas desplazadas?",
+        "opciones": [
+            "Contrasta su confianza en la guerra con su posterior cambio de culto",
+            "Atribuye ambos traslados a una misma campaña del ejército asirio",
+            "Presenta la deportación como venganza de los agarenos desplazados",
+            "Vincula la derrota final con la renuncia a pedir auxilio a Samaria"
+        ],
+        "correcta": 0,
+        "referencia": "1 Crónicas 5:18-26",
+        "complementarias": [
+            "2 Reyes 15:29"
+        ],
+        "justificacion": "En la victoria los combatientes claman a Dios. El cronista relaciona el destierro asirio con adoptar dioses de pueblos vencidos.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-007-003",
+        "tema": 453,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "1 Crónicas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "músicos",
+            "arca",
+            "templo"
+        ],
+        "disciplina": "Historia del culto",
+        "pregunta": "Un museo fecha el inicio del ministerio de los cantores en la dedicación del templo. ¿Qué distingue el relato sobre Asaf y sus compañeros?",
+        "opciones": [
+            "Los cantores actuaban en palacio hasta que se dedicó el santuario",
+            "El servicio se organizó bajo David y continuó en otro recinto",
+            "David asignó trompetas a los sacerdotes y dejó el canto a Salomón",
+            "Salomón creó el oficio al reemplazar a los portadores del arca"
+        ],
+        "correcta": 1,
+        "referencia": "1 Crónicas 6:31-32",
+        "complementarias": [
+            "1 Crónicas 15:16-19",
+            "2 Crónicas 5:12-14"
+        ],
+        "justificacion": "David ya dispuso cantores para el traslado. La noticia de Crónicas sigue su servicio desde la tienda hasta el templo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-007-004",
+        "tema": 454,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "1 Crónicas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Saúl",
+            "Gilboa",
+            "causalidad"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "¿Qué relación guarda la explicación final de la muerte de Saúl en Crónicas con la secuencia militar que comparte con Samuel?",
+        "opciones": [
+            "La conducta del escudero explica en ambos el traspaso de la corona",
+            "La consulta prohibida sustituye en Crónicas la escena de la espada",
+            "Samuel sitúa la muerte en batalla y Crónicas después del cautiverio",
+            "La valoración teológica interpreta el desenlace narrado en el campo"
+        ],
+        "correcta": 3,
+        "referencia": "1 Crónicas 10:4-6",
+        "complementarias": [
+            "1 Crónicas 10:13-14",
+            "1 Samuel 31:3-6"
+        ],
+        "justificacion": "Crónicas conserva el episodio de la espada. Al cerrarlo interpreta la pérdida del reino a la luz de la infidelidad de Saúl.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-007-005",
+        "tema": 455,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "1 Crónicas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Hebrón",
+            "unción",
+            "tribus"
+        ],
+        "disciplina": "Comparación de relatos",
+        "pregunta": "¿Con cuál de las unciones de David en Hebrón se corresponde la que abre su reinado en 1 Crónicas 11 y qué lo indica?",
+        "opciones": [
+            "Con una tercera, celebrada tras la conquista de Jerusalén",
+            "Con la primera, porque la asamblea aún reconoce a Is-boset",
+            "Con la posterior, por la alianza con los ancianos de todo Israel",
+            "Con la primera, por la presencia exclusiva de los jefes de Judá"
+        ],
+        "correcta": 2,
+        "referencia": "1 Crónicas 11:1-3",
+        "complementarias": [
+            "1 Crónicas 12:23-40",
+            "2 Samuel 2:4",
+            "2 Samuel 5:1-5"
+        ],
+        "justificacion": "Samuel separa la unción por Judá de la realizada por los ancianos de Israel. Crónicas comienza con la reunión nacional.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-007-006",
+        "tema": 456,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "1 Crónicas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Jerusalén",
+            "Gabaón",
+            "ministerios"
+        ],
+        "disciplina": "Geografía bíblica",
+        "pregunta": "Si David había instalado el arca en Jerusalén, ¿por qué la visita de Salomón al altar de Gabaón encaja en la organización anterior?",
+        "opciones": [
+            "Asaf trasladó la tienda de Moisés cuando Salomón recibió la corona",
+            "David había devuelto el arca a Gabaón al nombrar sacerdote a Sadoc",
+            "El altar de Jerusalén se llevaba cada año al lugar de la asamblea",
+            "La tienda mosaica y el altar seguían en Gabaón con servicio propio"
+        ],
+        "correcta": 3,
+        "referencia": "1 Crónicas 16:1-6",
+        "complementarias": [
+            "1 Crónicas 16:37-40",
+            "2 Crónicas 1:3-6"
+        ],
+        "justificacion": "Asaf ministraba ante el arca en Jerusalén. Sadoc y los sacerdotes mantenían los sacrificios en Gabaón.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-007-007",
+        "tema": 457,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "1 Crónicas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Ornán",
+            "censo",
+            "Moria"
+        ],
+        "disciplina": "Geografía bíblica",
+        "pregunta": "¿Qué paso narrativo convierte el lugar donde cesó la crisis del censo en parte de la historia del templo de Salomón?",
+        "opciones": [
+            "David identifica la era donde fue oído como sitio de la futura casa",
+            "Salomón compra por primera vez la era después de morir David",
+            "Los levitas eligen la era por sorteo al organizar los turnos",
+            "El ángel ordena trasladar el altar de la era a Gabaón"
+        ],
+        "correcta": 0,
+        "referencia": "1 Crónicas 21:26-30",
+        "complementarias": [
+            "1 Crónicas 22:1",
+            "2 Crónicas 3:1"
+        ],
+        "justificacion": "Tras la respuesta al sacrificio, David señala el sitio. El relato de la construcción vuelve a identificar la era de Ornán.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-007-008",
+        "tema": 458,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "1 Crónicas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "levitas",
+            "transporte",
+            "asentamiento"
+        ],
+        "disciplina": "Historia institucional",
+        "pregunta": "¿Qué cambio en el trabajo levítico vincula David con el reposo de Israel al comparar el nuevo servicio con las tareas del desierto?",
+        "opciones": [
+            "El transporte se reserva a los sacerdotes en lugar de los levitas",
+            "Los turnos de vigilancia sustituyen a los sacerdotes en el altar",
+            "Cesa el transporte de la tienda y cobra peso el servicio en la casa",
+            "Se distribuye la carga de la tienda entre las familias de Judá"
+        ],
+        "correcta": 2,
+        "referencia": "1 Crónicas 23:24-32",
+        "complementarias": [
+            "Números 4:24-28",
+            "Números 4:31-33"
+        ],
+        "justificacion": "Números reparte cargas entre familias. David prevé una sede estable y asigna labores en patios, depósitos y preparativos.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-007-009",
+        "tema": 459,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "1 Crónicas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Eleazar",
+            "Itamar",
+            "turnos sacerdotales"
+        ],
+        "disciplina": "Historia institucional",
+        "pregunta": "¿Por qué las dieciséis jefaturas de Eleazar frente a ocho de Itamar no demuestran que el sorteo favoreciera a una rama sacerdotal?",
+        "opciones": [
+            "El primer sorteo duplicó los turnos de la familia de Sadoc",
+            "La cantidad de jefes ya difería antes de sortear los turnos",
+            "Ocho familias de Itamar renunciaron después del reparto",
+            "Los turnos pares se contaron dos veces al escribir el registro"
+        ],
+        "correcta": 1,
+        "referencia": "1 Crónicas 24:1-6",
+        "complementarias": [
+            "1 Crónicas 24:18-19"
+        ],
+        "justificacion": "El censo de jefes explica el reparto desigual. La suerte ordena el servicio de familias reconocidas en ambas ramas.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-007-010",
+        "tema": 460,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "2 Crónicas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Roboam",
+            "migración",
+            "sacerdocio"
+        ],
+        "disciplina": "Historia política",
+        "pregunta": "Jeroboam temía que el culto en Jerusalén fortaleciera a su rival. ¿Qué consecuencia de su política subraya Crónicas con cierta ironía?",
+        "opciones": [
+            "Los peregrinos del norte obligaron a Roboam a disolver su ejército",
+            "Los sacerdotes de Judá emigraron a Betel para asegurar sus tierras",
+            "Los levitas cedieron sus terrenos para financiar el culto del norte",
+            "La exclusión de levitas provocó un éxodo que fortaleció a Roboam"
+        ],
+        "correcta": 3,
+        "referencia": "2 Crónicas 11:13-17",
+        "complementarias": [
+            "1 Reyes 12:26-31",
+            "2 Crónicas 12:1"
+        ],
+        "justificacion": "La alternativa al culto de Jerusalén terminó atrayendo levitas y fieles a Judá. Crónicas limita ese fortalecimiento a tres años.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-007-011",
+        "tema": 461,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "2 Crónicas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Asa",
+            "Ramá",
+            "alianzas"
+        ],
+        "disciplina": "Historia política",
+        "pregunta": "Baasa dejó de fortificar Ramá. ¿Por qué Hananí considera insuficiente medir la alianza de Asa por ese resultado?",
+        "opciones": [
+            "Recuerda que los etíopes habían vencido gracias al auxilio de Siria",
+            "Niega que se abandonaran las obras y anuncia la toma de Ramá",
+            "Afirma que el pacto con Siria impidió recuperar los materiales",
+            "Recuerda la victoria sobre los etíopes y una ocasión perdida con Siria"
+        ],
+        "correcta": 3,
+        "referencia": "2 Crónicas 16:1-9",
+        "complementarias": [
+            "2 Crónicas 14:9-13"
+        ],
+        "justificacion": "Ramá quedó libre. Hananí contrasta las dos decisiones de Asa y señala que el ejército sirio escapó de sus manos.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-007-012",
+        "tema": 462,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "2 Crónicas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Josafat",
+            "Acab",
+            "Ocozías"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "¿Qué criterio une las objeciones proféticas a dos proyectos de Josafat tan distintos como la batalla de Ramot y la empresa naval?",
+        "opciones": [
+            "La responsabilidad de asociarse con reyes cuya conducta se censura",
+            "La obligación de consultar al mismo vidente antes de cada expedición",
+            "El rechazo a financiar con el tesoro del templo campañas fuera de Judá",
+            "La prohibición de compartir con extranjeros el mando de las tropas"
+        ],
+        "correcta": 0,
+        "referencia": "2 Crónicas 18:28-32",
+        "complementarias": [
+            "2 Crónicas 19:1-3",
+            "2 Crónicas 20:35-37"
+        ],
+        "justificacion": "Jehú cuestiona la ayuda prestada a Acab. Eliezer atribuye la ruina de los barcos a la asociación con Ocozías.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-007-013",
+        "tema": 463,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "2 Crónicas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Joás",
+            "Joiada",
+            "sepultura"
+        ],
+        "disciplina": "Historia y memoria",
+        "pregunta": "¿Qué inversión en los honores funerarios refuerza la acusación de ingratitud contra Joás tras la muerte de Zacarías?",
+        "opciones": [
+            "Joás compartió tumba con Joiada mientras Zacarías quedó fuera",
+            "Joiada fue sepultado con los reyes y Joás quedó fuera de sus tumbas",
+            "Joás quedó fuera de la ciudad y Joiada fue enterrado en el templo",
+            "Joiada perdió la sepultura real por la denuncia de su hijo"
+        ],
+        "correcta": 1,
+        "referencia": "2 Crónicas 24:15-25",
+        "complementarias": [
+            "2 Crónicas 22:11-12",
+            "2 Crónicas 23:9-11"
+        ],
+        "justificacion": "Joiada protegió la sucesión y recibió honras reales. El rey que hizo matar a su hijo fue enterrado aparte en la misma ciudad.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-007-014",
+        "tema": 464,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "2 Crónicas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Pascua",
+            "Ezequías",
+            "calendario"
+        ],
+        "disciplina": "Historia del culto",
+        "pregunta": "¿En qué difiere la decisión de Ezequías sobre la segunda fecha de Pascua de los casos previstos en Números 9?",
+        "opciones": [
+            "Se elimina la purificación previa para celebrar en el primer mes",
+            "Se aplaza la celebración común por falta de preparación y asistencia",
+            "Se limita la segunda fecha a viajeros que llegan del reino del norte",
+            "Se concede un mes más solo a quienes habían tocado un cadáver"
+        ],
+        "correcta": 1,
+        "referencia": "2 Crónicas 30:1-5",
+        "complementarias": [
+            "2 Crónicas 30:15-20",
+            "Números 9:6-12"
+        ],
+        "justificacion": "Números contempla impureza por un muerto o viaje lejano. En Judá faltaban sacerdotes aptos y el pueblo no se había reunido.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-007-015",
+        "tema": 465,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Salmos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Silo",
+            "Sion",
+            "David"
+        ],
+        "disciplina": "Poesía e historia",
+        "pregunta": "¿Qué doble cambio articula el final del Salmo 78 al enlazar la pérdida del santuario de Silo con la elección de David?",
+        "opciones": [
+            "De Efraín a Judá como tribu elegida y del redil al gobierno de Israel",
+            "De Judá a Efraín como sede del culto y de David al sacerdocio de Elí",
+            "Del santuario de Silo al de Betel y de los pastores a los jueces",
+            "Del arca en Sion a su regreso a Silo y del reinado de Saúl al de David"
+        ],
+        "correcta": 0,
+        "referencia": "Salmos 78:56-72",
+        "complementarias": [
+            "1 Samuel 4:10-11",
+            "1 Samuel 16:11-13"
+        ],
+        "justificacion": "El salmo pasa de Silo a Sion y del rechazo de Efraín a la elección de Judá. David pasa de cuidar ovejas a pastorear al pueblo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-007-016",
+        "tema": 466,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Salmos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "José",
+            "hambre",
+            "providencia"
+        ],
+        "disciplina": "Intertextualidad",
+        "pregunta": "¿Cómo puede el Salmo 105 decir que José fue enviado por delante y a la vez recordar que lo vendieron como esclavo?",
+        "opciones": [
+            "Distingue un viaje voluntario de José de una venta posterior",
+            "Interpreta la venta a la luz de la posterior salvación de la familia",
+            "Presenta el hambre como motivo de los hermanos para vender a José",
+            "Atribuye la venta a los hermanos y el envío previo al rey de Egipto"
+        ],
+        "correcta": 1,
+        "referencia": "Salmos 105:16-22",
+        "complementarias": [
+            "Génesis 37:26-28",
+            "Génesis 45:4-8"
+        ],
+        "justificacion": "En Génesis José recuerda a sus hermanos lo que hicieron y reconoce un fin providencial. El salmo condensa ambas perspectivas.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-007-017",
+        "tema": 467,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Salmos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "desierto",
+            "dispersión",
+            "oración"
+        ],
+        "disciplina": "Poesía e historia",
+        "pregunta": "¿Cómo conecta el Salmo 106 el rechazo de la tierra en el desierto con la situación de quienes oran al final del poema?",
+        "opciones": [
+            "Anuncia la dispersión de los hijos y pide reunir al pueblo",
+            "Limita el juicio a los diez exploradores y pide restaurar sus cargos",
+            "Afirma que la generación rebelde acabó asentada en la tierra prometida",
+            "Sitúa a los espías en Babilonia al pedir el regreso de sus familias"
+        ],
+        "correcta": 0,
+        "referencia": "Salmos 106:24-27",
+        "complementarias": [
+            "Salmos 106:44-47",
+            "Números 14:26-35"
+        ],
+        "justificacion": "El salmo mira más allá de la muerte de los rebeldes en el desierto. La dispersión entre pueblos da sentido al ruego final.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-007-018",
+        "tema": 468,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Salmos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "mar",
+            "Jordán",
+            "paralelismo"
+        ],
+        "disciplina": "Género literario",
+        "pregunta": "¿Qué hace el paralelismo entre el mar y el Jordán en el Salmo 114 con dos cruces separados en los relatos históricos?",
+        "opciones": [
+            "Sitúa los dos cruces bajo la dirección de Moisés en la misma jornada",
+            "Distingue una retirada natural del mar de una intervención en el río",
+            "Introduce el cruce del Jordán como causa de la salida de Egipto",
+            "Acerca salida y entrada como respuestas de la creación al mismo Señor"
+        ],
+        "correcta": 3,
+        "referencia": "Salmos 114:1-8",
+        "complementarias": [
+            "Éxodo 14:21-22",
+            "Josué 3:14-17"
+        ],
+        "justificacion": "Éxodo y Josué distinguen momentos y dirigentes. El poema reúne las aguas ante la presencia del Dios de Jacob.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-007-019",
+        "tema": 469,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Salmos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "David",
+            "juramentos",
+            "Sion"
+        ],
+        "disciplina": "Intertextualidad",
+        "pregunta": "¿Cómo se corresponden los dos juramentos del Salmo 132 con el diálogo sobre la casa que quería edificar David?",
+        "opciones": [
+            "David busca morada para Dios y Dios garantiza descendencia en el trono",
+            "David promete un heredero y Dios jura levantar de inmediato el templo",
+            "David jura vivir en Sion y Dios promete dejar el arca en la tienda",
+            "David pide una dinastía y Dios le ordena construir la casa él mismo"
+        ],
+        "correcta": 0,
+        "referencia": "Salmos 132:1-5",
+        "complementarias": [
+            "Salmos 132:11-14",
+            "2 Samuel 7:1-13"
+        ],
+        "justificacion": "El primer juramento se refiere a un lugar. El segundo asegura un sucesor de David. El salmo une la dinastía y la elección de Sion.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-007-020",
+        "tema": 470,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Salmos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Edom",
+            "Jerusalén",
+            "memoria del exilio"
+        ],
+        "disciplina": "Memoria histórica",
+        "pregunta": "¿Qué explica que una comunidad que canta desde Babilonia pida recordar a Edom en el día de la caída de Jerusalén?",
+        "opciones": [
+            "Lamentaciones identifica a los edomitas como la guarnición de Sion",
+            "El poema recuerda su incitación y Abdías denuncia su complicidad",
+            "Abdías presenta a Edom como mediador del rescate de los cautivos",
+            "El poema atribuye a Edom el destierro y a Babilonia la neutralidad"
+        ],
+        "correcta": 1,
+        "referencia": "Salmos 137:1-7",
+        "complementarias": [
+            "Abdías 1:10-14",
+            "Lamentaciones 4:21-22"
+        ],
+        "justificacion": "El salmo distingue a los captores de quienes alentaron la destrucción. Abdías reprocha a Edom haberse sumado al saqueo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-007-021",
+        "tema": 471,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Jeremías",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "higos",
+            "Joaquín",
+            "destierro"
+        ],
+        "disciplina": "Historia y profecía",
+        "pregunta": "Tras la salida de Joaquín, ¿qué supuesto de los habitantes de Jerusalén pone en duda la visión de los dos cestos de higos?",
+        "opciones": [
+            "Que los exiliados ya habían recuperado la posesión de sus parcelas",
+            "Que permanecer en la tierra garantizaba la mejor perspectiva de futuro",
+            "Que los artesanos deportados habían conservado el poder militar",
+            "Que Sedequías tendría que compartir el trono con los desterrados"
+        ],
+        "correcta": 1,
+        "referencia": "Jeremías 24:1-10",
+        "complementarias": [
+            "2 Reyes 24:12-17",
+            "Ezequiel 11:15-17"
+        ],
+        "justificacion": "Ezequiel recoge la pretensión de los que se quedaron. Jeremías asocia los buenos higos con deportados a quienes promete retorno.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-007-022",
+        "tema": 472,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Jeremías",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "utensilios",
+            "templo",
+            "deportaciones"
+        ],
+        "disciplina": "Cronología bíblica",
+        "pregunta": "¿Qué secuencia preserva la distinción que hace Jeremías entre los objetos ya llevados a Babilonia y los que aún quedaban en el templo?",
+        "opciones": [
+            "Un primer retorno bajo Sedequías y un traslado definitivo bajo Ciro",
+            "Un traslado total con Joaquín y devolución antes de caer la ciudad",
+            "Un saqueo inicial, otro al caer la ciudad y una devolución posterior",
+            "Una entrega voluntaria bajo Sedequías y la venta de los bronces a Ciro"
+        ],
+        "correcta": 2,
+        "referencia": "Jeremías 27:16-22",
+        "complementarias": [
+            "2 Reyes 24:13",
+            "2 Reyes 25:13-17",
+            "Esdras 1:7-11"
+        ],
+        "justificacion": "Jeremías rechaza el retorno inmediato y anuncia otra pérdida. Reyes narra el retiro de los bronces y Esdras una devolución.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-007-023",
+        "tema": 473,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Jeremías",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Anatot",
+            "rescate",
+            "documentos"
+        ],
+        "disciplina": "Historia del derecho",
+        "pregunta": "¿Por qué conservar durante mucho tiempo las escrituras del campo de Anatot añade algo al ejercicio del derecho familiar de rescate?",
+        "opciones": [
+            "Certifica que el asedio ya terminó y que el vendedor volvió del exilio",
+            "Cambia el derecho de un pariente por la posesión colectiva de la aldea",
+            "Convierte la compra en una cesión de la tierra al ejército sitiador",
+            "Anticipa la reanudación de las compraventas después del asedio"
+        ],
+        "correcta": 3,
+        "referencia": "Jeremías 32:6-15",
+        "complementarias": [
+            "Jeremías 32:24-25",
+            "Jeremías 32:42-44",
+            "Levítico 25:25"
+        ],
+        "justificacion": "El parentesco explica la oferta. Guardar las escrituras en una vasija apunta a la promesa de que volverían a comprarse campos.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-007-024",
+        "tema": 474,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Jeremías",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "recabitas",
+            "Jerusalén",
+            "obediencia"
+        ],
+        "disciplina": "Análisis del discurso",
+        "pregunta": "Si los recabitas debían vivir en tiendas, ¿por qué su presencia en Jerusalén no invalida el contraste que Jeremías plantea a Judá?",
+        "opciones": [
+            "La orden de Jonadab exigía residir en la capital durante las fiestas",
+            "Recibieron una dispensa real que también les permitía beber vino",
+            "Explican su refugio militar y mantienen ante el profeta su abstinencia",
+            "La familia había sustituido las tiendas por casas antes de la invasión"
+        ],
+        "correcta": 2,
+        "referencia": "Jeremías 35:6-14",
+        "complementarias": [
+            "Jeremías 35:15-19"
+        ],
+        "justificacion": "La amenaza de los ejércitos explica el refugio. Su negativa a beber ilustra la atención prestada al mandato de su antepasado.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-007-025",
+        "tema": 475,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Jeremías",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Ebed-melec",
+            "Sedequías",
+            "riesgo"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "¿Qué contraste traza el relato entre el rey que consulta en secreto y el funcionario que impugna el trato dado a Jeremías?",
+        "opciones": [
+            "Ambos acusan al profeta de desmoralizar a los defensores de la ciudad",
+            "El funcionario exige secreto y el rey anuncia su rendición a los jefes",
+            "El rey teme a los suyos y el funcionario se arriesga al interceder",
+            "Ambos evitan intervenir por temor a los desertores"
+        ],
+        "correcta": 2,
+        "referencia": "Jeremías 38:4-10",
+        "complementarias": [
+            "Jeremías 38:17-27",
+            "Jeremías 39:15-18"
+        ],
+        "justificacion": "Sedequías teme burlas y exige reserva. Ebed-melec denuncia la injusticia ante el rey y recibe una promesa por su confianza.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-007-026",
+        "tema": 476,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Ezequiel",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "águilas",
+            "Sedequías",
+            "vasallaje"
+        ],
+        "disciplina": "Diplomacia antigua",
+        "pregunta": "¿Por qué buscar caballería en Egipto implica en Ezequiel 17 una falta religiosa además de un cambio de aliado?",
+        "opciones": [
+            "La embajada llevaba como pago los objetos consagrados del templo",
+            "Los enviados debían ofrecer sacrificios en los santuarios de Egipto",
+            "El rey había jurado al faraón que nunca volvería a pedirle soldados",
+            "El juramento hecho al soberano babilonio comprometía el nombre de Dios"
+        ],
+        "correcta": 3,
+        "referencia": "Ezequiel 17:11-21",
+        "complementarias": [
+            "2 Reyes 24:17-20",
+            "2 Crónicas 36:13"
+        ],
+        "justificacion": "Crónicas precisa en nombre de quién juró Sedequías. En la explicación del enigma, Dios llama suyo al juramento roto.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-007-027",
+        "tema": 477,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Ezequiel",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Abraham",
+            "tierra",
+            "supervivientes"
+        ],
+        "disciplina": "Análisis del discurso",
+        "pregunta": "Después de llegar la noticia de la caída, ¿qué falla en el argumento de los supervivientes que comparan su número con el de Abraham?",
+        "opciones": [
+            "Calculan la población de Judá incluyendo a los deportados de Samaria",
+            "Confunden la promesa a Abraham con un reparto hecho por Nabucodonosor",
+            "Suponen que Abraham recibió la promesa cuando ya tenía muchos hijos",
+            "Apelan al número para justificar la posesión pese a su violencia"
+        ],
+        "correcta": 3,
+        "referencia": "Ezequiel 33:21-29",
+        "complementarias": [
+            "Génesis 15:5-7"
+        ],
+        "justificacion": "Razonan que si uno heredó, muchos tienen más derecho. Ezequiel les pregunta cómo reclaman la tierra mientras derraman sangre.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-007-028",
+        "tema": 478,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Ezequiel",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "dos palos",
+            "exilio",
+            "reunificación"
+        ],
+        "disciplina": "Historia y profecía",
+        "pregunta": "¿Qué dimensión de la restauración añade el signo de los dos palos a la esperanza de volver a la tierra en la visión de los huesos?",
+        "opciones": [
+            "Reponer dos dinastías aliadas con capitales en Judá y Efraín",
+            "Entregar a José la corona que Judá perdió al dividirse el reino",
+            "Reunir a los exiliados sin recuperar ninguna forma de gobierno",
+            "Superar la división de los reinos bajo un mismo monarca"
+        ],
+        "correcta": 3,
+        "referencia": "Ezequiel 37:11-12",
+        "complementarias": [
+            "Ezequiel 37:15-24",
+            "1 Reyes 12:16-20"
+        ],
+        "justificacion": "El signo identifica a Judá y José. Su unión apunta a un solo pueblo con un solo rey tras la antigua división.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-007-029",
+        "tema": 479,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Daniel",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "educación",
+            "corte babilónica",
+            "prueba"
+        ],
+        "disciplina": "Cronología bíblica",
+        "pregunta": "¿Por qué sería impreciso concluir que los diez días de prueba demostraron al rey la superioridad intelectual de los jóvenes?",
+        "opciones": [
+            "El examen real precedió a la prueba y determinó las raciones",
+            "Los diez días midieron su dominio del idioma antes de ser renombrados",
+            "El encargado juzgó su aspecto y el rey los examinó al final del curso",
+            "El rey juzgó su aspecto y el encargado su saber al décimo día"
+        ],
+        "correcta": 2,
+        "referencia": "Daniel 1:3-7",
+        "complementarias": [
+            "Daniel 1:8-20"
+        ],
+        "justificacion": "El relato separa dos evaluaciones. Una decide la dieta por el aspecto físico y otra valora la preparación para servir en la corte.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-007-030",
+        "tema": 480,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Daniel",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "sabios",
+            "sentencia",
+            "revelación"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "¿Qué ironía surge entre la objeción de los sabios al rey y la intervención con que Daniel busca detener la ejecución colectiva?",
+        "opciones": [
+            "Reconoce el límite de los sabios e intercede por ellos ante Arioc",
+            "Explica que los sabios conocían el sueño y ocultaban su interpretación",
+            "Niega que el sueño sea inaccesible y pide castigar solo a los caldeos",
+            "Demuestra el método de los adivinos y obtiene una excepción para Judá"
+        ],
+        "correcta": 0,
+        "referencia": "Daniel 2:10-13",
+        "complementarias": [
+            "Daniel 2:17-24",
+            "Daniel 2:27-30"
+        ],
+        "justificacion": "Daniel coincide en que la destreza humana no basta. Atribuye la respuesta a Dios y pide a Arioc que no mate a los sabios.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-007-031",
+        "tema": 481,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Daniel",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "horno",
+            "decretos",
+            "coerción"
+        ],
+        "disciplina": "Historia política",
+        "pregunta": "¿Qué cambia y qué permanece en el uso del poder de Nabucodonosor entre los dos decretos que enmarcan el episodio del horno?",
+        "opciones": [
+            "Sigue la orden de postrarse y se sustituye el horno por destierro",
+            "Cambia la conducta exigida y se conserva la amenaza de penas violentas",
+            "Se restringe a los funcionarios una orden antes dirigida a los pueblos",
+            "Se retira la pena inicial y se garantiza libertad de culto sin sanción"
+        ],
+        "correcta": 1,
+        "referencia": "Daniel 3:4-6",
+        "complementarias": [
+            "Daniel 3:28-30"
+        ],
+        "justificacion": "Primero castiga no adorar la imagen. Después amenaza a quien blasfeme contra el Dios de los jóvenes. Ambos decretos coaccionan.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-007-032",
+        "tema": 482,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Daniel",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Belsasar",
+            "memoria",
+            "soberbia"
+        ],
+        "disciplina": "Análisis del discurso",
+        "pregunta": "¿Qué función tiene recordar el desenlace del reinado de Nabucodonosor antes de explicar a Belsasar la inscripción del banquete?",
+        "opciones": [
+            "Mostrar que conocía lo ocurrido y aun así actuó con soberbia",
+            "Atribuir el cambio de reino a la locura que ambos reyes compartieron",
+            "Probar que la pérdida del poder se transmitía al heredero por linaje",
+            "Mostrar que los dos ya se habían humillado al recibir la advertencia"
+        ],
+        "correcta": 0,
+        "referencia": "Daniel 4:24-30",
+        "complementarias": [
+            "Daniel 4:34-37",
+            "Daniel 5:18-23"
+        ],
+        "justificacion": "Daniel destaca que Belsasar conocía la experiencia anterior. Ese conocimiento agrava su desprecio al usar los vasos del templo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-007-033",
+        "tema": 483,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Daniel",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Darío",
+            "Asuero",
+            "edictos"
+        ],
+        "disciplina": "Comparación de relatos",
+        "pregunta": "¿Qué diferencia hay entre los recursos del rey para ayudar a Daniel y la salida que Asuero ofrece a Ester ante una norma irrevocable?",
+        "opciones": [
+            "Darío deroga el interdicto y Asuero anula la orden de Amán",
+            "Ambos transfieren a los acusados el sello para modificar la orden",
+            "Darío no evita el foso y Asuero autoriza otra norma de defensa",
+            "Ambos monarcas expiden un segundo decreto antes de ejecutar el primero"
+        ],
+        "correcta": 2,
+        "referencia": "Daniel 6:6-17",
+        "complementarias": [
+            "Ester 8:3-11"
+        ],
+        "justificacion": "La presión de los funcionarios lleva a Daniel al foso. En Ester se conserva la primera orden y se redacta una segunda.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-007-034",
+        "tema": 484,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Daniel",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "setenta años",
+            "exilio",
+            "confesión"
+        ],
+        "disciplina": "Intertextualidad",
+        "pregunta": "¿Cómo orienta el contexto de la promesa de Jeremías la reacción de Daniel al leer sobre los setenta años de desolación?",
+        "opciones": [
+            "La promesa incluye buscar a Dios y Daniel responde con una súplica",
+            "La promesa excluye a los desterrados y Daniel solicita una excepción",
+            "El plazo exige suspender las oraciones hasta que el pueblo haya vuelto",
+            "El anuncio exige reconstruir primero y Daniel pide un decreto de obras"
+        ],
+        "correcta": 0,
+        "referencia": "Daniel 9:1-6",
+        "complementarias": [
+            "Daniel 9:11-19",
+            "Jeremías 29:10-14"
+        ],
+        "justificacion": "Jeremías une el retorno con la oración y la búsqueda de Dios. Daniel asume la culpa colectiva al pedir por Jerusalén.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-007-035",
+        "tema": 485,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Esdras",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "registros",
+            "sacerdocio",
+            "retorno"
+        ],
+        "disciplina": "Historia institucional",
+        "pregunta": "¿Qué muestra el trato a las familias sacerdotales sin registro sobre la diferencia entre regresar y acreditar un oficio?",
+        "opciones": [
+            "El gobernador resuelve la duda a favor de la familia con más miembros",
+            "El apellido de Barzilai basta para recuperar las funciones del altar",
+            "Figuran en la lista, pero queda en suspenso un derecho sacerdotal",
+            "La ausencia de registro impide viajar con el resto de los repatriados"
+        ],
+        "correcta": 2,
+        "referencia": "Esdras 2:59-63",
+        "complementarias": [
+            "Nehemías 7:61-65"
+        ],
+        "justificacion": "Aparecen en la relación del retorno. Al faltar genealogía se restringe su servicio a la espera de consulta sacerdotal.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-007-036",
+        "tema": 486,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Esdras",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Tatnai",
+            "Darío",
+            "tributos"
+        ],
+        "disciplina": "Historia económica",
+        "pregunta": "¿Qué inversión administrativa se produce entre la inspección de Tatnai y la respuesta que Darío envía a los funcionarios de la región?",
+        "opciones": [
+            "Los funcionarios se convierten en sacerdotes para controlar los gastos",
+            "Quienes costeaban la obra reciben la orden de congelar los fondos",
+            "Los que investigaban deben costear la obra con fondos fiscales",
+            "Los ancianos deben recaudar un tributo para pagar a los inspectores"
+        ],
+        "correcta": 2,
+        "referencia": "Esdras 5:1-5",
+        "complementarias": [
+            "Esdras 5:11-17",
+            "Esdras 6:6-12"
+        ],
+        "justificacion": "Tatnai pregunta quién autorizó la obra. Darío le ordena dejar trabajar y sufragar gastos con los ingresos de la región.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-007-037",
+        "tema": 487,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Esdras",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Sesbasar",
+            "Zorobabel",
+            "cimientos"
+        ],
+        "disciplina": "Método histórico",
+        "pregunta": "¿Qué cautela exige atribuir la cimentación del templo a partir de la carta de Tatnai y del anuncio de Zacarías?",
+        "opciones": [
+            "La carta llama a Sesbasar hijo de Zorobabel y heredero de su cargo",
+            "Se nombra a Sesbasar y a Zorobabel sin aclarar allí su relación exacta",
+            "Zacarías explica que Sesbasar levantó los muros y Zorobabel el altar",
+            "Ambos escritos afirman que son dos nombres oficiales de un mismo varón"
+        ],
+        "correcta": 1,
+        "referencia": "Esdras 5:13-16",
+        "complementarias": [
+            "Esdras 3:8-10",
+            "Zacarías 4:8-10"
+        ],
+        "justificacion": "La carta reproduce la atribución a Sesbasar. Zacarías nombra a Zorobabel. Identificarlos requiere argumentos adicionales.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-007-038",
+        "tema": 488,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Esdras",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "dedicación",
+            "tribus",
+            "identidad"
+        ],
+        "disciplina": "Historia del culto",
+        "pregunta": "¿Qué señala la elección de doce machos cabríos en la dedicación del segundo templo si se considera la antigua división de los reinos?",
+        "opciones": [
+            "La cantidad cuenta los años que duró la reconstrucción bajo Darío",
+            "Se representa a todo Israel sin probar un retorno tribal uniforme",
+            "Esdras certifica por el rito que cada tribu volvió en igual número",
+            "Se restauran doce gobiernos territoriales con sendas capitales"
+        ],
+        "correcta": 1,
+        "referencia": "Esdras 6:16-18",
+        "complementarias": [
+            "Esdras 2:1-2",
+            "1 Reyes 12:19-21"
+        ],
+        "justificacion": "El narrador explica el número por las tribus. Una representación en el culto no equivale a un censo de los repatriados.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-007-039",
+        "tema": 489,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Esdras",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Ahava",
+            "escolta",
+            "corte persa"
+        ],
+        "disciplina": "Hermenéutica narrativa",
+        "pregunta": "¿Qué impide usar el ayuno junto al río Ahava para afirmar que toda misión fiel desde Persia debía rechazar protección armada?",
+        "opciones": [
+            "Ambos rechazan soldados y aceptan solamente cartas de tránsito",
+            "Esdras explica su reserva ante el rey y Nehemías viaja con soldados",
+            "Nehemías recibe la escolta después de haber terminado las murallas",
+            "Esdras acepta una escolta tras el ayuno y Nehemías la devuelve"
+        ],
+        "correcta": 1,
+        "referencia": "Esdras 8:21-23",
+        "complementarias": [
+            "Nehemías 2:7-9"
+        ],
+        "justificacion": "Esdras recuerda lo que había dicho al rey sobre la protección divina. Nehemías atribuye el favor real a Dios y viaja escoltado.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-007-040",
+        "tema": 490,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Esdras",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "donaciones",
+            "pesos",
+            "custodia"
+        ],
+        "disciplina": "Historia económica",
+        "pregunta": "¿Qué permite reconstruir la doble pesada de los bienes consagrados entre la salida de la caravana y la llegada a Jerusalén?",
+        "opciones": [
+            "Una cadena de custodia con responsables, comprobación y registro final",
+            "El cobro de una tasa al salir y su reembolso al presentar las cartas",
+            "Una tasación del rey que anulaba la necesidad de contar los objetos",
+            "La venta de las ofrendas en ruta y la compra de vasos de igual peso"
+        ],
+        "correcta": 0,
+        "referencia": "Esdras 7:14-16",
+        "complementarias": [
+            "Esdras 8:24-30",
+            "Esdras 8:33-34"
+        ],
+        "justificacion": "Esdras pesa lo confiado a los encargados. En el templo otros reciben los bienes, vuelven a pesarlos y dejan constancia.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-007-041",
+        "tema": 491,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Nehemías",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "rescate",
+            "deuda",
+            "solidaridad"
+        ],
+        "disciplina": "Historia social",
+        "pregunta": "¿Qué contradicción económica denuncia Nehemías al recordar el rescate de judíos vendidos a extranjeros durante la crisis de deudas?",
+        "opciones": [
+            "El rey paga los rescates con la misma plata que recauda para el muro",
+            "Las familias liberadas rehúsan rescatar a quienes aún viven en Persia",
+            "Unos rescatan a sus hermanos mientras otros vuelven a venderlos",
+            "La ley exige vender al deudor fuera de Judá antes de poder ayudarlo"
+        ],
+        "correcta": 2,
+        "referencia": "Nehemías 5:1-13",
+        "complementarias": [
+            "Levítico 25:47-49"
+        ],
+        "justificacion": "El rescate familiar protegía al empobrecido. Nehemías acusa a sus propios nobles de reproducir dentro de Judá esa servidumbre.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-007-042",
+        "tema": 492,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Nehemías",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Artajerjes",
+            "gobierno",
+            "memorias"
+        ],
+        "disciplina": "Cronología bíblica",
+        "pregunta": "En pleno relato del muro, Nehemías evalúa doce años de gobierno. ¿Qué indica esa cifra al comparar las fechas de sus viajes al rey?",
+        "opciones": [
+            "Es el plazo del permiso inicial que el capítulo 2 transcribe",
+            "Es la duración de su segunda estancia tras expulsar a Tobías",
+            "Es el intervalo entre la llegada de Esdras y la petición de Nehemías",
+            "El balance abarca hasta su vuelta a la corte en el año treinta y dos"
+        ],
+        "correcta": 3,
+        "referencia": "Nehemías 5:14-19",
+        "complementarias": [
+            "Nehemías 2:1-8",
+            "Nehemías 13:6-7"
+        ],
+        "justificacion": "La petición se fecha en el año veinte. El balance alcanza el treinta y dos, cuando el gobernador volvió ante Artajerjes.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-007-043",
+        "tema": 493,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Nehemías",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Sanbalat",
+            "Semaías",
+            "reputación"
+        ],
+        "disciplina": "Estrategia política",
+        "pregunta": "¿Qué finalidad comparten la carta abierta sobre una supuesta coronación y el consejo de refugiarse en el templo?",
+        "opciones": [
+            "Obtener del rey autorización para celebrar un encuentro en Ono",
+            "Asegurar el acceso de los obreros al templo mientras dura el ataque",
+            "Convencer a los sacerdotes de que proclamen rey a Nehemías",
+            "Intimidar al gobernador y poner en duda su conducta pública"
+        ],
+        "correcta": 3,
+        "referencia": "Nehemías 6:5-14",
+        "complementarias": [
+            "Nehemías 6:17-19"
+        ],
+        "justificacion": "La carta difunde una acusación de rebelión. El falso consejo buscaba que el miedo llevara a Nehemías a un acto deshonroso.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-007-044",
+        "tema": 494,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Nehemías",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "asamblea",
+            "mes séptimo",
+            "ayuno"
+        ],
+        "disciplina": "Calendario bíblico",
+        "pregunta": "¿Por qué la orden de abandonar el llanto en la lectura pública de la Ley no excluye la confesión de la comunidad ese mismo mes?",
+        "opciones": [
+            "El ayuno reúne solo a quienes faltaron a la primera lectura",
+            "La primera lectura ocurre antes del regreso y la segunda en Jerusalén",
+            "La jornada santa y el ayuno del día veinticuatro son actos distintos",
+            "La prohibición se dirige a los levitas y el ayuno se limita al pueblo"
+        ],
+        "correcta": 2,
+        "referencia": "Nehemías 8:1-3",
+        "complementarias": [
+            "Nehemías 8:9-12",
+            "Nehemías 9:1-3"
+        ],
+        "justificacion": "El día primero comparten alimentos y celebran. El veinticuatro vuelven a escuchar la Ley, ayunan y confiesan sus faltas.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-007-045",
+        "tema": 495,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Nehemías",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "dominio persa",
+            "tributo",
+            "tierra"
+        ],
+        "disciplina": "Historia económica",
+        "pregunta": "¿En qué sentido puede la oración de Nehemías 9 hablar de servidumbre cuando la comunidad ya habita la tierra de sus antepasados?",
+        "opciones": [
+            "Los reyes extranjeros reciben su fruto y disponen de personas y ganado",
+            "La tierra está desierta porque la población sigue en Babilonia",
+            "El rey ha trasladado a todos los campesinos al servicio del palacio",
+            "La comunidad ha regresado pero tiene prohibido cultivar la tierra"
+        ],
+        "correcta": 0,
+        "referencia": "Nehemías 9:32-37",
+        "complementarias": [
+            "Deuteronomio 28:33",
+            "Esdras 9:8-9"
+        ],
+        "justificacion": "El pueblo habita la tierra, pero los reyes reciben sus frutos. Esdras reconoce su dependencia de Persia.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-007-046",
+        "tema": 496,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Ester",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "identidad",
+            "corte",
+            "intercesión"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "¿Cómo cambia la función del silencio sobre el origen de Ester desde su ingreso en la corte hasta el segundo banquete?",
+        "opciones": [
+            "Mardoqueo publica su origen antes de que Ester pueda hablar con el rey",
+            "Reservar su origen da paso a vincular su propia vida a la de su pueblo",
+            "Revela su parentesco al ser coronada y luego reniega de su origen",
+            "Denuncia a Amán manteniendo en secreto a quién amenaza"
+        ],
+        "correcta": 1,
+        "referencia": "Ester 2:10",
+        "complementarias": [
+            "Ester 2:20",
+            "Ester 4:12-16",
+            "Ester 7:3-6"
+        ],
+        "justificacion": "Ester había obedecido la instrucción de callar. Al interceder, presenta la amenaza a su pueblo como amenaza a su propia vida.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-007-047",
+        "tema": 497,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Ester",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Amán",
+            "plata",
+            "petición real"
+        ],
+        "disciplina": "Análisis del discurso",
+        "pregunta": "¿Qué efecto tiene la expresión de Ester sobre haber sido vendidos al compararla con la propuesta económica de Amán al rey?",
+        "opciones": [
+            "Revela que el plan original era vender esclavos a otra provincia",
+            "Propone la venta como alternativa para evitar la ejecución",
+            "Da rostro al pueblo sin nombre por el que Amán ofreció plata",
+            "Confirma que el tesoro ya recibió en su totalidad el dinero prometido"
+        ],
+        "correcta": 2,
+        "referencia": "Ester 3:8-11",
+        "complementarias": [
+            "Ester 7:3-6"
+        ],
+        "justificacion": "Amán habla de un pueblo sin nombrarlo y ofrece plata. Ester señala al responsable y se incluye entre los amenazados.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-007-048",
+        "tema": 498,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Ester",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "insomnio",
+            "honores",
+            "ironía"
+        ],
+        "disciplina": "Ironía narrativa",
+        "pregunta": "¿Por qué importa que el rey pregunte cómo honrar a alguien antes de oír la petición que llevó a Amán al patio?",
+        "opciones": [
+            "Amán diseña para su rival el homenaje que cree preparar para sí",
+            "Amán conoce al beneficiario y limita los honores para humillarlo",
+            "Mardoqueo solicita el mismo cargo que Amán iba a ofrecerle",
+            "El rey concede la ejecución antes de conocer la deuda con Mardoqueo"
+        ],
+        "correcta": 0,
+        "referencia": "Ester 5:14",
+        "complementarias": [
+            "Ester 6:1-11"
+        ],
+        "justificacion": "Amán llega a pedir la muerte de Mardoqueo. Sin saber de quién habla el rey, propone honores que deberá rendir a ese mismo rival.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-007-049",
+        "tema": 499,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Ester",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "botín",
+            "edicto",
+            "defensa"
+        ],
+        "disciplina": "Historia del derecho",
+        "pregunta": "¿Qué revela el contraste entre la autorización del segundo edicto y la fórmula que se repite tras los combates en Susa y las provincias?",
+        "opciones": [
+            "La autorización se limitaba a Susa y solo allí se repartieron bienes",
+            "El edicto exigía entregar los bienes al tesoro y todos cumplieron",
+            "El decreto vedaba el saqueo y las provincias quebrantaron esa cláusula",
+            "El edicto permitía tomar botín y el relato destaca la renuncia"
+        ],
+        "correcta": 3,
+        "referencia": "Ester 8:11-13",
+        "complementarias": [
+            "Ester 9:10",
+            "Ester 9:15-16"
+        ],
+        "justificacion": "La facultad de despojar figura en la carta. El relato distingue el permiso legal de lo que hicieron en los distintos lugares.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-007-050",
+        "tema": 500,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Ester",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Purim",
+            "Adar",
+            "calendario"
+        ],
+        "disciplina": "Calendario bíblico",
+        "pregunta": "Si el sorteo de Amán afectaba a todo el imperio, ¿cómo surgen dos fechas de celebración de Purim en el relato?",
+        "opciones": [
+            "Un día más de lucha en Susa retrasó allí la fecha del descanso",
+            "Cada gobernador podía elegir entre dos días de combate",
+            "Cada provincia sorteó por separado el día en que recibiría el decreto",
+            "El primer día conmemora el sorteo y el segundo la coronación de Ester"
+        ],
+        "correcta": 0,
+        "referencia": "Ester 9:12-22",
+        "complementarias": [
+            "Ester 3:7",
+            "Ester 3:12-13"
+        ],
+        "justificacion": "Las provincias descansaron el catorce y Susa el quince. La memoria festiva sigue el día del descanso en cada lugar.",
+        "revision": "pendiente",
+        "active": false
+    }
+]

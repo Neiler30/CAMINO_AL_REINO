@@ -50,9 +50,13 @@ if ($modo === 'sala') {
     $roomParam = $roomParam !== null ? strtoupper(trim((string)$roomParam)) : null;
 
     require_once dirname(__DIR__,2).'/php/includes/room_join.php';
+    require_once dirname(__DIR__,2).'/php/includes/room_balance.php';
+    $balance=bal_rules($conn);
+    $allowance=gp_rows($conn,'SELECT points FROM room_allowance WHERE day_key=? AND user_id=?',[rb_day(),$userId])[0]??[];
+    $balance['earned']=(int)($allowance['points']??0);
     $studio=rs_read($conn);
     $rules=$studio['rules'];
-    $counts=rs_count(rs_banks($studio));
+    $counts=rs_capacity(rs_banks($studio),$rules);
     $hasClan=rs_clan($conn,(int)$userId)>0;
     $buildRoomDataForUser = function (mysqli $conn, int $userId, string $roomCode): array {
         $stmt = $conn->prepare("SELECT id, host_id, status, config FROM game_sessions WHERE room_code = ? LIMIT 1");
@@ -131,7 +135,7 @@ if ($modo === 'sala') {
                 'clan'      => rs_room_clan($conn,$hostId,$config),
                 'players'   => $players,
                 'is_host'   => ($hostId === $userId),
-                'config'    => $config,
+                'config'    => array_diff_key($config,array_flip(['totals','seen','arrivals','resolved_by_user_id'])),
             ],
         ];
     };
@@ -210,7 +214,7 @@ $jsPlayerNames = isset($roomData['room']['players'])
     <link rel="stylesheet" href="css/game-ui.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="icon" href="imgs/icono.jpg" type="image/jpeg">
-    <script src="js/audio.js?v=11"></script>
+    <script src="js/audio.js?v=16"></script>
     <style>
         @import url('https://fonts.googleapis.com/css2?family=Fredoka+One&display=swap');
 
@@ -794,17 +798,17 @@ $jsPlayerNames = isset($roomData['room']['players'])
 <link rel="stylesheet" href="css/kingdom-mobile.css?v=9">
 <meta name="theme-color" content="#153d53">
 <link rel="stylesheet" href="css/realm-cartoon.css?v=14">
-<?php if ($section === 'game' && $modo === 'aventura'): ?><link rel="stylesheet" href="css/adventure-mobile.css?v=1"><meta name="story-token" content="<?= identity_csrf() ?>"><link rel="stylesheet" href="css/stories.css?v=4"><script defer src="js/stories.js?v=7"></script><link rel="stylesheet" href="css/wisdom.css?v=1"><script defer src="js/wisdom.js?v=1"></script><?php endif; ?>
+<?php if ($section === 'game' && $modo === 'aventura'): ?><link rel="stylesheet" href="css/adventure-mobile.css?v=1"><meta name="story-token" content="<?= identity_csrf() ?>"><link rel="stylesheet" href="css/stories.css?v=4"><script defer src="js/stories.js?v=10"></script><link rel="stylesheet" href="css/balance.css?v=1"><script defer src="js/campaign-hearts.js?v=1"></script><link rel="stylesheet" href="css/wisdom.css?v=1"><script defer src="js/wisdom.js?v=2"></script><?php endif; ?>
 <link rel="stylesheet" href="css/room-mobile.css?v=4">
 <link rel="stylesheet" href="css/room-stage.css?v=2">
 <script src="js/room-stage.js?v=2" defer></script>
-<script src="js/room-presentation.js?v=10" defer></script>
-<link rel="stylesheet" href="css/character-select.css?v=4"><link rel="stylesheet" href="css/victory-results.css?v=5"><script>window.victoryReady=import("./js/victory-results.js?v=8");</script>
+<link rel="stylesheet" href="css/balance.css?v=1"><script src="js/room-presentation.js?v=12" defer></script>
+<link rel="stylesheet" href="css/character-select.css?v=4"><link rel="stylesheet" href="css/victory-results.css?v=5"><script>window.victoryReady=import("./js/victory-results.js?v=9");</script>
 <?php if ($section === 'game' && $modo === 'aventura'): ?><link rel="stylesheet" href="css/level-entry.css?v=1"><?php endif; ?>
 </head>
 
 <body class="kingdom-page kingdom-play game-shared-page<?= $section === 'game' && $modo === 'aventura' ? ' kingdom-adventure' : '' ?>">
-<?php if ($section === 'game' && $modo === 'aventura'): ?><script src="js/level-entry.js?v=1"></script><?php endif; ?>
+<?php if ($section === 'game' && $modo === 'aventura'): ?><script src="js/level-entry.js?v=3"></script><?php endif; ?>
     <div class="game-container <?php echo $modo === 'sala' ? 'sala-mode' : ''; ?> <?php echo $isDemoMode ? 'demo-mode' : ''; ?>">
         <?php $gameHudActive = $modo === 'sala' ? 'home' : 'camino'; include dirname(__DIR__, 2) . '/includes/game_hud.php'; ?>
 
@@ -1229,11 +1233,11 @@ $jsPlayerNames = isset($roomData['room']['players'])
                                 <div class="adventure-battle-panel">
                                     <div id="adventure-panel-title" class="adventure-panel-title"><?php echo htmlspecialchars($adventureBookName); ?></div>
                                     <div class="adventure-roster">
-                                        <div class="adventure-slot">
-                                            <div class="adventure-slot-icon"><img src="imgs/mobile/icons/heart-v1.webp" width="45" height="42" alt=""></div>
-                                            <div class="adventure-slot-label">Vidas</div>
-                                            <div id="lives-container" class="adventure-slot-value adventure-lives"></div>
-                                        </div>
+                                        <button class="adventure-slot" type="button" data-heart-hud aria-haspopup="dialog">
+                                            <span class="adventure-slot-icon"><img src="imgs/mobile/icons/heart-v1.webp" width="45" height="42" alt=""></span>
+                                            <span class="adventure-slot-label" data-heart-time>Vidas</span>
+                                            <span id="lives-container" class="adventure-slot-value adventure-lives"></span>
+                                        </button>
                                         <div class="adventure-slot">
                                             <div class="adventure-slot-icon"><img src="imgs/mobile/icons/path-v1.webp" width="45" height="42" alt=""></div>
                                             <div id="progress-text" class="adventure-slot-label">1 / 10</div>
@@ -1358,10 +1362,19 @@ $jsPlayerNames = isset($roomData['room']['players'])
                             const bookLabel     = document.getElementById('book-label');
 
                             const lastAttempt=history.state?.storyRun;
-                            const resume=performance.getEntriesByType('navigation')[0]?.type==='reload'?lastAttempt:null;
+                            const resume=(window.carReload||performance.getEntriesByType('navigation')[0]?.type==='reload')?lastAttempt:null;
                             if(level===1&&!resume)await window.CaminoGuide?.first();
                             Stories.api({level,mode:'aventura',resume},'php/api/get_level_questions.php')
                                 .then(async opened => {
+                                    if(opened.emptyHearts){
+                                        CampaignHearts.accept(opened.emptyHearts);
+                                        loading.innerHTML='<h2>Recupera un corazón para jugar</h2><button type="button" class="adventure-next-btn">Ver corazones</button><button type="button" class="adventure-next-btn">Reintentar</button><a class="adventure-return-link" href="camino">Volver al Camino</a>';
+                                        const [show,retry]=loading.querySelectorAll('button');
+                                        show.onclick=CampaignHearts.open;
+                                        retry.onclick=()=>location.reload();
+                                        CampaignHearts.open();
+                                        return;
+                                    }
                                     if(opened.block){location.replace('camino?descanso='+level);return;}
                                     if(opened.index>0)GameDialog.toast('Partida recuperada · '+opened.index+' respuestas guardadas');
                                     questions=opened.questions;attemptId=opened.attempt;
@@ -1372,8 +1385,8 @@ $jsPlayerNames = isset($roomData['room']['players'])
                                         wisdom = window.WisdomChallenge?.mount(gameArea, questions);
                                         initializeLevelTracking(<?php echo $levelParam; ?>, questions.length);
                                         trackedRun=attemptId;
-                                        aids=Stories.battle(level,opened,n=>{lives=n;updateLivesDisplay();});
-                                        lives=opened.lives;updateLivesDisplay();
+                                        aids=Stories.battle(level,opened,n=>{lives=n;});
+                                        lives=opened.lives;CampaignHearts.accept(opened.hearts);
                                         for(const [i,r] of opened.review.entries()){
                                             const right=r.correct===r.selected;
                                             wisdom?.mark(i,right);submittedAnswers.push(r.selected);
@@ -1384,7 +1397,8 @@ $jsPlayerNames = isset($roomData['room']['players'])
                                         if(opened.ended){finishLevel(!lives);return;}
                                         if(!currentQIndex&&opened.guide){window.dispatchEvent(new Event('adventure-ready'));await Stories.guide(opened.guide);}
                                         loadQuestion(currentQIndex);
-                                        audio.playMusic('nivel_genesis');
+                                        audio.playMusic('questions');
+                                        audio.prepareSound('star');
                                     } else {
                                         gameArea.innerHTML = '<div class="adventure-surface adventure-loading"><img src="imgs/mobile/icons/bible-v1.webp" width="72" height="72" alt=""><h2>Un nuevo capítulo te espera</h2><p>Este nivel todavía no tiene preguntas disponibles.</p><a class="journey-play" href="camino">Volver al Camino</a></div>';
                                         gameArea.style.display = 'block';
@@ -1435,6 +1449,7 @@ $jsPlayerNames = isset($roomData['room']['players'])
                                     Stories.errorNotice(e.message,()=>{btnElement.disabled=false;checkAnswer(selected,btnElement);});
                                     return;
                                 }
+                                audio.stopSound('enter',.16);
                                 const {correct,explanation:justification}=verdict;
                                 submittedAnswers[currentQIndex]=selected;
                                 const isCorrect = selected === correct;
@@ -1499,7 +1514,7 @@ $jsPlayerNames = isset($roomData['room']['players'])
                                 if (finishing) return;
                                 finishing = true;
                                 completeLevelTracking();
-                                audio.stopMusic();
+                                audio.stopMusic(420);
                                 const feedbackDone = lost
                                     ? new Promise(resolve => setTimeout(resolve, ANSWER_FEEDBACK_DELAY_MS + 2000))
                                     : Promise.resolve();
@@ -1574,8 +1589,8 @@ $jsPlayerNames = isset($roomData['room']['players'])
             <div class="demo-overlay">Modo Demo - Registrate para responder y ganar puntos</div>
         <?php endif; ?>
 
-        <?php $rules??=rs_default_rules();$counts??=[];$hasClan??=false; ?>
-        <script type="application/json" id="roomPolicy"><?=json_encode(compact('rules','counts','hasClan')+['modes'=>ROOM_MODES],JSON_HEX_TAG)?></script>
+        <?php $rules??=rs_default_rules();$counts??=[];$hasClan??=false;$balance??=['default'=>false,'enabled'=>false]; ?>
+        <script type="application/json" id="roomPolicy"><?=json_encode(compact('rules','counts','hasClan','balance')+['modes'=>ROOM_MODES],JSON_HEX_TAG)?></script>
         <dialog id="configModal" class="room-config-sheet" aria-labelledby="room-config-title">
             <div class="config-modal">
                 <span class="room-sheet-handle" aria-hidden="true"></span>
@@ -1612,7 +1627,7 @@ $jsPlayerNames = isset($roomData['room']['players'])
                     </div>
                     <p id="roomBankSize" class="room-sheet-intro" aria-live="polite"></p><div id="dynamicFields"></div>
                     <div class="config-group">
-                        <label>Dificultad preferida</label>
+                        <label>Dificultad</label>
                         <select name="dificultad">
                             <option value="facil">Fácil</option>
                             <option value="media" selected>Media</option>
@@ -1624,6 +1639,12 @@ $jsPlayerNames = isset($roomData['room']['players'])
                         <label><input type="checkbox" name="bonus_velocidad"><img src="imgs/mobile/icons/wisdom-bolt-v1.svg" alt="">Rapidez +5</label>
                         <label><input type="checkbox" name="sistema_vidas"><img src="imgs/mobile/icons/heart-v1.webp" alt="">Vidas</label>
                     </div>
+                    <label class="rank-switch">
+                        <img src="imgs/mobile/icons/ranking-v1.webp" alt="">
+                        <strong>Puntos de ranking</strong>
+                        <input type="checkbox" role="switch" name="ranking" aria-describedby="rank-description" aria-label="Puntos de ranking">
+                        <span id="rank-description" aria-live="polite"></span>
+                    </label>
                     <p id="roomConfigFeedback" class="room-config-feedback" role="status"></p><div class="config-group room-config-actions">
                         <button type="button" class="room-action" onclick="cerrarConfig()">Cancelar</button>
                         <button type="submit" class="room-action room-play" id="roomConfigSubmit">Crear sala</button>
@@ -1699,6 +1720,7 @@ $jsPlayerNames = isset($roomData['room']['players'])
             form.dificultad.value = cfg.dificultad || 'media';
             form.activar_poderes.checked = !!cfg.activar_poderes;
             form.bonus_velocidad.checked = !!cfg.bonus_velocidad;
+            form.ranking.checked=!!cfg.ranking?.on;
             form.sistema_vidas.checked = !!cfg.sistema_vidas;
             document.querySelectorAll('.preset-btn').forEach(b=>{b.classList.remove('is-selected');b.setAttribute('aria-pressed','false');});
             for(const field of [form.modo,form.tematica,form.tipo_preguntas]){
@@ -1715,6 +1737,23 @@ $jsPlayerNames = isset($roomData['room']['players'])
         }
 
         const roomPolicy=JSON.parse(document.getElementById('roomPolicy').textContent);
+        const rankForm=document.getElementById('configForm');
+        const rankToggle=rankForm.ranking;
+        rankToggle.defaultChecked=roomPolicy.balance.default;
+        function showRanking(){
+            const b=roomPolicy.balance, mode=rankForm.modo.value;
+            const rounds=Number((rankForm.num_rondas||rankForm.num_preguntas)?.value||0);
+            const max=Number(rankForm.max_jugadores?.value||2);
+            rankToggle.disabled=!b.enabled||b.disabled.includes(mode)||max<b.minPlayers;
+            if(rankToggle.disabled)rankToggle.checked=false;
+            const possible=Math.min(rounds,Number(rankForm.objetivo_aciertos?.value||rounds))*b.rate;
+            document.getElementById('rank-description').textContent=rankToggle.disabled?
+                (max<b.minPlayers?'Requiere al menos '+b.minPlayers+' jugadores.':'No disponible en esta modalidad.'):
+                (rankToggle.checked?'Activo · +'+b.rate+' por acierto. Máximo '+possible+' por partida. Mínimo '+b.minPlayers+' jugadores.':
+                'Desactivado · Solo puntúas en la partida. Actívalo para sumar '+b.rate+' por acierto al ranking.')+
+                ' Límite diario '+b.cap+'. '+(b.earned+b.rate>b.cap?'Llegaste al límite. Puedes seguir jugando.':'Hoy llevas '+b.earned+'.');
+        }
+        rankForm.addEventListener('input',showRanking);
         const presetMode={friends:'puntuacion',study:'puntuacion',quick:'rapido',duel:'duelo'};
         for(const [preset,mode] of Object.entries(presetMode)){
             if(!roomPolicy.rules.modes[mode].open){
@@ -1753,6 +1792,7 @@ $jsPlayerNames = isset($roomData['room']['players'])
             if(mode==='cooperativo')field('objetivo_aciertos','Aciertos meta',Math.min(15,policy.rounds));
             if(mode==='duelo')field('vida_inicial','Vidas iniciales',1);
             if(mode==='eliminacion')field('num_vidas','Vidas por jugador',3);
+            showRanking();
             window.RoomPresentation?.describeBank();
         }
 
@@ -1764,6 +1804,7 @@ $jsPlayerNames = isset($roomData['room']['players'])
             const editing = isEditing && currentRoomCode;
             const feedback = document.getElementById('roomConfigFeedback');
             const formData = new FormData(this);
+            formData.set('ranking',rankToggle.checked&&!rankToggle.disabled?'1':'0');
             if (editing) formData.append('room_code', currentRoomCode);
             button.disabled = true; button.textContent = 'Preparando…'; feedback.textContent = '';
             try {
@@ -1805,7 +1846,7 @@ $jsPlayerNames = isset($roomData['room']['players'])
         }
 
         async function leaveRoom() {
-            if (!await GameDialog.confirm({title:'¿Salir de la sala?',message:'Dejarás tu lugar en este equipo. Puedes volver con el código mientras haya espacio.',confirmText:'Salir de la sala',cancelText:'Quedarme',danger:true})) return;
+            if (!await GameDialog.confirm({warning:true,title:'¿Salir de la sala?',message:'Dejarás tu lugar en este equipo. Puedes volver con el código mientras haya espacio.',confirmText:'Salir de la sala',cancelText:'Quedarme',danger:true})) return;
             fetch('php/api/leave_room.php', {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
@@ -1824,7 +1865,7 @@ $jsPlayerNames = isset($roomData['room']['players'])
         }
 
         async function closeRoom() {
-            if (!await GameDialog.confirm({title:'¿Cerrar la sala?',message:'La partida terminará para todo el equipo y este código dejará de estar disponible.',confirmText:'Cerrar sala',cancelText:'Seguir aquí',danger:true})) return;
+            if (!await GameDialog.confirm({warning:true,title:'¿Cerrar la sala?',message:'La partida terminará para todo el equipo y este código dejará de estar disponible.',confirmText:'Cerrar sala',cancelText:'Seguir aquí',danger:true})) return;
             fetch('php/api/close_room.php', {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
@@ -2262,41 +2303,22 @@ $jsPlayerNames = isset($roomData['room']['players'])
         // =====================================================================
         // SISTEMA DE VIDAS (modo aventura)
         // =====================================================================
-        let lives = 3;
+        let lives = 0;
         let correctAnswers = 0; // FIX: declarada aqui en scope global para que checkAnswer la encuentre
         let gameOver = false;
 
-        function updateLivesDisplay() {
-            const container = document.getElementById('lives-container');
-            if (!container) return;
-            container.innerHTML = '';
-            container.setAttribute('aria-label', `${lives} de 3 vidas`);
-            for (let i = 0; i < 3; i++) {
-                const heart = document.createElement('img');
-                heart.src = 'imgs/mobile/icons/heart-v1.webp';
-                heart.alt = '';
-                heart.width = 19;
-                heart.height = 19;
-                heart.style.objectFit = 'contain';
-                heart.style.filter  = i < lives ? 'grayscale(0)' : 'grayscale(1)';
-                heart.style.opacity = i < lives ? '1' : '0.6';
-                container.appendChild(heart);
-            }
-        }
-
         function retryLevel() {
-            audio.stopMusic();
+            audio.stopMusic(420);
             location.reload();
         }
 
         // FIX: backToMap redirige a camino (no a jugar?modo=sala)
         function backToMap() {
-            audio.stopMusic();
+            audio.stopMusic(420);
             window.location.href = 'camino';
         }
 
         document.addEventListener('DOMContentLoaded', function () {
-            updateLivesDisplay();
             setupAbandonmentDetection();
         });
 
@@ -2359,7 +2381,7 @@ $jsPlayerNames = isset($roomData['room']['players'])
                     if(!ok)return;
                     await send('confirm',q.quote);
                 }
-                completeLevelTracking();audio.stopMusic();
+                completeLevelTracking();audio.stopMusic(420);
                 window.location.href=window.nextNavigationUrl||'camino';
             }catch(error){
                 GameDialog.alert(error instanceof TypeError?'Revisa tu conexión y vuelve a abrir el nivel para retomar el intento.':error.message);
@@ -2384,6 +2406,7 @@ $jsPlayerNames = isset($roomData['room']['players'])
             }
         }
 
+        window.willWarnOnExit = () => levelInProgress && !gameOver;
         window.requestGameNavigation = navigateTo;
 
         function navigateToCamino()  { navigateTo('camino');   }

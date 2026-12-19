@@ -34,11 +34,14 @@ auth_require_admin($conn,'../index.php');
 <link rel="stylesheet" href="css/economy-center.css?v=2">
 <script src="js/admin-shell.js?v=2" defer></script>
 <script src="js/economy-center.js?v=5" defer></script>
+<link rel="stylesheet" href="css/balance.css?v=1"><script defer src="js/balance.js?v=1"></script>
 </head><body class="admin-app" data-admin-page="economia">
 <div class="wrapper"><?php include __DIR__.'/includes/navigation.php';?><div id="content">
 <nav class="top-navbar"><button type="button" class="admin-menu-toggle" aria-label="Abrir menú" aria-controls="sidebar" aria-expanded="false">☰</button><h1 class="page-title">Economía</h1><?php include_once __DIR__.'/includes/vibeswitch-widget.php';?></nav>
 <main id="admin-workspace" class="pc ec" data-csrf="<?=identity_csrf()?>">
 <header class="pc-banner"><img src="../imgs/mobile/icons/crown-v1.webp" alt=""><div><small>PROGRESIÓN · CAMINO AL REINO</small><h2>Economía y progresión</h2><p id="ec-count">Consultando saldos…</p></div><a class="pc-btn" href="usuarios">Gestionar jugadores</a></header>
+<details id="bal-panel"><summary><img alt="" src="../imgs/mobile/icons/heart-v1.webp">Balance · Ranking de Sala y corazones</summary>
+<button type="button">Actualizar</button><output role="status"></output><div></div></details>
 <section class="pc-grid metrics" id="ec-totals" aria-label="Saldos globales"></section>
 <div class="pc-split">
 <nav id="pc-nav" aria-label="Secciones de economía"></nav>

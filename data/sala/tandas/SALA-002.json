@@ -1,0 +1,1336 @@
+[
+  {
+    "id": "sala-002-001",
+    "tema": 201,
+    "tipo": "historia",
+    "testamento": "antiguo",
+    "libro": "Génesis",
+    "dificultad": "facil",
+    "etiquetas": [
+      "migración",
+      "promesa"
+    ],
+    "disciplina": "Historia bíblica",
+    "pregunta": "Antes de morir en Egipto, ¿qué pidió José que llevaran consigo los israelitas el día de su partida?",
+    "opciones": [
+      "Los tesoros del faraón",
+      "Las tiendas de sus hermanos",
+      "El trigo reservado para el viaje",
+      "Los restos de José"
+    ],
+    "correcta": 3,
+    "referencia": "Génesis 50:24-26",
+    "complementarias": [
+      "Éxodo 13:19"
+    ],
+    "justificacion": "José murió en Egipto, pero pidió que sus huesos viajaran con el pueblo a la tierra prometida a sus antepasados.",
+    "revision": "pendiente",
+    "active": false
+  },
+  {
+    "id": "sala-002-002",
+    "tema": 202,
+    "tipo": "historia",
+    "testamento": "antiguo",
+    "libro": "Éxodo",
+    "dificultad": "facil",
+    "etiquetas": [
+      "éxodo",
+      "alimentación"
+    ],
+    "disciplina": "Contexto histórico",
+    "pregunta": "En la salida de Egipto, ¿por qué los viajeros hornearon panes sin levadura con la masa que llevaban?",
+    "opciones": [
+      "Habían agotado sus reservas de harina",
+      "Debían guardar el grano para la siembra",
+      "Tuvieron que salir antes de que fermentara",
+      "Esperaban conseguir levadura en el desierto"
+    ],
+    "correcta": 2,
+    "referencia": "Éxodo 12:33-39",
+    "complementarias": [],
+    "justificacion": "Los egipcios urgieron al pueblo a salir. La masa seguía sin fermentar cuando los israelitas se la llevaron.",
+    "revision": "pendiente",
+    "active": false
+  },
+  {
+    "id": "sala-002-003",
+    "tema": 203,
+    "tipo": "historia",
+    "testamento": "antiguo",
+    "libro": "Levítico",
+    "dificultad": "facil",
+    "etiquetas": [
+      "jubileo",
+      "tierras"
+    ],
+    "disciplina": "Contexto cultural",
+    "pregunta": "Según la ley del jubileo, ¿qué debía ocurrir con las tierras familiares en el año cincuenta?",
+    "opciones": [
+      "Se repartían de nuevo entre todas las tribus",
+      "Pasaban a los sacerdotes del santuario",
+      "Se vendían para pagar las deudas del pueblo",
+      "Volvían a las familias que las habían poseído"
+    ],
+    "correcta": 3,
+    "referencia": "Levítico 25:8-13",
+    "complementarias": [
+      "Levítico 25:14-16"
+    ],
+    "justificacion": "El jubileo daba a las familias la posibilidad de recuperar su heredad. El precio de venta dependía de las cosechas restantes.",
+    "revision": "pendiente",
+    "active": false
+  },
+  {
+    "id": "sala-002-004",
+    "tema": 204,
+    "tipo": "historia",
+    "testamento": "antiguo",
+    "libro": "Números",
+    "dificultad": "facil",
+    "etiquetas": [
+      "campamento",
+      "comunicación"
+    ],
+    "disciplina": "Contexto cultural",
+    "pregunta": "¿Cómo se convocaba en el desierto solo a los jefes de Israel, en lugar de reunir a toda la comunidad?",
+    "opciones": [
+      "Se tocaban las dos trompetas",
+      "Se tocaba una sola trompeta",
+      "Se levantaba la bandera de Judá",
+      "Se encendía una fogata junto a la tienda"
+    ],
+    "correcta": 1,
+    "referencia": "Números 10:1-8",
+    "complementarias": [],
+    "justificacion": "Una trompeta llamaba a los jefes. El sonido de las dos reunía a toda la comunidad a la entrada del santuario.",
+    "revision": "pendiente",
+    "active": false
+  },
+  {
+    "id": "sala-002-005",
+    "tema": 205,
+    "tipo": "historia",
+    "testamento": "antiguo",
+    "libro": "Números",
+    "dificultad": "facil",
+    "etiquetas": [
+      "Jordán",
+      "tribus"
+    ],
+    "disciplina": "Contexto histórico",
+    "pregunta": "¿A qué se comprometieron los hombres de Gad y Rubén para poder establecer a sus familias al este del Jordán?",
+    "opciones": [
+      "A ceder sus ganados a las familias sin tierra",
+      "A cruzar armados para ayudar a las demás tribus",
+      "A custodiar el paso del río desde la orilla oriental",
+      "A construir viviendas para las otras tribus"
+    ],
+    "correcta": 1,
+    "referencia": "Números 32:16-22",
+    "complementarias": [
+      "Números 32:1-5"
+    ],
+    "justificacion": "Sus familias quedarían en ciudades protegidas. Los combatientes acompañarían a Israel hasta asegurar la tierra.",
+    "revision": "pendiente",
+    "active": false
+  },
+  {
+    "id": "sala-002-006",
+    "tema": 206,
+    "tipo": "historia",
+    "testamento": "antiguo",
+    "libro": "Deuteronomio",
+    "dificultad": "facil",
+    "etiquetas": [
+      "refugio",
+      "justicia"
+    ],
+    "disciplina": "Geografía bíblica",
+    "pregunta": "¿A quién podían proteger las tres ciudades que Moisés apartó al este del Jordán?",
+    "opciones": [
+      "Al que huyera después de una emboscada",
+      "A quien perdiera su tierra por deudas",
+      "Al soldado que se retirara del combate",
+      "A quien causara una muerte accidental"
+    ],
+    "correcta": 3,
+    "referencia": "Deuteronomio 4:41-43",
+    "complementarias": [
+      "Números 35:11-12"
+    ],
+    "justificacion": "La ley distinguía el accidente de la agresión deliberada. El refugio protegía al responsable mientras la comunidad juzgaba.",
+    "revision": "pendiente",
+    "active": false
+  },
+  {
+    "id": "sala-002-007",
+    "tema": 207,
+    "tipo": "historia",
+    "testamento": "antiguo",
+    "libro": "Josué",
+    "dificultad": "facil",
+    "etiquetas": [
+      "Hai",
+      "estrategia"
+    ],
+    "disciplina": "Geografía bíblica",
+    "pregunta": "En el ataque a Hai, ¿qué consiguieron Josué y sus hombres al fingir que huían?",
+    "opciones": [
+      "Que los defensores dejaran la ciudad abierta",
+      "Que el rey de Hai ofreciera un pacto de paz",
+      "Que los habitantes se refugiaran en las torres",
+      "Que los aliados de Hai abandonaran el combate"
+    ],
+    "correcta": 0,
+    "referencia": "Josué 8:14-19",
+    "complementarias": [],
+    "justificacion": "Los defensores salieron en persecución de Israel. El grupo escondido aprovechó la ocasión para entrar en la ciudad.",
+    "revision": "pendiente",
+    "active": false
+  },
+  {
+    "id": "sala-002-008",
+    "tema": 208,
+    "tipo": "historia",
+    "testamento": "antiguo",
+    "libro": "Jueces",
+    "dificultad": "facil",
+    "etiquetas": [
+      "Jordán",
+      "Moab"
+    ],
+    "disciplina": "Geografía bíblica",
+    "pregunta": "Tras reunir a los israelitas con un toque de cuerno, ¿qué paso bloqueó Aod para impedir la huida de los moabitas?",
+    "opciones": [
+      "La entrada a la fortaleza de Jericó",
+      "Los senderos de la montaña de Seír",
+      "El camino costero hacia la tierra filistea",
+      "Los lugares por donde se cruzaba el Jordán"
+    ],
+    "correcta": 3,
+    "referencia": "Jueces 3:26-29",
+    "complementarias": [],
+    "justificacion": "Los israelitas ocuparon los vados del Jordán que conducían a Moab. Controlar esos cruces impidió el paso al enemigo.",
+    "revision": "pendiente",
+    "active": false
+  },
+  {
+    "id": "sala-002-009",
+    "tema": 209,
+    "tipo": "historia",
+    "testamento": "antiguo",
+    "libro": "Jueces",
+    "dificultad": "facil",
+    "etiquetas": [
+      "asedio",
+      "Tebes"
+    ],
+    "disciplina": "Contexto histórico",
+    "pregunta": "Los habitantes de Tebes se refugiaron en una torre. ¿Qué le ocurrió a Abimelec al acercarse para incendiarla?",
+    "opciones": [
+      "Un arquero lo hirió desde una casa vecina",
+      "Una salida de los defensores lo obligó a retirarse",
+      "Una mujer le arrojó un trozo de piedra de molino",
+      "El fuego se extendió hasta su propio campamento"
+    ],
+    "correcta": 2,
+    "referencia": "Jueces 9:50-54",
+    "complementarias": [],
+    "justificacion": "Abimelec se acercó a la puerta para prenderle fuego. Desde lo alto, una mujer le causó la herida que decidió el asedio.",
+    "revision": "pendiente",
+    "active": false
+  },
+  {
+    "id": "sala-002-010",
+    "tema": 210,
+    "tipo": "historia",
+    "testamento": "antiguo",
+    "libro": "Jueces",
+    "dificultad": "facil",
+    "etiquetas": [
+      "Sansón",
+      "agua"
+    ],
+    "disciplina": "Historia bíblica",
+    "pregunta": "Después de vencer a los filisteos, Sansón temió morir de sed. ¿Cómo recuperó las fuerzas?",
+    "opciones": [
+      "Sus compañeros le llevaron un odre",
+      "Encontró un pozo en el campamento filisteo",
+      "Bebió el agua que Dios hizo brotar",
+      "Recogió la lluvia en una vasija"
+    ],
+    "correcta": 2,
+    "referencia": "Jueces 15:15-19",
+    "complementarias": [],
+    "justificacion": "La victoria no acabó con el peligro. Agotado, Sansón pidió ayuda a Dios por temor a caer en manos de sus enemigos.",
+    "revision": "pendiente",
+    "active": false
+  },
+  {
+    "id": "sala-002-011",
+    "tema": 211,
+    "tipo": "historia",
+    "testamento": "antiguo",
+    "libro": "Rut",
+    "dificultad": "facil",
+    "etiquetas": [
+      "Belén",
+      "monarquía"
+    ],
+    "disciplina": "Intertextualidad",
+    "pregunta": "Al cerrar la historia de Rut y Booz, ¿con qué futuro rey de Israel conecta el relato el nacimiento de Obed?",
+    "opciones": [
+      "Saúl",
+      "Jeroboam",
+      "Acab",
+      "David"
+    ],
+    "correcta": 3,
+    "referencia": "Rut 4:13-17",
+    "complementarias": [
+      "Rut 4:18-22"
+    ],
+    "justificacion": "Obed fue padre de Isaí y abuelo de David. El final del libro enlaza la historia de una familia de Belén con la monarquía.",
+    "revision": "pendiente",
+    "active": false
+  },
+  {
+    "id": "sala-002-012",
+    "tema": 212,
+    "tipo": "historia",
+    "testamento": "antiguo",
+    "libro": "1 Samuel",
+    "dificultad": "facil",
+    "etiquetas": [
+      "arca",
+      "filisteos"
+    ],
+    "disciplina": "Contexto cultural",
+    "pregunta": "¿Cómo enviaron los filisteos el arca de regreso a territorio israelita?",
+    "opciones": [
+      "A lomos de dos animales de carga",
+      "En un carro nuevo tirado por dos vacas",
+      "Sobre los hombros de sacerdotes filisteos",
+      "En un carro de guerra escoltado por jinetes"
+    ],
+    "correcta": 1,
+    "referencia": "1 Samuel 6:7-12",
+    "complementarias": [],
+    "justificacion": "Las vacas siguieron el camino de Bet-semes pese a estar separadas de sus crías. La ruta formaba parte de una prueba.",
+    "revision": "pendiente",
+    "active": false
+  },
+  {
+    "id": "sala-002-013",
+    "tema": 213,
+    "tipo": "historia",
+    "testamento": "antiguo",
+    "libro": "1 Samuel",
+    "dificultad": "facil",
+    "etiquetas": [
+      "filisteos",
+      "oficios"
+    ],
+    "disciplina": "Contexto cultural",
+    "pregunta": "¿Por qué los filisteos impedían que hubiera herreros en Israel en tiempos de Saúl?",
+    "opciones": [
+      "Para reservar los metales para sus santuarios",
+      "Para impedir la fabricación de espadas y lanzas",
+      "Para que Israel pagara el tributo en herramientas",
+      "Para obligar a los agricultores a dejar sus campos"
+    ],
+    "correcta": 1,
+    "referencia": "1 Samuel 13:19-22",
+    "complementarias": [],
+    "justificacion": "El control del oficio limitaba el armamento de Israel. Incluso para afilar herramientas agrícolas dependían de los filisteos.",
+    "revision": "pendiente",
+    "active": false
+  },
+  {
+    "id": "sala-002-014",
+    "tema": 214,
+    "tipo": "historia",
+    "testamento": "antiguo",
+    "libro": "1 Samuel",
+    "dificultad": "facil",
+    "etiquetas": [
+      "David",
+      "persecución"
+    ],
+    "disciplina": "Historia bíblica",
+    "pregunta": "Saúl envió hombres a vigilar la casa de David. ¿Cómo lo ayudó Mical a escapar antes de la mañana?",
+    "opciones": [
+      "Lo hizo bajar por una ventana",
+      "Lo escondió entre las provisiones",
+      "Lo hizo pasar por uno de los guardias",
+      "Lo sacó por un pasadizo de la muralla"
+    ],
+    "correcta": 0,
+    "referencia": "1 Samuel 19:11-12",
+    "complementarias": [
+      "1 Samuel 19:13-16"
+    ],
+    "justificacion": "Mical advirtió a David del peligro y le facilitó la salida. Después puso una figura en la cama para retrasar a los enviados.",
+    "revision": "pendiente",
+    "active": false
+  },
+  {
+    "id": "sala-002-015",
+    "tema": 215,
+    "tipo": "historia",
+    "testamento": "antiguo",
+    "libro": "1 Samuel",
+    "dificultad": "facil",
+    "etiquetas": [
+      "Jabes de Galaad",
+      "duelo"
+    ],
+    "disciplina": "Contexto histórico",
+    "pregunta": "¿Qué hicieron los hombres de Jabes de Galaad al saber que los filisteos exhibían el cuerpo de Saúl en una muralla?",
+    "opciones": [
+      "Pidieron al nuevo rey que pagara un rescate",
+      "Enviaron una delegación a pactar una tregua",
+      "Marcharon de noche para recuperar los cuerpos",
+      "Organizaron el entierro al pie de la muralla"
+    ],
+    "correcta": 2,
+    "referencia": "1 Samuel 31:8-13",
+    "complementarias": [],
+    "justificacion": "Los hombres de Jabes retiraron los cuerpos de Saúl y de sus hijos de Bet-seán y llevaron sus restos a su ciudad.",
+    "revision": "pendiente",
+    "active": false
+  },
+  {
+    "id": "sala-002-016",
+    "tema": 216,
+    "tipo": "historia",
+    "testamento": "antiguo",
+    "libro": "2 Samuel",
+    "dificultad": "facil",
+    "etiquetas": [
+      "duelo",
+      "poesía"
+    ],
+    "disciplina": "Géneros literarios",
+    "pregunta": "¿Cómo expresó David su dolor por la muerte de Saúl y Jonatán?",
+    "opciones": [
+      "Levantó un altar en el campo de batalla",
+      "Convocó una peregrinación anual a Gilboa",
+      "Compuso un canto de lamento",
+      "Mandó inscribir sus nombres en dos columnas"
+    ],
+    "correcta": 2,
+    "referencia": "2 Samuel 1:17-20",
+    "complementarias": [
+      "2 Samuel 1:23-27"
+    ],
+    "justificacion": "El canto recuerda la caída de los guerreros de Israel. David lamenta tanto la pérdida de su amigo como la de Saúl.",
+    "revision": "pendiente",
+    "active": false
+  },
+  {
+    "id": "sala-002-017",
+    "tema": 217,
+    "tipo": "historia",
+    "testamento": "antiguo",
+    "libro": "2 Samuel",
+    "dificultad": "facil",
+    "etiquetas": [
+      "diplomacia",
+      "honor"
+    ],
+    "disciplina": "Contexto cultural",
+    "pregunta": "Hanún humilló a los enviados de David cortándoles parte de la barba. ¿Qué les indicó el rey antes de regresar?",
+    "opciones": [
+      "Volver a la corte de Hanún para exigir disculpas",
+      "Presentarse en Jerusalén con la cabeza cubierta",
+      "Esperar en Jericó hasta que les creciera la barba",
+      "Viajar a Hebrón para reunirse con los ancianos"
+    ],
+    "correcta": 2,
+    "referencia": "2 Samuel 10:4-5",
+    "complementarias": [],
+    "justificacion": "David supo que sus hombres sentían vergüenza por el trato recibido. Les dio tiempo para recuperarse antes de volver.",
+    "revision": "pendiente",
+    "active": false
+  },
+  {
+    "id": "sala-002-018",
+    "tema": 218,
+    "tipo": "historia",
+    "testamento": "antiguo",
+    "libro": "2 Samuel",
+    "dificultad": "facil",
+    "etiquetas": [
+      "altar",
+      "ofrendas"
+    ],
+    "disciplina": "Contexto cultural",
+    "pregunta": "Arauna ofreció a David su terreno y sus bueyes. ¿Por qué insistió el rey en pagar por ellos?",
+    "opciones": [
+      "Quería ofrecer a Dios algo que le costara",
+      "Necesitaba saldar una deuda con Arauna",
+      "Debía repartir el terreno entre sus hombres",
+      "Quería reservar los bueyes para la cosecha"
+    ],
+    "correcta": 0,
+    "referencia": "2 Samuel 24:21-25",
+    "complementarias": [],
+    "justificacion": "Arauna estaba dispuesto a entregar todo. David explicó su decisión de pagar antes de construir allí el altar.",
+    "revision": "pendiente",
+    "active": false
+  },
+  {
+    "id": "sala-002-019",
+    "tema": 219,
+    "tipo": "historia",
+    "testamento": "antiguo",
+    "libro": "1 Reyes",
+    "dificultad": "facil",
+    "etiquetas": [
+      "templo",
+      "construcción"
+    ],
+    "disciplina": "Contexto cultural",
+    "pregunta": "¿Por qué no se oían martillos ni herramientas de hierro al levantar el templo de Salomón?",
+    "opciones": [
+      "Los obreros usaban bloques de adobe",
+      "Se usaban moldes de madera para los muros",
+      "Las piezas se ajustaban durante la noche",
+      "Las piedras llegaban ya preparadas"
+    ],
+    "correcta": 3,
+    "referencia": "1 Reyes 6:7",
+    "complementarias": [],
+    "justificacion": "La preparación de las piedras se hacía antes de llevarlas a la obra. Allí se colocaban las piezas ya labradas.",
+    "revision": "pendiente",
+    "active": false
+  },
+  {
+    "id": "sala-002-020",
+    "tema": 220,
+    "tipo": "historia",
+    "testamento": "antiguo",
+    "libro": "1 Reyes",
+    "dificultad": "facil",
+    "etiquetas": [
+      "comercio",
+      "navegación"
+    ],
+    "disciplina": "Contexto cultural",
+    "pregunta": "¿Qué ayuda aportó Hiram a las expediciones marítimas que Salomón organizó desde Ezión-geber?",
+    "opciones": [
+      "Guardias para las caravanas del desierto",
+      "Marineros experimentados para la flota",
+      "Mercaderes para vender trigo en Egipto",
+      "Canteros para ampliar los muelles del puerto"
+    ],
+    "correcta": 1,
+    "referencia": "1 Reyes 9:26-28",
+    "complementarias": [],
+    "justificacion": "Los marineros de Hiram navegaron junto a los siervos de Salomón. La expedición regresó de Ofir con oro.",
+    "revision": "pendiente",
+    "active": false
+  },
+  {
+    "id": "sala-002-021",
+    "tema": 221,
+    "tipo": "historia",
+    "testamento": "antiguo",
+    "libro": "1 Reyes",
+    "dificultad": "facil",
+    "etiquetas": [
+      "reino del norte",
+      "ciudades"
+    ],
+    "disciplina": "Geografía bíblica",
+    "pregunta": "¿Qué ciudad fundó Omri en la colina que compró a Semer para el reino del norte?",
+    "opciones": [
+      "Tirsa",
+      "Samaria",
+      "Siquem",
+      "Betel"
+    ],
+    "correcta": 1,
+    "referencia": "1 Reyes 16:23-24",
+    "complementarias": [],
+    "justificacion": "Omri había reinado en Tirsa. La nueva ciudad tomó su nombre de Semer, el antiguo dueño de la colina.",
+    "revision": "pendiente",
+    "active": false
+  },
+  {
+    "id": "sala-002-022",
+    "tema": 222,
+    "tipo": "historia",
+    "testamento": "antiguo",
+    "libro": "1 Reyes",
+    "dificultad": "facil",
+    "etiquetas": [
+      "Acab",
+      "Ramot de Galaad"
+    ],
+    "disciplina": "Contexto histórico",
+    "pregunta": "El rey de Israel entró disfrazado en la batalla de Ramot de Galaad. ¿Cómo recibió la herida que le costó la vida?",
+    "opciones": [
+      "Un capitán lo reconoció y lo hirió con su lanza",
+      "Cayó de su carro cuando intentaba cruzar el río",
+      "Una flecha lo alcanzó entre las piezas de la armadura",
+      "Sus guardias lo confundieron con un soldado enemigo"
+    ],
+    "correcta": 2,
+    "referencia": "1 Reyes 22:29-35",
+    "complementarias": [],
+    "justificacion": "Los capitanes buscaban al rey, pero lo hirió un arquero que disparó sin apuntar a nadie en particular. Murió esa tarde.",
+    "revision": "pendiente",
+    "active": false
+  },
+  {
+    "id": "sala-002-023",
+    "tema": 223,
+    "tipo": "historia",
+    "testamento": "antiguo",
+    "libro": "2 Reyes",
+    "dificultad": "facil",
+    "etiquetas": [
+      "Moab",
+      "estrategia"
+    ],
+    "disciplina": "Contexto histórico",
+    "pregunta": "Al amanecer, los moabitas creyeron que los ejércitos aliados se habían atacado entre sí. ¿Qué confundieron con sangre?",
+    "opciones": [
+      "El polvo que levantaban los carros",
+      "El color de los escudos de los soldados",
+      "El agua enrojecida por el sol",
+      "Las manchas de barro en las tiendas"
+    ],
+    "correcta": 2,
+    "referencia": "2 Reyes 3:16-23",
+    "complementarias": [
+      "2 Reyes 3:24"
+    ],
+    "justificacion": "Los rayos del sol daban al agua un tono rojizo. Los moabitas se acercaron en busca de botín y encontraron al ejército en pie.",
+    "revision": "pendiente",
+    "active": false
+  },
+  {
+    "id": "sala-002-024",
+    "tema": 224,
+    "tipo": "historia",
+    "testamento": "antiguo",
+    "libro": "2 Reyes",
+    "dificultad": "facil",
+    "etiquetas": [
+      "Jordán",
+      "profetas"
+    ],
+    "disciplina": "Historia bíblica",
+    "pregunta": "¿Por qué los discípulos de los profetas fueron a cortar madera junto al Jordán en tiempos de Eliseo?",
+    "opciones": [
+      "Necesitaban un lugar más amplio para vivir",
+      "Querían reparar el puente que cruzaba el río",
+      "Preparaban una defensa contra los sirios",
+      "Iban a reconstruir las puertas de la ciudad"
+    ],
+    "correcta": 0,
+    "referencia": "2 Reyes 6:1-7",
+    "complementarias": [],
+    "justificacion": "La comunidad ya no cabía en su alojamiento. Mientras preparaban las vigas para el nuevo edificio, un hacha cayó al agua.",
+    "revision": "pendiente",
+    "active": false
+  },
+  {
+    "id": "sala-002-025",
+    "tema": 225,
+    "tipo": "historia",
+    "testamento": "antiguo",
+    "libro": "2 Reyes",
+    "dificultad": "facil",
+    "etiquetas": [
+      "Joás",
+      "templo"
+    ],
+    "disciplina": "Contexto cultural",
+    "pregunta": "Durante el reinado de Joás, ¿a qué se destinó el dinero que se recogía en el cofre junto al altar?",
+    "opciones": [
+      "A reparar los daños del templo",
+      "A pagar el tributo al rey de Siria",
+      "A comprar tierras para los levitas",
+      "A financiar la guardia del palacio"
+    ],
+    "correcta": 0,
+    "referencia": "2 Reyes 12:9-12",
+    "complementarias": [],
+    "justificacion": "El dinero se entregaba a los encargados de la obra. Con él se pagaba a los trabajadores y se compraban piedra y madera.",
+    "revision": "pendiente",
+    "active": false
+  },
+  {
+    "id": "sala-002-026",
+    "tema": 226,
+    "tipo": "historia",
+    "testamento": "antiguo",
+    "libro": "2 Reyes",
+    "dificultad": "facil",
+    "etiquetas": [
+      "Babilonia",
+      "exilio"
+    ],
+    "disciplina": "Contexto histórico",
+    "pregunta": "Cuando Joaquín se entregó a Nabucodonosor, ¿qué pasó con muchos de los artesanos y herreros de Jerusalén?",
+    "opciones": [
+      "Se refugiaron en el desierto de Judá",
+      "Quedaron a cargo de la defensa de la ciudad",
+      "Pasaron a trabajar en las canteras de Egipto",
+      "Fueron deportados a Babilonia"
+    ],
+    "correcta": 3,
+    "referencia": "2 Reyes 24:10-16",
+    "complementarias": [],
+    "justificacion": "Junto con el rey y los jefes salieron guerreros y trabajadores especializados. El destierro afectó a varios sectores de Judá.",
+    "revision": "pendiente",
+    "active": false
+  },
+  {
+    "id": "sala-002-027",
+    "tema": 227,
+    "tipo": "historia",
+    "testamento": "antiguo",
+    "libro": "1 Crónicas",
+    "dificultad": "facil",
+    "etiquetas": [
+      "levitas",
+      "oficios"
+    ],
+    "disciplina": "Contexto cultural",
+    "pregunta": "¿Por qué vivían cerca de la casa de Dios los porteros que menciona 1 Crónicas 9?",
+    "opciones": [
+      "Enseñaban la ley a los peregrinos al amanecer",
+      "Administraban las tierras de las familias vecinas",
+      "Recibían las causas que debía juzgar el rey",
+      "La vigilaban y abrían sus puertas cada mañana"
+    ],
+    "correcta": 3,
+    "referencia": "1 Crónicas 9:26-28",
+    "complementarias": [],
+    "justificacion": "Los porteros tenían a su cargo la seguridad del recinto. La cercanía les permitía cumplir la tarea diaria de abrirlo.",
+    "revision": "pendiente",
+    "active": false
+  },
+  {
+    "id": "sala-002-028",
+    "tema": 228,
+    "tipo": "historia",
+    "testamento": "antiguo",
+    "libro": "1 Crónicas",
+    "dificultad": "facil",
+    "etiquetas": [
+      "arca",
+      "levitas"
+    ],
+    "disciplina": "Contexto cultural",
+    "pregunta": "Después del primer intento fallido, ¿cómo transportaron los levitas el arca a la ciudad de David?",
+    "opciones": [
+      "En un carro tirado por bueyes",
+      "Sobre dos animales de carga",
+      "En un trineo arrastrado con cuerdas",
+      "Sobre los hombros, con varas"
+    ],
+    "correcta": 3,
+    "referencia": "1 Crónicas 15:11-15",
+    "complementarias": [
+      "1 Crónicas 13:7-10",
+      "Éxodo 25:13-15"
+    ],
+    "justificacion": "En el primer viaje habían usado un carro. Esta vez los levitas llevaron el arca con varas, conforme a la instrucción de Moisés.",
+    "revision": "pendiente",
+    "active": false
+  },
+  {
+    "id": "sala-002-029",
+    "tema": 229,
+    "tipo": "historia",
+    "testamento": "antiguo",
+    "libro": "1 Crónicas",
+    "dificultad": "facil",
+    "etiquetas": [
+      "templo",
+      "sucesión"
+    ],
+    "disciplina": "Historia bíblica",
+    "pregunta": "¿Qué entregó David a Salomón para que supiera cómo debían distribuirse los espacios del templo?",
+    "opciones": [
+      "El inventario de los tesoros del palacio",
+      "La lista de familias que darían ofrendas",
+      "Los planos del edificio y sus patios",
+      "El registro de las ciudades de los levitas"
+    ],
+    "correcta": 2,
+    "referencia": "1 Crónicas 28:11-13",
+    "complementarias": [],
+    "justificacion": "David describió el pórtico, las salas y los patios. Salomón recibió un proyecto detallado para la construcción.",
+    "revision": "pendiente",
+    "active": false
+  },
+  {
+    "id": "sala-002-030",
+    "tema": 230,
+    "tipo": "historia",
+    "testamento": "antiguo",
+    "libro": "2 Crónicas",
+    "dificultad": "facil",
+    "etiquetas": [
+      "Judá",
+      "defensa"
+    ],
+    "disciplina": "Contexto histórico",
+    "pregunta": "¿Cómo aprovechó el rey Asa los años de paz para proteger las ciudades de Judá?",
+    "opciones": [
+      "Las fortificó con murallas y torres",
+      "Trasladó a los vecinos a Jerusalén",
+      "Puso guarniciones en los puertos de Tiro",
+      "Cerró los caminos de acceso a la capital"
+    ],
+    "correcta": 0,
+    "referencia": "2 Crónicas 14:5-7",
+    "complementarias": [],
+    "justificacion": "Asa propuso construir defensas mientras la tierra estaba tranquila. El pueblo pudo completar las obras en ese período.",
+    "revision": "pendiente",
+    "active": false
+  },
+  {
+    "id": "sala-002-031",
+    "tema": 231,
+    "tipo": "historia",
+    "testamento": "antiguo",
+    "libro": "2 Crónicas",
+    "dificultad": "facil",
+    "etiquetas": [
+      "Judá",
+      "educación"
+    ],
+    "disciplina": "Contexto cultural",
+    "pregunta": "¿Para qué recorrieron las ciudades de Judá los funcionarios, levitas y sacerdotes enviados por Josafat?",
+    "opciones": [
+      "Para reclutar soldados en las aldeas",
+      "Para enseñar al pueblo el libro de la ley",
+      "Para registrar las propiedades del rey",
+      "Para cobrar el tributo de los comerciantes"
+    ],
+    "correcta": 1,
+    "referencia": "2 Crónicas 17:7-9",
+    "complementarias": [],
+    "justificacion": "Los enviados llevaban consigo el libro de la ley. El recorrido permitió enseñar a los habitantes de distintas ciudades.",
+    "revision": "pendiente",
+    "active": false
+  },
+  {
+    "id": "sala-002-032",
+    "tema": 232,
+    "tipo": "historia",
+    "testamento": "antiguo",
+    "libro": "2 Crónicas",
+    "dificultad": "facil",
+    "etiquetas": [
+      "Asiria",
+      "asedio"
+    ],
+    "disciplina": "Geografía bíblica",
+    "pregunta": "Ante el avance de Senaquerib, ¿por qué mandó Ezequías tapar las fuentes de agua que quedaban fuera de Jerusalén?",
+    "opciones": [
+      "Para evitar que el agua dañara los muros de la ciudad",
+      "Para inundar los caminos por donde vendrían los carros",
+      "Para que el ejército asirio no tuviera agua abundante",
+      "Para reservar las fuentes para la próxima siembra"
+    ],
+    "correcta": 2,
+    "referencia": "2 Crónicas 32:2-4",
+    "complementarias": [],
+    "justificacion": "El acceso al agua era decisivo para un ejército que acampaba junto a la ciudad. Los habitantes ayudaron a cerrar las fuentes.",
+    "revision": "pendiente",
+    "active": false
+  },
+  {
+    "id": "sala-002-033",
+    "tema": 233,
+    "tipo": "historia",
+    "testamento": "antiguo",
+    "libro": "Esdras",
+    "dificultad": "facil",
+    "etiquetas": [
+      "Persia",
+      "Jerusalén"
+    ],
+    "disciplina": "Contexto histórico",
+    "pregunta": "¿Cómo lograron los funcionarios de la región detener las obras en Jerusalén tras recibir la carta de Artajerjes?",
+    "opciones": [
+      "Convencieron a los obreros de irse a otra ciudad",
+      "Compraron los terrenos destinados a las obras",
+      "Desviaron los suministros a la capital de Persia",
+      "Hicieron cumplir la orden del rey por la fuerza"
+    ],
+    "correcta": 3,
+    "referencia": "Esdras 4:21-23",
+    "complementarias": [],
+    "justificacion": "La carta prohibía seguir edificando la ciudad hasta nueva orden. Los funcionarios fueron a Jerusalén para imponer la decisión.",
+    "revision": "pendiente",
+    "active": false
+  },
+  {
+    "id": "sala-002-034",
+    "tema": 234,
+    "tipo": "historia",
+    "testamento": "antiguo",
+    "libro": "Esdras",
+    "dificultad": "facil",
+    "etiquetas": [
+      "Persia",
+      "retorno"
+    ],
+    "disciplina": "Contexto histórico",
+    "pregunta": "Según la carta de Artajerjes, ¿quiénes podían acompañar a Esdras a Jerusalén?",
+    "opciones": [
+      "Solo los sacerdotes que servían en la corte",
+      "Los israelitas del reino que quisieran ir",
+      "Solo las familias que ya poseían una casa en Judá",
+      "Los soldados que acababan su servicio en Persia"
+    ],
+    "correcta": 1,
+    "referencia": "Esdras 7:11-14",
+    "complementarias": [],
+    "justificacion": "La autorización incluía al pueblo de Israel, a sacerdotes y a levitas. El viaje dependía de la voluntad de cada uno.",
+    "revision": "pendiente",
+    "active": false
+  },
+  {
+    "id": "sala-002-035",
+    "tema": 235,
+    "tipo": "historia",
+    "testamento": "antiguo",
+    "libro": "Nehemías",
+    "dificultad": "facil",
+    "etiquetas": [
+      "Jerusalén",
+      "población"
+    ],
+    "disciplina": "Contexto histórico",
+    "pregunta": "Una vez reconstruida la muralla, ¿qué problema encontró Nehemías al observar el interior de Jerusalén?",
+    "opciones": [
+      "El mercado ocupaba todos los espacios de las viviendas",
+      "Los recién llegados no cabían dentro de los muros",
+      "Había pocos habitantes y faltaban casas por reconstruir",
+      "Los almacenes del templo estaban lejos de las puertas"
+    ],
+    "correcta": 2,
+    "referencia": "Nehemías 7:1-5",
+    "complementarias": [],
+    "justificacion": "La ciudad era grande para tan pocos vecinos. Nehemías convocó a la comunidad y buscó el registro de los primeros repatriados.",
+    "revision": "pendiente",
+    "active": false
+  },
+  {
+    "id": "sala-002-036",
+    "tema": 236,
+    "tipo": "historia",
+    "testamento": "antiguo",
+    "libro": "Nehemías",
+    "dificultad": "facil",
+    "etiquetas": [
+      "Jerusalén",
+      "repoblación"
+    ],
+    "disciplina": "Contexto cultural",
+    "pregunta": "Aparte de los dirigentes y los voluntarios, ¿cómo se eligió a quienes se mudarían a Jerusalén en tiempos de Nehemías?",
+    "opciones": [
+      "Por orden de llegada a Judá",
+      "Según las tierras de cada familia",
+      "Por sorteo, uno de cada diez",
+      "Según la edad del hijo mayor"
+    ],
+    "correcta": 2,
+    "referencia": "Nehemías 11:1-2",
+    "complementarias": [
+      "Nehemías 7:4"
+    ],
+    "justificacion": "El sorteo llevó a una décima parte del pueblo a la ciudad. Los otros nueve de cada diez siguieron en sus poblaciones.",
+    "revision": "pendiente",
+    "active": false
+  },
+  {
+    "id": "sala-002-037",
+    "tema": 237,
+    "tipo": "historia",
+    "testamento": "antiguo",
+    "libro": "Ester",
+    "dificultad": "facil",
+    "etiquetas": [
+      "Persia",
+      "persecución"
+    ],
+    "disciplina": "Contexto histórico",
+    "pregunta": "Amán se enfureció porque Mardoqueo no se inclinaba ante él. ¿Contra quiénes decidió actuar al saber a qué pueblo pertenecía?",
+    "opciones": [
+      "Contra los funcionarios de la puerta del rey",
+      "Contra los consejeros que defendían a Ester",
+      "Contra los habitantes de la ciudad de Susa",
+      "Contra todos los judíos del reino"
+    ],
+    "correcta": 3,
+    "referencia": "Ester 3:5-6",
+    "complementarias": [],
+    "justificacion": "Lo que comenzó con la negativa de un hombre se convirtió en una amenaza para toda la población judía del imperio.",
+    "revision": "pendiente",
+    "active": false
+  },
+  {
+    "id": "sala-002-038",
+    "tema": 238,
+    "tipo": "historia",
+    "testamento": "antiguo",
+    "libro": "Ester",
+    "dificultad": "facil",
+    "etiquetas": [
+      "Persia",
+      "decretos"
+    ],
+    "disciplina": "Contexto cultural",
+    "pregunta": "¿Qué autorizaba a hacer a los judíos el nuevo decreto que Mardoqueo envió en nombre del rey?",
+    "opciones": [
+      "Trasladarse a la capital bajo escolta real",
+      "Reunirse y defenderse de los ataques",
+      "Abandonar el imperio y regresar a Judá",
+      "Suspender el pago de impuestos ese año"
+    ],
+    "correcta": 1,
+    "referencia": "Ester 8:8-11",
+    "complementarias": [],
+    "justificacion": "Un escrito sellado por el rey no podía revocarse. El nuevo decreto dio a las comunidades judías el derecho a defenderse.",
+    "revision": "pendiente",
+    "active": false
+  },
+  {
+    "id": "sala-002-039",
+    "tema": 239,
+    "tipo": "historia",
+    "testamento": "antiguo",
+    "libro": "Isaías",
+    "dificultad": "facil",
+    "etiquetas": [
+      "Asiria",
+      "lenguas"
+    ],
+    "disciplina": "Contexto cultural",
+    "pregunta": "¿Por qué los enviados de Ezequías pidieron al portavoz asirio que hablara en arameo durante el asedio?",
+    "opciones": [
+      "Para que los sacerdotes pudieran copiar sus palabras",
+      "Para que la gente en la muralla no entendiera el mensaje",
+      "Porque los enviados no entendían la lengua de Judá",
+      "Porque el rey de Asiria exigía negociar en ese idioma"
+    ],
+    "correcta": 1,
+    "referencia": "Isaías 36:11-13",
+    "complementarias": [
+      "2 Reyes 18:26-28"
+    ],
+    "justificacion": "Los funcionarios entendían el arameo. El portavoz prefirió hablar en la lengua de Judá para llegar a quienes estaban en el muro.",
+    "revision": "pendiente",
+    "active": false
+  },
+  {
+    "id": "sala-002-040",
+    "tema": 240,
+    "tipo": "historia",
+    "testamento": "antiguo",
+    "libro": "Jeremías",
+    "dificultad": "facil",
+    "etiquetas": [
+      "Babilonia",
+      "exilio"
+    ],
+    "disciplina": "Contexto histórico",
+    "pregunta": "¿Qué debían hacer los desterrados en Babilonia para sostener su vida diaria, según la carta de Jeremías?",
+    "opciones": [
+      "Vender sus herramientas y preparar la partida",
+      "Construir casas y cultivar huertos",
+      "Vivir en tiendas fuera de las ciudades",
+      "Esperar los envíos de alimentos desde Judá"
+    ],
+    "correcta": 1,
+    "referencia": "Jeremías 29:4-7",
+    "complementarias": [],
+    "justificacion": "La carta invitaba a organizar la vida familiar y a buscar el bienestar de la ciudad donde vivían durante el exilio.",
+    "revision": "pendiente",
+    "active": false
+  },
+  {
+    "id": "sala-002-041",
+    "tema": 241,
+    "tipo": "historia",
+    "testamento": "antiguo",
+    "libro": "Jeremías",
+    "dificultad": "facil",
+    "etiquetas": [
+      "Jerusalén",
+      "conquista"
+    ],
+    "disciplina": "Contexto histórico",
+    "pregunta": "Al tomar Jerusalén, ¿qué orden dio Nabucodonosor a su capitán de la guardia respecto a Jeremías?",
+    "opciones": [
+      "Que lo trasladara como prisionero a la corte real",
+      "Que lo mantuviera vigilado en el patio de la cárcel",
+      "Que lo enviara como mensajero a las ciudades de Egipto",
+      "Que cuidara del profeta y atendiera sus peticiones"
+    ],
+    "correcta": 3,
+    "referencia": "Jeremías 39:11-14",
+    "complementarias": [],
+    "justificacion": "Los oficiales sacaron a Jeremías del patio de la cárcel y lo confiaron a Gedalías. El profeta pudo vivir entre el pueblo.",
+    "revision": "pendiente",
+    "active": false
+  },
+  {
+    "id": "sala-002-042",
+    "tema": 242,
+    "tipo": "historia",
+    "testamento": "antiguo",
+    "libro": "Lamentaciones",
+    "dificultad": "facil",
+    "etiquetas": [
+      "Jerusalén",
+      "fiestas"
+    ],
+    "disciplina": "Géneros literarios",
+    "pregunta": "En el primer poema de Lamentaciones, ¿por qué se describe a los caminos de Sion como si estuvieran de luto?",
+    "opciones": [
+      "Ya no llegaban peregrinos para las fiestas",
+      "El rey había cerrado el paso a los mercaderes",
+      "Las lluvias habían destruido los puentes",
+      "Los viajeros preferían la ruta de la costa"
+    ],
+    "correcta": 0,
+    "referencia": "Lamentaciones 1:1-4",
+    "complementarias": [],
+    "justificacion": "El poeta describe la soledad de la ciudad mediante sus caminos vacíos. El destierro había interrumpido las celebraciones.",
+    "revision": "pendiente",
+    "active": false
+  },
+  {
+    "id": "sala-002-043",
+    "tema": 243,
+    "tipo": "historia",
+    "testamento": "antiguo",
+    "libro": "Ezequiel",
+    "dificultad": "facil",
+    "etiquetas": [
+      "exilio",
+      "acciones simbólicas"
+    ],
+    "disciplina": "Géneros literarios",
+    "pregunta": "Ezequiel preparó su equipaje y abrió un hueco en la pared ante sus vecinos. ¿Qué suceso representaba con esa salida?",
+    "opciones": [
+      "El regreso de los deportados",
+      "La marcha forzada al destierro",
+      "La llegada de peregrinos a una fiesta",
+      "La mudanza al nuevo templo"
+    ],
+    "correcta": 1,
+    "referencia": "Ezequiel 12:3-7",
+    "complementarias": [
+      "Ezequiel 12:9-12"
+    ],
+    "justificacion": "Ezequiel cargó el equipaje al anochecer. Luego explicó que sus actos anticipaban la salida de los habitantes de Jerusalén.",
+    "revision": "pendiente",
+    "active": false
+  },
+  {
+    "id": "sala-002-044",
+    "tema": 244,
+    "tipo": "historia",
+    "testamento": "antiguo",
+    "libro": "Daniel",
+    "dificultad": "facil",
+    "etiquetas": [
+      "Babilonia",
+      "culto real"
+    ],
+    "disciplina": "Contexto cultural",
+    "pregunta": "Durante la dedicación de la estatua de oro de Nabucodonosor, ¿qué señal indicaba que todos debían postrarse?",
+    "opciones": [
+      "El sonido de los instrumentos musicales",
+      "La entrada del rey con los gobernadores",
+      "El encendido del horno junto a la estatua",
+      "La llegada de los sacerdotes a la llanura"
+    ],
+    "correcta": 0,
+    "referencia": "Daniel 3:1-7",
+    "complementarias": [],
+    "justificacion": "El pregonero anunció la señal a pueblos de distintas lenguas. Al comenzar la música, todos debían adorar la imagen.",
+    "revision": "pendiente",
+    "active": false
+  },
+  {
+    "id": "sala-002-045",
+    "tema": 245,
+    "tipo": "historia",
+    "testamento": "antiguo",
+    "libro": "Daniel",
+    "dificultad": "facil",
+    "etiquetas": [
+      "Daniel",
+      "corte real"
+    ],
+    "disciplina": "Historia bíblica",
+    "pregunta": "Al amanecer, ¿qué hizo el rey después de pasar en vela la noche en que Daniel estuvo entre los leones?",
+    "opciones": [
+      "Reunió a los gobernadores para cambiar la ley",
+      "Mandó a los guardias a buscar a los acusadores",
+      "Corrió al foso y llamó a Daniel",
+      "Envió una carta a los habitantes del reino"
+    ],
+    "correcta": 2,
+    "referencia": "Daniel 6:18-23",
+    "complementarias": [],
+    "justificacion": "El rey quería saber si Dios había librado a Daniel. Al escuchar su respuesta, ordenó que lo sacaran del foso.",
+    "revision": "pendiente",
+    "active": false
+  },
+  {
+    "id": "sala-002-046",
+    "tema": 246,
+    "tipo": "historia",
+    "testamento": "antiguo",
+    "libro": "Abdías",
+    "dificultad": "facil",
+    "etiquetas": [
+      "Edom",
+      "Jerusalén"
+    ],
+    "disciplina": "Contexto histórico",
+    "pregunta": "Cuando extranjeros entraron en Jerusalén, ¿qué conducta hacia los fugitivos de Judá denuncia Abdías en su mensaje a Edom?",
+    "opciones": [
+      "Cerrarles el paso y entregar a los sobrevivientes",
+      "Cobrarles por el agua que bebían en el camino",
+      "Obligarlos a construir fortalezas en la frontera",
+      "Reclutarlos para defender las ciudades de Edom"
+    ],
+    "correcta": 0,
+    "referencia": "Abdías 1:10-14",
+    "complementarias": [
+      "Abdías 1:1"
+    ],
+    "justificacion": "Abdías llama a Jacob hermano de Edom. Por eso denuncia que Edom acechara en los cruces a quienes huían de Jerusalén.",
+    "revision": "pendiente",
+    "active": false
+  },
+  {
+    "id": "sala-002-047",
+    "tema": 247,
+    "tipo": "historia",
+    "testamento": "antiguo",
+    "libro": "Nahúm",
+    "dificultad": "facil",
+    "etiquetas": [
+      "Egipto",
+      "cautiverio"
+    ],
+    "disciplina": "Contexto histórico",
+    "pregunta": "Nahúm recuerda a No-amón, ciudad rodeada de agua y con poderosos aliados. ¿Qué le ocurrió a pesar de esas ventajas?",
+    "opciones": [
+      "Sus habitantes fueron llevados al destierro",
+      "Se convirtió en la nueva capital de Asiria",
+      "Sus aliados la trasladaron a la costa",
+      "Sus defensores consiguieron levantar el sitio"
+    ],
+    "correcta": 0,
+    "referencia": "Nahúm 3:8-10",
+    "complementarias": [
+      "Nahúm 1:1"
+    ],
+    "justificacion": "El profeta recuerda a Nínive el destino de otra ciudad bien protegida. Sus defensas naturales y sus aliados no la salvaron.",
+    "revision": "pendiente",
+    "active": false
+  },
+  {
+    "id": "sala-002-048",
+    "tema": 248,
+    "tipo": "historia",
+    "testamento": "antiguo",
+    "libro": "Sofonías",
+    "dificultad": "facil",
+    "etiquetas": [
+      "Asiria",
+      "Nínive"
+    ],
+    "disciplina": "Contexto histórico",
+    "pregunta": "¿Qué cambio anuncia Sofonías para Nínive, la ciudad que se creía segura por encima de todas las demás?",
+    "opciones": [
+      "Quedaría desierta y en ella descansarían rebaños",
+      "Recibiría a los sobrevivientes de las ciudades vecinas",
+      "Se convertiría en un puerto para el comercio de Judá",
+      "Sus gobernantes dividirían la ciudad entre dos reinos"
+    ],
+    "correcta": 0,
+    "referencia": "Sofonías 2:13-15",
+    "complementarias": [],
+    "justificacion": "El anuncio contrapone la antigua confianza de la ciudad asiria con la imagen de animales que descansan entre sus ruinas.",
+    "revision": "pendiente",
+    "active": false
+  },
+  {
+    "id": "sala-002-049",
+    "tema": 249,
+    "tipo": "historia",
+    "testamento": "antiguo",
+    "libro": "Esdras",
+    "dificultad": "media",
+    "etiquetas": [
+      "Persia",
+      "archivos"
+    ],
+    "disciplina": "Contexto histórico",
+    "pregunta": "¿Por qué el hallazgo de un documento de Ciro fue decisivo cuando los funcionarios preguntaron quién autorizó reconstruir el templo?",
+    "opciones": [
+      "Probaba que los repatriados habían comprado la ciudad",
+      "Demostraba que Darío había iniciado la obra antes de Ciro",
+      "Permitía cobrar a los sacerdotes por las obras del palacio",
+      "Confirmaba el permiso real y el origen de los fondos"
+    ],
+    "correcta": 3,
+    "referencia": "Esdras 6:1-5",
+    "complementarias": [
+      "Esdras 5:13-17",
+      "Esdras 6:6-8"
+    ],
+    "justificacion": "El registro confirmó la versión de los ancianos. Darío ordenó respetar la obra y cubrir sus gastos con los tributos de la región.",
+    "revision": "pendiente",
+    "active": false
+  },
+  {
+    "id": "sala-002-050",
+    "tema": 250,
+    "tipo": "historia",
+    "testamento": "antiguo",
+    "libro": "Jeremías",
+    "dificultad": "media",
+    "etiquetas": [
+      "Babilonia",
+      "monarquía"
+    ],
+    "disciplina": "Intertextualidad",
+    "pregunta": "Al comparar la deportación de Joaquín con el final de Jeremías, ¿qué cambió para el rey de Judá y qué permaneció igual?",
+    "opciones": [
+      "Recobró la libertad, pero siguió viviendo en Babilonia",
+      "Volvió a Jerusalén, pero dependía del alimento de Babilonia",
+      "Recuperó su trono, pero gobernaba bajo vigilancia extranjera",
+      "Permaneció preso, pero pudo volver a vestir como rey"
+    ],
+    "correcta": 0,
+    "referencia": "Jeremías 52:31-34",
+    "complementarias": [
+      "2 Reyes 24:12-16"
+    ],
+    "justificacion": "Joaquín dejó la prisión y recibió una ración real. Ese favor personal todavía no significaba la restauración del reino de Judá.",
+    "revision": "pendiente",
+    "active": false
+  }
+]

@@ -1,0 +1,1330 @@
+[
+    {
+        "id": "sala-003-001",
+        "tema": 251,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Génesis",
+        "dificultad": "media",
+        "etiquetas": [
+            "Babel",
+            "dispersión"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "¿Qué resultado de construir Babel fue precisamente lo que sus constructores querían evitar?",
+        "opciones": [
+            "La división de los campos por sorteo",
+            "La pérdida de los rebaños",
+            "El abandono del uso del ladrillo",
+            "La dispersión de la comunidad"
+        ],
+        "correcta": 3,
+        "referencia": "Génesis 11:1-9",
+        "complementarias": [],
+        "justificacion": "Querían permanecer juntos. Al dejar de entenderse, suspendieron la obra y se esparcieron por distintas regiones.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-003-002",
+        "tema": 252,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Génesis",
+        "dificultad": "media",
+        "etiquetas": [
+            "Canaán",
+            "promesa"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Cómo explica el anuncio a Abram que sus descendientes tardarían en ocupar la tierra prometida?",
+        "opciones": [
+            "La tierra seguiría deshabitada hasta la cuarta generación",
+            "Los egipcios debían construir las ciudades de Canaán",
+            "La familia debía adquirir primero los campos de Hebrón",
+            "La maldad de los amorreos aún no había llegado a su límite"
+        ],
+        "correcta": 3,
+        "referencia": "Génesis 15:13-16",
+        "complementarias": [],
+        "justificacion": "El anuncio enlaza dos historias. Mientras la familia vive en tierra ajena, el juicio sobre los amorreos queda aplazado.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-003-003",
+        "tema": 253,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Génesis",
+        "dificultad": "media",
+        "etiquetas": [
+            "Gerar",
+            "parentesco"
+        ],
+        "disciplina": "Contexto cultural",
+        "pregunta": "¿Por qué llamar hermana a Sara podía inducir a error a Abimelec aunque Abraham alegara un parentesco real?",
+        "opciones": [
+            "Daba a entender que procedían de Gerar",
+            "Ocultaba que ella era hija de Lot",
+            "Ocultaba que también era su esposa",
+            "Daba a entender que tenían la misma madre"
+        ],
+        "correcta": 2,
+        "referencia": "Génesis 20:9-13",
+        "complementarias": [],
+        "justificacion": "Abraham menciona un padre común. Al omitir el matrimonio, hizo que el rey actuara sin conocer un dato decisivo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-003-004",
+        "tema": 254,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Génesis",
+        "dificultad": "media",
+        "etiquetas": [
+            "Hebrón",
+            "propiedad"
+        ],
+        "disciplina": "Contexto cultural",
+        "pregunta": "¿Qué diferencia hay entre la oferta inicial de los hijos de Het y el acuerdo final de Abraham con Efrón?",
+        "opciones": [
+            "Del permiso para usar una tumba se pasó a comprar un terreno",
+            "De recibir una parcela se pasó a compartirla con Lot",
+            "De comprar toda la ciudad se pasó a arrendar una cueva",
+            "De pagar por la tierra se pasó a recibirla como herencia"
+        ],
+        "correcta": 0,
+        "referencia": "Génesis 23:6-11",
+        "complementarias": [
+            "Génesis 23:16-20"
+        ],
+        "justificacion": "Al principio podía escoger un sepulcro ajeno. El pago ante testigos le dio propiedad sobre el campo y la cueva.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-003-005",
+        "tema": 255,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Génesis",
+        "dificultad": "media",
+        "etiquetas": [
+            "matrimonio",
+            "migración"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué debía evitar el siervo de Abraham incluso si la mujer elegida se negaba a viajar a Canaán?",
+        "opciones": [
+            "Llevar a Isaac a la tierra de origen de Abraham",
+            "Permitir que la joven decidiera si emprendía el viaje",
+            "Regresar al campamento sin haber celebrado la boda",
+            "Hablar con la familia antes de entregar los regalos"
+        ],
+        "correcta": 0,
+        "referencia": "Génesis 24:2-8",
+        "complementarias": [],
+        "justificacion": "Abraham buscó esposa entre sus parientes, pero la promesa de la tierra orientó dónde debía vivir Isaac.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-003-006",
+        "tema": 256,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Génesis",
+        "dificultad": "media",
+        "etiquetas": [
+            "Jacob",
+            "Harán"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "¿Qué dos motivos explican el viaje de Jacob a casa de Labán según las palabras de sus padres?",
+        "opciones": [
+            "Evitar una hambruna y conseguir tierras para Esaú",
+            "Acompañar a Rebeca y traer a Labán a Canaán",
+            "Escapar de la ira de Esaú y buscar esposa entre parientes",
+            "Recuperar los rebaños de Isaac y saldar una deuda"
+        ],
+        "correcta": 2,
+        "referencia": "Génesis 27:41-45",
+        "complementarias": [
+            "Génesis 28:1-5"
+        ],
+        "justificacion": "Rebeca conocía el plan de Esaú contra su hermano. Isaac encargó a Jacob buscar esposa en la familia de su madre.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-003-007",
+        "tema": 257,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Génesis",
+        "dificultad": "media",
+        "etiquetas": [
+            "Galaad",
+            "pactos"
+        ],
+        "disciplina": "Contexto cultural",
+        "pregunta": "¿Qué compromiso territorial recordaba el montón de piedras entre Jacob y Labán?",
+        "opciones": [
+            "Jacob tendría que volver allí al final de cada cosecha",
+            "Ninguno lo cruzaría para atacar al otro",
+            "Los dos compartirían todos los pastos al oeste",
+            "Labán recibiría la mitad del ganado al cruzarlo"
+        ],
+        "correcta": 1,
+        "referencia": "Génesis 31:44-53",
+        "complementarias": [],
+        "justificacion": "La señal delimitaba una frontera de paz. El pacto especificaba la intención hostil al hablar de cruzar aquel lugar.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-003-008",
+        "tema": 258,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Génesis",
+        "dificultad": "media",
+        "etiquetas": [
+            "Tamar",
+            "justicia familiar"
+        ],
+        "disciplina": "Contexto cultural",
+        "pregunta": "¿Qué reconoció Judá al identificar los objetos que Tamar le envió cuando la acusaron?",
+        "opciones": [
+            "Que su hijo mayor había dejado un heredero en Canaán",
+            "Que Sela ya había tomado a Tamar por esposa",
+            "Que Tamar había robado bienes de la casa de su padre",
+            "Que él había incumplido su deber respecto a Sela"
+        ],
+        "correcta": 3,
+        "referencia": "Génesis 38:11-14",
+        "complementarias": [
+            "Génesis 38:24-26"
+        ],
+        "justificacion": "Judá había pedido a Tamar que esperara. Al reconocer sus prendas, admitió que no le había dado a Sela por esposo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-003-009",
+        "tema": 259,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Génesis",
+        "dificultad": "media",
+        "etiquetas": [
+            "José",
+            "memoria"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "Cuando José retuvo a uno de sus hermanos en Egipto, ¿cómo interpretaron ellos su angustia?",
+        "opciones": [
+            "La tomaron como castigo por vender el grano de su padre",
+            "La relacionaron con haber ignorado las súplicas de José",
+            "La explicaron por la negativa de Benjamín a acompañarlos",
+            "La atribuyeron a haber salido de Canaán sin permiso"
+        ],
+        "correcta": 1,
+        "referencia": "Génesis 42:21-24",
+        "complementarias": [
+            "Génesis 37:23-28"
+        ],
+        "justificacion": "Recordaron el dolor de su hermano. Como hablaban con José mediante un intérprete, ignoraban que él entendía su conversación.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-003-010",
+        "tema": 260,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Génesis",
+        "dificultad": "media",
+        "etiquetas": [
+            "Gosén",
+            "pastoreo"
+        ],
+        "disciplina": "Contexto cultural",
+        "pregunta": "¿Por qué José preparó a su familia para explicar al faraón que siempre habían criado ganado?",
+        "opciones": [
+            "El pastoreo daba acceso inmediato a la corte egipcia",
+            "Su oficio favorecía que se instalaran aparte en Gosén",
+            "Los pastores quedaban exentos de comprar alimentos",
+            "El faraón solo admitía pastores dispuestos a sembrar"
+        ],
+        "correcta": 1,
+        "referencia": "Génesis 46:31-34",
+        "complementarias": [
+            "Génesis 47:1-6"
+        ],
+        "justificacion": "José conocía el rechazo egipcio hacia los pastores. Presentar su oficio ayudó a conseguir una zona adecuada para el ganado.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-003-011",
+        "tema": 261,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Génesis",
+        "dificultad": "media",
+        "etiquetas": [
+            "Egipto",
+            "economía"
+        ],
+        "disciplina": "Cronología bíblica",
+        "pregunta": "Al agotarse el dinero durante la hambruna en Egipto, ¿en qué orden entregaron los habitantes sus bienes por alimento?",
+        "opciones": [
+            "Primero tierras y después plata",
+            "Primero tierras y después ganado",
+            "Primero casas y después herramientas",
+            "Primero ganado y después tierras"
+        ],
+        "correcta": 3,
+        "referencia": "Génesis 47:13-20",
+        "complementarias": [],
+        "justificacion": "José recibió animales cuando ya no había dinero. Al año siguiente, los egipcios ofrecieron sus campos al faraón.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-003-012",
+        "tema": 262,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Éxodo",
+        "dificultad": "media",
+        "etiquetas": [
+            "Egipto",
+            "demografía"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué efecto de los trabajos forzados contradijo el cálculo del nuevo rey de Egipto sobre Israel?",
+        "opciones": [
+            "Los hebreos dejaron de construir ciudades de almacenaje",
+            "La población siguió creciendo bajo la opresión",
+            "Los capataces se negaron a exigir más trabajo",
+            "Israel se unió a un invasor y abandonó el país"
+        ],
+        "correcta": 1,
+        "referencia": "Éxodo 1:8-14",
+        "complementarias": [],
+        "justificacion": "El rey veía el crecimiento de Israel como una amenaza. Cuanto más lo oprimían, más se multiplicaba el pueblo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-003-013",
+        "tema": 263,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Éxodo",
+        "dificultad": "media",
+        "etiquetas": [
+            "Moisés",
+            "exilio"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué descubrió Moisés al intentar separar a dos hebreos que discutían y por qué fue importante para su huida?",
+        "opciones": [
+            "El faraón había expulsado a su familia",
+            "El faraón lo había nombrado juez de los hebreos",
+            "La muerte del egipcio ya era conocida",
+            "Los madianitas controlaban la frontera"
+        ],
+        "correcta": 2,
+        "referencia": "Éxodo 2:11-15",
+        "complementarias": [],
+        "justificacion": "La pregunta de uno de los hombres reveló que el hecho ya se sabía. Cuando el faraón procuró matarlo, Moisés huyó a Madián.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-003-014",
+        "tema": 264,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Éxodo",
+        "dificultad": "media",
+        "etiquetas": [
+            "Egipto",
+            "capataces"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Por qué los responsables israelitas del trabajo reprocharon a Moisés y Aarón su intervención ante el faraón?",
+        "opciones": [
+            "Tendrían que pagar la salida del pueblo con su ganado",
+            "Habían perdido el derecho a hablar directamente con el rey",
+            "El faraón los obligó a buscar nuevos lugares de pastoreo",
+            "La audiencia agravó el trato que recibían de los egipcios"
+        ],
+        "correcta": 3,
+        "referencia": "Éxodo 5:14-21",
+        "complementarias": [],
+        "justificacion": "Los responsables fueron golpeados por incumplir la cuota. El faraón mantuvo la exigencia aun después de escuchar su queja.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-003-015",
+        "tema": 265,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Éxodo",
+        "dificultad": "media",
+        "etiquetas": [
+            "granizo",
+            "advertencia"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "Durante la plaga de granizo, ¿qué decisión explica que algunos siervos del faraón evitaran pérdidas en el campo?",
+        "opciones": [
+            "Hicieron entrar a sus trabajadores y animales bajo techo",
+            "Pidieron a Moisés que suspendiera la tormenta en sus fincas",
+            "Trasladaron sus cultivos a la región de Gosén",
+            "Enviaron a sus trabajadores a recoger toda la cosecha"
+        ],
+        "correcta": 0,
+        "referencia": "Éxodo 9:18-26",
+        "complementarias": [],
+        "justificacion": "La advertencia llegó antes del granizo. Algunos egipcios la tomaron en serio y otros dejaron a su gente a la intemperie.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-003-016",
+        "tema": 266,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Éxodo",
+        "dificultad": "media",
+        "etiquetas": [
+            "negociación",
+            "salida"
+        ],
+        "disciplina": "Cronología bíblica",
+        "pregunta": "¿En qué cambió la oferta del faraón entre la amenaza de langostas y la plaga de oscuridad?",
+        "opciones": [
+            "Luego aceptó que fueran los niños, pero retuvo el ganado",
+            "Luego permitió llevar el ganado, pero retuvo a los niños",
+            "Pasó de dejar salir a las familias a prohibir ir a los hombres",
+            "Pasó de permitir a todos salir a autorizar solo a los ancianos"
+        ],
+        "correcta": 0,
+        "referencia": "Éxodo 10:8-11",
+        "complementarias": [
+            "Éxodo 10:24-26"
+        ],
+        "justificacion": "Primero autorizó solo a los varones. Más tarde cedió sobre los niños, pero Moisés insistió en llevar animales para el culto.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-003-017",
+        "tema": 267,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Éxodo",
+        "dificultad": "media",
+        "etiquetas": [
+            "Pascua",
+            "memoria"
+        ],
+        "disciplina": "Contexto cultural",
+        "pregunta": "Según las instrucciones para la vida en Canaán, ¿qué debían explicar los padres cuando sus hijos preguntaran por la Pascua?",
+        "opciones": [
+            "Cómo se repartieron los campos al entrar en la tierra",
+            "Cómo recibió Moisés las tablas al subir al monte",
+            "Cómo se salvaron sus casas durante el juicio sobre Egipto",
+            "Cómo comenzó a caer el maná al salir al desierto"
+        ],
+        "correcta": 2,
+        "referencia": "Éxodo 12:24-27",
+        "complementarias": [],
+        "justificacion": "El rito daría pie a una conversación familiar. Los hijos conocerían la liberación de Egipto a través de la celebración.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-003-018",
+        "tema": 268,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Éxodo",
+        "dificultad": "media",
+        "etiquetas": [
+            "éxodo",
+            "persecución"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué pérdida lamentaron el faraón y sus funcionarios al reconsiderar la salida de Israel?",
+        "opciones": [
+            "Que ya no disponían del trabajo de los israelitas",
+            "Que Israel se había llevado los carros del ejército",
+            "Que sus ciudades quedaban sin soldados hebreos",
+            "Que habían cedido parte de Egipto a los filisteos"
+        ],
+        "correcta": 0,
+        "referencia": "Éxodo 14:5-9",
+        "complementarias": [],
+        "justificacion": "Los funcionarios lamentaron haber dejado ir a quienes los servían. A continuación el faraón movilizó sus carros.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-003-019",
+        "tema": 269,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Éxodo",
+        "dificultad": "media",
+        "etiquetas": [
+            "maná",
+            "descanso"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Por qué guardar maná hasta la mañana siguiente dio un resultado distinto el sexto día?",
+        "opciones": [
+            "Moisés había separado una porción para el santuario",
+            "La provisión doble permitía descansar el séptimo día",
+            "El pueblo había cambiado de campamento esa tarde",
+            "La recolección se hizo de noche en vez de al amanecer"
+        ],
+        "correcta": 1,
+        "referencia": "Éxodo 16:19-24",
+        "complementarias": [],
+        "justificacion": "En días ordinarios, las sobras se echaban a perder. La instrucción del sexto día anticipaba el descanso semanal.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-003-020",
+        "tema": 270,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Éxodo",
+        "dificultad": "media",
+        "etiquetas": [
+            "Sinaí",
+            "pacto"
+        ],
+        "disciplina": "Cronología bíblica",
+        "pregunta": "¿Qué ocurrió entre la lectura pública del libro del pacto y la aspersión de sangre sobre el pueblo?",
+        "opciones": [
+            "Los artesanos empezaron a preparar el santuario",
+            "Moisés recibió las tablas de piedra",
+            "Los ancianos subieron a comer en el monte",
+            "La comunidad se comprometió a obedecer lo leído"
+        ],
+        "correcta": 3,
+        "referencia": "Éxodo 24:3-8",
+        "complementarias": [],
+        "justificacion": "La lectura dio a conocer los términos del pacto. Después de la respuesta del pueblo, Moisés lo ratificó con sangre.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-003-021",
+        "tema": 271,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Éxodo",
+        "dificultad": "media",
+        "etiquetas": [
+            "Sinaí",
+            "campamento"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "Al bajar del monte, Josué creyó oír una batalla. ¿Qué escena aclaró el origen del ruido?",
+        "opciones": [
+            "La reunión de los jefes para repartir el maná",
+            "El regreso de los guerreros tras vencer a Amalec",
+            "La llegada de una caravana con regalos",
+            "La celebración con danzas alrededor del becerro"
+        ],
+        "correcta": 3,
+        "referencia": "Éxodo 32:15-20",
+        "complementarias": [],
+        "justificacion": "Moisés distinguió cantos en vez de gritos de victoria o derrota. Al acercarse, vio el becerro y las danzas.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-003-022",
+        "tema": 272,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Éxodo",
+        "dificultad": "media",
+        "etiquetas": [
+            "Sinaí",
+            "duelo"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "Tras el episodio del becerro, se anunció que el viaje continuaría. ¿Qué parte del anuncio hizo que el pueblo guardara luto?",
+        "opciones": [
+            "La tierra prometida se repartiría entre otros pueblos",
+            "Dios advirtió que no iría en medio de ellos",
+            "Moisés entregaría el mando a Josué ese mismo día",
+            "Tendrían que devolver las joyas recibidas en Egipto"
+        ],
+        "correcta": 1,
+        "referencia": "Éxodo 33:1-6",
+        "complementarias": [],
+        "justificacion": "El destino seguía siendo Canaán. Al pueblo le entristecía la perspectiva de viajar sin la presencia de Dios en medio de él.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-003-023",
+        "tema": 273,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Levítico",
+        "dificultad": "media",
+        "etiquetas": [
+            "sacerdocio",
+            "consagración"
+        ],
+        "disciplina": "Cronología bíblica",
+        "pregunta": "¿Qué distinguió el octavo día de los siete que Aarón y sus hijos pasaron junto a la tienda de reunión?",
+        "opciones": [
+            "Los sacerdotes salieron para repartir la tierra por tribus",
+            "El pueblo llevó por primera vez materiales para la tienda",
+            "Aarón empezó a ofrecer sacrificios por sí y por el pueblo",
+            "Moisés comenzó a preparar las vestiduras de los sacerdotes"
+        ],
+        "correcta": 2,
+        "referencia": "Levítico 8:33-36",
+        "complementarias": [
+            "Levítico 9:1-7"
+        ],
+        "justificacion": "La permanencia de siete días completó la consagración. Al octavo, Moisés llamó a Aarón para ejercer su oficio ante Israel.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-003-024",
+        "tema": 274,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Levítico",
+        "dificultad": "media",
+        "etiquetas": [
+            "Canaán",
+            "vivienda"
+        ],
+        "disciplina": "Contexto cultural",
+        "pregunta": "Ante una mancha sospechosa en una casa de Canaán, ¿por qué debía vaciarse antes de que el sacerdote entrara a inspeccionarla?",
+        "opciones": [
+            "Para evitar que los objetos quedaran impuros",
+            "Para pagar al sacerdote con parte de los muebles",
+            "Para poder derribar la vivienda de inmediato",
+            "Para repartir sus bienes entre los vecinos"
+        ],
+        "correcta": 0,
+        "referencia": "Levítico 14:33-38",
+        "complementarias": [],
+        "justificacion": "La orden protegía los bienes de la familia. La inspección determinaría si era necesario cerrar la casa por siete días.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-003-025",
+        "tema": 275,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Levítico",
+        "dificultad": "media",
+        "etiquetas": [
+            "cosecha",
+            "asistencia"
+        ],
+        "disciplina": "Intertextualidad",
+        "pregunta": "¿Qué disposición agrícola ayuda a entender que Rut pudiera buscar alimento en un campo ajeno?",
+        "opciones": [
+            "Vender la cosecha sobrante a quienes llegaran de Moab",
+            "Entregar los primeros frutos a los dueños del campo",
+            "Dejar parte de la cosecha para pobres y extranjeros",
+            "Reservar el grano recogido para los parientes del dueño"
+        ],
+        "correcta": 2,
+        "referencia": "Levítico 19:9-10",
+        "complementarias": [
+            "Rut 2:2-3"
+        ],
+        "justificacion": "Levítico limitaba lo que el dueño podía recoger. Rut, una viuda extranjera, espigó detrás de los segadores en Belén.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-003-026",
+        "tema": 276,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Números",
+        "dificultad": "media",
+        "etiquetas": [
+            "levitas",
+            "campamento"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Por qué los levitas quedaron fuera del recuento militar organizado por tribus al pie del Sinaí?",
+        "opciones": [
+            "Permanecerían en el Sinaí durante toda la marcha",
+            "Tenían a su cargo el santuario y su transporte",
+            "Ya se los había contado entre los hombres de Judá",
+            "Debían explorar la tierra antes que las tropas"
+        ],
+        "correcta": 1,
+        "referencia": "Números 1:47-54",
+        "complementarias": [],
+        "justificacion": "Los levitas armaban y desmontaban el tabernáculo. Su lugar en el campamento estaba alrededor de la tienda.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-003-027",
+        "tema": 277,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Números",
+        "dificultad": "media",
+        "etiquetas": [
+            "marcha",
+            "santuario"
+        ],
+        "disciplina": "Geografía bíblica",
+        "pregunta": "¿Qué rasgo del campamento de Israel se conservaba en el orden de marcha descrito en Números 2?",
+        "opciones": [
+            "Los levitas viajaban separados del resto de las tribus",
+            "La tienda de reunión ocupaba una posición central",
+            "Las tribus del norte encabezaban la marcha",
+            "Los cuatro campamentos avanzaban al mismo tiempo"
+        ],
+        "correcta": 1,
+        "referencia": "Números 2:16-17",
+        "complementarias": [
+            "Números 2:24-31"
+        ],
+        "justificacion": "Dos grupos de tribus salían antes de la tienda y dos después. El orden de marcha reflejaba la disposición del campamento.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-003-028",
+        "tema": 278,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Números",
+        "dificultad": "media",
+        "etiquetas": [
+            "Pascua",
+            "extranjeros"
+        ],
+        "disciplina": "Contexto cultural",
+        "pregunta": "Si un extranjero residente quería celebrar la Pascua con los israelitas, ¿qué criterio regía su participación?",
+        "opciones": [
+            "Seguir las mismas disposiciones que el israelita",
+            "Esperar hasta la segunda fecha, reservada a los extranjeros",
+            "Ofrecer el sacrificio en su país antes de incorporarse",
+            "Celebrarla fuera del campamento con un rito propio"
+        ],
+        "correcta": 0,
+        "referencia": "Números 9:9-14",
+        "complementarias": [],
+        "justificacion": "La ley preveía excepciones para los viajeros. Para el residente extranjero que celebrara la fiesta regía la misma norma.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-003-029",
+        "tema": 279,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Números",
+        "dificultad": "media",
+        "etiquetas": [
+            "liderazgo",
+            "desierto"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "Cuando Moisés dijo que no podía cargar solo con todo el pueblo, ¿qué medida respondió a ese problema de gobierno?",
+        "opciones": [
+            "Reunir a setenta ancianos para compartir la carga",
+            "Pedir a Aarón que guiara por su cuenta a las tribus",
+            "Enviar a doce hombres a reconocer la tierra",
+            "Dar a cada familia una ración adicional de carne"
+        ],
+        "correcta": 0,
+        "referencia": "Números 11:10-17",
+        "complementarias": [],
+        "justificacion": "El relato presenta dos problemas. La carne respondía a la queja del pueblo y los ancianos al agotamiento de Moisés.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-003-030",
+        "tema": 280,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Números",
+        "dificultad": "media",
+        "etiquetas": [
+            "Canaán",
+            "exploración"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "Si los exploradores coincidían en que la tierra era fértil, ¿en qué discrepaban Caleb y los que se oponían a avanzar?",
+        "opciones": [
+            "En si el viaje había durado cuarenta días",
+            "En si la tierra producía frutos comestibles",
+            "En si habían pasado por el valle de Escol",
+            "En si Israel podría vencer a sus habitantes"
+        ],
+        "correcta": 3,
+        "referencia": "Números 13:27-31",
+        "complementarias": [
+            "Números 14:6-9"
+        ],
+        "justificacion": "Caleb propuso subir y tomar posesión. Los otros destacaron la fuerza enemiga como motivo para no intentarlo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-003-031",
+        "tema": 281,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Números",
+        "dificultad": "media",
+        "etiquetas": [
+            "Canaán",
+            "derrota"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué había cambiado cuando un grupo de israelitas decidió subir a la montaña después de negarse a entrar en Canaán?",
+        "opciones": [
+            "Los exploradores habían hallado una ruta sin enemigos",
+            "Moisés les advirtió que Dios ya no apoyaba ese avance",
+            "Caleb había salido primero con el arca del pacto",
+            "Los amalecitas habían hecho una alianza con Israel"
+        ],
+        "correcta": 1,
+        "referencia": "Números 14:39-45",
+        "complementarias": [],
+        "justificacion": "El pueblo quiso corregir su negativa por iniciativa propia. Moisés y el arca permanecieron en el campamento.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-003-032",
+        "tema": 282,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Números",
+        "dificultad": "media",
+        "etiquetas": [
+            "Aarón",
+            "sucesión"
+        ],
+        "disciplina": "Contexto cultural",
+        "pregunta": "¿Qué cambio de responsabilidad se hizo visible en el monte Hor antes de morir Aarón?",
+        "opciones": [
+            "Eleazar recibió las vestiduras sacerdotales de su padre",
+            "Los jefes de tribu asumieron la custodia del arca",
+            "Josué recibió el bastón con que Moisés guiaba a Israel",
+            "Moisés entregó a Eleazar la dirección del ejército"
+        ],
+        "correcta": 0,
+        "referencia": "Números 20:23-29",
+        "complementarias": [],
+        "justificacion": "Moisés vistió al hijo con las prendas del padre. Al bajar del monte con Eleazar, el pueblo comprendió que Aarón había muerto.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-003-033",
+        "tema": 283,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Números",
+        "dificultad": "media",
+        "etiquetas": [
+            "Transjordania",
+            "conquista"
+        ],
+        "disciplina": "Geografía bíblica",
+        "pregunta": "¿Cómo pasó Israel de pedir permiso para atravesar el territorio de Sehón a ocupar sus ciudades?",
+        "opciones": [
+            "Los habitantes abandonaron sus ciudades por la sequía",
+            "El rey vendió sus ciudades a cambio de ganado",
+            "Sehón negó el paso, atacó a Israel y fue derrotado",
+            "Moab entregó esas tierras a cambio de protección"
+        ],
+        "correcta": 2,
+        "referencia": "Números 21:21-26",
+        "complementarias": [],
+        "justificacion": "Israel ofreció seguir el camino real. Sehón salió a combatir y perdió el territorio que se extendía desde el Arnón hasta el Jaboc.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-003-034",
+        "tema": 284,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Números",
+        "dificultad": "media",
+        "etiquetas": [
+            "Moab",
+            "diplomacia"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué noticias llevaron a Balac a buscar la intervención de Balaam cuando Israel acampó cerca de Moab?",
+        "opciones": [
+            "La muerte de Aarón en la frontera de Edom",
+            "La alianza entre los israelitas y los filisteos",
+            "Las victorias de Israel sobre los amorreos",
+            "El rechazo de Israel a un tratado con Egipto"
+        ],
+        "correcta": 2,
+        "referencia": "Números 22:2-6",
+        "complementarias": [],
+        "justificacion": "Balac veía a Israel como un pueblo demasiado numeroso para vencerlo. Esperaba que una maldición cambiara la situación.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-003-035",
+        "tema": 285,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Números",
+        "dificultad": "media",
+        "etiquetas": [
+            "Josué",
+            "liderazgo"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Para qué debía Moisés presentar a Josué ante Eleazar y toda la comunidad en vez de encargarle el mando en privado?",
+        "opciones": [
+            "Para que Josué tomara el lugar del sumo sacerdote",
+            "Para que cada tribu votara por un candidato distinto",
+            "Para que el pueblo reconociera la autoridad del sucesor",
+            "Para que Eleazar recibiera el mando de los guerreros"
+        ],
+        "correcta": 2,
+        "referencia": "Números 27:15-23",
+        "complementarias": [],
+        "justificacion": "La imposición de manos y el encargo público daban continuidad al liderazgo. Josué debía consultar a Dios mediante Eleazar.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-003-036",
+        "tema": 286,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Números",
+        "dificultad": "media",
+        "etiquetas": [
+            "herencia",
+            "tribus"
+        ],
+        "disciplina": "Contexto cultural",
+        "pregunta": "¿Qué problema plantearon los jefes de Manasés después de reconocerse la herencia de las hijas de Zelofehad?",
+        "opciones": [
+            "Sus primos tendrían que abandonar las tierras de Canaán",
+            "Las hijas quedarían excluidas de la celebración del jubileo",
+            "Los levitas perderían el derecho a recibir los diezmos",
+            "Un matrimonio podía trasladar tierras de una tribu a otra"
+        ],
+        "correcta": 3,
+        "referencia": "Números 36:1-9",
+        "complementarias": [
+            "Números 27:6-8"
+        ],
+        "justificacion": "Las hijas conservaron la herencia y podían elegir esposo dentro del clan de su padre. Así se mantenía el reparto tribal.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-003-037",
+        "tema": 287,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Deuteronomio",
+        "dificultad": "media",
+        "etiquetas": [
+            "Edom",
+            "comercio"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "Al recordar el paso cerca de Seír, ¿cómo relaciona Moisés el respeto al territorio de Esaú con las provisiones para el viaje?",
+        "opciones": [
+            "Podían exigir provisiones como parte de su herencia",
+            "Podían cobrar un impuesto por proteger los caminos de Seír",
+            "Debían ocupar los pozos hasta que pasara el último grupo",
+            "Debían comprar comida y agua en vez de tomarlas por la fuerza"
+        ],
+        "correcta": 3,
+        "referencia": "Deuteronomio 2:4-8",
+        "complementarias": [],
+        "justificacion": "Dios había dado Seír a los descendientes de Esaú. Israel debía respetar esa posesión y pagar por lo que consumiera.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-003-038",
+        "tema": 288,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Deuteronomio",
+        "dificultad": "media",
+        "etiquetas": [
+            "Canaán",
+            "memoria"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué peligro veía Moisés en que la nueva generación disfrutara de ciudades, pozos y viñas que no había preparado?",
+        "opciones": [
+            "Perder la capacidad de construir casas de piedra",
+            "Olvidar a quien la había sacado de la esclavitud",
+            "Regresar a Egipto para contratar trabajadores",
+            "Abandonar las ciudades por falta de agua"
+        ],
+        "correcta": 1,
+        "referencia": "Deuteronomio 6:10-12",
+        "complementarias": [],
+        "justificacion": "La abundancia podía hacer que el pueblo olvidara su origen. Moisés vinculó la vida en la tierra con el recuerdo de la liberación.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-003-039",
+        "tema": 289,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Deuteronomio",
+        "dificultad": "media",
+        "etiquetas": [
+            "riqueza",
+            "desierto"
+        ],
+        "disciplina": "Análisis literario",
+        "pregunta": "¿Por qué el discurso sobre la futura riqueza de Israel recuerda el agua de la roca y el maná del desierto?",
+        "opciones": [
+            "Para mostrar qué alimentos debían reservarse para el viaje",
+            "Para exigir que la población siguiera viviendo en tiendas",
+            "Para cuestionar la idea de que todo se logró por fuerza propia",
+            "Para explicar cómo se comerciaba con los pueblos del desierto"
+        ],
+        "correcta": 2,
+        "referencia": "Deuteronomio 8:11-18",
+        "complementarias": [],
+        "justificacion": "El recuerdo de la dependencia en el desierto corrige el orgullo que podía acompañar a la prosperidad en la tierra.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-003-040",
+        "tema": 290,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Deuteronomio",
+        "dificultad": "media",
+        "etiquetas": [
+            "monarquía",
+            "Egipto"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "En las instrucciones sobre el futuro rey, ¿qué práctica podía llevar al pueblo de regreso por la ruta de Egipto?",
+        "opciones": [
+            "Celebrar la Pascua fuera de las aldeas",
+            "Acumular caballos para la monarquía",
+            "Reunir a los ancianos junto al santuario",
+            "Recoger una copia de la ley para el palacio"
+        ],
+        "correcta": 1,
+        "referencia": "Deuteronomio 17:14-17",
+        "complementarias": [],
+        "justificacion": "La advertencia sobre aumentar la caballería recuerda el camino recorrido al salir de Egipto y prohíbe volver por él.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-003-041",
+        "tema": 291,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Deuteronomio",
+        "dificultad": "media",
+        "etiquetas": [
+            "justicia",
+            "cosecha"
+        ],
+        "disciplina": "Contexto cultural",
+        "pregunta": "¿Qué experiencia común debía mover a Israel a proteger al extranjero, al huérfano y a la viuda durante la cosecha?",
+        "opciones": [
+            "Haber recibido tierras por sorteo",
+            "Haber cruzado el Jordán en seco",
+            "Haber sido esclavo en Egipto",
+            "Haber derrotado a los reyes amorreos"
+        ],
+        "correcta": 2,
+        "referencia": "Deuteronomio 24:17-22",
+        "complementarias": [],
+        "justificacion": "El recuerdo de la esclavitud acompaña mandatos muy concretos, como dejar sin recoger una gavilla olvidada en el campo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-003-042",
+        "tema": 292,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Deuteronomio",
+        "dificultad": "media",
+        "etiquetas": [
+            "ley",
+            "transmisión"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué función tenía el libro que los levitas debían colocar junto al arca al final de la vida de Moisés?",
+        "opciones": [
+            "Servir de testigo frente a la conducta del pueblo",
+            "Registrar la distribución de las tierras de cada familia",
+            "Conservar la lista de guerreros que cruzarían el Jordán",
+            "Reemplazar las tablas de piedra dentro del arca"
+        ],
+        "correcta": 0,
+        "referencia": "Deuteronomio 31:23-26",
+        "complementarias": [],
+        "justificacion": "Moisés anticipaba la rebeldía del pueblo. La ley escrita conservaría un testimonio de los compromisos asumidos.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-003-043",
+        "tema": 293,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Josué",
+        "dificultad": "media",
+        "etiquetas": [
+            "sucesión",
+            "Jordán"
+        ],
+        "disciplina": "Intertextualidad",
+        "pregunta": "¿Qué tarea que Moisés dejó sin completar define el encargo recibido por Josué al comienzo de su libro?",
+        "opciones": [
+            "Llevar a los israelitas al Sinaí para recibir la ley",
+            "Liberar a las familias que seguían esclavas en Egipto",
+            "Guiar al pueblo a través del Jordán y repartir la tierra",
+            "Elegir a quienes explorarían Canaán desde el desierto"
+        ],
+        "correcta": 2,
+        "referencia": "Josué 1:1-6",
+        "complementarias": [
+            "Deuteronomio 34:5-9"
+        ],
+        "justificacion": "Moisés murió en Moab antes del cruce. La orden de atravesar el Jordán da continuidad a la promesa bajo un nuevo dirigente.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-003-044",
+        "tema": 294,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Josué",
+        "dificultad": "media",
+        "etiquetas": [
+            "Jericó",
+            "noticias"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Cómo influyeron en la decisión de Rahab las noticias del cruce del mar y de la derrota de los reyes amorreos?",
+        "opciones": [
+            "Decidió enviar mensajeros a Egipto para pedir refuerzos",
+            "Pidió que los espías negociaran la rendición del rey",
+            "Concluyó que Jericó resistiría más que las ciudades del este",
+            "Reconoció el poder del Dios de Israel y pidió por su familia"
+        ],
+        "correcta": 3,
+        "referencia": "Josué 2:8-14",
+        "complementarias": [],
+        "justificacion": "Rahab describió el miedo de los habitantes y explicó lo que ella había comprendido. Después pidió protección para los suyos.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-003-045",
+        "tema": 295,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Josué",
+        "dificultad": "media",
+        "etiquetas": [
+            "Jordán",
+            "orientación"
+        ],
+        "disciplina": "Geografía bíblica",
+        "pregunta": "¿Por qué los oficiales pidieron al pueblo que mantuviera cierta distancia del arca al dirigirse al Jordán?",
+        "opciones": [
+            "Para esperar a que el río bajara antes de acercarse",
+            "Para dejar espacio a los carros que llevaban el arca",
+            "Para que los exploradores pudieran regresar de Jericó",
+            "Para distinguir la ruta que nunca habían recorrido"
+        ],
+        "correcta": 3,
+        "referencia": "Josué 3:3-6",
+        "complementarias": [],
+        "justificacion": "El arca iba delante. La separación permitía al pueblo reconocer por dónde avanzar en un camino desconocido.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-003-046",
+        "tema": 296,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Josué",
+        "dificultad": "media",
+        "etiquetas": [
+            "Gilgal",
+            "generaciones"
+        ],
+        "disciplina": "Contexto cultural",
+        "pregunta": "¿Por qué hubo que circuncidar en Gilgal a los varones nacidos durante la travesía por el desierto?",
+        "opciones": [
+            "El paso del Jordán exigía repetir el rito a todos por igual",
+            "La generación nacida en el camino no había recibido esa señal",
+            "Los gabaonitas lo habían pedido para celebrar un pacto",
+            "Los nacidos en Egipto habían prohibido el rito en Canaán"
+        ],
+        "correcta": 1,
+        "referencia": "Josué 5:2-7",
+        "complementarias": [],
+        "justificacion": "Josué distingue entre quienes salieron circuncidados de Egipto y sus hijos nacidos en el desierto, que ya entraban en Canaán.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-003-047",
+        "tema": 297,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Josué",
+        "dificultad": "media",
+        "etiquetas": [
+            "Hai",
+            "derrota"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "Antes de atacar Hai, los espías recomendaron enviar pocos hombres. ¿Qué explicación de la derrota recibió después Josué?",
+        "opciones": [
+            "Israel había quebrantado el pacto al tomar bienes prohibidos",
+            "El pueblo había salido sin esperar la retirada de las aguas",
+            "Los espías habían confundido Hai con otra ciudad",
+            "Los defensores de Hai habían conseguido refuerzos de Egipto"
+        ],
+        "correcta": 0,
+        "referencia": "Josué 7:2-12",
+        "complementarias": [],
+        "justificacion": "Los espías calcularon las fuerzas de la ciudad. La respuesta a Josué centró la atención en lo ocurrido con el botín de Jericó.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-003-048",
+        "tema": 298,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Josué",
+        "dificultad": "media",
+        "etiquetas": [
+            "Ebal",
+            "ley"
+        ],
+        "disciplina": "Intertextualidad",
+        "pregunta": "¿Qué mandato anterior ayuda a entender por qué Josué levantó un altar de piedras sin labrar en el monte Ebal?",
+        "opciones": [
+            "Moisés había ordenado hacerlo al entrar en la tierra",
+            "Los ancianos habían prometido un altar a cambio de la victoria",
+            "Jacob había exigido que se restaurara allí su sepulcro",
+            "Aarón había escogido Ebal para instalar el arca de forma permanente"
+        ],
+        "correcta": 0,
+        "referencia": "Josué 8:30-35",
+        "complementarias": [
+            "Deuteronomio 27:2-8"
+        ],
+        "justificacion": "El altar y la escritura de la ley en piedras cumplieron instrucciones dadas antes del cruce. Josué leyó la ley ante la comunidad.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-003-049",
+        "tema": 299,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Josué",
+        "dificultad": "media",
+        "etiquetas": [
+            "Gabaón",
+            "juramento"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "Al descubrir que los gabaonitas eran vecinos, ¿por qué los jefes israelitas rechazaron la idea de matarlos?",
+        "opciones": [
+            "Habían jurado por el Dios de Israel que respetarían sus vidas",
+            "Los habitantes habían abandonado sus cuatro ciudades",
+            "Los gabaonitas mostraron que pertenecían a la tribu de Judá",
+            "Necesitaban que Gabaón defendiera el paso del Jordán"
+        ],
+        "correcta": 0,
+        "referencia": "Josué 9:16-21",
+        "complementarias": [],
+        "justificacion": "Aunque el engaño provocó quejas, los dirigentes se consideraron obligados por el juramento que habían hecho a los gabaonitas.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-003-050",
+        "tema": 300,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Josué",
+        "dificultad": "media",
+        "etiquetas": [
+            "Gabaón",
+            "alianzas"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué hizo que el rey de Jerusalén buscara el apoyo de otros cuatro reyes para atacar Gabaón?",
+        "opciones": [
+            "Gabaón había capturado al rey de Hai en una emboscada",
+            "Una ciudad fuerte de la región había pactado con Israel",
+            "Gabaón había bloqueado la ruta de los comerciantes egipcios",
+            "Los guerreros de Gabaón habían tomado la ciudad de Jerusalén"
+        ],
+        "correcta": 1,
+        "referencia": "Josué 10:1-5",
+        "complementarias": [
+            "Josué 9:15"
+        ],
+        "justificacion": "El rey temía la alianza porque Gabaón era una ciudad importante y tenía buenos guerreros. Reunió a otros reyes contra ella.",
+        "revision": "pendiente",
+        "active": false
+    }
+]

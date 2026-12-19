@@ -5,9 +5,6 @@ export const messages=['Un paso para aprender','¡No te rindas!','¡Sigue adelan
 export function star(value){const e=document.createElement('span');e.className='victory-star';e.style.setProperty('--fill',Math.max(0,Math.min(1,value))*100+'%');e.setAttribute('aria-hidden','true');const base=new Image(),fill=new Image();base.src=fill.src=url('imgs/mobile/victory/star-v1.webp');base.alt=fill.alt='';base.className='star-empty';fill.className='star-fill';e.append(base,fill);return e;}
 function node(tag,cls,text){const e=document.createElement(tag);e.className=cls||'';if(text!==undefined)e.textContent=text;return e;}
 let current=null;
-let soundContext;
-document.addEventListener('pointerdown',()=>{try{if(localStorage.getItem('soundEnabled')!=='false'){soundContext??=new (window.AudioContext||window.webkitAudioContext)();soundContext.resume().catch(()=>{});}}catch{}},{once:true});
-function chime(index){try{if(localStorage.getItem('soundEnabled')==='false'||!soundContext||soundContext.state!=='running')return;const o=soundContext.createOscillator(),g=soundContext.createGain(),t=soundContext.currentTime;o.type='sine';o.frequency.value=[523.25,659.25,783.99][index];g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.045,t+.012);g.gain.exponentialRampToValueAtTime(.001,t+.18);o.connect(g);g.connect(soundContext.destination);o.start(t);o.stop(t+.2);}catch{}}
 export function showResult(data={},context={}){
  current?.close();const dialog=document.createElement('dialog');dialog.className='victory-results';dialog.dataset.guideResult=data.passed?'victoria':'derrota';if(data.passed&&window.RealmLook?.effect==='sky')dialog.classList.add('wt-firmament');dialog.setAttribute('aria-labelledby','victory-heading');
  const hasHud=!!document.querySelector('.game-shared-bottom');
@@ -17,7 +14,11 @@ export function showResult(data={},context={}){
  dialog.classList.toggle('reduce-motion',!!reduced);
  function schedule(fn,ms){const t=setTimeout(()=>{if(!disposed)fn();},ms);timers.push(t);}
  function finish(){if(finished)return;finished=true;timers.forEach(clearTimeout);page.classList.add('is-revealed');dialog.dataset.guideReady='true';page.querySelectorAll('[data-value]').forEach(e=>e.textContent='+'+Number(e.dataset.value).toLocaleString('es-CO'));skip.hidden=true;}
- skip.onclick=finish;page.append(skip);
+ function skipReveal(){
+  if(!finished)window.audio?.stopSound('victory',.09);
+  finish();
+ }
+ skip.onclick=skipReveal;page.append(skip);
  const pending=data.status==='pending',error=data.status==='error',lost=data.status==='lives';const score=Number(data.attempt_stars??data.stars??0),valid=!pending&&!error&&!lost;
  page.classList.toggle('is-perfect',valid&&score===3);page.classList.toggle('is-quiet',!valid||score<1.5);
  const intro=node('header','victory-intro');intro.append(node('small','',context.book?context.book+' · NIVEL '+context.level:'NIVEL '+(context.level??data.level??1)));
@@ -135,9 +136,10 @@ export function showResult(data={},context={}){
  document.body.append(dialog);
  if(hasHud){fit();dialog.show();}else dialog.showModal();
  skip.focus({preventScroll:true});
- dialog.addEventListener('cancel',e=>{e.preventDefault();finish();});
- const close=()=>{disposed=true;timers.forEach(clearTimeout);stage?.destroy?.();window.removeEventListener('resize',fit);dialog.close();dialog.remove();};current={close};
- if(reduced||pending||error||lost)finish();else{schedule(()=>page.classList.add('show-stars'),30);for(let i=0;i<3;i++)if(score>i)schedule(()=>chime(i),280+i*430);schedule(()=>page.classList.add('show-rewards'),1550);for(let i=1;i<=12;i++)schedule(()=>page.querySelectorAll('[data-value]').forEach(e=>e.textContent='+'+Math.floor(Number(e.dataset.value)*i/12).toLocaleString('es-CO')),1550+i*45);schedule(finish,2300);}
+ dialog.addEventListener('cancel',e=>{e.preventDefault();skipReveal();});
+ const close=()=>{disposed=true;window.audio?.stopSound('victory',.08);timers.forEach(clearTimeout);stage?.destroy?.();window.removeEventListener('resize',fit);dialog.close();dialog.remove();};current={close};
+ if(valid)window.audio?.victory(data,score);
+ if(reduced||!valid)finish();else{schedule(()=>page.classList.add('show-stars'),30);schedule(()=>page.classList.add('show-rewards'),1550);for(let i=1;i<=12;i++)schedule(()=>page.querySelectorAll('[data-value]').forEach(e=>e.textContent='+'+Math.floor(Number(e.dataset.value)*i/12).toLocaleString('es-CO')),1550+i*45);schedule(finish,2300);}
  return {close,finish};
 }
 window.VictoryResults={show:showResult};

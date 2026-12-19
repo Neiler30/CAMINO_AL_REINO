@@ -78,6 +78,7 @@
       chip.remove();
       target.animate([{transform:'scale(1)'},{transform:'scale(1.2)',background:'#915208'},{transform:'scale(1)'}],{duration:340});
     };
+    return true;
   }
 
   function review(q,me,winner,cfg) {
@@ -97,7 +98,8 @@
     // Mantener la explicación y su cita a la vista incluso con textos largos.
     const overflow=panel.offsetTop+panel.offsetHeight-layout.offsetTop-layout.clientHeight;
     if (overflow>0) layout.scrollTop=overflow+6;
-    if (winner) flyPoints(winner,cfg.award);
+    const flying = winner && flyPoints(winner,cfg.award);
+    if (mine && cfg.award > 0 && !demo) window.audio?.playSound('wallet',{delay:flying ? .76 : 0});
   }
 
   function syncPhase(phase) {
@@ -159,6 +161,7 @@
     drawTeam(players,coop);
     if (roundKey!==key) {
       roundKey=key;
+      if (!demo) window.audio?.playMusic('questions');
       dismissed=false;
       halfUsed=false;
       layout.scrollTop=0;
@@ -264,6 +267,7 @@
 
   function finish(players,me,cfg) {
     finished=true;
+    if (!demo) window.audio?.stopMusic(420);
     clearInterval(poll);
     clearInterval(clock);
     const team=cfg.mode==='cooperativo';
@@ -301,8 +305,9 @@
       row.append(node('b','',team?'':place+'º'),portrait,label,node('strong','','+'+p.score+' pts'));
       return row;
     }));
-    byId('resultText').textContent=me.score?'Añadido a tu cuenta':'Esta vez no sumaste puntos';
-    byId('breakdown').textContent=me.score?'+'+me.score+' puntos · +'+me.totals.wisdom+' de sabiduría':'¡Vuelve a intentarlo en la sala!';
+    byId('resultText').textContent=cfg.void?'Partida abandonada · Sin recompensas':
+      me.totals.limited?'Límite diario alcanzado · Puedes seguir jugando':cfg.ranking?.on?'Recompensas de la partida':'Ranking desactivado';
+    byId('breakdown').textContent=me.score+' pts en sala · +'+(me.totals.ranking||0)+' de ranking · +'+me.totals.wisdom+' de Sabiduría';
     if(demo){
       byId('resultText').textContent='Resultado de prueba · Sin abono';
       byId('breakdown').textContent=me.score+' puntos simulados';
@@ -317,7 +322,7 @@
     if (leaving) return;
     if (finished) return location.assign(target);
     const owner=host==='1';
-    const accepted=await GameDialog.confirm({title:owner?'¿Cerrar la sala?':'¿Salir del reto?',
+    const accepted=await GameDialog.confirm({warning:true,title:owner?'¿Cerrar la sala?':'¿Salir del reto?',
       message:owner?'El reto terminará para todos. Se conservan los puntos ganados.':'Conservarás los puntos que ya ganaste.',
       confirmText:owner?'Cerrar sala':'Salir',cancelText:'Seguir jugando',danger:true});
     if(!accepted)return;
@@ -330,13 +335,18 @@
     } catch (error) {leaving=false;GameDialog.alert(error.message);}
   }
 
+  window.willWarnOnExit=()=>!demo&&!finished;
   window.requestGameNavigation=leave;
   byId('exitBtn').onclick=()=>leave(lobby);
   byId('resultBtn').onclick=()=>demo?demo.back():location.assign(lobby+'&room='+encodeURIComponent(code));
   byId('dismiss').onclick=()=>{dismissed=true;byId('dismiss').hidden=true;byId('statusText').textContent='¡Elige tu respuesta!';};
-  byId('hintBtn').onclick=()=>GameDialog.alert(snapshot.combat.question.hint,'Pista bíblica');
+  byId('hintBtn').onclick=()=>{
+    if (!demo) window.audio?.playSound('aid');
+    GameDialog.alert(snapshot.combat.question.hint,'Pista bíblica');
+  };
   byId('halfBtn').onclick=()=>{
     halfUsed=true;
+    if (!demo) window.audio?.playSound('aid');
     byId('halfBtn').disabled=true;
     for(const btn of answerButtons())if(snapshot.combat.question.half?.includes(btn.value)){
       btn.disabled=true;

@@ -1,0 +1,1481 @@
+[
+    {
+        "id": "sala-006-001",
+        "tema": 401,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Abiatar",
+            "Silo",
+            "sucesión"
+        ],
+        "disciplina": "Intertextualidad",
+        "pregunta": "¿Cómo se relacionan la elección de bando de Abiatar y el antiguo anuncio contra la casa de Elí en el relato de su destitución?",
+        "opciones": [
+            "El anuncio de Silo ordenaba respaldar a Adonías frente a Salomón",
+            "El apoyo a Adonías suspendió el juicio anunciado sobre su familia",
+            "Salomón lo depuso por negarse a llevar el arca en tiempos de David",
+            "Su apoyo a Adonías explica la medida que cumple el anuncio de Silo"
+        ],
+        "correcta": 3,
+        "referencia": "1 Reyes 2:26-27",
+        "complementarias": [
+            "1 Reyes 1:7",
+            "1 Samuel 2:30-36"
+        ],
+        "justificacion": "Abiatar apoyó al rival de Salomón. El narrador ve en su destitución el cumplimiento de una palabra anterior sobre su linaje.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-006-002",
+        "tema": 402,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Joab",
+            "asilo",
+            "justicia"
+        ],
+        "disciplina": "Historia del derecho",
+        "pregunta": "Al leer la orden contra Joab a la luz de Éxodo 21, ¿qué dato pesa más para entender por qué asirse al altar no lo protegió?",
+        "opciones": [
+            "El altar ofrecía asilo solo a los guerreros de la tribu de Leví",
+            "Benahía había recibido el mando antes de entrar en la tienda",
+            "David denuncia dos asesinatos en tiempo de paz",
+            "Joab había elegido el bando de un pretendiente al trono"
+        ],
+        "correcta": 2,
+        "referencia": "1 Reyes 2:28-34",
+        "complementarias": [
+            "Éxodo 21:12-14",
+            "1 Reyes 2:5",
+            "2 Samuel 3:27"
+        ],
+        "justificacion": "Éxodo permite retirar del altar al homicida que actuó con engaño. Salomón invoca la muerte de Abner y Amasa.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-006-003",
+        "tema": 403,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Simei",
+            "juramentos",
+            "Jerusalén"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "¿Qué diferencia el motivo inmediato de la ejecución de Simei del antiguo agravio que David recordó a Salomón?",
+        "opciones": [
+            "Volvió a maldecir a David cuando lo acompañaba al Jordán",
+            "Entregó a los filisteos a dos servidores de la casa de David",
+            "Incumplió la promesa hecha a David de no apoyar a Absalón",
+            "Incumplió el juramento de permanecer en Jerusalén al viajar a Gat"
+        ],
+        "correcta": 3,
+        "referencia": "1 Reyes 2:36-46",
+        "complementarias": [
+            "1 Reyes 2:8-9",
+            "2 Samuel 19:18-23"
+        ],
+        "justificacion": "David había jurado no matarlo. Salomón recordó el agravio, pero también exigió cuentas por un compromiso posterior de Simei.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-006-004",
+        "tema": 404,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Tiro",
+            "Galilea",
+            "fuentes paralelas"
+        ],
+        "disciplina": "Comparación de relatos",
+        "pregunta": "¿Qué diferencia entre los relatos sobre las ciudades de Hiram y Salomón conviene conservar antes de proponer una cronología común?",
+        "opciones": [
+            "Reyes atribuye a Hiram la repoblación de las ciudades con israelitas",
+            "Ambos enumeran las mismas veinte ciudades y sus nuevos habitantes",
+            "Crónicas fecha la devolución en el mismo día que la visita de Hiram",
+            "Reyes describe una entrega a Hiram y Crónicas una entrega a Salomón"
+        ],
+        "correcta": 3,
+        "referencia": "1 Reyes 9:10-14",
+        "complementarias": [
+            "2 Crónicas 8:1-2"
+        ],
+        "justificacion": "La dirección de la entrega cambia. Una devolución es una hipótesis. Crónicas no identifica esas ciudades por nombre.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-006-005",
+        "tema": 405,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "templo",
+            "destierro",
+            "oración"
+        ],
+        "disciplina": "Teología bíblica",
+        "pregunta": "Si Salomón ya contempla el exilio en su oración, ¿qué añade la respuesta divina al hablar del futuro de la casa recién dedicada?",
+        "opciones": [
+            "El propio templo puede convertirse en señal pública del juicio",
+            "El exilio afectará a los reyes y dejará al pueblo en la tierra",
+            "El templo perderá su función solo si desaparece el linaje de David",
+            "La dedicación asegura que el santuario sobrevivirá a todo destierro"
+        ],
+        "correcta": 0,
+        "referencia": "1 Reyes 9:3-9",
+        "complementarias": [
+            "1 Reyes 8:46-50"
+        ],
+        "justificacion": "La oración prevé cautivos que ruegan por el perdón. La respuesta imagina a viajeros preguntando por la ruina del santuario.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-006-006",
+        "tema": 406,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Salomón",
+            "ley del rey",
+            "riqueza"
+        ],
+        "disciplina": "Intertextualidad",
+        "pregunta": "¿Qué secuencia invita a releer el esplendor de la corte de Salomón desde las advertencias de Deuteronomio sobre el rey?",
+        "opciones": [
+            "Trabajo de canteros extranjeros seguido de la dedicación del santuario",
+            "Riquezas, caballos de Egipto y matrimonios que desvían al rey",
+            "Visitas de reyes extranjeros seguidas del nombramiento de gobernadores",
+            "Comercio marítimo y construcción del templo seguidos de una sequía"
+        ],
+        "correcta": 1,
+        "referencia": "1 Reyes 10:23-29",
+        "complementarias": [
+            "1 Reyes 11:1-8",
+            "Deuteronomio 17:16-17"
+        ],
+        "justificacion": "La ley menciona riqueza, caballos y mujeres. Reyes pasa de exhibir la abundancia de la corte a mostrar la división del corazón.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-006-007",
+        "tema": 407,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Edom",
+            "Damasco",
+            "memoria política"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué antecedente común explica que Hadad de Edom y Rezón de Damasco aparezcan como adversarios de Salomón?",
+        "opciones": [
+            "Los dos habían sido gobernadores del sistema tributario de Salomón",
+            "Ambos encabezaron tribus israelitas excluidas del reparto de la tierra",
+            "El faraón había colocado a ambos al frente de guarniciones egipcias",
+            "Las campañas de David habían alterado el poder en sus regiones"
+        ],
+        "correcta": 3,
+        "referencia": "1 Reyes 11:14-25",
+        "complementarias": [
+            "2 Samuel 8:3-6",
+            "2 Samuel 8:13-14"
+        ],
+        "justificacion": "Hadad huyó de la violencia en Edom. Rezón reunió hombres tras la derrota de su señor. Las guerras de David dejaron rivales.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-006-008",
+        "tema": 408,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Jeroboam",
+            "trabajo",
+            "tribus del norte"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "¿Qué ironía política relaciona el antiguo oficio de Jeroboam con la petición de las tribus reunidas en Siquem?",
+        "opciones": [
+            "Quien dirigió el culto de Betel exigió volver al templo de Jerusalén",
+            "El encargado de los trabajos de José pide aliviar la carga real",
+            "Quien mandó la guardia de Judá pidió disolver el ejército del norte",
+            "Quien recaudó tributos para Egipto pidió dejar de pagar al faraón"
+        ],
+        "correcta": 1,
+        "referencia": "1 Reyes 11:26-28",
+        "complementarias": [
+            "1 Reyes 12:1-5",
+            "1 Reyes 12:18-20"
+        ],
+        "justificacion": "Salomón puso a Jeroboam al frente del trabajo de la casa de José. Después Jeroboam habló con quienes pedían reducir el yugo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-006-009",
+        "tema": 409,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Betel",
+            "calendario",
+            "monarquía"
+        ],
+        "disciplina": "Contexto cultural",
+        "pregunta": "¿Cómo encaja la fecha de la fiesta de Betel en la estrategia de Jeroboam ante las peregrinaciones a Jerusalén?",
+        "opciones": [
+            "Mantiene el día de la fiesta de Judá y fija otro mes en el norte",
+            "Hace coincidir día y mes para ofrecer dos sedes de una misma asamblea",
+            "Traslada al norte la Pascua conservando el mes que prescribe Levítico",
+            "Recupera el mes de las Enramadas, pero adopta el día de la Expiación"
+        ],
+        "correcta": 0,
+        "referencia": "1 Reyes 12:26-33",
+        "complementarias": [
+            "Levítico 23:33-36"
+        ],
+        "justificacion": "El rey teme que el pueblo vuelva a la casa de David. Conserva el día quince y elige el octavo mes en lugar del séptimo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-006-010",
+        "tema": 410,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Betel",
+            "Josías",
+            "memoria profética"
+        ],
+        "disciplina": "Intertextualidad",
+        "pregunta": "En Betel, ¿por qué la identificación de una sepultura llevó a Josías a interrumpir allí la exhumación de huesos?",
+        "opciones": [
+            "Los vecinos demostraron que allí yacían solo levitas de Jerusalén",
+            "Era la tumba del rey que había encargado construir el altar de Betel",
+            "La tumba guardaba al mensajero que anunció su acción y a otro profeta",
+            "La tumba señalaba el lugar donde debía reconstruirse el santuario"
+        ],
+        "correcta": 2,
+        "referencia": "1 Reyes 13:1-5",
+        "complementarias": [
+            "1 Reyes 13:30-32",
+            "2 Reyes 23:15-18"
+        ],
+        "justificacion": "El anciano había pedido reposar junto al hombre de Dios. Al respetar esa tumba, Josías dejó en paz los huesos de ambos.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-006-011",
+        "tema": 411,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Baasa",
+            "sucesión",
+            "responsabilidad"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "¿Qué impide leer la caída de la casa de Jeroboam como una aprobación general de la conducta de Baasa?",
+        "opciones": [
+            "El profeta atribuye la matanza al ejército de Judá y absuelve a Baasa",
+            "El relato niega que se cumpliera el anuncio de Ahías sobre esa casa",
+            "Baasa conservó a Nadab como corregente hasta su muerte natural",
+            "El relato afirma el cumplimiento y luego dirige un juicio contra Baasa"
+        ],
+        "correcta": 3,
+        "referencia": "1 Reyes 15:27-30",
+        "complementarias": [
+            "1 Reyes 16:1-7"
+        ],
+        "justificacion": "Reyes relaciona la matanza con el anuncio de Ahías. Censura a Baasa por seguir la conducta de Jeroboam y por herir su casa.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-006-012",
+        "tema": 412,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Tirsa",
+            "Omri",
+            "cronología"
+        ],
+        "disciplina": "Cronología bíblica",
+        "pregunta": "¿Por qué sería impreciso fechar el comienzo del dominio indiscutido de Omri en el momento en que lo proclamó el ejército?",
+        "opciones": [
+            "Zimri siguió gobernando Samaria durante los seis años de Omri en Tirsa",
+            "El ejército proclamó a Omri cuando ya reinaba su hijo Acab",
+            "La proclamación militar tuvo lugar después de la muerte de Tibni",
+            "Tras la caída de Zimri, parte del pueblo todavía apoyó a Tibni"
+        ],
+        "correcta": 3,
+        "referencia": "1 Reyes 16:15-23",
+        "complementarias": [],
+        "justificacion": "El campamento eligió a Omri al conocer el golpe de Zimri. Tras el sitio de Tirsa hubo una segunda disputa, esta vez con Tibni.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-006-013",
+        "tema": 413,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Jericó",
+            "Hiel",
+            "memoria"
+        ],
+        "disciplina": "Método histórico",
+        "pregunta": "¿Qué conclusión sobre los hijos de Hiel se sostiene al comparar Reyes con Josué sin atribuir al constructor un rito no descrito?",
+        "opciones": [
+            "La mención de las puertas implica que ambos murieron en una batalla",
+            "La muerte del menor al iniciar la obra invierte el orden del anuncio",
+            "La mención de los cimientos identifica un sacrificio ordenado por Acab",
+            "Sus pérdidas al iniciar y cerrar la obra siguen el orden del anuncio"
+        ],
+        "correcta": 3,
+        "referencia": "1 Reyes 16:34",
+        "complementarias": [
+            "Josué 6:26"
+        ],
+        "justificacion": "Reyes asocia al mayor con los cimientos y al menor con las puertas, tal como anunció Josué. No precisa la causa de muerte.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-006-014",
+        "tema": 414,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Carmelo",
+            "doce tribus",
+            "altar"
+        ],
+        "disciplina": "Historia y simbolismo",
+        "pregunta": "En un reino políticamente dividido, ¿qué lectura explica mejor que Elías tomara doce piedras para restaurar el altar del Carmelo?",
+        "opciones": [
+            "El gesto convoca la memoria de Israel como pueblo de doce tribus",
+            "El gesto recuerda que cada tribu debía fundar su propio santuario",
+            "Las piedras representan los doce distritos que abastecían la corte",
+            "El número demuestra que Judá había vuelto a someterse a Acab"
+        ],
+        "correcta": 0,
+        "referencia": "1 Reyes 18:30-32",
+        "complementarias": [
+            "1 Reyes 12:16-20",
+            "Éxodo 24:4"
+        ],
+        "justificacion": "El relato remite a los hijos de Jacob, llamado Israel. Las tribus evocan una identidad más amplia que el reino de Acab.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-006-015",
+        "tema": 415,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Horeb",
+            "Hazael",
+            "Jehú"
+        ],
+        "disciplina": "Comparación de relatos",
+        "pregunta": "¿Qué distinción exige comparar los encargos de Horeb con las escenas posteriores de Hazael y Jehú?",
+        "opciones": [
+            "Eliseo unge a Hazael y Jehú recibe la corona de manos de Hazael",
+            "Eliseo anuncia el reinado de Hazael y delega la unción de Jehú",
+            "Elías unge personalmente a los dos reyes antes de llamar a Eliseo",
+            "Un mismo enviado derrama aceite sobre ambos en Ramot de Galaad"
+        ],
+        "correcta": 1,
+        "referencia": "1 Reyes 19:15-17",
+        "complementarias": [
+            "2 Reyes 8:7-15",
+            "2 Reyes 9:1-6"
+        ],
+        "justificacion": "El mandato se dirige a Elías. Más tarde Eliseo habla con Hazael y envía a un discípulo con aceite al campamento de Jehú.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-006-016",
+        "tema": 416,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Jezreel",
+            "Nabot",
+            "descendencia"
+        ],
+        "disciplina": "Intertextualidad",
+        "pregunta": "¿Qué función cumple el aplazamiento anunciado al final de 1 Reyes 21 cuando Jehú ordena arrojar el cuerpo de Joram al campo de Nabot?",
+        "opciones": [
+            "Convierte la muerte de Nabot en una deuda exclusiva de los ancianos",
+            "Prueba que Joram había firmado personalmente las cartas contra Nabot",
+            "Sitúa la muerte de Acab en la viña durante la rebelión de Jehú",
+            "Enlaza la culpa de la casa de Acab con un juicio en tiempos de su hijo"
+        ],
+        "correcta": 3,
+        "referencia": "1 Reyes 21:19-29",
+        "complementarias": [
+            "2 Reyes 9:21-26"
+        ],
+        "justificacion": "Tras la humillación de Acab, el mal sobre su casa se aplaza. Jehú recuerda la sangre de Nabot al disponer del cuerpo del hijo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-006-017",
+        "tema": 417,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Micaías",
+            "consejo real",
+            "ironía"
+        ],
+        "disciplina": "Análisis del discurso",
+        "pregunta": "¿Por qué la primera respuesta favorable de Micaías no debe aislarse como su pronóstico final para la campaña de Ramot?",
+        "opciones": [
+            "Micaías se retracta solo cuando recibe la noticia de la muerte de Acab",
+            "El rey exige la verdad y el profeta describe un rebaño sin guía",
+            "El rey cambia de objetivo antes de oír a los demás profetas",
+            "La primera respuesta se dirige a Judá y la segunda al ejército sirio"
+        ],
+        "correcta": 1,
+        "referencia": "1 Reyes 22:5-12",
+        "complementarias": [
+            "1 Reyes 22:15-23",
+            "1 Reyes 22:29-35"
+        ],
+        "justificacion": "La exigencia del rey abre una segunda escena. La dispersión de las ovejas sin pastor anticipa el desenlace para Israel.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-006-018",
+        "tema": 418,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "2 Reyes",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Jehú",
+            "dinastía",
+            "Betel"
+        ],
+        "disciplina": "Análisis histórico",
+        "pregunta": "¿Cómo puede Reyes reconocer la duración prometida a la dinastía de Jehú y a la vez cuestionar su fidelidad religiosa?",
+        "opciones": [
+            "Distingue su acción contra la casa de Acab del culto que conservó",
+            "Condiciona la promesa dinástica a la reconstrucción del templo de Baal",
+            "Atribuye a Jehú quitar los becerros y a sus hijos restaurarlos",
+            "Explica la muerte de Zacarías como incumplimiento de la promesa"
+        ],
+        "correcta": 0,
+        "referencia": "2 Reyes 10:28-31",
+        "complementarias": [
+            "2 Reyes 15:8-12"
+        ],
+        "justificacion": "Jehú eliminó el culto a Baal, pero mantuvo los becerros. Reyes cuenta a Zacarías como cuarta generación de la promesa dinástica.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-006-019",
+        "tema": 419,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "2 Reyes",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Atalía",
+            "templo",
+            "legitimidad"
+        ],
+        "disciplina": "Comparación de relatos",
+        "pregunta": "Al comparar Reyes y Crónicas, ¿qué vínculo familiar conecta el rescate del heredero de Ocozías con la coronación en el séptimo año?",
+        "opciones": [
+            "La nodriza era esposa de Joiada y madre del heredero",
+            "La hermana del niño era esposa de Joiada e hija de Atalía",
+            "La tía del niño era hija de Joiada y hermana de Atalía",
+            "La tía del niño era también esposa del sacerdote Joiada"
+        ],
+        "correcta": 3,
+        "referencia": "2 Reyes 11:1-4",
+        "complementarias": [
+            "2 Reyes 11:12-17",
+            "2 Crónicas 22:10-12"
+        ],
+        "justificacion": "Reyes identifica a la hermana de Ocozías y narra la intervención de Joiada. Crónicas explica que eran esposos.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-006-020",
+        "tema": 420,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "2 Reyes",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Joás",
+            "templo",
+            "administración"
+        ],
+        "disciplina": "Historia económica",
+        "pregunta": "¿Qué cambio de responsabilidades siguió al comprobarse que los daños del templo persistían en el año veintitrés de Joás?",
+        "opciones": [
+            "Los sacerdotes quedaron excluidos incluso del recuento del dinero",
+            "Los oficiales de la corte dejaron el fondo en manos de cada sacerdote",
+            "Los sacerdotes cedieron la ejecución de las reparaciones a encargados",
+            "Los obreros pasaron a cobrar mediante ofrendas entregadas en sus casas"
+        ],
+        "correcta": 2,
+        "referencia": "2 Reyes 12:4-8",
+        "complementarias": [
+            "2 Reyes 12:9-15"
+        ],
+        "justificacion": "El sumo sacerdote y el escriba contaban el dinero. Los responsables de la obra lo distribuían entre los artesanos.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-006-021",
+        "tema": 421,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "2 Reyes",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Eliseo",
+            "flechas",
+            "Siria"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "¿Qué diferencia entre el alcance de los dos gestos con flechas se refleja en las victorias de Joás sobre Ben-adad?",
+        "opciones": [
+            "La flecha señala una tregua y los golpes indican los años de paz",
+            "El disparo anuncia una derrota y los golpes revocan aquella sentencia",
+            "El disparo anuncia liberación y los golpes delimitan las victorias",
+            "Cada golpe representa una ciudad perdida antes del reinado de Joás"
+        ],
+        "correcta": 2,
+        "referencia": "2 Reyes 13:14-19",
+        "complementarias": [
+            "2 Reyes 13:24-25"
+        ],
+        "justificacion": "Eliseo lamentó que el rey se detuviera tras tres golpes. El relato cuenta tres victorias y la recuperación de ciudades.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-006-022",
+        "tema": 422,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "2 Reyes",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Amasías",
+            "regicidio",
+            "justicia"
+        ],
+        "disciplina": "Historia del derecho",
+        "pregunta": "¿En qué punto concreto limita la ley citada por el narrador la represalia de Amasías tras consolidar su trono?",
+        "opciones": [
+            "Prohíbe procesar a los servidores que participaron en el regicidio",
+            "Exige ejecutar a los jefes de familia en lugar de sus subordinados",
+            "Reserva a los hijos del rey muerto el derecho a juzgar al nuevo rey",
+            "Distingue a los asesinos de su padre de los hijos de esos asesinos"
+        ],
+        "correcta": 3,
+        "referencia": "2 Reyes 14:5-6",
+        "complementarias": [
+            "Deuteronomio 24:16",
+            "2 Reyes 12:20-21"
+        ],
+        "justificacion": "La condena alcanzó a los autores del asesinato de Joás. La ley de responsabilidad individual explica a quiénes perdonó.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-006-023",
+        "tema": 423,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "2 Reyes",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Edom",
+            "Amasías",
+            "derrota"
+        ],
+        "disciplina": "Comparación de relatos",
+        "pregunta": "¿Qué explicación aporta Crónicas además de la advertencia del rey de Israel sobre el orgullo de Amasías tras vencer a Edom?",
+        "opciones": [
+            "Atribuye la caída de Jerusalén a la muerte previa de Amasías",
+            "Relaciona el rechazo del consejo con el culto a los dioses vencidos",
+            "Explica la derrota por faltar a un pacto de paz con los edomitas",
+            "Justifica el desafío porque Edom había sometido al reino del norte"
+        ],
+        "correcta": 1,
+        "referencia": "2 Reyes 14:7-14",
+        "complementarias": [
+            "2 Crónicas 25:14-20"
+        ],
+        "justificacion": "En Reyes, Joás advierte sobre la soberbia. Crónicas añade que Amasías buscó a los dioses del pueblo al que acababa de derrotar.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-006-024",
+        "tema": 424,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "2 Reyes",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Jeroboam II",
+            "fronteras",
+            "Amós"
+        ],
+        "disciplina": "Geografía bíblica",
+        "pregunta": "¿Qué efecto produce comparar la entrada de Hamat en la expansión de Jeroboam II con su aparición en la advertencia de Amós?",
+        "opciones": [
+            "La conquista anunciada por Amós explica la victoria previa de Jeroboam",
+            "Amós localiza en Hamat el santuario que Jeroboam trasladó desde Betel",
+            "Un extremo del territorio recobrado reaparece como límite de opresión",
+            "Ambos pasajes describen la pérdida de Hamat ante un mismo ejército"
+        ],
+        "correcta": 2,
+        "referencia": "2 Reyes 14:23-27",
+        "complementarias": [
+            "Amós 6:13-14"
+        ],
+        "justificacion": "Reyes sitúa allí el extremo de la recuperación territorial. Amós emplea ese mismo punto para delimitar la futura opresión.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-006-025",
+        "tema": 425,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Amós",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Betel",
+            "Amasías",
+            "discurso profético"
+        ],
+        "disciplina": "Análisis del discurso",
+        "pregunta": "¿Qué diferencia importa al contrastar la visión de Amós, el informe del sacerdote de Betel y el final de la dinastía de Jeroboam II?",
+        "opciones": [
+            "El sacerdote habla de la casa real y Amós predice la muerte de Amasías",
+            "Amós nombra al hijo del rey y el sacerdote lo sustituye por su padre",
+            "El oráculo menciona la casa real y el informe señala al propio rey",
+            "La visión anuncia el exilio del sacerdote y omite a la dinastía"
+        ],
+        "correcta": 2,
+        "referencia": "Amós 7:7-13",
+        "complementarias": [
+            "2 Reyes 14:28-29",
+            "2 Reyes 15:8-10"
+        ],
+        "justificacion": "Amós habla de la casa de Jeroboam. Amasías atribuye al profeta la muerte del rey a espada. Reyes narra el asesinato del hijo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-006-026",
+        "tema": 426,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "2 Reyes",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Manahem",
+            "Oseas",
+            "tributo"
+        ],
+        "disciplina": "Historia política",
+        "pregunta": "¿Cómo cambió el uso político del tributo a Asiria entre la consolidación de Manahem y la prisión de Oseas?",
+        "opciones": [
+            "Manahem pagó por salir de prisión y Oseas por conservar Samaria",
+            "Manahem compró respaldo y Oseas interrumpió el pago al buscar a Egipto",
+            "Ambos gravaron a los ricos para pagar una alianza con Egipto",
+            "Ambos suspendieron el pago tras recibir embajadores egipcios"
+        ],
+        "correcta": 1,
+        "referencia": "2 Reyes 15:19-20",
+        "complementarias": [
+            "2 Reyes 17:3-6"
+        ],
+        "justificacion": "Manahem recaudó plata para afianzar su trono. El impago y la embajada de Oseas a Egipto se leyeron como conspiración.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-006-027",
+        "tema": 427,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "2 Reyes",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Acaz",
+            "Damasco",
+            "Asiria"
+        ],
+        "disciplina": "Historia y profecía",
+        "pregunta": "¿Cómo ilumina la imagen del río desbordado en Isaías la aparente tensión entre Reyes y Crónicas sobre la petición de Acaz?",
+        "opciones": [
+            "Asiria tomó Damasco y llegó a amenazar a la propia Judá",
+            "La caída de Damasco puso fin a la presión imperial sobre Judá",
+            "El río representa a Egipto, que atacó a los aliados de Acaz",
+            "Asiria protegió a Judá mientras Damasco conquistaba Samaria"
+        ],
+        "correcta": 0,
+        "referencia": "2 Reyes 16:5-9",
+        "complementarias": [
+            "2 Crónicas 28:16-21",
+            "Isaías 8:6-8"
+        ],
+        "justificacion": "Reyes narra la caída de Damasco. Crónicas destaca el aprieto de Acaz. En Isaías las aguas de Asiria alcanzan a Judá.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-006-028",
+        "tema": 428,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "2 Reyes",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Galilea",
+            "Samaria",
+            "deportaciones"
+        ],
+        "disciplina": "Cronología bíblica",
+        "pregunta": "Un mapa fecha todo el destierro del norte en la toma de Samaria. ¿Qué revisión exige la secuencia de reinados en Reyes?",
+        "opciones": [
+            "Situar la toma de Samaria bajo Peka y la de Galilea bajo Oseas",
+            "Separar el destierro de Galilea con Peka del de Samaria con Oseas",
+            "Situar el traslado de Neftalí tras la caída de Jerusalén",
+            "Asignar ambas deportaciones al asedio de tres años bajo Oseas"
+        ],
+        "correcta": 1,
+        "referencia": "2 Reyes 15:29-30",
+        "complementarias": [
+            "2 Reyes 17:1-6"
+        ],
+        "justificacion": "Tiglat-pileser deportó poblaciones del norte antes del golpe de Oseas. La capital cayó en el año noveno de este último.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-006-029",
+        "tema": 429,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "2 Reyes",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Samaria",
+            "repoblación",
+            "pacto"
+        ],
+        "disciplina": "Análisis del discurso",
+        "pregunta": "En 2 Reyes 17, ¿cómo se explica que los nuevos habitantes de Samaria teman al Señor en el v. 33 y se niegue ese temor en el v. 34?",
+        "opciones": [
+            "Su culto mixto queda evaluado bajo la exigencia de lealtad exclusiva",
+            "El sacerdote volvió a Asiria y con él cesó el culto al Señor",
+            "Una segunda deportación sustituyó a los habitantes entre ambos versos",
+            "El pacto permitía el culto mixto solo a la primera generación"
+        ],
+        "correcta": 0,
+        "referencia": "2 Reyes 17:24-34",
+        "complementarias": [
+            "2 Reyes 17:35-41"
+        ],
+        "justificacion": "El v. 33 describe prácticas. Los mandatos que siguen definen el temor en términos de fidelidad al Dios del éxodo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-006-030",
+        "tema": 430,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "2 Reyes",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Ezequías",
+            "Rabsaces",
+            "lugares altos"
+        ],
+        "disciplina": "Crítica narrativa",
+        "pregunta": "¿Qué premisa del argumento del Rabsaces acerca de los altares contradice la valoración de Ezequías al inicio de 2 Reyes 18?",
+        "opciones": [
+            "Que el rey de Judá había hecho derribar altares de su territorio",
+            "Que en Judá se invocaba al Señor como fuente de confianza",
+            "Que retirar lugares de culto había ofendido al Dios en quien confiaban",
+            "Que Ezequías había pedido concentrar el culto en Jerusalén"
+        ],
+        "correcta": 2,
+        "referencia": "2 Reyes 18:3-6",
+        "complementarias": [
+            "2 Reyes 18:19-22"
+        ],
+        "justificacion": "El enviado presenta la reforma como agravio. El narrador incluye el retiro de los lugares altos entre las acciones fieles.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-006-031",
+        "tema": 431,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Isaías",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Laquis",
+            "Senaquerib",
+            "tributo"
+        ],
+        "disciplina": "Comparación de relatos",
+        "pregunta": "Entre la toma de las ciudades fortificadas y la llegada del emisario asirio, ¿qué episodio de Reyes queda fuera de Isaías 36?",
+        "opciones": [
+            "La oferta de sumisión de Ezequías y el pago con bienes del templo",
+            "La mención del año catorce de Ezequías al situar la invasión",
+            "La intervención de los funcionarios de Judá junto al acueducto",
+            "El envío del Rabsaces desde Laquis con una fuerza militar"
+        ],
+        "correcta": 0,
+        "referencia": "Isaías 36:1-3",
+        "complementarias": [
+            "2 Reyes 18:13-18"
+        ],
+        "justificacion": "Isaías pasa de la invasión a la embajada. Reyes intercala la exigencia de plata y oro y el retiro del oro de las puertas.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-006-032",
+        "tema": 432,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "2 Crónicas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Judá",
+            "invasión",
+            "causalidad"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "¿Qué impide interpretar la invasión de Senaquerib como prueba de que Crónicas condena la conducta previa de Ezequías?",
+        "opciones": [
+            "El narrador acaba de destacar su fidelidad y retoma esa valoración",
+            "El narrador censura las obras defensivas antes de narrar la invasión",
+            "El cronista sitúa la rebelión contra Asiria en tiempos de Acaz",
+            "La invasión precede en Crónicas a la restauración del culto"
+        ],
+        "correcta": 0,
+        "referencia": "2 Crónicas 31:20-21",
+        "complementarias": [
+            "2 Crónicas 32:1-8",
+            "2 Reyes 18:7-8"
+        ],
+        "justificacion": "Crónicas introduce el ataque recordando la fidelidad del rey. La ruptura política con Asiria aparece en Reyes.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-006-033",
+        "tema": 433,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "2 Reyes",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Babilonia",
+            "tesoros",
+            "destierro"
+        ],
+        "disciplina": "Intertextualidad",
+        "pregunta": "¿Qué inversión del papel de Babilonia en tiempos de Ezequías se aprecia al leer la rendición de Joaquín en 2 Reyes 24?",
+        "opciones": [
+            "La corte que recibió cautivos de Judá devuelve a los hijos del rey",
+            "El reino que envió regalos se lleva tesoros y gente de palacio",
+            "Los enviados que exigieron tributo vuelven para condonar la deuda",
+            "Los antiguos sitiadores de Jerusalén pasan a defenderla de Asiria"
+        ],
+        "correcta": 1,
+        "referencia": "2 Reyes 20:12-19",
+        "complementarias": [
+            "2 Reyes 24:10-16"
+        ],
+        "justificacion": "La visita por la enfermedad termina con un anuncio sobre bienes e hijos. En tiempos de Joaquín salen tesoros y cautivos.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-006-034",
+        "tema": 434,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "2 Crónicas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Manasés",
+            "arrepentimiento",
+            "juicio"
+        ],
+        "disciplina": "Comparación de relatos",
+        "pregunta": "¿Qué distinción permite leer juntos el regreso de Manasés en Crónicas y el juicio sobre Judá que Reyes recuerda tras elogiar a Josías?",
+        "opciones": [
+            "Crónicas afirma que el regreso del rey anuló todo juicio sobre Judá",
+            "Reyes sitúa el destierro de Judá antes de la conversión de Manasés",
+            "Reyes atribuye la caída a la negativa de Josías a reformar el culto",
+            "El perdón al rey y el juicio sobre Judá tienen distinto alcance"
+        ],
+        "correcta": 3,
+        "referencia": "2 Crónicas 33:10-17",
+        "complementarias": [
+            "2 Reyes 21:10-15",
+            "2 Reyes 23:25-27"
+        ],
+        "justificacion": "Crónicas relata la súplica y el retorno de Manasés. Reyes aún vincula el destino de Judá con las acciones de ese rey.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-006-035",
+        "tema": 435,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "2 Crónicas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Josías",
+            "reforma",
+            "ley"
+        ],
+        "disciplina": "Cronología bíblica",
+        "pregunta": "Se afirma que Josías solo comenzó a retirar imágenes tras oír el libro de la Ley. ¿Qué precisión aporta la cronología de Crónicas?",
+        "opciones": [
+            "La lectura precedió a la búsqueda de Dios hacia el año ocho",
+            "El hallazgo ocurrió en el año ocho y la purificación en el doce",
+            "La purificación empezó el año doce y el hallazgo fue el dieciocho",
+            "La purificación se pospuso hasta tras la Pascua del año dieciocho"
+        ],
+        "correcta": 2,
+        "referencia": "2 Crónicas 34:3-8",
+        "complementarias": [
+            "2 Crónicas 34:14-19",
+            "2 Reyes 22:3-11",
+            "2 Reyes 23:4-6"
+        ],
+        "justificacion": "Crónicas distingue la búsqueda de Dios, la purificación y el hallazgo. Reyes detalla medidas tomadas después de la lectura.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-006-036",
+        "tema": 436,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Jeremías",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Miqueas",
+            "Urías",
+            "proceso profético"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "En el proceso de Jeremías, ¿qué contraste establece el relato al pasar del precedente de Miqueas al caso de Urías?",
+        "opciones": [
+            "Ezequías ejecutó a Miqueas y Joacim concedió asilo a Urías",
+            "Ezequías suplicó ante el anuncio y Joacim persiguió a otro profeta",
+            "Ambos profetas escaparon gracias a la intervención de Ahicam",
+            "Ambos reyes solicitaron a Egipto la entrega de sus acusadores"
+        ],
+        "correcta": 1,
+        "referencia": "Jeremías 26:16-24",
+        "complementarias": [
+            "Miqueas 3:9-12"
+        ],
+        "justificacion": "Los ancianos recuerdan que Ezequías oyó a Miqueas. Urías fue traído de Egipto y ejecutado pese a proclamar un mensaje similar.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-006-037",
+        "tema": 437,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "2 Crónicas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Meguido",
+            "Necao",
+            "Josías"
+        ],
+        "disciplina": "Comparación de relatos",
+        "pregunta": "¿Qué cambia en la interpretación de la muerte de Josías cuando se incorpora la valoración del cronista sobre el mensaje de Necao?",
+        "opciones": [
+            "El cronista deja en suspenso el origen de las palabras del faraón",
+            "La advertencia del faraón recibe autoridad divina en el relato",
+            "El narrador atribuye a Jeremías la orden de combatir en Meguido",
+            "La derrota se explica por una alianza de Josías con Babilonia"
+        ],
+        "correcta": 1,
+        "referencia": "2 Crónicas 35:20-24",
+        "complementarias": [
+            "2 Reyes 23:28-30"
+        ],
+        "justificacion": "Reyes resume el choque militar. Crónicas distingue la voz extranjera de la fuente divina de las palabras desatendidas.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-006-038",
+        "tema": 438,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "2 Reyes",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Josías",
+            "Joacaz",
+            "Salum"
+        ],
+        "disciplina": "Identificación histórica",
+        "pregunta": "¿Qué detalles permiten relacionar al Salum de Jeremías 22 con Joacaz de Reyes y distinguirlo de su hermano Joacim?",
+        "opciones": [
+            "Reinó tras Josías y fue llevado fuera de Judá para no regresar",
+            "Reinó en Jerusalén mientras su hermano permanecía cautivo en Egipto",
+            "Recibió de Necao un nombre nuevo y cobró tributo en Jerusalén",
+            "Fue nombrado por el faraón para sustituir al rey elegido por el pueblo"
+        ],
+        "correcta": 0,
+        "referencia": "2 Reyes 23:30-35",
+        "complementarias": [
+            "Jeremías 22:10-12",
+            "1 Crónicas 3:15"
+        ],
+        "justificacion": "Jeremías predice la muerte del sucesor en el exilio. Reyes narra el traslado de Joacaz a Egipto por orden de Necao.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-006-039",
+        "tema": 439,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Jeremías",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Joacim",
+            "Baruc",
+            "rollo"
+        ],
+        "disciplina": "Historia del texto",
+        "pregunta": "Un lector describe el segundo rollo de Baruc como copia exacta del que quemó Joacim. ¿Qué matiz exige el final del episodio?",
+        "opciones": [
+            "El nuevo rollo sustituyó los oráculos anteriores por uno contra el rey",
+            "Solo se copiaron las columnas que Joacim dejó sin quemar",
+            "Se recuperó el contenido anterior y se añadieron palabras semejantes",
+            "Los escribas reconstruyeron el rollo de memoria sin acudir a Jeremías"
+        ],
+        "correcta": 2,
+        "referencia": "Jeremías 36:1-4",
+        "complementarias": [
+            "Jeremías 36:21-26",
+            "Jeremías 36:27-32"
+        ],
+        "justificacion": "Baruc volvió a escribir al dictado de Jeremías. El narrador indica tanto la recuperación del texto como su ampliación.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-006-040",
+        "tema": 440,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Jeremías",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Sedequías",
+            "esclavitud",
+            "sitio"
+        ],
+        "disciplina": "Método histórico",
+        "pregunta": "Al estudiar la reesclavización de los liberados en Jerusalén, ¿qué distingue un dato del relato de una hipótesis sobre los motivos?",
+        "opciones": [
+            "Jeremías atribuye a Egipto la orden de volver a tomar esclavos",
+            "Consta la retirada caldea y queda tácito el motivo de los amos",
+            "Los amos dicen que el pacto solo regía durante el sitio",
+            "Sedequías declara que el retiro caldeo deja sin efecto la libertad"
+        ],
+        "correcta": 1,
+        "referencia": "Jeremías 34:8-11",
+        "complementarias": [
+            "Jeremías 34:17-22",
+            "Jeremías 37:5-10"
+        ],
+        "justificacion": "Jeremías anuncia el regreso del ejército retirado. Vincular el alivio militar con la decisión de los amos es una inferencia.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-006-041",
+        "tema": 441,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Jeremías",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Hananías",
+            "exilio",
+            "expectativas"
+        ],
+        "disciplina": "Historia y profecía",
+        "pregunta": "¿Por qué la instrucción de buscar el bienestar de Babilonia supone una respuesta práctica a la expectativa difundida por Hananías?",
+        "opciones": [
+            "Exige aplazar la construcción de casas hasta la vuelta de Jeconías",
+            "Propone abandonar Babilonia tan pronto se rompa el yugo de madera",
+            "Presupone arraigo familiar durante una espera mucho más larga",
+            "Da por hecho que los utensilios ya han regresado a Jerusalén"
+        ],
+        "correcta": 2,
+        "referencia": "Jeremías 28:1-4",
+        "complementarias": [
+            "Jeremías 28:12-17",
+            "Jeremías 29:4-10"
+        ],
+        "justificacion": "Hananías fija dos años. La carta habla de casas, hijos y nietos, y sitúa la visita divina en un horizonte de setenta años.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-006-042",
+        "tema": 442,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Ezequiel",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Sedequías",
+            "Ribla",
+            "Babilonia"
+        ],
+        "disciplina": "Intertextualidad",
+        "pregunta": "¿Cómo se articulan los anuncios de que Sedequías vería al rey de Babilonia y de que llegaría a tierra caldea sin verla?",
+        "opciones": [
+            "Compareció ante el rey en Ribla y lo cegaron antes del traslado",
+            "El rey lo juzgó por emisarios y lo mantuvo preso en Ribla",
+            "Vio al rey durante el sitio y escapó de la deportación por Jericó",
+            "Llegó a Babilonia con vista y fue cegado tras la audiencia real"
+        ],
+        "correcta": 0,
+        "referencia": "Ezequiel 12:10-13",
+        "complementarias": [
+            "2 Reyes 25:4-7",
+            "Jeremías 32:4-5"
+        ],
+        "justificacion": "Jeremías anticipa una audiencia cara a cara. Reyes sitúa el juicio en Ribla y la pérdida de la vista antes del viaje.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-006-043",
+        "tema": 443,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Ezequiel",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "asedio",
+            "sincronismo",
+            "exiliados"
+        ],
+        "disciplina": "Cronología bíblica",
+        "pregunta": "¿Qué suceso sincroniza la orden a Ezequiel de anotar el día diez del mes décimo con la cronología del reinado de Sedequías?",
+        "opciones": [
+            "El comienzo del cerco, antes de abrirse la brecha en la ciudad",
+            "La llegada del fugitivo que comunicó la caída a los desterrados",
+            "La quema del templo, después de la sentencia dictada en Ribla",
+            "La caída del muro, antes de la captura del rey en Jericó"
+        ],
+        "correcta": 0,
+        "referencia": "Ezequiel 24:1-3",
+        "complementarias": [
+            "2 Reyes 25:1-10",
+            "Ezequiel 33:21-22"
+        ],
+        "justificacion": "El año noveno marca el comienzo del sitio. Reyes fecha la brecha en el undécimo y Ezequiel distingue la llegada de la noticia.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-006-044",
+        "tema": 444,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Jeremías",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Gedalías",
+            "Mizpa",
+            "remanente"
+        ],
+        "disciplina": "Historia social",
+        "pregunta": "¿Qué efecto del gobierno de Gedalías sobre la población dispersa queda más claro en Jeremías que en el resumen de Reyes?",
+        "opciones": [
+            "Su nombramiento inició una deportación de campesinos hacia Amón",
+            "Su muerte impulsó el regreso desde Moab para recoger la cosecha",
+            "La noticia de su nombramiento alentó el retorno y la recolección",
+            "Los refugiados volvieron al saber que Ismael gobernaba en Mizpa"
+        ],
+        "correcta": 2,
+        "referencia": "Jeremías 40:7-14",
+        "complementarias": [
+            "2 Reyes 25:22-26",
+            "Jeremías 41:1-3"
+        ],
+        "justificacion": "Reyes condensa el gobierno y el asesinato. Jeremías narra cómo los dispersos oyeron la noticia, volvieron y recogieron frutos.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-006-045",
+        "tema": 445,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "2 Reyes",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Egipto",
+            "huida",
+            "Johanán"
+        ],
+        "disciplina": "Comparación de relatos",
+        "pregunta": "¿Qué tensión se pierde si la marcha a Egipto tras el asesinato en Mizpa se explica solo por el temor a los caldeos que cita Reyes?",
+        "opciones": [
+            "Los jefes prometieron obedecer y luego negaron el origen del mensaje",
+            "El oráculo autorizó el viaje a condición de volver tras la cosecha",
+            "El profeta aconsejó salir y luego se negó a acompañar a los refugiados",
+            "Los jefes huyeron antes de obtener la respuesta que habían solicitado"
+        ],
+        "correcta": 0,
+        "referencia": "2 Reyes 25:25-26",
+        "complementarias": [
+            "Jeremías 42:1-6",
+            "Jeremías 42:10-17",
+            "Jeremías 43:1-7"
+        ],
+        "justificacion": "Jeremías relata una consulta previa. Al recibir la orden de quedarse, los jefes negaron que Dios hubiera enviado al profeta.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-006-046",
+        "tema": 446,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Esdras",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Artajerjes",
+            "Darío",
+            "oposición"
+        ],
+        "disciplina": "Estructura literaria",
+        "pregunta": "¿Qué cambio de objeto y de reinado desaconseja leer Esdras 4 como una cronología lineal de la construcción del templo?",
+        "opciones": [
+            "La carta a Artajerjes trata del altar y Darío prohíbe los sacrificios",
+            "La denuncia bajo Darío trata de la ciudad y Ciro retoma los muros",
+            "De la ciudad bajo Artajerjes se vuelve al templo bajo Darío",
+            "Asuero ordena terminar el templo y Artajerjes paga los materiales"
+        ],
+        "correcta": 2,
+        "referencia": "Esdras 4:4-7",
+        "complementarias": [
+            "Esdras 4:11-16",
+            "Esdras 4:21-24",
+            "Esdras 5:1-2"
+        ],
+        "justificacion": "El expediente sobre la ciudad y sus muros interrumpe el hilo de la oposición al templo, que se retoma con Darío.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-006-047",
+        "tema": 447,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Esdras",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "segundo templo",
+            "ancianos",
+            "memoria"
+        ],
+        "disciplina": "Memoria histórica",
+        "pregunta": "¿Qué vínculo permite establecer la pregunta de Hageo sobre la gloria anterior con el llanto al echar los cimientos en Esdras?",
+        "opciones": [
+            "Los ancianos lloraban por un decreto que había detenido las obras",
+            "La memoria del primer templo condiciona cómo se percibe la obra nueva",
+            "Solo los que gritaban de alegría habían visto la primera casa",
+            "El contraste llevó a Hageo a pedir que cesaran los trabajos"
+        ],
+        "correcta": 1,
+        "referencia": "Esdras 3:10-13",
+        "complementarias": [
+            "Hageo 2:1-5"
+        ],
+        "justificacion": "Esdras identifica a muchos que vieron la primera casa. Hageo interpela a esa generación y anima a continuar pese al contraste.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-006-048",
+        "tema": 448,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Zacarías",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Darío",
+            "ayunos",
+            "restauración"
+        ],
+        "disciplina": "Contexto profético",
+        "pregunta": "¿Cómo se desarrolla la respuesta a la consulta sobre mantener el duelo del quinto mes en tiempos de Darío?",
+        "opciones": [
+            "Se invalida el ayuno del quinto mes fuera de Jerusalén",
+            "Se limita el ayuno a los sacerdotes y se traslada al mes décimo",
+            "Se establece el duelo como condición para reconstruir los muros",
+            "Se examina para quién se ayuna y se anuncia gozo unido a verdad y paz"
+        ],
+        "correcta": 3,
+        "referencia": "Zacarías 7:1-10",
+        "complementarias": [
+            "Zacarías 8:16-19"
+        ],
+        "justificacion": "La consulta ritual abre un examen de la justicia practicada. El anuncio de fiestas termina llamando a amar la verdad y la paz.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-006-049",
+        "tema": 449,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Nehemías",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "sábado",
+            "comercio",
+            "pacto"
+        ],
+        "disciplina": "Historia del derecho",
+        "pregunta": "¿Qué paso de un compromiso comunitario a una medida de gobierno se observa al comparar Nehemías 10 con el comercio de los tirios?",
+        "opciones": [
+            "De reservar el comercio a los levitas a permitirlo fuera de los muros",
+            "De vedar la entrada a los tirios a exigir que vendan dentro",
+            "De no comprar en sábado a vigilar las puertas de la ciudad",
+            "De perdonar las deudas anuales a cobrar un tributo por cada carga"
+        ],
+        "correcta": 2,
+        "referencia": "Nehemías 10:28-31",
+        "complementarias": [
+            "Nehemías 13:15-22"
+        ],
+        "justificacion": "La comunidad se obliga a no comprar. Al hallar ventas en sábado, Nehemías cierra las puertas y organiza la vigilancia.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-006-050",
+        "tema": 450,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "2 Crónicas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Ciro",
+            "retorno",
+            "continuidad"
+        ],
+        "disciplina": "Intertextualidad",
+        "pregunta": "¿Cómo funciona el decreto de Ciro al pasar del cierre de Crónicas al comienzo de Esdras en relación con la promesa de Jeremías?",
+        "opciones": [
+            "El decreto aparece en Esdras cuando la obra ya está terminada",
+            "Crónicas atribuye la iniciativa a los sacerdotes y Esdras a Darío",
+            "Esdras aplaza la autorización hasta que se cumpla otro ciclo de exilio",
+            "La invitación a subir da paso a los preparativos del retorno"
+        ],
+        "correcta": 3,
+        "referencia": "2 Crónicas 36:20-23",
+        "complementarias": [
+            "Esdras 1:1-6",
+            "Jeremías 29:10-14"
+        ],
+        "justificacion": "Ambos libros vinculan a Ciro con la palabra de Jeremías. Esdras sigue el relato con las familias que se prepararon para subir.",
+        "revision": "pendiente",
+        "active": false
+    }
+]

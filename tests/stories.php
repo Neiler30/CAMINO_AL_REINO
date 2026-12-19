@@ -8,7 +8,7 @@ require_once 'php/includes/stories.php';
 mysqli_report(MYSQLI_REPORT_ERROR|MYSQLI_REPORT_STRICT);
 function ok($value,$why){if(!$value)throw new RuntimeException($why);}
 function denied(callable $f){try{$f();}catch(DomainException $e){return;}throw new RuntimeException('Se aceptó una petición inválida');}
-foreach(['growth_log','growth_marks','notifications','campaign_guide_preferences','story_settings','story_editions','story_bag','story_ledger','story_runs','story_readings','story_edits','achievement_events','campaign_onboarding','user_level_progress','user_characters','recompensas_log','achievement_state','user_reward_progress'] as $table){
+foreach(['campaign_hearts','balance_events','growth_log','growth_marks','notifications','campaign_guide_preferences','story_settings','story_editions','story_bag','story_ledger','story_runs','story_readings','story_edits','achievement_events','campaign_onboarding','user_level_progress','user_characters','recompensas_log','achievement_state','user_reward_progress'] as $table){
  $conn->query("CREATE TEMPORARY TABLE shadow_$table LIKE $table");
  $conn->query("CREATE TEMPORARY TABLE $table LIKE shadow_$table");
 }
@@ -51,6 +51,8 @@ ok($r['absorbed']&&$r['lives']===3&&!$r['shield']&&$r['review'][2]['selected']==
 for($n=3;$n<=5;$n++)$r=play($t,$n,'answer','b');
 ok($r['ended']&&!$r['lives'],'Fin sin vidas');
 denied(fn()=>play($t,6,'item','heart'));
+denied(fn()=>begin_test());
+$conn->query("UPDATE campaign_hearts SET next_at=UNIX_TIMESTAMP()-1200 WHERE user_id=1");
 $t=begin_test();play($t,0,'item','shield');
 for($n=0;$n<10;$n++)$r=play($t,$n,'answer','c');
 ok($r['ended']&&!$r['shield'],'No se conserva un escudo tras terminar');

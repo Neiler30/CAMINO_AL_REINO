@@ -14,6 +14,11 @@ foreach ($history as $entry) {
     verify_news(!array_diff($entry['components'], array_keys(CAR_COMPONENTS)), 'secciones registradas');
 }
 $base = $history[1];
+$roomsOnly = prepare_publication($base, [
+    'books'=>array_map(fn($name,$levels)=>compact('name','levels'),array_keys($base['books']),$base['books']),
+    'questions'=>$base['questions'], 'challenges'=>$base['challenges'],
+], ['type'=>'minor','editorial'=>false,'areas'=>'rooms','title'=>'Sala','summary'=>'Preguntas','change'=>'Más preguntas']);
+verify_news($roomsOnly['revision']===2 && $roomsOnly['components']===['rooms'], 'tanda de Sala sin cambios en campaña');
 $books = $base['books'];
 $books['Josué'] = 20;
 $snapshot = static function(array $map): array {
@@ -116,6 +121,14 @@ try {
     $act('pause');
     unset($_SESSION['release_closed']);
     verify_news(array_keys(release_pending($db,1,$entries))===[2,1],'pausados fuera de la siguiente entrada');
+    $entries[4]=['id'=>4,'modal_id'=>3,'title'=>'Edición de Sala']+$complete;
+    release_dispatch($db,$entries);
+    release_dispatch($db,$entries);
+    release_schema($db,$entries);
+    $pending=release_pending($db,1,$entries);
+    verify_news($count('game_release_windows')===3 && $count('notifications')===11,'actualización sin segundo modal y campana única');
+    verify_news(array_keys($pending)===[3,2,1] && $pending[3]['id']===4,'misma ventana con el contenido nuevo');
+    verify_news(release_acknowledge($db,1,3) && !release_acknowledge($db,1,4),'cierre conserva el identificador del modal');
     echo "OK · Ventanas, cuenta nueva, pausa, vencimiento, cierre, concurrencia y ampliación.\n";
     echo "OK · Envío, reintento, lectura, destinatarios y avisos pendientes en base aislada.\n";
 } finally {

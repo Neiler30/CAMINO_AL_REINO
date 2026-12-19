@@ -1,0 +1,1415 @@
+[
+    {
+        "id": "sala-015-001",
+        "tema": 851,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Mateo",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "desierto",
+            "maná"
+        ],
+        "disciplina": "Intertextualidad",
+        "pregunta": "¿Qué experiencia de Israel da sentido a la respuesta de Jesús ante la propuesta de convertir piedras en pan?",
+        "opciones": [
+            "El hambre permitida para enseñar dependencia de la palabra",
+            "La reserva de una doble porción en vísperas del sábado",
+            "El rechazo del maná al pedir carne durante el trayecto",
+            "La desaparición del maná tras comer del fruto de Canaán"
+        ],
+        "correcta": 0,
+        "referencia": "Mateo 4:1-4",
+        "complementarias": [
+            "Deuteronomio 8:2-3"
+        ],
+        "justificacion": "Jesús cita la reflexión de Moisés sobre el hambre y el maná como prueba de lo que sostenía al pueblo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-015-002",
+        "tema": 852,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Mateo",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Masah",
+            "templo"
+        ],
+        "disciplina": "Intertextualidad",
+        "pregunta": "¿Qué conducta de Israel en Masah ilumina la negativa de Jesús a lanzarse desde lo alto del templo?",
+        "opciones": [
+            "Rechazar el informe favorable de dos exploradores",
+            "Reclamar un mediador por temor a escuchar la voz de Dios",
+            "Intentar entrar en la tierra tras la prohibición divina",
+            "Exigir una demostración de la presencia de Dios"
+        ],
+        "correcta": 3,
+        "referencia": "Mateo 4:5-7",
+        "complementarias": [
+            "Deuteronomio 6:16",
+            "Éxodo 17:2-7"
+        ],
+        "justificacion": "En Masah el pueblo cuestiona si Dios está entre ellos. Jesús rehúsa ponerlo a prueba buscando un rescate.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-015-003",
+        "tema": 853,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "tentaciones",
+            "secuencia"
+        ],
+        "disciplina": "Lectura comparada",
+        "pregunta": "Sin imponer un orden común a Mateo y Lucas, ¿qué diferencia hay en la culminación de las tentaciones?",
+        "opciones": [
+            "Lucas acaba ante los reinos y Mateo en el templo",
+            "Ambos terminan en el templo tras mostrar los reinos",
+            "Lucas concluye en Jerusalén y Mateo en un monte alto",
+            "Ambos cierran con la propuesta de convertir piedras en pan"
+        ],
+        "correcta": 2,
+        "referencia": "Lucas 4:1-13",
+        "complementarias": [
+            "Mateo 4:1-11"
+        ],
+        "justificacion": "Los dos comienzan con el hambre. Las escenas de los reinos y del templo ocupan posiciones inversas.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-015-004",
+        "tema": 854,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Nazaret",
+            "lectura"
+        ],
+        "disciplina": "Intertextualidad",
+        "pregunta": "¿Dónde detiene Lucas la lectura de Jesús en Nazaret respecto a la secuencia de anuncios de Isaías 61?",
+        "opciones": [
+            "En la unción del mensajero, antes de nombrar a los pobres",
+            "En la libertad de los cautivos, antes del año favorable",
+            "En el año favorable, antes del día de venganza",
+            "En el consuelo de los dolientes, tras el día de venganza"
+        ],
+        "correcta": 2,
+        "referencia": "Lucas 4:16-21",
+        "complementarias": [
+            "Isaías 61:1-2"
+        ],
+        "justificacion": "Lucas hace que Jesús cierre el rollo tras el anuncio del favor del Señor. Isaías continúa con el día de venganza.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-015-005",
+        "tema": 855,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "pesca",
+            "llamamiento"
+        ],
+        "disciplina": "Lectura comparada",
+        "pregunta": "¿Qué elemento distingue la forma en que Lucas presenta la incorporación de Simón frente a la escena de Marcos junto al lago?",
+        "opciones": [
+            "El llamado lo encuentra cobrando junto al lago",
+            "Una conversación con Andrés precede al encuentro en Judea",
+            "Una pesca conduce a una confesión de indignidad",
+            "El llamado llega mientras remienda con su padre"
+        ],
+        "correcta": 2,
+        "referencia": "Lucas 5:1-11",
+        "complementarias": [
+            "Marcos 1:16-20"
+        ],
+        "justificacion": "En Lucas la captura suscita temor en Simón. Marcos pasa del trabajo de los hermanos a la invitación de seguir a Jesús.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-015-006",
+        "tema": 856,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Juan",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "testimonio",
+            "seguimiento"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "¿Qué diferencia en la cadena de encuentros de Juan 1 explica cómo Simón y Natanael se acercan a Jesús?",
+        "opciones": [
+            "Jesús llama directamente a ambos antes de que hablen con otros",
+            "Andrés lleva a su hermano y Felipe invita al escéptico",
+            "Juan envía a Simón y Jesús manda a Andrés por Natanael",
+            "Felipe lleva a su hermano y Andrés responde al escéptico"
+        ],
+        "correcta": 1,
+        "referencia": "Juan 1:35-42",
+        "complementarias": [
+            "Juan 1:43-46"
+        ],
+        "justificacion": "Andrés comunica su hallazgo a Simón. Felipe responde a la objeción sobre Nazaret invitando a Natanael a comprobarlo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-015-007",
+        "tema": 857,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Juan",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "templo",
+            "cronología"
+        ],
+        "disciplina": "Lectura comparada",
+        "pregunta": "¿Qué diferencia de ubicación narrativa hay entre las intervenciones en el templo de Juan 2 y Marcos 11?",
+        "opciones": [
+            "Juan la sitúa tras Lázaro y Marcos antes de llamar a los Doce",
+            "Ambos la colocan inmediatamente después de la cena de Betania",
+            "Juan la sitúa tras Caná y Marcos tras la entrada en Jerusalén",
+            "Ambos la presentan antes de la primera predicación en Galilea"
+        ],
+        "correcta": 2,
+        "referencia": "Juan 2:13-22",
+        "complementarias": [
+            "Marcos 11:11-17"
+        ],
+        "justificacion": "La comparación establece el lugar de cada escena en su relato sin decidir por sí sola cuántas veces ocurrió.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-015-008",
+        "tema": 858,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Juan",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Caná",
+            "señales"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "¿Qué detalle geográfico impide entender que la segunda señal de Caná exige que el enfermo esté donde se encuentra Jesús?",
+        "opciones": [
+            "El padre recibe en Caná la palabra sobre su hijo en Capernaúm",
+            "Los siervos traen al niño a Caná antes de la declaración",
+            "El padre deja Caná para pedir la curación en Jerusalén",
+            "Jesús acompaña al funcionario y habla al llegar a su casa"
+        ],
+        "correcta": 0,
+        "referencia": "Juan 4:43-54",
+        "complementarias": [
+            "Juan 2:1-11"
+        ],
+        "justificacion": "Los siervos confirman en el camino la hora de la mejoría. Caná une los relatos aunque la curación sucede a distancia.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-015-009",
+        "tema": 859,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Mateo",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "David",
+            "panes"
+        ],
+        "disciplina": "Intertextualidad",
+        "pregunta": "¿Qué hace pertinente el precedente de David para defender a los discípulos que arrancaban espigas en sábado?",
+        "opciones": [
+            "El sacerdote había suspendido la presentación semanal del pan",
+            "El hambre se atendió con pan normalmente reservado a sacerdotes",
+            "La Ley destinaba los panes retirados a cualquier viajero hambriento",
+            "David había cosechado espigas para los sacerdotes en sábado"
+        ],
+        "correcta": 1,
+        "referencia": "Mateo 12:1-4",
+        "complementarias": [
+            "1 Samuel 21:1-6",
+            "Levítico 24:8-9"
+        ],
+        "justificacion": "La analogía enlaza la necesidad de los discípulos con una excepción en el uso de alimento consagrado.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-015-010",
+        "tema": 860,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Mateo",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "sábado",
+            "sacerdotes"
+        ],
+        "disciplina": "Intertextualidad",
+        "pregunta": "¿Qué aporta el ejemplo del servicio sacerdotal al argumento de Jesús sobre las espigas, además del precedente de David?",
+        "opciones": [
+            "La misma Ley requiere labores de culto en sábado",
+            "Los sacerdotes podían sustituir el sábado por una fiesta",
+            "El hambre permitía a cualquier israelita oficiar en el altar",
+            "El templo solo recibía ofrendas al terminar el sábado"
+        ],
+        "correcta": 0,
+        "referencia": "Mateo 12:5-8",
+        "complementarias": [
+            "Números 28:9-10"
+        ],
+        "justificacion": "Números prescribe ofrendas adicionales ese día. Jesús aduce un trabajo de los sacerdotes que no les acarrea culpa.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-015-011",
+        "tema": 861,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Mateo",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "misericordia",
+            "controversias"
+        ],
+        "disciplina": "Intertextualidad",
+        "pregunta": "¿En qué dos conflictos emplea Mateo la misma palabra de Oseas sobre misericordia y sacrificio?",
+        "opciones": [
+            "Despedir a la multitud y recibir a los niños",
+            "Ayunar sin ostentación y sanar al hombre de la mano seca",
+            "Comer con pecadores y arrancar espigas en sábado",
+            "Comer sin lavado ritual y pagar el tributo del templo"
+        ],
+        "correcta": 2,
+        "referencia": "Mateo 9:10-13",
+        "complementarias": [
+            "Mateo 12:1-7",
+            "Oseas 6:6"
+        ],
+        "justificacion": "La cita defiende primero la mesa compartida y después cuestiona la condena de los discípulos hambrientos.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-015-012",
+        "tema": 862,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Marcos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "herodianos",
+            "oposición"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "¿Qué continuidad entre la sinagoga de Galilea y la controversia por el tributo en Jerusalén señala Marcos?",
+        "opciones": [
+            "Los saduceos presiden las dos consultas sobre la Ley",
+            "Fariseos y herodianos colaboran contra Jesús en ambas escenas",
+            "Los herodianos defienden a Jesús en ambas intervenciones",
+            "Los fariseos rompen su alianza al salir de la sinagoga"
+        ],
+        "correcta": 1,
+        "referencia": "Marcos 3:1-6",
+        "complementarias": [
+            "Marcos 12:13-17"
+        ],
+        "justificacion": "La alianza que busca su muerte tras la curación reaparece en el intento de atraparlo con una pregunta fiscal.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-015-013",
+        "tema": 863,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "centurión",
+            "mediación"
+        ],
+        "disciplina": "Lectura comparada",
+        "pregunta": "¿Qué contraste en la valoración del centurión se aprecia por la doble delegación que describe Lucas?",
+        "opciones": [
+            "Los ancianos lo juzgan digno y él se declara indigno por amigos",
+            "El oficial exige una visita que los ancianos consideran impropia",
+            "Los ancianos dudan de la curación que los amigos ya certifican",
+            "Los amigos exaltan su autoridad y los ancianos se la niegan"
+        ],
+        "correcta": 0,
+        "referencia": "Lucas 7:1-10",
+        "complementarias": [
+            "Mateo 8:5-10"
+        ],
+        "justificacion": "Mateo narra el intercambio de forma directa. Lucas permite oír tanto los méritos alegados como la humildad del oficial.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-015-014",
+        "tema": 864,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Naín",
+            "Elías"
+        ],
+        "disciplina": "Intertextualidad",
+        "pregunta": "¿Qué correspondencia narrativa ayuda a entender que la multitud de Naín hable de la aparición de un gran profeta?",
+        "opciones": [
+            "En ambos se aparta al hijo de la multitud en un aposento alto",
+            "En ambos el profeta se tiende tres veces sobre el muchacho",
+            "En ambos una viuda pide ayuda en la puerta de la ciudad",
+            "En ambos relatos un hijo vivo es devuelto a su madre viuda"
+        ],
+        "correcta": 3,
+        "referencia": "Lucas 7:11-17",
+        "complementarias": [
+            "1 Reyes 17:17-24"
+        ],
+        "justificacion": "La devolución del hijo a la viuda recuerda a Elías, aunque Jesús dirige al joven una orden ante el cortejo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-015-015",
+        "tema": 865,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Marcos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "tormenta",
+            "Jonás"
+        ],
+        "disciplina": "Lectura comparada",
+        "pregunta": "Ambos relatos muestran a alguien dormido en plena tormenta. ¿Qué contraste explica la distinta resolución de la crisis?",
+        "opciones": [
+            "En ambos el durmiente pide que se arroje parte de la carga",
+            "En Jonás el profeta ordena al viento y en Marcos ruegan los marinos",
+            "En Jonás arrojan al durmiente y en Marcos él manda al mar",
+            "En ambos la calma sigue a un sacrificio ofrecido en la nave"
+        ],
+        "correcta": 2,
+        "referencia": "Marcos 4:35-41",
+        "complementarias": [
+            "Jonás 1:4-6",
+            "Jonás 1:12-16"
+        ],
+        "justificacion": "La tripulación arroja a Jonás por indicación suya. En Marcos el viento y el mar obedecen a Jesús.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-015-016",
+        "tema": 866,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Marcos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Jairo",
+            "interrupción"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "¿Cómo cambia la situación de Jairo mientras Jesús busca a quien lo tocó y conversa con ella?",
+        "opciones": [
+            "La madre llega para pedir que solo entren tres discípulos",
+            "La urgencia de una enfermedad da paso al anuncio de muerte",
+            "El padre pasa de rechazar a Jesús a pedirle ayuda pública",
+            "La multitud se retira al saber que la niña ha sanado"
+        ],
+        "correcta": 1,
+        "referencia": "Marcos 5:21-24",
+        "complementarias": [
+            "Marcos 5:25-43"
+        ],
+        "justificacion": "La noticia llega cuando Jesús aún habla a la mujer. La invitación a creer se produce tras el cambio de escenario.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-015-017",
+        "tema": 867,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "sanidad",
+            "publicidad"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "¿Qué diferencia hay en la circulación de la noticia en los episodios entrelazados de la mujer y la hija de Jairo en Lucas?",
+        "opciones": [
+            "La mujer explica en público lo sucedido y los padres deben callar",
+            "Ambas familias deben presentarse primero a los sacerdotes",
+            "Jesús manda a la mujer callar y a los padres recorrer la ciudad",
+            "Los tres discípulos comunican ambos hechos a toda la multitud"
+        ],
+        "correcta": 0,
+        "referencia": "Lucas 8:40-48",
+        "complementarias": [
+            "Lucas 8:49-56"
+        ],
+        "justificacion": "La mujer habla ante el pueblo. La resurrección tiene testigos limitados y termina con una instrucción de reserva.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-015-018",
+        "tema": 868,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Mateo",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Herodes",
+            "rumores"
+        ],
+        "disciplina": "Lectura comparada",
+        "pregunta": "¿Cómo desarrolla Lucas el interés de Herodes por Jesús frente a la afirmación que Mateo pone en boca del gobernante?",
+        "opciones": [
+            "Lo muestra seguro de que Jesús es Elías y luego le pide bautismo",
+            "Lo deja perplejo entre rumores y más tarde deseoso de ver una señal",
+            "Lo hace reconocer a Juan en Jesús al recibirlo de Pilato",
+            "Lo presenta negando la muerte de Juan hasta el proceso de Jesús"
+        ],
+        "correcta": 1,
+        "referencia": "Mateo 14:1-3",
+        "complementarias": [
+            "Lucas 9:7-9",
+            "Lucas 23:8"
+        ],
+        "justificacion": "Mateo recoge la identificación con Juan resucitado. Lucas muestra una pregunta abierta y el deseo posterior de verlo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-015-019",
+        "tema": 869,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Juan",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Eliseo",
+            "panes"
+        ],
+        "disciplina": "Intertextualidad",
+        "pregunta": "¿Qué conjunto de detalles aproxima la alimentación narrada por Juan al episodio de Eliseo con los cien hombres?",
+        "opciones": [
+            "Maná recogido al amanecer y prohibición de guardar sobras",
+            "Panes de cebada, objeción por la cantidad y sobrantes",
+            "Aceite multiplicado, vasijas prestadas y venta para pagar deudas",
+            "Panes consagrados, consulta sacerdotal y reparto entre soldados"
+        ],
+        "correcta": 1,
+        "referencia": "Juan 6:5-13",
+        "complementarias": [
+            "2 Reyes 4:42-44"
+        ],
+        "justificacion": "En los dos relatos se cuestiona que alcance el pan de cebada. La comida basta y queda un excedente.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-015-020",
+        "tema": 870,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Marcos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "multitudes",
+            "compasión"
+        ],
+        "disciplina": "Lectura comparada",
+        "pregunta": "¿Cómo se distingue el motivo inmediato de la compasión de Jesús en los dos repartos de pan de Marcos?",
+        "opciones": [
+            "Primero teme un asalto y luego que se dispersen sin pastor",
+            "Primero ve desorientación y luego teme que desfallezcan al regresar",
+            "Primero faltan tres días de comida y luego un lugar para enseñar",
+            "Primero piden pan los enfermos y luego lo solicitan los discípulos"
+        ],
+        "correcta": 1,
+        "referencia": "Marcos 6:34-44",
+        "complementarias": [
+            "Marcos 8:1-9"
+        ],
+        "justificacion": "A los primeros los enseña como pastor. En el segundo relato llevan tres días y algunos han venido de lejos.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-015-021",
+        "tema": 871,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Juan",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "lago",
+            "panes"
+        ],
+        "disciplina": "Lectura comparada",
+        "pregunta": "¿Qué incomprensión vincula Marcos con el asombro en la barca y a quién cuestiona Juan al día siguiente por buscar pan?",
+        "opciones": [
+            "Marcos señala a la multitud y Juan a los Doce en la barca",
+            "Marcos señala a los discípulos y Juan a la multitud que comió",
+            "Ambos atribuyen a los fariseos la decisión de hacerlo rey",
+            "Ambos se dirigen a los discípulos cuando se levantan las olas"
+        ],
+        "correcta": 1,
+        "referencia": "Juan 6:14-26",
+        "complementarias": [
+            "Marcos 6:45-52"
+        ],
+        "justificacion": "Marcos dice que los discípulos no entendieron lo de los panes. En Juan la gente busca a Jesús porque se sació.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-015-022",
+        "tema": 872,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Mateo",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Tiro",
+            "fronteras"
+        ],
+        "disciplina": "Lectura comparada",
+        "pregunta": "¿Cómo caracteriza cada evangelista a la madre que intercede por su hija en la región de Tiro?",
+        "opciones": [
+            "Mateo la llama samaritana y Marcos natural de la Decápolis",
+            "Mateo la llama cananea y Marcos griega de origen sirofenicio",
+            "Mateo la llama griega y Marcos descendiente de una familia judía",
+            "Mateo la identifica por Sidón y Marcos la llama galilea"
+        ],
+        "correcta": 1,
+        "referencia": "Mateo 15:21-28",
+        "complementarias": [
+            "Marcos 7:24-30"
+        ],
+        "justificacion": "Los nombres de procedencia difieren. Ambos sitúan la petición fuera del entorno habitual del ministerio galileo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-015-023",
+        "tema": 873,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Marcos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Pedro",
+            "Mesías"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "¿Por qué el reconocimiento de Jesús como Mesías no resuelve en Cesarea de Filipo la cuestión de qué significa seguirlo?",
+        "opciones": [
+            "Los discípulos abandonan la región antes de oír hablar de la cruz",
+            "Pedro intenta imponer el título de profeta en lugar de Mesías",
+            "Pedro se opone al camino de sufrimiento que Jesús acaba de exponer",
+            "La multitud rechaza el anuncio de que Juan haya resucitado"
+        ],
+        "correcta": 2,
+        "referencia": "Marcos 8:27-33",
+        "complementarias": [
+            "Marcos 8:34-35"
+        ],
+        "justificacion": "La confesión va seguida de una reprensión mutua. Después Jesús extiende a todos la exigencia de tomar la cruz.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-015-024",
+        "tema": 874,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "monte",
+            "Jerusalén"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "¿Qué dato propio del relato de Lucas en el monte prepara la decisión de emprender el viaje a Jerusalén?",
+        "opciones": [
+            "Pedro propone establecer en Jerusalén las tres enramadas",
+            "Los tres discípulos reciben instrucciones para buscar alojamiento",
+            "La voz del cielo señala la ciudad como destino de los Doce",
+            "Moisés y Elías hablan con Jesús de su partida en esa ciudad"
+        ],
+        "correcta": 3,
+        "referencia": "Lucas 9:28-36",
+        "complementarias": [
+            "Lucas 9:51"
+        ],
+        "justificacion": "El tema de la conversación anticipa el lugar hacia el que Jesús se dirige al acercarse el tiempo de su partida.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-015-025",
+        "tema": 875,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Samaria",
+            "Elías"
+        ],
+        "disciplina": "Intertextualidad",
+        "pregunta": "¿Qué contraste destaca al comparar la reacción ante la aldea samaritana con los enviados del rey que subieron a buscar a Elías?",
+        "opciones": [
+            "Jesús reprende la propuesta de fuego que recuerda el episodio de Elías",
+            "Ambos piden fuego sobre la primera delegación y perdonan a la segunda",
+            "En ambos casos un capitán intercede para impedir el castigo",
+            "Elías evita el fuego mientras Jesús manda destruir la aldea"
+        ],
+        "correcta": 0,
+        "referencia": "Lucas 9:51-56",
+        "complementarias": [
+            "2 Reyes 1:9-15"
+        ],
+        "justificacion": "Dos compañías mueren en Reyes. Ante el rechazo del hospedaje, Jesús reprende a los hermanos y sigue a otra aldea.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-015-026",
+        "tema": 876,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Juan",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "sábado",
+            "circuncisión"
+        ],
+        "disciplina": "Intertextualidad",
+        "pregunta": "¿Qué tensión entre obligaciones usa Jesús en la fiesta para pedir un juicio justo sobre su curación en sábado?",
+        "opciones": [
+            "Esperar la purificación de la madre obliga a retrasar la circuncisión",
+            "El ayuno de la fiesta impide presentar las ofrendas de la mañana",
+            "Cumplir el octavo día de la circuncisión puede coincidir con el sábado",
+            "La Pascua exige salir de Jerusalén antes del descanso semanal"
+        ],
+        "correcta": 2,
+        "referencia": "Juan 7:21-24",
+        "complementarias": [
+            "Levítico 12:3"
+        ],
+        "justificacion": "Si admiten la circuncisión en sábado para cumplir la Ley, Jesús pregunta por qué objetan que sane al hombre entero.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-015-027",
+        "tema": 877,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Juan",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Galilea",
+            "Belén"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "¿Qué distinción se pierde al tomar la objeción sobre Galilea en Juan 7 como veredicto del narrador sobre el nacimiento de Jesús?",
+        "opciones": [
+            "Se interpreta la fiesta de los Tabernáculos como el día del nacimiento",
+            "Se confunde la inferencia de parte del público con un dato narrado",
+            "Se confunde la ciudad de David con el lugar donde predicó Miqueas",
+            "Se atribuye a Nicodemo la declaración de que Jesús nació en Belén"
+        ],
+        "correcta": 1,
+        "referencia": "Juan 7:40-44",
+        "complementarias": [
+            "Juan 7:50-52",
+            "Miqueas 5:2"
+        ],
+        "justificacion": "Los interlocutores apelan a Belén y discuten la procedencia de Jesús. Juan relata la disputa sin narrar aquí el parto.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-015-028",
+        "tema": 878,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Juan",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "sábado",
+            "testigo"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "¿Cómo evoluciona la defensa del hombre que recuperó la vista al comparecer otra vez ante quienes cuestionan la curación?",
+        "opciones": [
+            "Pasa de negar la ceguera a confirmar la versión de sus padres",
+            "Abandona su testimonio al conocer la acusación de quebrantar el sábado",
+            "Pasa de llamarlo profeta a aceptar que es pecador por sanar en sábado",
+            "Parte del hecho de ver y razona que su sanador procede de Dios"
+        ],
+        "correcta": 3,
+        "referencia": "Juan 9:13-17",
+        "complementarias": [
+            "Juan 9:24-33"
+        ],
+        "justificacion": "Al principio se atiene a lo vivido. Después enfrenta la supuesta ignorancia de los jueces con la singularidad de la obra.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-015-029",
+        "tema": 879,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Juan",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Dedicación",
+            "Jordán"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "¿Qué cambio de escenario y de acogida cierra el relato de la fiesta de la Dedicación en Juan?",
+        "opciones": [
+            "De la fe de los peregrinos al rechazo en la sinagoga de Nazaret",
+            "De una disputa en Betania de Judea a la expulsión de los vendedores",
+            "Del rechazo en la ribera del Jordán a una aclamación en el templo",
+            "De un intento de arresto en Jerusalén a la fe más allá del Jordán"
+        ],
+        "correcta": 3,
+        "referencia": "Juan 10:22-24",
+        "complementarias": [
+            "Juan 10:39-42",
+            "Juan 1:28"
+        ],
+        "justificacion": "Jesús vuelve al lugar donde Juan bautizaba. Allí muchos valoran su testimonio anterior y creen en Jesús.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-015-030",
+        "tema": 880,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Juan",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Betania",
+            "Tomás"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Por qué la decisión de Tomás de acompañar a Jesús hasta la muerte resulta comprensible en el viaje para ver a Lázaro?",
+        "opciones": [
+            "El consejo ya había ordenado la ejecución de todos los discípulos",
+            "Los discípulos pensaban que Lázaro padecía una enfermedad contagiosa",
+            "Los samaritanos habían bloqueado el único paso hacia Jerusalén",
+            "Volver a Judea los exponía a quienes habían intentado apedrear a Jesús"
+        ],
+        "correcta": 3,
+        "referencia": "Juan 11:1-8",
+        "complementarias": [
+            "Juan 11:14-16"
+        ],
+        "justificacion": "La vacilación de los discípulos se explica por la violencia reciente en Judea. Tomás asume el peligro del regreso.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-015-031",
+        "tema": 881,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Juan",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Caifás",
+            "consejo"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "¿Qué añade el narrador al consejo político de Caifás sobre la muerte de uno por el pueblo, recordado durante el arresto?",
+        "opciones": [
+            "Una orden romana de entregar a un preso para proteger el templo",
+            "Una lectura profética que incluye reunir a los hijos de Dios dispersos",
+            "Una retractación pública de Caifás tras la resurrección de Lázaro",
+            "Una propuesta de cambiar a Jesús por Barrabás durante la fiesta"
+        ],
+        "correcta": 1,
+        "referencia": "Juan 11:49-53",
+        "complementarias": [
+            "Juan 18:12-14"
+        ],
+        "justificacion": "Caifás calcula cómo preservar a la nación. Juan interpreta sus palabras a la luz de una reunión de alcance mayor.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-015-032",
+        "tema": 882,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Jericó",
+            "reino"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "¿Qué expectativa de quienes oyen a Jesús cerca de Jerusalén corrige el viaje de ida y vuelta del noble en la parábola?",
+        "opciones": [
+            "Que los discípulos tendrían que regresar primero a Jericó",
+            "Que el reino se manifestaría de inmediato",
+            "Que Jerusalén permanecería para siempre bajo Roma",
+            "Que las riquezas de Zaqueo se repartirían a los siervos"
+        ],
+        "correcta": 1,
+        "referencia": "Lucas 19:1-12",
+        "complementarias": [
+            "Lucas 19:15"
+        ],
+        "justificacion": "Lucas señala la expectativa inicial. El relato introduce una ausencia durante la cual los siervos deben actuar.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-015-033",
+        "tema": 883,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Marcos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Jericó",
+            "comparación"
+        ],
+        "disciplina": "Lectura comparada",
+        "pregunta": "¿Qué combinación conserva los detalles de cada relato de la curación junto a Jericó sin fundirlos en una sola descripción?",
+        "opciones": [
+            "Lucas nombra a Bartimeo y Mateo describe a uno al acercarse",
+            "Lucas sitúa la aproximación y Mateo presenta a dos ciegos al salir",
+            "Mateo ubica a Bartimeo al entrar y Marcos a dos al salir",
+            "Marcos nombra a dos al entrar y Lucas a uno al salir"
+        ],
+        "correcta": 1,
+        "referencia": "Marcos 10:46-52",
+        "complementarias": [
+            "Lucas 18:35-43",
+            "Mateo 20:29-34"
+        ],
+        "justificacion": "Lucas menciona la cercanía al entrar. Mateo habla de dos al salir y Marcos identifica a Bartimeo en la salida.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-015-034",
+        "tema": 884,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Juan",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Betania",
+            "unción"
+        ],
+        "disciplina": "Lectura comparada",
+        "pregunta": "¿Qué emparejamiento respeta la identidad y el gesto de quien unge a Jesús en las escenas de Betania?",
+        "opciones": [
+            "Juan nombra a María y describe los pies, Marcos habla de la cabeza",
+            "Marcos nombra a María y Juan describe la unción de la cabeza",
+            "Ambos identifican a la mujer y sitúan la unción solo en los pies",
+            "Juan deja anónima a la mujer y Marcos la identifica como Marta"
+        ],
+        "correcta": 0,
+        "referencia": "Juan 12:1-8",
+        "complementarias": [
+            "Marcos 14:3-9"
+        ],
+        "justificacion": "La relación con la sepultura aparece en ambos relatos, aunque difieren los detalles de la unción.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-015-035",
+        "tema": 885,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Mateo",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Jerusalén",
+            "realeza"
+        ],
+        "disciplina": "Intertextualidad",
+        "pregunta": "¿Qué contraste con los medios de guerra del pasaje de Zacarías ayuda a interpretar la entrada real que narra Mateo?",
+        "opciones": [
+            "El rey humilde llega en asno y el oráculo anuncia el fin de los carros",
+            "El rey toma los carros de Efraín y encabeza a los jinetes de Jerusalén",
+            "El rey ordena reunir caballos para defender a los peregrinos",
+            "El rey llega en caballo y las naciones entregan sus arcos a Judá"
+        ],
+        "correcta": 0,
+        "referencia": "Mateo 21:4-9",
+        "complementarias": [
+            "Zacarías 9:9-10"
+        ],
+        "justificacion": "Mateo cita la llegada humilde. El contexto de Zacarías contrapone esa imagen al armamento y anuncia paz.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-015-036",
+        "tema": 886,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Marcos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "higuera",
+            "templo"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "¿Qué efecto tiene el orden de Marcos al compararlo con el marchitamiento inmediato de la higuera en Mateo?",
+        "opciones": [
+            "Coloca ambas visitas a la higuera antes de la entrada en Jerusalén",
+            "Retrasa el descubrimiento de la higuera hasta después de la Pascua",
+            "Intercala el tributo entre la maldición y el regreso a Betania",
+            "Intercala la acción del templo entre las dos visitas al árbol"
+        ],
+        "correcta": 3,
+        "referencia": "Marcos 11:12-25",
+        "complementarias": [
+            "Mateo 21:18-22"
+        ],
+        "justificacion": "Marcos separa las dos escenas de la higuera con la intervención en el templo, lo que invita a leerlas juntas.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-015-037",
+        "tema": 887,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Marcos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "templo",
+            "profetas"
+        ],
+        "disciplina": "Intertextualidad",
+        "pregunta": "¿Cómo combina Jesús dos contextos proféticos al enseñar tras interrumpir la actividad comercial del templo en Marcos?",
+        "opciones": [
+            "Isaías aporta la apertura a todos y Jeremías la cueva de ladrones",
+            "Jeremías exige reconstruir el templo e Isaías suspende sacrificios",
+            "Jeremías aporta la acogida a todos e Isaías la cueva de ladrones",
+            "Isaías prescribe el cambio de moneda y Jeremías regula las ofrendas"
+        ],
+        "correcta": 0,
+        "referencia": "Marcos 11:15-17",
+        "complementarias": [
+            "Isaías 56:6-7",
+            "Jeremías 7:8-11"
+        ],
+        "justificacion": "La vocación de casa de oración para todos contrasta con usar el santuario como amparo después de cometer injusticias.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-015-038",
+        "tema": 888,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Marcos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "saduceos",
+            "resurrección"
+        ],
+        "disciplina": "Intertextualidad",
+        "pregunta": "En el caso de los siete hermanos, ¿qué giro da Jesús al debate que los saduceos inician con una norma de Moisés?",
+        "opciones": [
+            "Cita el reparto de Canaán para decidir a quién pertenece la herencia",
+            "Remite a la creación de Eva para reconocer solo al primer esposo",
+            "Apela al divorcio para disolver los siete matrimonios",
+            "Pasa del deber con el difunto al nombre de Dios ante Moisés"
+        ],
+        "correcta": 3,
+        "referencia": "Marcos 12:18-27",
+        "complementarias": [
+            "Deuteronomio 25:5-6",
+            "Éxodo 3:6"
+        ],
+        "justificacion": "La objeción parte del matrimonio con la viuda. Jesús distingue la vida resucitada y acude al episodio de la zarza.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-015-039",
+        "tema": 889,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Pedro",
+            "memoria"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "¿Qué matiz aporta la advertencia previa de Jesús a la lectura del llanto de Pedro en el patio según Lucas?",
+        "opciones": [
+            "El canto del gallo confirma que Pedro sí fue a prisión con Jesús",
+            "La negación anula el encargo de fortalecer a los demás discípulos",
+            "La negación prevista convive con un encargo para cuando vuelva",
+            "El llanto precede a la última pregunta y evita la tercera negación"
+        ],
+        "correcta": 2,
+        "referencia": "Lucas 22:31-34",
+        "complementarias": [
+            "Lucas 22:54-62"
+        ],
+        "justificacion": "La mirada reactiva el recuerdo del anuncio. Antes del fallo, Jesús ya había hablado de su vuelta y servicio.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-015-040",
+        "tema": 890,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Juan",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "cena",
+            "servicio"
+        ],
+        "disciplina": "Lectura comparada",
+        "pregunta": "¿Qué relación hay entre la respuesta a la disputa por la grandeza en Lucas y la inversión de papeles durante la cena en Juan?",
+        "opciones": [
+            "En ambas escenas Pedro exige ocupar el puesto de quien preside",
+            "El mayor sirve solo tras ceder su puesto a un discípulo más joven",
+            "En ambas Jesús confía el servicio de la mesa a un criado de la casa",
+            "El que preside se presenta sirviendo y el Maestro lava los pies"
+        ],
+        "correcta": 3,
+        "referencia": "Juan 13:4-15",
+        "complementarias": [
+            "Lucas 22:24-27"
+        ],
+        "justificacion": "Lucas recoge una declaración sobre servir en la mesa. En Juan el gesto del Señor se convierte en ejemplo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-015-041",
+        "tema": 891,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Marcos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Galilea",
+            "discípulos"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "¿Qué anuncio anterior al arresto explica que el mensajero del sepulcro dirija a los discípulos y a Pedro hacia Galilea?",
+        "opciones": [
+            "Antes de anunciar la dispersión, Jesús les prohibió volver a Judea",
+            "Jesús encargó preparar una cena en Galilea tras la fiesta",
+            "Tras prever la dispersión, Jesús prometió ir delante de ellos allí",
+            "Pedro prometió congregar en Galilea a los seguidores que huyeran"
+        ],
+        "correcta": 2,
+        "referencia": "Marcos 14:27-31",
+        "complementarias": [
+            "Marcos 16:6-7"
+        ],
+        "justificacion": "El mensaje del sepulcro recupera la promesa que seguía al anuncio de la caída de los discípulos.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-015-042",
+        "tema": 892,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Mateo",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "arresto",
+            "espada"
+        ],
+        "disciplina": "Lectura comparada",
+        "pregunta": "¿Cómo se distribuyen entre los relatos del arresto la identidad del agresor, la curación y la referencia a legiones de ángeles?",
+        "opciones": [
+            "Lucas identifica a Pedro, Mateo narra la cura y Juan menciona legiones",
+            "Mateo identifica a Pedro, Juan narra la cura y Lucas menciona legiones",
+            "Juan identifica a Pedro, Mateo narra la cura y Lucas menciona legiones",
+            "Juan identifica a Pedro, Lucas narra la cura y Mateo menciona legiones"
+        ],
+        "correcta": 3,
+        "referencia": "Mateo 26:51-56",
+        "complementarias": [
+            "Juan 18:10-11",
+            "Lucas 22:49-51"
+        ],
+        "justificacion": "Juan también nombra a Malco. Lucas cuenta que Jesús tocó la oreja y Mateo recoge la posibilidad de ayuda celestial.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-015-043",
+        "tema": 893,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Juan",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Pedro",
+            "testigos"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "¿Por qué la última pregunta dirigida a Pedro en el patio de Juan introduce un riesgo distinto de las anteriores?",
+        "opciones": [
+            "Una criada reconoce su acento y llama al gobernador",
+            "El discípulo conocido del sumo sacerdote lo acusa ante todos",
+            "El sumo sacerdote lo acusa de enseñar en las sinagogas",
+            "Un pariente del herido afirma haberlo visto en el huerto"
+        ],
+        "correcta": 3,
+        "referencia": "Juan 18:15-18",
+        "complementarias": [
+            "Juan 18:25-27"
+        ],
+        "justificacion": "La última intervención liga a Pedro con un testigo del arresto que además es familiar de la víctima.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-015-044",
+        "tema": 894,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Mateo",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Judas",
+            "plata"
+        ],
+        "disciplina": "Intertextualidad",
+        "pregunta": "Sin cambiar la atribución profética explícita de Mateo, ¿qué semejanza presenta la devolución de Judas con Zacarías 11?",
+        "opciones": [
+            "Los dirigentes depositan la paga en el tesoro en ambos relatos",
+            "Un pastor recompra en ambos relatos una parcela de su familia",
+            "Treinta piezas de plata acaban arrojadas en la casa del Señor",
+            "La suma entregada se utiliza en ambos casos para enterrar extranjeros"
+        ],
+        "correcta": 2,
+        "referencia": "Mateo 27:3-10",
+        "complementarias": [
+            "Zacarías 11:12-13"
+        ],
+        "justificacion": "Mateo menciona a Jeremías. La suma y el gesto en el santuario tienen también un paralelo en Zacarías.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-015-045",
+        "tema": 895,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Pilato",
+            "jurisdicción"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "En el proceso narrado por Lucas, ¿cómo cambia la utilidad de la referencia a Galilea entre la acusación y la defensa de Pilato?",
+        "opciones": [
+            "De un impuesto regional pasa a excluir a los testigos de Judea",
+            "Del nacimiento en Galilea pasa a probar la ciudadanía romana",
+            "De una acusación de blasfemia pasa a impugnar la autoridad de Herodes",
+            "Del alcance de la agitación pasa al envío a Herodes y a su evaluación"
+        ],
+        "correcta": 3,
+        "referencia": "Lucas 23:1-7",
+        "complementarias": [
+            "Lucas 23:13-15"
+        ],
+        "justificacion": "Los acusadores citan el inicio galileo. Pilato consulta la jurisdicción y luego invoca el resultado del envío.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-015-046",
+        "tema": 896,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Juan",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "cruz",
+            "vestidos"
+        ],
+        "disciplina": "Intertextualidad",
+        "pregunta": "¿Cómo relaciona Juan las dos acciones del salmo con las decisiones de los soldados sobre la ropa de Jesús?",
+        "opciones": [
+            "Reparten las prendas y sortean la túnica para no romperla",
+            "Reparten la túnica y devuelven las prendas a la familia",
+            "Subastan las prendas y sortean entre cuatro el dinero recibido",
+            "Sortean todas las prendas y dividen la túnica en cuatro"
+        ],
+        "correcta": 0,
+        "referencia": "Juan 19:23-24",
+        "complementarias": [
+            "Salmos 22:18"
+        ],
+        "justificacion": "La túnica sin costura explica el sorteo particular dentro del reparto general que Juan vincula con el salmo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-015-047",
+        "tema": 897,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Juan",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Pascua",
+            "costado"
+        ],
+        "disciplina": "Intertextualidad",
+        "pregunta": "¿Qué dos detalles sucesivos de la ejecución en Juan evocan la norma pascual de Éxodo y la imagen de Zacarías?",
+        "opciones": [
+            "Conservan sus huesos intactos y le traspasan el costado",
+            "Retiran el cuerpo antes del sábado y lo colocan en un huerto",
+            "Le quiebran las piernas y envuelven el cuerpo en lino",
+            "Le acercan vinagre y sortean la túnica sin costuras"
+        ],
+        "correcta": 0,
+        "referencia": "Juan 19:32-37",
+        "complementarias": [
+            "Éxodo 12:46",
+            "Zacarías 12:10"
+        ],
+        "justificacion": "Éxodo prohíbe quebrar huesos del cordero. Juan asocia además la herida de lanza con la mirada al traspasado.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-015-048",
+        "tema": 898,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "mujeres",
+            "aromas"
+        ],
+        "disciplina": "Lectura comparada",
+        "pregunta": "¿Qué diferencia temporal sobre los aromas puede afirmarse al comparar las acciones que narran Lucas y Marcos?",
+        "opciones": [
+            "Lucas menciona preparación antes del reposo y Marcos compra después",
+            "Ambos sitúan la compra al ver la piedra movida",
+            "Lucas sitúa la preparación tras el anuncio y Marcos en el entierro",
+            "Marcos sitúa la compra antes del sábado y Lucas la preparación en él"
+        ],
+        "correcta": 0,
+        "referencia": "Lucas 23:55-56",
+        "complementarias": [
+            "Lucas 24:1-8",
+            "Marcos 16:1-4"
+        ],
+        "justificacion": "Lucas habla de preparar y luego descansar. Marcos narra la compra pasado el sábado. Son verbos y momentos distintos.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-015-049",
+        "tema": 899,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Emaús",
+            "Escrituras"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "¿Qué desarrollo se aprecia al pasar de la explicación en el camino de Emaús a la ofrecida al grupo reunido en Jerusalén?",
+        "opciones": [
+            "Del sufrimiento y la gloria se pasa a la misión de los testigos",
+            "De una liberación militar futura se pasa a una restauración inmediata",
+            "De una explicación limitada a los salmos se pasa a excluir a Moisés",
+            "De ir a Galilea se pasa a prohibir predicar a otras naciones"
+        ],
+        "correcta": 0,
+        "referencia": "Lucas 24:13-27",
+        "complementarias": [
+            "Lucas 24:44-48"
+        ],
+        "justificacion": "En Emaús Jesús explica su padecimiento. En Jerusalén añade la proclamación del arrepentimiento y perdón a las naciones.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-015-050",
+        "tema": 900,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Juan",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Tomás",
+            "lectores"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "¿Qué relación establece el cierre de Juan 20 entre la ausencia de Tomás durante la primera aparición y los lectores del escrito?",
+        "opciones": [
+            "Del rechazo de testigos pasa a exigir a cada lector una aparición",
+            "De la inspección de las heridas pasa a descartar el testimonio escrito",
+            "Del deseo de ver pasa a creer sin ver mediante señales escritas",
+            "De la confesión de Tomás pasa a enumerar todas las señales"
+        ],
+        "correcta": 2,
+        "referencia": "Juan 20:24-31",
+        "complementarias": [
+            "Juan 20:19-23"
+        ],
+        "justificacion": "La bienaventuranza de los que creen sin ver precede a la explicación de por qué se seleccionaron señales para el libro.",
+        "revision": "pendiente",
+        "active": false
+    }
+]

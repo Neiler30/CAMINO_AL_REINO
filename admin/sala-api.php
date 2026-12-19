@@ -20,10 +20,11 @@ try{
         $d=json_decode(file_get_contents('php://input'),true,12,JSON_THROW_ON_ERROR);
         rs_require(($d['revision']??null)===$doc['revision'],'La configuración cambió. Recarga el panel.');
         if($d['action']==='rules')$doc['rules']=rs_validate_rules($d['rules']);
-        elseif(in_array($d['action'],['edit','restore'],true))$doc=rs_edit($doc,$d);
+        elseif(in_array($d['action'],['edit','restore'],true))$doc=rs_edit($doc,$d,(int)$_SESSION['user_id']);
+        elseif($d['action']==='publish')$doc=rs_publish_batch($doc,$d['tanda'],(int)$_SESSION['user_id']);
         else throw new DomainException('Acción desconocida.');
         rs_save($conn,$doc,(int)$_SESSION['user_id']);
-        echo json_encode(['revision'=>$doc['revision']+1,'counts'=>rs_count(rs_banks($doc))]);exit;
+        echo json_encode(['revision'=>$doc['revision']+1,'counts'=>rs_count(rs_banks($doc)),'capacity'=>rs_capacity(rs_banks($doc))]);exit;
     }
     if(($_GET['view']??'')==='rooms'){
         $rooms=$conn->query("SELECT s.room_code,s.status,s.config,u.username,
@@ -38,16 +39,25 @@ try{
         }
         echo json_encode(['rooms'=>$rooms]);exit;
     }
+    $rows=rs_rows($doc);
+    $report=rs_audit($rows);
+    if(($_GET['view']??'')==='progress'){
+        foreach(['errors','duplicates','warnings'] as $field)$report[$field]=count($report[$field]);
+        echo json_encode($report+['revision'=>$doc['revision']],JSON_THROW_ON_ERROR);exit;
+    }
     $matches=[];
     $search=mb_strtolower(trim($_GET['q']??''));
     $counts=[];
-    foreach(rs_rows($doc) as $id=>$q){
-        foreach(['tipo','testamento','dificultad'] as $k)if(!empty($_GET[$k])&&$_GET[$k]!==$q[$k])continue 2;
-        if($search!==''&&!str_contains(mb_strtolower(implode(' ',[$q['pregunta'],$q['referencia'],$q['justificacion'],...$q['opciones']])),$search))continue;
+    foreach($rows as $id=>$q){
+        foreach(['tipo','testamento','dificultad','libro','tanda'] as $k)if(!empty($_GET[$k])&&$_GET[$k]!==$q[$k])continue 2;
+        if($search!==''&&!str_contains(mb_strtolower(implode(' ',[$id,$q['disciplina'],...$q['etiquetas'],...$q['complementarias'],$q['pregunta'],$q['referencia'],$q['justificacion'],...$q['opciones']])),$search))continue;
         $edited=isset($doc['edits'][$id]);
         if(!match($_GET['status']??''){
+            'valid'=>!isset($report['errors'][$id]),'pending'=>$q['revision']==='pendiente','reviewed'=>$q['revision']==='revisada',
+            'errors'=>isset($report['errors'][$id]),'warnings'=>isset($report['warnings'][$id]),'duplicates'=>isset($report['duplicates'][$id]),
             'edited'=>$edited,'active'=>$q['active'],'paused'=>!$q['active'],default=>true
         })continue;
+        $q['issues']=array_merge($report['errors'][$id]??[],$report['warnings'][$id]??[]);
         $matches[]=$q+['id'=>$id,'edited'=>$edited,'extra'=>str_starts_with($id,'extra-')];
         $counts[$q['dificultad']]=1+($counts[$q['dificultad']]??0);
     }

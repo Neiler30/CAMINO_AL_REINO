@@ -15,5 +15,5 @@ try{
 if(!empty($guideData)): ?>
 <link rel="stylesheet" href="<?= $gameHudPrefix ?>css/guide.css?v=2">
 <script type="application/json" id="tour-config"><?= json_encode($guideData,JSON_HEX_TAG|JSON_THROW_ON_ERROR|JSON_UNESCAPED_UNICODE|JSON_UNESCAPED_SLASHES) ?></script>
-<script defer src="<?= $gameHudPrefix ?>js/guide.js?v=3"></script>
+<script defer src="<?= $gameHudPrefix ?>js/guide.js?v=4"></script>
 <?php endif; ?>

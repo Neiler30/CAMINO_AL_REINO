@@ -1,0 +1,140 @@
+{
+    "SALA-001": {
+        "sha256": "60856ce820d2f387a621a58cbc04d7692a5736fbb6a92ab3cee6615ac981bde7",
+        "fecha": "2026-12-18",
+        "revision": "R004",
+        "aprobacion": "Titular del juego"
+    },
+    "SALA-002": {
+        "sha256": "6d4be90e456513e8dc90035409c1dca38e7ab8b6a1cf4ad224d88bcb8abe66cb",
+        "fecha": "2026-12-18",
+        "revision": "R004",
+        "aprobacion": "Titular del juego"
+    },
+    "SALA-003": {
+        "sha256": "787f0e5973c2b9122599cde0f8b98052a432f891ca9a670ca4beed01fd1de674",
+        "fecha": "2026-12-18",
+        "revision": "R004",
+        "aprobacion": "Titular del juego"
+    },
+    "SALA-004": {
+        "sha256": "0e1d52841ddc8a9048c658e05abe65d3063da79dd53bc2ab194c1c7d3ccadb12",
+        "fecha": "2026-12-18",
+        "revision": "R004",
+        "aprobacion": "Titular del juego"
+    },
+    "SALA-005": {
+        "sha256": "d1c90e3fe09b44bca6d7fb978d55fdd0444fda726c0e49e34a6424fe59cd711f",
+        "fecha": "2026-12-18",
+        "revision": "R004",
+        "aprobacion": "Titular del juego"
+    },
+    "SALA-006": {
+        "sha256": "30297546a30643d030119e0d24fdf55295c69146da17982146219caecad646f1",
+        "fecha": "2026-12-18",
+        "revision": "R004",
+        "aprobacion": "Titular del juego"
+    },
+    "SALA-007": {
+        "sha256": "8b3072dcc399f082750254a454034f9e0722b23e33f439bcda5e580efb62409f",
+        "fecha": "2026-12-18",
+        "revision": "R004",
+        "aprobacion": "Titular del juego"
+    },
+    "SALA-008": {
+        "sha256": "b70f243d98a8809e87bb7b5b0ce9803fcc4d0b36d50dfd15b17cdfd001d105a0",
+        "fecha": "2026-12-18",
+        "revision": "R004",
+        "aprobacion": "Titular del juego"
+    },
+    "SALA-009": {
+        "sha256": "2b8f01193652fb8686885e27563119c29c7baf78748d085aa261c46ba42640ae",
+        "fecha": "2026-12-18",
+        "revision": "R004",
+        "aprobacion": "Titular del juego"
+    },
+    "SALA-010": {
+        "sha256": "d6cb327fb77657f20de28be5302f09e8c9ed0d582f18ec2de175ad00a3e304dd",
+        "fecha": "2026-12-18",
+        "revision": "R004",
+        "aprobacion": "Titular del juego"
+    },
+    "SALA-011": {
+        "sha256": "8d35de7dfffc6999d15119301ca2400bd1aa693dc9b7314270f926eb822451ad",
+        "fecha": "2026-12-18",
+        "revision": "R004",
+        "aprobacion": "Titular del juego"
+    },
+    "SALA-012": {
+        "sha256": "c81190fe6409149277cbbed6a8480da59f9a38fc573c6c566e8311ed066e43ad",
+        "fecha": "2026-12-18",
+        "revision": "R004",
+        "aprobacion": "Titular del juego"
+    },
+    "SALA-013": {
+        "sha256": "d75c9c91894a44b8a0ac00d1cee07c147039764b107167e57fae840e43c93b5e",
+        "fecha": "2026-12-18",
+        "revision": "R004",
+        "aprobacion": "Titular del juego"
+    },
+    "SALA-014": {
+        "sha256": "4c703173cb72319d2c74c66f7129cf5128408d39374a22b53a359c4cd5958c4e",
+        "fecha": "2026-12-18",
+        "revision": "R004",
+        "aprobacion": "Titular del juego"
+    },
+    "SALA-015": {
+        "sha256": "41be45f49a683952ec3cebe49b8259b481936a4800f6e152e66ba3c0314e7a11",
+        "fecha": "2026-12-18",
+        "revision": "R004",
+        "aprobacion": "Titular del juego"
+    },
+    "SALA-016": {
+        "sha256": "a138b73a3c15d8633c4ff60c86f2b7b371458ad15219c61ebaa782a7d23a5230",
+        "fecha": "2026-12-18",
+        "revision": "R004",
+        "aprobacion": "Titular del juego"
+    },
+    "SALA-017": {
+        "sha256": "c2f566698f3f2b80e2688e4380ec9465b6acc76cc8efda8822b45139bf1e8886",
+        "fecha": "2026-12-18",
+        "revision": "R004",
+        "aprobacion": "Titular del juego"
+    },
+    "SALA-018": {
+        "sha256": "16d283affbf550433b0219bfd6acd13e4f85d5d2c89a3019a8d87c17154e2e41",
+        "fecha": "2026-12-19",
+        "revision": "R005",
+        "aprobacion": "Titular del juego"
+    },
+    "SALA-019": {
+        "sha256": "0a32554d25801eab7977575a48c52af87f205f4f09ec35113e4398b802502967",
+        "fecha": "2026-12-19",
+        "revision": "R005",
+        "aprobacion": "Titular del juego"
+    },
+    "SALA-020": {
+        "sha256": "86cc841a2518b03bdbf5a6e5aa2c2d03c587ee3dddb97f5870b90a880ba4ec04",
+        "fecha": "2026-12-19",
+        "revision": "R005",
+        "aprobacion": "Titular del juego"
+    },
+    "SALA-021": {
+        "sha256": "d81770f84e859908f536197d1d5a876ff5e44bdecca80f375c204467b63ca8ae",
+        "fecha": "2026-12-19",
+        "revision": "R005",
+        "aprobacion": "Titular del juego"
+    },
+    "SALA-022": {
+        "sha256": "5bd2dfa9cd530f8983a106ec2c3d0cd1c0a950dad4d9c44a17e2dff30fc17c3e",
+        "fecha": "2026-12-19",
+        "revision": "R005",
+        "aprobacion": "Titular del juego"
+    },
+    "SALA-023": {
+        "sha256": "fa5f75145e5d86f01920dd1cf21985c5370c7d1133f2705a225195d7eb8dd6b2",
+        "fecha": "2026-12-19",
+        "revision": "R005",
+        "aprobacion": "Titular del juego"
+    }
+}

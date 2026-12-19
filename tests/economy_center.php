@@ -12,7 +12,7 @@ $original=$conn->query('SELECT DATABASE()')->fetch_row()[0];$tmp='car_ec_'.bin2h
 $conn->query("CREATE DATABASE `$tmp` CHARACTER SET utf8mb4");
 try{
  $conn->select_db($tmp);
- foreach(['growth_rules','growth_marks','growth_log','notifications','achievement_state','users','daily_rewards','config_economia','economy_admin_log','recompensas_log','abandonment_history'] as $table)
+ foreach(['growth_rules','growth_marks','growth_log','notifications','achievement_state','player_id_registry','users','daily_rewards','config_economia','economy_admin_log','recompensas_log','abandonment_history'] as $table)
   $conn->query("CREATE TABLE `$table` LIKE `$original`.`$table`");
  $actor=identity_create_user($conn,'Admin QA','admin@example.com',password_hash(bin2hex(random_bytes(16)),PASSWORD_DEFAULT))['id'];
  $uid=identity_create_user($conn,'Cuenta QA','qa@example.com',password_hash(bin2hex(random_bytes(16)),PASSWORD_DEFAULT))['id'];

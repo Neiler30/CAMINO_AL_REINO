@@ -1,0 +1,3761 @@
+[
+    {
+        "id": "sala-018-001",
+        "tema": 1101,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Génesis",
+        "dificultad": "facil",
+        "etiquetas": [
+            "oficios"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué hijo de Lamec es presentado como antepasado de músicos que tocan el arpa?",
+        "opciones": [
+            "Tubal-caín",
+            "Jubal",
+            "Set",
+            "Jabal"
+        ],
+        "correcta": 1,
+        "referencia": "Génesis 4:19-22",
+        "complementarias": [],
+        "justificacion": "El relato distingue la música de Jubal del pastoreo de Jabal y la metalurgia de Tubal-caín.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-002",
+        "tema": 1102,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Génesis",
+        "dificultad": "facil",
+        "etiquetas": [
+            "consuelo"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Quién llamó Noé a su hijo con la esperanza de hallar alivio en el trabajo de la tierra?",
+        "opciones": [
+            "Jared",
+            "Matusalén",
+            "Lamec",
+            "Enoc"
+        ],
+        "correcta": 2,
+        "referencia": "Génesis 5:28-29",
+        "complementarias": [],
+        "justificacion": "Lamec explica el nombre pensando en el esfuerzo que exige la tierra maldecida.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-003",
+        "tema": 1103,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Génesis",
+        "dificultad": "facil",
+        "etiquetas": [
+            "migración"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Antes del viaje de Abram desde Harán, ¿qué padre salió de Ur llevando consigo a Abram, Sarai y Lot?",
+        "opciones": [
+            "Taré",
+            "Nacor",
+            "Serug",
+            "Heber"
+        ],
+        "correcta": 0,
+        "referencia": "Génesis 11:27-32",
+        "complementarias": [],
+        "justificacion": "Taré encabeza la salida familiar hacia Canaán, pero se establece en Harán.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-004",
+        "tema": 1104,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Génesis",
+        "dificultad": "facil",
+        "etiquetas": [
+            "rescate"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué pariente de Abram fue llevado cautivo junto con los bienes de Sodoma?",
+        "opciones": [
+            "Lot",
+            "Ismael",
+            "Nacor",
+            "Eliezer"
+        ],
+        "correcta": 0,
+        "referencia": "Génesis 14:11-16",
+        "complementarias": [],
+        "justificacion": "El sobrino de Abram vivía en Sodoma. Su captura dio lugar a la expedición de rescate.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-005",
+        "tema": 1105,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Génesis",
+        "dificultad": "facil",
+        "etiquetas": [
+            "promesa"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué nombre debía usar Abraham en adelante para Sarai, de quien nacerían reyes?",
+        "opciones": [
+            "Sara",
+            "Agar",
+            "Milca",
+            "Cetura"
+        ],
+        "correcta": 0,
+        "referencia": "Génesis 17:15-16",
+        "complementarias": [],
+        "justificacion": "La bendición identifica a Sara como madre del hijo prometido y de naciones.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-006",
+        "tema": 1106,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Génesis",
+        "dificultad": "facil",
+        "etiquetas": [
+            "sepultura"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿A quién pagó Abraham la plata por la cueva de Macpela y el campo que la rodeaba?",
+        "opciones": [
+            "Abimelec",
+            "Efrón",
+            "Mamre",
+            "Escol"
+        ],
+        "correcta": 1,
+        "referencia": "Génesis 23:8-17",
+        "complementarias": [],
+        "justificacion": "Efrón fijó el valor y recibió la plata ante los testigos de la ciudad.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-007",
+        "tema": 1107,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Génesis",
+        "dificultad": "facil",
+        "etiquetas": [
+            "hospitalidad"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué hermano de Rebeca corrió a recibir al viajero que esperaba con sus camellos junto a la fuente?",
+        "opciones": [
+            "Labán",
+            "Nacor",
+            "Betuel",
+            "Lot"
+        ],
+        "correcta": 0,
+        "referencia": "Génesis 24:28-31",
+        "complementarias": [],
+        "justificacion": "El narrador nombra a Labán como hermano de la joven y cuenta cómo preparó alojamiento.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-008",
+        "tema": 1108,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Génesis",
+        "dificultad": "facil",
+        "etiquetas": [
+            "familia"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué mujer aparece en Génesis como madre de Madián y otros hijos de Abraham?",
+        "opciones": [
+            "Agar",
+            "Rebeca",
+            "Milca",
+            "Cetura"
+        ],
+        "correcta": 3,
+        "referencia": "Génesis 25:1-4",
+        "complementarias": [],
+        "justificacion": "La genealogía de Cetura incluye a Madián entre los seis hijos que tuvo con Abraham.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-009",
+        "tema": 1109,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Génesis",
+        "dificultad": "facil",
+        "etiquetas": [
+            "bendición"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿A qué hijo envió Isaac a cazar para prepararle su comida favorita antes de bendecirlo?",
+        "opciones": [
+            "Jacob",
+            "José",
+            "Ismael",
+            "Esaú"
+        ],
+        "correcta": 3,
+        "referencia": "Génesis 27:1-4",
+        "complementarias": [],
+        "justificacion": "Isaac se dirige al hijo mayor y le pide que salga con sus armas de caza.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-010",
+        "tema": 1110,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Génesis",
+        "dificultad": "facil",
+        "etiquetas": [
+            "familia"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué hijo de Lea encontró mandrágoras durante la cosecha de trigo y se las llevó a su madre?",
+        "opciones": [
+            "Leví",
+            "Simeón",
+            "Rubén",
+            "Judá"
+        ],
+        "correcta": 2,
+        "referencia": "Génesis 30:14-16",
+        "complementarias": [],
+        "justificacion": "El hallazgo de Rubén da origen al acuerdo que hacen Raquel y Lea.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-011",
+        "tema": 1111,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Génesis",
+        "dificultad": "facil",
+        "etiquetas": [
+            "memoria"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "A la sombra de una encina cerca de Betel fue sepultada Débora. ¿A quién había criado?",
+        "opciones": [
+            "Raquel",
+            "Rebeca",
+            "Sara",
+            "Dina"
+        ],
+        "correcta": 1,
+        "referencia": "Génesis 35:8",
+        "complementarias": [],
+        "justificacion": "Génesis la recuerda como nodriza de Rebeca y vincula su entierro con el llanto de la familia.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-012",
+        "tema": 1112,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Génesis",
+        "dificultad": "facil",
+        "etiquetas": [
+            "Egipto"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué oficial egipcio compró a José cuando su padre todavía guardaba luto por él?",
+        "opciones": [
+            "El copero",
+            "El panadero",
+            "Potifar",
+            "Faraón"
+        ],
+        "correcta": 2,
+        "referencia": "Génesis 37:33-36",
+        "complementarias": [],
+        "justificacion": "José llegó a casa de Potifar, capitán de la guardia, mientras Jacob lo creía muerto.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-013",
+        "tema": 1113,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Génesis",
+        "dificultad": "facil",
+        "etiquetas": [
+            "garantía"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Quién se hizo responsable ante Israel de llevar de vuelta a Benjamín en el segundo viaje a Egipto?",
+        "opciones": [
+            "Simeón",
+            "José",
+            "Judá",
+            "Leví"
+        ],
+        "correcta": 2,
+        "referencia": "Génesis 43:8-10",
+        "complementarias": [],
+        "justificacion": "Judá ofreció responder personalmente por su hermano para que la familia pudiera comprar alimento.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-014",
+        "tema": 1114,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Génesis",
+        "dificultad": "facil",
+        "etiquetas": [
+            "duelo"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Quién encargó a los médicos a su servicio que embalsamaran a su padre Israel?",
+        "opciones": [
+            "Rubén",
+            "Benjamín",
+            "Judá",
+            "José"
+        ],
+        "correcta": 3,
+        "referencia": "Génesis 50:1-3",
+        "complementarias": [],
+        "justificacion": "José llora sobre su padre y ordena el embalsamamiento según la práctica de Egipto.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-015",
+        "tema": 1115,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Éxodo",
+        "dificultad": "facil",
+        "etiquetas": [
+            "parteras"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué partera comparte con Sifra la decisión de dejar vivir a los niños hebreos?",
+        "opciones": [
+            "Jocabed",
+            "Séfora",
+            "María",
+            "Fúa"
+        ],
+        "correcta": 3,
+        "referencia": "Éxodo 1:15-17",
+        "complementarias": [],
+        "justificacion": "El texto nombra a Sifra y Fúa y atribuye su desobediencia al temor de Dios.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-016",
+        "tema": 1116,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Éxodo",
+        "dificultad": "facil",
+        "etiquetas": [
+            "rescate"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Quién ofreció buscar una nodriza hebrea para el niño hallado por la hija del faraón?",
+        "opciones": [
+            "Su abuela",
+            "Su tía",
+            "Su madre",
+            "Su hermana"
+        ],
+        "correcta": 3,
+        "referencia": "Éxodo 2:7-10",
+        "complementarias": [],
+        "justificacion": "La hermana interviene junto al río y llama a la propia madre del niño.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-017",
+        "tema": 1117,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Éxodo",
+        "dificultad": "facil",
+        "etiquetas": [
+            "artesanos"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué artesano de Dan fue designado para trabajar junto a Bezaleel en el santuario?",
+        "opciones": [
+            "Itamar",
+            "Aholiab",
+            "Uri",
+            "Hur"
+        ],
+        "correcta": 1,
+        "referencia": "Éxodo 31:1-6",
+        "complementarias": [],
+        "justificacion": "Dios nombra a Aholiab, hijo de Ahisamac, como compañero del artesano de Judá.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-018",
+        "tema": 1118,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Números",
+        "dificultad": "facil",
+        "etiquetas": [
+            "desierto"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿A qué madianita pidió Moisés que acompañara a Israel porque conocía los lugares para acampar?",
+        "opciones": [
+            "Hur",
+            "Jefone",
+            "Balac",
+            "Hobab"
+        ],
+        "correcta": 3,
+        "referencia": "Números 10:29-32",
+        "complementarias": [],
+        "justificacion": "Moisés valora la experiencia de Hobab en el desierto y le ofrece compartir el bien que reciban.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-019",
+        "tema": 1119,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Números",
+        "dificultad": "facil",
+        "etiquetas": [
+            "profecía"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Quiénes comenzaron a profetizar en el campamento sin haber salido a la tienda con los otros ancianos?",
+        "opciones": [
+            "Nadab y Abiú",
+            "Eldad y Medad",
+            "Datán y Abiram",
+            "Josué y Caleb"
+        ],
+        "correcta": 1,
+        "referencia": "Números 11:26-27",
+        "complementarias": [],
+        "justificacion": "Ambos figuraban en la lista. El Espíritu reposó sobre ellos allí donde se encontraban.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-020",
+        "tema": 1120,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Números",
+        "dificultad": "facil",
+        "etiquetas": [
+            "exploradores"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué nombre dio Moisés a Oseas hijo de Nun, enviado a reconocer Canaán?",
+        "opciones": [
+            "Palti",
+            "Caleb",
+            "Josué",
+            "Gadiel"
+        ],
+        "correcta": 2,
+        "referencia": "Números 13:8-17",
+        "complementarias": [],
+        "justificacion": "La lista lo presenta por Efraín y luego aclara el nombre que le dio Moisés.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-021",
+        "tema": 1121,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Números",
+        "dificultad": "facil",
+        "etiquetas": [
+            "rebelión"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué dos hijos de Eliab respondieron que no subirían cuando Moisés los mandó llamar?",
+        "opciones": [
+            "Nadab y Abiú",
+            "Datán y Abiram",
+            "Eldad y Medad",
+            "Eleazar e Itamar"
+        ],
+        "correcta": 1,
+        "referencia": "Números 16:12-14",
+        "complementarias": [],
+        "justificacion": "Los dos rechazaron la convocatoria y acusaron a Moisés de no darles campos ni viñas.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-022",
+        "tema": 1122,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Josué",
+        "dificultad": "facil",
+        "etiquetas": [
+            "Jericó"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Quién envió desde Sitim a los dos hombres que llegaron a casa de Rahab?",
+        "opciones": [
+            "Josué",
+            "Caleb",
+            "Eleazar",
+            "Moisés"
+        ],
+        "correcta": 0,
+        "referencia": "Josué 2:1-4",
+        "complementarias": [],
+        "justificacion": "Josué encargó en secreto reconocer el territorio y en especial Jericó.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-023",
+        "tema": 1123,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Josué",
+        "dificultad": "facil",
+        "etiquetas": [
+            "alianzas"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué rey de Hazor reunió a varios reyes del norte junto a las aguas de Merom?",
+        "opciones": [
+            "Og",
+            "Sehón",
+            "Jabín",
+            "Adonisedec"
+        ],
+        "correcta": 2,
+        "referencia": "Josué 11:1-5",
+        "complementarias": [],
+        "justificacion": "La iniciativa de enviar mensajeros a los reyes vecinos partió de Jabín.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-024",
+        "tema": 1124,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Jueces",
+        "dificultad": "facil",
+        "etiquetas": [
+            "Moab"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué rey de Moab recibió el tributo que los israelitas enviaron con Aod?",
+        "opciones": [
+            "Sísara",
+            "Eglón",
+            "Jabín",
+            "Balac"
+        ],
+        "correcta": 1,
+        "referencia": "Jueces 3:12-17",
+        "complementarias": [],
+        "justificacion": "Eglón gobernaba a los israelitas sometidos y Aod fue encargado de llevarle el presente.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-025",
+        "tema": 1125,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Jueces",
+        "dificultad": "facil",
+        "etiquetas": [
+            "liberación"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿A qué hijo de Anat se atribuye una victoria sobre los filisteos con una aguijada de bueyes?",
+        "opciones": [
+            "Sansón",
+            "Barac",
+            "Aod",
+            "Samgar"
+        ],
+        "correcta": 3,
+        "referencia": "Jueces 3:31",
+        "complementarias": [],
+        "justificacion": "El breve relato que sigue a Aod identifica a Samgar y destaca su herramienta de labranza.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-026",
+        "tema": 1126,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Jueces",
+        "dificultad": "facil",
+        "etiquetas": [
+            "combate"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué jefe de carros dejó su vehículo y huyó a pie ante las fuerzas de Barac?",
+        "opciones": [
+            "Sísara",
+            "Heber",
+            "Jabín",
+            "Eglón"
+        ],
+        "correcta": 0,
+        "referencia": "Jueces 4:12-16",
+        "complementarias": [],
+        "justificacion": "Al desorganizarse el ejército, Sísara abandonó el carro mientras Barac perseguía a sus tropas.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-027",
+        "tema": 1127,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Jueces",
+        "dificultad": "facil",
+        "etiquetas": [
+            "altar"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué padre defendió a Gedeón diciendo que Baal podía defender su propia causa?",
+        "opciones": [
+            "Jotam",
+            "Joás",
+            "Jefté",
+            "Abimelec"
+        ],
+        "correcta": 1,
+        "referencia": "Jueces 6:28-32",
+        "complementarias": [],
+        "justificacion": "Joás respondió a quienes le exigían entregar a su hijo por derribar el altar.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-028",
+        "tema": 1128,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Jueces",
+        "dificultad": "facil",
+        "etiquetas": [
+            "Siquem"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Cómo se llamó el hijo que Gedeón tuvo con una mujer de Siquem?",
+        "opciones": [
+            "Gaal",
+            "Jotam",
+            "Abimelec",
+            "Zebul"
+        ],
+        "correcta": 2,
+        "referencia": "Jueces 8:30-31",
+        "complementarias": [],
+        "justificacion": "El narrador distingue a este hijo por su madre de Siquem, ciudad clave para su futuro.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-029",
+        "tema": 1129,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Jueces",
+        "dificultad": "facil",
+        "etiquetas": [
+            "nazareo"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué hijo de Manoa comenzó a sentir el impulso del Espíritu entre Zora y Estaol?",
+        "opciones": [
+            "Sansón",
+            "Gedeón",
+            "Samuel",
+            "Otoniel"
+        ],
+        "correcta": 0,
+        "referencia": "Jueces 13:24-25",
+        "complementarias": [],
+        "justificacion": "El final del capítulo enlaza el nacimiento y crecimiento de Sansón con el inicio de su misión.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-030",
+        "tema": 1130,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Rut",
+        "dificultad": "facil",
+        "etiquetas": [
+            "Moab"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Cómo se llamaba el esposo de Noemí que salió de Belén con su familia durante el hambre?",
+        "opciones": [
+            "Quelión",
+            "Mahlón",
+            "Booz",
+            "Elimelec"
+        ],
+        "correcta": 3,
+        "referencia": "Rut 1:1-5",
+        "complementarias": [],
+        "justificacion": "Elimelec era el esposo de Noemí. Mahlón y Quelión eran sus hijos.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-031",
+        "tema": 1131,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Rut",
+        "dificultad": "facil",
+        "etiquetas": [
+            "parentesco"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Al anunciar su matrimonio ante los ancianos, ¿de quién dijo Booz que Rut era viuda?",
+        "opciones": [
+            "Quelión",
+            "Obed",
+            "Elimelec",
+            "Mahlón"
+        ],
+        "correcta": 3,
+        "referencia": "Rut 4:9-10",
+        "complementarias": [],
+        "justificacion": "Booz identifica al difunto cuyo nombre busca conservar mediante el matrimonio.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-032",
+        "tema": 1132,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Samuel",
+        "dificultad": "facil",
+        "etiquetas": [
+            "familia"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué esposa de Elcana provocaba a Ana por no tener hijos?",
+        "opciones": [
+            "Ahinoam",
+            "Abigail",
+            "Penina",
+            "Mical"
+        ],
+        "correcta": 2,
+        "referencia": "1 Samuel 1:1-7",
+        "complementarias": [],
+        "justificacion": "El relato contrasta la descendencia de Penina con la aflicción que causaba a Ana cada año.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-033",
+        "tema": 1133,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Samuel",
+        "dificultad": "facil",
+        "etiquetas": [
+            "Benjamín"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué padre pidió a Saúl que llevara un criado y fuera a buscar las asnas perdidas?",
+        "opciones": [
+            "Cis",
+            "Abner",
+            "Ner",
+            "Elcana"
+        ],
+        "correcta": 0,
+        "referencia": "1 Samuel 9:1-5",
+        "complementarias": [],
+        "justificacion": "Las asnas pertenecían a Cis, quien envió a su hijo a buscarlas.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-034",
+        "tema": 1134,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Samuel",
+        "dificultad": "facil",
+        "etiquetas": [
+            "música"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿A quién llamó Saúl a su servicio para que tocara el arpa cuando se sentía atormentado?",
+        "opciones": [
+            "Abner",
+            "David",
+            "Jonatán",
+            "Samuel"
+        ],
+        "correcta": 1,
+        "referencia": "1 Samuel 16:14-23",
+        "complementarias": [],
+        "justificacion": "Un criado recomendó al hijo de Isaí y el rey experimentaba alivio al escucharlo tocar.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-035",
+        "tema": 1135,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Samuel",
+        "dificultad": "facil",
+        "etiquetas": [
+            "Belén"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué padre envió a David con pan para sus hermanos y quesos para el capitán?",
+        "opciones": [
+            "Isaí",
+            "Elí",
+            "Cis",
+            "Saúl"
+        ],
+        "correcta": 0,
+        "referencia": "1 Samuel 17:12-18",
+        "complementarias": [],
+        "justificacion": "Isaí quería conocer el estado de sus hijos mayores que seguían a Saúl en campaña.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-036",
+        "tema": 1136,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Samuel",
+        "dificultad": "facil",
+        "etiquetas": [
+            "huida"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Quién ayudó a David a escapar por una ventana y puso una figura en su cama?",
+        "opciones": [
+            "Merab",
+            "Ahinoam",
+            "Abigail",
+            "Mical"
+        ],
+        "correcta": 3,
+        "referencia": "1 Samuel 19:11-13",
+        "complementarias": [],
+        "justificacion": "Mical advirtió a su esposo del peligro y preparó la cama para aparentar que seguía allí.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-037",
+        "tema": 1137,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Samuel",
+        "dificultad": "facil",
+        "etiquetas": [
+            "Nob"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué sacerdote dio a David pan consagrado porque no tenía pan ordinario?",
+        "opciones": [
+            "Abiatar",
+            "Sadoc",
+            "Elí",
+            "Ahimelec"
+        ],
+        "correcta": 3,
+        "referencia": "1 Samuel 21:1-6",
+        "complementarias": [],
+        "justificacion": "El sacerdote de Nob preguntó por la pureza de los hombres antes de entregar el pan.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-038",
+        "tema": 1138,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Samuel",
+        "dificultad": "facil",
+        "etiquetas": [
+            "Nob"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué edomita obedeció la orden de Saúl de atacar a los sacerdotes de Nob?",
+        "opciones": [
+            "Aquis",
+            "Abner",
+            "Joab",
+            "Doeg"
+        ],
+        "correcta": 3,
+        "referencia": "1 Samuel 22:18-20",
+        "complementarias": [],
+        "justificacion": "Doeg ejecutó la orden y Abiatar logró escapar de la matanza.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-039",
+        "tema": 1139,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Samuel",
+        "dificultad": "facil",
+        "etiquetas": [
+            "Endor"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿A qué profeta pidió Saúl que hiciera subir la mujer de Endor?",
+        "opciones": [
+            "Gad",
+            "Elías",
+            "Natán",
+            "Samuel"
+        ],
+        "correcta": 3,
+        "referencia": "1 Samuel 28:7-12",
+        "complementarias": [],
+        "justificacion": "El rey disfrazado nombró expresamente a Samuel cuando la mujer le preguntó a quién buscaba.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-040",
+        "tema": 1140,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Samuel",
+        "dificultad": "facil",
+        "etiquetas": [
+            "sucesión"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿A qué hijo de Saúl proclamó rey Abner mientras David reinaba en Hebrón?",
+        "opciones": [
+            "Mefi-boset",
+            "Absalón",
+            "Is-boset",
+            "Jonatán"
+        ],
+        "correcta": 2,
+        "referencia": "2 Samuel 2:8-11",
+        "complementarias": [],
+        "justificacion": "Abner, jefe del ejército de Saúl, instaló a Is-boset como rey mientras Judá seguía a David.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-041",
+        "tema": 1141,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Samuel",
+        "dificultad": "facil",
+        "etiquetas": [
+            "arca"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿En casa de quién permaneció el arca tres meses antes de su traslado a la ciudad de David?",
+        "opciones": [
+            "Uza",
+            "Natán",
+            "Obed-edom",
+            "Sadoc"
+        ],
+        "correcta": 2,
+        "referencia": "2 Samuel 6:10-12",
+        "complementarias": [],
+        "justificacion": "La noticia de la bendición recibida por esta familia impulsó a David a retomar el traslado.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-042",
+        "tema": 1142,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Samuel",
+        "dificultad": "facil",
+        "etiquetas": [
+            "familia real"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Cómo llamaron al hijo de Betsabé que recibió además el nombre de Jedidías por medio de Natán?",
+        "opciones": [
+            "Absalón",
+            "Amnón",
+            "Adonías",
+            "Salomón"
+        ],
+        "correcta": 3,
+        "referencia": "2 Samuel 12:24-25",
+        "complementarias": [],
+        "justificacion": "El relato presenta primero el nombre Salomón y después el mensaje de amor comunicado por Natán.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-043",
+        "tema": 1143,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Samuel",
+        "dificultad": "facil",
+        "etiquetas": [
+            "rebelión"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué hijo de David quedó suspendido de una encina mientras su mula siguió adelante?",
+        "opciones": [
+            "Salomón",
+            "Amnón",
+            "Adonías",
+            "Absalón"
+        ],
+        "correcta": 3,
+        "referencia": "2 Samuel 18:9-14",
+        "complementarias": [],
+        "justificacion": "Un hombre informó a Joab de que había visto a Absalón atrapado en el árbol.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-044",
+        "tema": 1144,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Samuel",
+        "dificultad": "facil",
+        "etiquetas": [
+            "censo"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué vidente presentó a David tres alternativas de juicio después del censo?",
+        "opciones": [
+            "Ahías",
+            "Gad",
+            "Samuel",
+            "Natán"
+        ],
+        "correcta": 1,
+        "referencia": "2 Samuel 24:11-13",
+        "complementarias": [],
+        "justificacion": "La palabra llegó a Gad, vidente de David, con la orden de presentar las opciones al rey.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-045",
+        "tema": 1145,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Génesis",
+        "dificultad": "media",
+        "etiquetas": [
+            "botín"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Al rechazar la riqueza de Sodoma, ¿a quiénes dejó Abram en libertad de tomar la parte que les correspondía?",
+        "opciones": [
+            "Lot, Nacor y Harán",
+            "Sem, Cam y Jafet",
+            "Aner, Escol y Mamre",
+            "Eliezer, Ismael e Isaac"
+        ],
+        "correcta": 2,
+        "referencia": "Génesis 14:21-24",
+        "complementarias": [],
+        "justificacion": "El juramento afectaba a Abram. Sus tres aliados conservaban el derecho a una parte del botín.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-046",
+        "tema": 1146,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Génesis",
+        "dificultad": "media",
+        "etiquetas": [
+            "herencia"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Abram teme que un miembro de su casa herede sus bienes. ¿En quién piensa antes de recibir la promesa de un hijo propio?",
+        "opciones": [
+            "Eliezer de Damasco",
+            "Mamre el amorreo",
+            "Efrón el heteo",
+            "Lot de Sodoma"
+        ],
+        "correcta": 0,
+        "referencia": "Génesis 15:1-4",
+        "complementarias": [],
+        "justificacion": "La ausencia de hijos lleva a Abram a mencionar a Eliezer. Dios le asegura que su heredero saldrá de él.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-047",
+        "tema": 1147,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Génesis",
+        "dificultad": "media",
+        "etiquetas": [
+            "intercesión"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué preocupación lleva a Abraham a reducir de cincuenta a diez la cifra en su diálogo sobre Sodoma?",
+        "opciones": [
+            "La suerte de los justos",
+            "El número de sus parientes",
+            "El rescate de sus bienes",
+            "La escasez de defensores"
+        ],
+        "correcta": 0,
+        "referencia": "Génesis 18:22-33",
+        "complementarias": [],
+        "justificacion": "Abraham apela al Juez de toda la tierra para que no haga perecer al justo con el culpable.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-048",
+        "tema": 1148,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Génesis",
+        "dificultad": "media",
+        "etiquetas": [
+            "advertencia"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué rey apela a la integridad de su corazón porque tanto Abraham como Sara dijeron que eran hermanos?",
+        "opciones": [
+            "Abimelec",
+            "Bera",
+            "Faraón",
+            "Melquisedec"
+        ],
+        "correcta": 0,
+        "referencia": "Génesis 20:2-7",
+        "complementarias": [],
+        "justificacion": "En el sueño, Dios reconoce la integridad del rey y le ordena devolver a Sara a su esposo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-049",
+        "tema": 1149,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Génesis",
+        "dificultad": "media",
+        "etiquetas": [
+            "pacto"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué buscaba probar Abraham al separar siete corderas y pedir que Abimelec las aceptara en Beerseba?",
+        "opciones": [
+            "Que ofrecía refugio al rey",
+            "Que saldaba una deuda de ganado",
+            "Que él había cavado el pozo",
+            "Que había comprado el campo"
+        ],
+        "correcta": 2,
+        "referencia": "Génesis 21:25-31",
+        "complementarias": [],
+        "justificacion": "Tras la queja por el pozo tomado por la fuerza, las corderas sirven de testimonio de quién lo cavó.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-050",
+        "tema": 1150,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Génesis",
+        "dificultad": "media",
+        "etiquetas": [
+            "juramento"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué límite impone Abraham a su siervo incluso si la joven elegida se niega a viajar a Canaán?",
+        "opciones": [
+            "No conversar con los parientes de la joven",
+            "No llevar a Isaac a la tierra de origen",
+            "No dar regalos antes de la boda",
+            "No regresar sin una esposa para Isaac"
+        ],
+        "correcta": 1,
+        "referencia": "Génesis 24:3-8",
+        "complementarias": [],
+        "justificacion": "El siervo quedaría libre del juramento si ella no venía. La promesa de la tierra orienta la decisión sobre Isaac.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-051",
+        "tema": 1151,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Génesis",
+        "dificultad": "media",
+        "etiquetas": [
+            "huida"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Rebeca conoce la amenaza de Esaú contra Jacob. ¿Qué motivo presenta ante Isaac para que su hijo busque esposa lejos de allí?",
+        "opciones": [
+            "La necesidad de cuidar a su madre",
+            "La falta de pastos para los rebaños",
+            "Su disgusto con las mujeres heteas",
+            "Una promesa hecha a su hermano Labán"
+        ],
+        "correcta": 2,
+        "referencia": "Génesis 27:41-46",
+        "complementarias": [],
+        "justificacion": "A Jacob le habla del peligro que corre. Ante Isaac destaca lo penoso que sería otro matrimonio con una mujer local.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-052",
+        "tema": 1152,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Génesis",
+        "dificultad": "media",
+        "etiquetas": [
+            "matrimonio"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué madre refleja en los nombres de Rubén, Simeón y Leví su anhelo de que su esposo la ame y se una a ella?",
+        "opciones": [
+            "Bilha",
+            "Zilpa",
+            "Lea",
+            "Raquel"
+        ],
+        "correcta": 2,
+        "referencia": "Génesis 29:30-34",
+        "complementarias": [],
+        "justificacion": "Lea interpreta los nacimientos a la luz de su aflicción y de la distancia que siente de Jacob.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-053",
+        "tema": 1153,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Génesis",
+        "dificultad": "media",
+        "etiquetas": [
+            "patrimonio"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Quiénes apoyan la salida de Jacob alegando que su padre las trató como extrañas y consumió su dinero?",
+        "opciones": [
+            "Raquel y Lea",
+            "Dina y Tamar",
+            "Rebeca y Débora",
+            "Bilha y Zilpa"
+        ],
+        "correcta": 0,
+        "referencia": "Génesis 31:14-16",
+        "complementarias": [
+            "Génesis 31:4-7"
+        ],
+        "justificacion": "Las hijas de Labán entienden que lo que Dios quitó a su padre les corresponde a ellas y a sus hijos.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-054",
+        "tema": 1154,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Génesis",
+        "dificultad": "media",
+        "etiquetas": [
+            "pastoreo"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Al reclamar a Labán por veinte años de servicio, ¿qué pérdida dice Jacob que asumía personalmente?",
+        "opciones": [
+            "Las provisiones de los viajeros",
+            "Los animales despedazados",
+            "La cosecha dañada por granizo",
+            "El tributo del clan a los reyes"
+        ],
+        "correcta": 1,
+        "referencia": "Génesis 31:36-42",
+        "complementarias": [],
+        "justificacion": "Jacob explica que reponía las pérdidas del rebaño y que Labán le exigía hasta lo robado de noche.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-055",
+        "tema": 1155,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Génesis",
+        "dificultad": "media",
+        "etiquetas": [
+            "violencia"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué hermanos justifican su ataque a Siquem apelando al trato dado a Dina, mientras Jacob teme represalias de sus vecinos?",
+        "opciones": [
+            "Rubén y Judá",
+            "Gad y Aser",
+            "Dan y Neftalí",
+            "Simeón y Leví"
+        ],
+        "correcta": 3,
+        "referencia": "Génesis 34:25-31",
+        "complementarias": [],
+        "justificacion": "El narrador los identifica como hermanos de Dina. Su respuesta a Jacob revela el conflicto entre honor y seguridad.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-056",
+        "tema": 1156,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Génesis",
+        "dificultad": "media",
+        "etiquetas": [
+            "memoria"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué rasgo distingue el homenaje de Jacob a Raquel en el camino a Efrata de la compra de una tumba familiar por Abraham?",
+        "opciones": [
+            "Reunió a los ancianos en la puerta",
+            "Levantó una señal sobre la sepultura",
+            "Plantó un árbol junto a la tienda",
+            "Abrió un pozo en memoria de su esposa"
+        ],
+        "correcta": 1,
+        "referencia": "Génesis 35:16-20",
+        "complementarias": [],
+        "justificacion": "La señal que Jacob erige permite identificar la tumba de Raquel en el camino a Belén.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-057",
+        "tema": 1157,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Génesis",
+        "dificultad": "media",
+        "etiquetas": [
+            "descendencia"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué hijo de Judá actúa para impedir que Tamar tenga descendencia porque sabe que esa descendencia contaría para su hermano?",
+        "opciones": [
+            "Onán",
+            "Fares",
+            "Er",
+            "Sela"
+        ],
+        "correcta": 0,
+        "referencia": "Génesis 38:6-10",
+        "complementarias": [],
+        "justificacion": "El narrador vincula la conducta de Onán con su negativa a procurar descendencia a su hermano muerto.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-058",
+        "tema": 1158,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Génesis",
+        "dificultad": "media",
+        "etiquetas": [
+            "conciencia"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué hermano interpreta la angustia en Egipto como una rendición de cuentas por la sangre del muchacho al que pidió proteger?",
+        "opciones": [
+            "Judá",
+            "Rubén",
+            "Benjamín",
+            "Simeón"
+        ],
+        "correcta": 1,
+        "referencia": "Génesis 42:21-24",
+        "complementarias": [],
+        "justificacion": "Rubén recuerda su advertencia a los demás sin saber que José entiende cada palabra de la conversación.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-059",
+        "tema": 1159,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Génesis",
+        "dificultad": "media",
+        "etiquetas": [
+            "reencuentro"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué hizo que Jacob pasara de la incredulidad al deseo de viajar para ver a José antes de morir?",
+        "opciones": [
+            "Recibir el dinero y pesar el grano",
+            "Leer una carta de los ancianos",
+            "Oír sus palabras y ver los carros",
+            "Reconocer la túnica y el sello"
+        ],
+        "correcta": 2,
+        "referencia": "Génesis 45:24-28",
+        "complementarias": [],
+        "justificacion": "Al principio Jacob no les cree. El mensaje de José y los carros enviados para transportarlo le devuelven el ánimo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-060",
+        "tema": 1160,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Génesis",
+        "dificultad": "media",
+        "etiquetas": [
+            "ocupación"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "José sabe que los egipcios desprecian el pastoreo. ¿Por qué aconseja a sus hermanos declarar precisamente ese oficio?",
+        "opciones": [
+            "Para que viajen de vuelta a Canaán",
+            "Para que habiten en Gosén",
+            "Para que reciban grano gratis",
+            "Para que custodien el palacio"
+        ],
+        "correcta": 1,
+        "referencia": "Génesis 46:31-34",
+        "complementarias": [],
+        "justificacion": "José prevé que declarar su oficio familiar favorecerá que les asignen un lugar en Gosén.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-061",
+        "tema": 1161,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Génesis",
+        "dificultad": "media",
+        "etiquetas": [
+            "administración"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Al adquirir José para el faraón las tierras de los egipcios durante el hambre, ¿qué grupo conservó las suyas y por qué?",
+        "opciones": [
+            "Los pastores pagaban con sus rebaños",
+            "Los mercaderes traían grano de Canaán",
+            "Los soldados defendían la frontera",
+            "Los sacerdotes recibían una ración real"
+        ],
+        "correcta": 3,
+        "referencia": "Génesis 47:13-22",
+        "complementarias": [],
+        "justificacion": "La asignación del faraón permitió a los sacerdotes alimentarse sin vender sus tierras.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-062",
+        "tema": 1162,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Génesis",
+        "dificultad": "media",
+        "etiquetas": [
+            "reconciliación"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Muerto Jacob, los hermanos se ofrecen como siervos de José. ¿Cómo convierte José su lectura de la providencia en una acción concreta?",
+        "opciones": [
+            "Promete mantenerlos con sus hijos",
+            "Les pide ayunar por su culpa",
+            "Los separa de sus propias familias",
+            "Les devuelve sus tierras en Canaán"
+        ],
+        "correcta": 0,
+        "referencia": "Génesis 50:15-21",
+        "complementarias": [],
+        "justificacion": "José reconoce el mal que planearon y el bien que Dios produjo al preservar vidas. Luego se compromete a sostenerlos.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-063",
+        "tema": 1163,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Éxodo",
+        "dificultad": "media",
+        "etiquetas": [
+            "vocación"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Cuando Moisés objeta que tiene dificultad para hablar, ¿cómo queda repartida la tarea entre él y Aarón?",
+        "opciones": [
+            "Moisés recibe el mensaje y Aarón lo expresa",
+            "Aarón recibe la ley y Moisés la traduce",
+            "Aarón negocia y Moisés vuelve al rebaño",
+            "Moisés elige las señales y Aarón las interpreta"
+        ],
+        "correcta": 0,
+        "referencia": "Éxodo 4:10-16",
+        "complementarias": [],
+        "justificacion": "Moisés pondrá las palabras en boca de su hermano. Dios promete asistir a ambos al hablar.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-064",
+        "tema": 1164,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Éxodo",
+        "dificultad": "media",
+        "etiquetas": [
+            "opresión"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Quiénes pasan de reclamar al faraón por la falta de paja a acusar a Moisés y Aarón de poner sus vidas en peligro?",
+        "opciones": [
+            "Los capataces egipcios de las ciudades",
+            "Los ancianos de la tribu de Leví",
+            "Los artesanos que servían en el palacio",
+            "Los responsables israelitas de los obreros"
+        ],
+        "correcta": 3,
+        "referencia": "Éxodo 5:14-21",
+        "complementarias": [],
+        "justificacion": "Los responsables golpeados por no alcanzar la cuota comprenden que esta sigue en pie y culpan a los enviados.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-065",
+        "tema": 1165,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Éxodo",
+        "dificultad": "media",
+        "etiquetas": [
+            "arrepentimiento"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué confirma las dudas de Moisés sobre la sinceridad de la confesión del faraón durante la plaga del granizo?",
+        "opciones": [
+            "Durante la tormenta pide que oren por él",
+            "Tras la tormenta consulta a sus magos",
+            "Antes de la tormenta protege a su ganado",
+            "Al cesar la tormenta vuelve a obstinarse"
+        ],
+        "correcta": 3,
+        "referencia": "Éxodo 9:27-30",
+        "complementarias": [
+            "Éxodo 9:33-35"
+        ],
+        "justificacion": "Moisés ya había cuestionado su temor de Dios. Al volver la calma, el faraón incumple su palabra de dejar ir al pueblo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-066",
+        "tema": 1166,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Éxodo",
+        "dificultad": "media",
+        "etiquetas": [
+            "negociación"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "El faraón ofrece dejar salir solo a los varones. ¿Qué aspecto de la celebración defiende Moisés frente a esa propuesta?",
+        "opciones": [
+            "La participación de todas las generaciones",
+            "El derecho a elegir un nuevo sacerdote",
+            "El descanso de los trabajadores de palacio",
+            "La elección de un día fijo para el viaje"
+        ],
+        "correcta": 0,
+        "referencia": "Éxodo 10:8-11",
+        "complementarias": [],
+        "justificacion": "Moisés incluye a jóvenes, ancianos, hijos e hijas porque la fiesta corresponde a toda la comunidad.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-067",
+        "tema": 1167,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Éxodo",
+        "dificultad": "media",
+        "etiquetas": [
+            "conflicto"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué diferencia hay entre la petición que el pueblo dirige a Moisés en Refidim y el temor que él expresa ante Dios?",
+        "opciones": [
+            "Piden un guía y él teme volver a Egipto",
+            "Piden agua y él teme que lo apedreen",
+            "Piden alimento y él teme otra plaga",
+            "Piden armas y él teme perder la batalla"
+        ],
+        "correcta": 1,
+        "referencia": "Éxodo 17:2-7",
+        "complementarias": [],
+        "justificacion": "La sed provoca una acusación contra Moisés. Su clamor muestra que la protesta amenaza su vida.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-068",
+        "tema": 1168,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Éxodo",
+        "dificultad": "media",
+        "etiquetas": [
+            "delegación"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Si surgía una disputa durante la ausencia de Moisés y Josué en el monte, ¿a qué dos hombres debían acudir los ancianos?",
+        "opciones": [
+            "Eleazar e Itamar",
+            "Nadab y Abiú",
+            "Aarón y Hur",
+            "Caleb y Finees"
+        ],
+        "correcta": 2,
+        "referencia": "Éxodo 24:9-14",
+        "complementarias": [],
+        "justificacion": "Antes de subir, Moisés deja a Aarón y Hur a disposición de quienes tengan un asunto que resolver.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-069",
+        "tema": 1169,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Éxodo",
+        "dificultad": "media",
+        "etiquetas": [
+            "mediación"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Ante la oferta de formar una nación a partir de él, ¿qué compromiso anterior invoca Moisés para interceder por Israel?",
+        "opciones": [
+            "La promesa de un hijo a Agar",
+            "La alianza entre Jacob y Labán",
+            "El acuerdo de Abraham con Abimelec",
+            "El juramento a Abraham, Isaac e Israel"
+        ],
+        "correcta": 3,
+        "referencia": "Éxodo 32:9-14",
+        "complementarias": [],
+        "justificacion": "Moisés pide recordar la descendencia y la tierra prometidas bajo juramento a los patriarcas.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-070",
+        "tema": 1170,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Éxodo",
+        "dificultad": "media",
+        "etiquetas": [
+            "presencia"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué considera Moisés indispensable para que se reconozca que él y el pueblo han hallado favor ante Dios?",
+        "opciones": [
+            "Que Dios vaya con ellos",
+            "Que se adelante el ejército",
+            "Que regresen los ancianos",
+            "Que Israel reciba más ganado"
+        ],
+        "correcta": 0,
+        "referencia": "Éxodo 33:12-17",
+        "complementarias": [],
+        "justificacion": "Moisés vincula la identidad distintiva del pueblo con la presencia de Dios durante el viaje.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-071",
+        "tema": 1171,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Éxodo",
+        "dificultad": "media",
+        "etiquetas": [
+            "ofrendas"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Quiénes hicieron que Moisés ordenara detener las aportaciones para el santuario al advertir que ya sobraba material?",
+        "opciones": [
+            "Los sacerdotes que ofrecían sacrificios",
+            "Los artesanos que realizaban la obra",
+            "Los jefes que contaban a los guerreros",
+            "Los jueces que resolvían los pleitos"
+        ],
+        "correcta": 1,
+        "referencia": "Éxodo 36:3-7",
+        "complementarias": [],
+        "justificacion": "Los propios trabajadores interrumpen sus tareas para informar del exceso. Moisés hace difundir la orden de parar.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-072",
+        "tema": 1172,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Levítico",
+        "dificultad": "media",
+        "etiquetas": [
+            "duelo"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Moisés pregunta por qué se quemó el macho cabrío en vez de comerlo. ¿Quién logra que acepte su explicación al recordar la tragedia del día?",
+        "opciones": [
+            "Eleazar",
+            "Misael",
+            "Itamar",
+            "Aarón"
+        ],
+        "correcta": 3,
+        "referencia": "Levítico 10:16-20",
+        "complementarias": [],
+        "justificacion": "Moisés reprende a sus dos sobrinos. Aarón pregunta si comer en esas circunstancias habría agradado a Dios.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-073",
+        "tema": 1173,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Levítico",
+        "dificultad": "media",
+        "etiquetas": [
+            "justicia"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Por qué los israelitas mantienen bajo custodia al hijo de Selomit tras oírlo blasfemar en el campamento?",
+        "opciones": [
+            "Esperan conocer la decisión de Dios",
+            "Esperan el regreso de su padre egipcio",
+            "Buscan a alguien que cubra una multa",
+            "Buscan determinar la tribu de la madre"
+        ],
+        "correcta": 0,
+        "referencia": "Levítico 24:10-14",
+        "complementarias": [],
+        "justificacion": "El relato identifica a su madre y a su tribu. La espera se debe a que aún deben conocer el fallo divino.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-074",
+        "tema": 1174,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Números",
+        "dificultad": "media",
+        "etiquetas": [
+            "pascua"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué hace Moisés ante quienes temen quedar excluidos de la Pascua por haber estado en contacto con un cadáver?",
+        "opciones": [
+            "Ordena celebrar de inmediato",
+            "Pide tiempo para consultar a Dios",
+            "Exige una ofrenda en lugar de la fiesta",
+            "Remite la decisión a cada familia"
+        ],
+        "correcta": 1,
+        "referencia": "Números 9:6-10",
+        "complementarias": [],
+        "justificacion": "Moisés escucha su preocupación y espera una instrucción que tenga en cuenta la situación de estos hombres.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-075",
+        "tema": 1175,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Números",
+        "dificultad": "media",
+        "etiquetas": [
+            "liderazgo"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Moisés dice que no puede llevar solo la carga del pueblo. ¿Qué papel se asigna a los setenta ancianos en la respuesta de Dios?",
+        "opciones": [
+            "Mantener el servicio de los sacerdotes",
+            "Repartirse las tierras de Canaán",
+            "Reemplazarlo como guías del viaje",
+            "Compartir con él la responsabilidad"
+        ],
+        "correcta": 3,
+        "referencia": "Números 11:11-17",
+        "complementarias": [],
+        "justificacion": "Dios tomará del espíritu que está sobre Moisés para que los ancianos lleven con él la carga del pueblo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-076",
+        "tema": 1176,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Números",
+        "dificultad": "media",
+        "etiquetas": [
+            "profecía"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "En la defensa de Moisés frente a María y Aarón, ¿qué distingue su relación con Dios de la experiencia profética descrita al inicio?",
+        "opciones": [
+            "Recibe palabras directas y claras",
+            "Habla solo al entrar en el santuario",
+            "Conoce el futuro mediante sueños",
+            "Explica los enigmas de otras personas"
+        ],
+        "correcta": 0,
+        "referencia": "Números 12:6-9",
+        "complementarias": [],
+        "justificacion": "Dios presenta a Moisés como fiel en su casa y contrasta su trato directo con las visiones y los sueños.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-077",
+        "tema": 1177,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Números",
+        "dificultad": "media",
+        "etiquetas": [
+            "confianza"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué pareja rasga sus vestidos e intenta convencer al pueblo de que la protección de los habitantes de Canaán ha desaparecido?",
+        "opciones": [
+            "Josué y Caleb",
+            "Eleazar y Finees",
+            "Moisés y Aarón",
+            "Eldad y Medad"
+        ],
+        "correcta": 0,
+        "referencia": "Números 14:6-10",
+        "complementarias": [],
+        "justificacion": "Los dos exploradores basan su llamado a no temer en la presencia de Dios. La asamblea responde con amenazas.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-078",
+        "tema": 1178,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Números",
+        "dificultad": "media",
+        "etiquetas": [
+            "expiación"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Al ver que la mortandad ya ha comenzado, ¿quién corre con el incensario y se sitúa entre los vivos y los muertos?",
+        "opciones": [
+            "Moisés",
+            "Coré",
+            "Eleazar",
+            "Aarón"
+        ],
+        "correcta": 3,
+        "referencia": "Números 16:46-50",
+        "complementarias": [],
+        "justificacion": "Moisés da la orden y Aarón la ejecuta. La plaga se detiene mientras él hace expiación por el pueblo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-079",
+        "tema": 1179,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Números",
+        "dificultad": "media",
+        "etiquetas": [
+            "parentesco"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿A qué gobernante apela Moisés como hermano de Israel al ofrecer pagar incluso el agua que consuman durante el paso por su territorio?",
+        "opciones": [
+            "Al rey de Arad",
+            "Al rey de Moab",
+            "Al rey de Edom",
+            "Al rey de Basán"
+        ],
+        "correcta": 2,
+        "referencia": "Números 20:14-21",
+        "complementarias": [],
+        "justificacion": "El vínculo de hermandad enmarca la petición. Edom insiste en negar el paso e Israel toma otro rumbo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-080",
+        "tema": 1180,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Números",
+        "dificultad": "media",
+        "etiquetas": [
+            "honores"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Ante la segunda delegación de Balac, ¿qué dice Balaam que ni una casa llena de plata y oro le permitiría hacer?",
+        "opciones": [
+            "Pasar por alto la orden de Dios",
+            "Cruzar las fronteras de su país",
+            "Presentar un sacrificio fuera de Moab",
+            "Aceptar la compañía de los príncipes"
+        ],
+        "correcta": 0,
+        "referencia": "Números 22:15-18",
+        "complementarias": [],
+        "justificacion": "Balaam declara que la oferta real no le da autoridad para apartarse de la palabra de Dios en cosa grande ni pequeña.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-081",
+        "tema": 1181,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Números",
+        "dificultad": "media",
+        "etiquetas": [
+            "sacerdocio"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿A qué nieto de Aarón se vincula un pacto de paz y de sacerdocio duradero por su intervención durante la crisis de Peor?",
+        "opciones": [
+            "Finees",
+            "Nadab",
+            "Eleazar",
+            "Itamar"
+        ],
+        "correcta": 0,
+        "referencia": "Números 25:6-13",
+        "complementarias": [],
+        "justificacion": "El pasaje distingue tres generaciones al identificar a Finees como hijo de Eleazar y nieto de Aarón.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-082",
+        "tema": 1182,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Números",
+        "dificultad": "media",
+        "etiquetas": [
+            "sucesión"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué función conserva Eleazar cuando Josué recibe autoridad ante la congregación para que esta no quede como rebaño sin pastor?",
+        "opciones": [
+            "Dirigir la vanguardia de las tropas",
+            "Nombrar a otro sucesor en cada viaje",
+            "Decidir qué tribus tendrán territorio",
+            "Consultar por Josué mediante el Urim"
+        ],
+        "correcta": 3,
+        "referencia": "Números 27:15-21",
+        "complementarias": [],
+        "justificacion": "Moisés impone las manos al nuevo guía. El sacerdote Eleazar debe consultar a Dios en favor de Josué.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-083",
+        "tema": 1183,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Números",
+        "dificultad": "media",
+        "etiquetas": [
+            "responsabilidad"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué peligro ve Moisés en que Rubén y Gad se queden al este del Jordán mientras sus hermanos cruzan para combatir?",
+        "opciones": [
+            "Que Edom cierre otra vez el paso al pueblo",
+            "Que los levitas reclamen parte del botín",
+            "Que pierdan sus ganados en el desierto",
+            "Que desanimen al pueblo como los exploradores"
+        ],
+        "correcta": 3,
+        "referencia": "Números 32:6-15",
+        "complementarias": [],
+        "justificacion": "Moisés compara el efecto de la petición con el desaliento que provocó el informe de la generación anterior.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-084",
+        "tema": 1184,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Números",
+        "dificultad": "media",
+        "etiquetas": [
+            "herencia"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Tras el fallo favorable a las hijas de Zelofehad, ¿qué problema plantean los jefes del clan de Galaad sobre los matrimonios?",
+        "opciones": [
+            "El posible traspaso de tierras entre tribus",
+            "El destino de las ofrendas de los levitas",
+            "La reducción de la dote de los hermanos",
+            "La pérdida del nombre de las hijas"
+        ],
+        "correcta": 0,
+        "referencia": "Números 36:1-9",
+        "complementarias": [],
+        "justificacion": "La consulta busca conciliar el derecho de las hijas a heredar con la conservación de la propiedad tribal.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-085",
+        "tema": 1185,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Deuteronomio",
+        "dificultad": "media",
+        "etiquetas": [
+            "relevo"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Cuando Dios rechaza la súplica de Moisés de cruzar el Jordán, ¿qué tarea le asigna respecto a quien sí conducirá al pueblo?",
+        "opciones": [
+            "Dar ánimo y fuerza a Josué",
+            "Preparar a Finees para explorar Jericó",
+            "Consagrar como sacerdote a Caleb",
+            "Pedir a Eleazar que reparta el maná"
+        ],
+        "correcta": 0,
+        "referencia": "Deuteronomio 3:23-28",
+        "complementarias": [],
+        "justificacion": "Moisés podrá contemplar la tierra. Debe fortalecer a Josué, quien hará que Israel tome posesión de ella.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-086",
+        "tema": 1186,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Deuteronomio",
+        "dificultad": "media",
+        "etiquetas": [
+            "intercesión"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Al recordar el becerro, Moisés distingue su oración por Israel de una súplica por alguien en particular. ¿Por quién intercedió también?",
+        "opciones": [
+            "Caleb",
+            "Hur",
+            "Josué",
+            "Aarón"
+        ],
+        "correcta": 3,
+        "referencia": "Deuteronomio 9:16-21",
+        "complementarias": [],
+        "justificacion": "Moisés menciona por separado la ira que amenazaba a Aarón y afirma que oró por él en aquella ocasión.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-087",
+        "tema": 1187,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Deuteronomio",
+        "dificultad": "media",
+        "etiquetas": [
+            "testimonio"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿A quiénes encomienda Moisés colocar el libro de la Ley junto al arca para que sirva de testigo contra Israel?",
+        "opciones": [
+            "A los levitas que llevaban el arca",
+            "A los jueces de las ciudades de refugio",
+            "A los jefes que dirigían la guerra",
+            "A los ancianos de las tribus orientales"
+        ],
+        "correcta": 0,
+        "referencia": "Deuteronomio 31:24-29",
+        "complementarias": [],
+        "justificacion": "Moisés prevé la rebeldía del pueblo tras su muerte y encarga el texto a quienes transportan el arca.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-088",
+        "tema": 1188,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Josué",
+        "dificultad": "media",
+        "etiquetas": [
+            "compromiso"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué tribus deben dejar atrás a sus familias y cruzar armadas para ayudar a sus hermanos aunque ya hayan recibido tierras?",
+        "opciones": [
+            "Judá, Benjamín y media tribu de Efraín",
+            "Rubén, Gad y media tribu de Manasés",
+            "Rubén, Simeón y media tribu de Judá",
+            "Dan, Neftalí y media tribu de Manasés"
+        ],
+        "correcta": 1,
+        "referencia": "Josué 1:12-18",
+        "complementarias": [],
+        "justificacion": "Josué recuerda a las tribus orientales que su compromiso dura hasta que los demás también alcancen descanso.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-089",
+        "tema": 1189,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Josué",
+        "dificultad": "media",
+        "etiquetas": [
+            "cruce"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué grupo tuvo que entrar en el Jordán mientras aún se desbordaba y permanecer en el cauce hasta que todos pasaron?",
+        "opciones": [
+            "Los exploradores enviados a Jericó",
+            "Los ancianos que acompañaban a Josué",
+            "Los sacerdotes que portaban el arca",
+            "Los doce encargados de las piedras"
+        ],
+        "correcta": 2,
+        "referencia": "Josué 3:13-17",
+        "complementarias": [],
+        "justificacion": "El agua se detiene cuando los pies de los sacerdotes tocan la orilla. Ellos permanecen firmes durante el cruce.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-090",
+        "tema": 1190,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Josué",
+        "dificultad": "media",
+        "etiquetas": [
+            "autoridad"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Josué pregunta a un hombre armado si está de su parte o de la del adversario. ¿Cómo se identifica el desconocido?",
+        "opciones": [
+            "Como guardián del santuario de Gilgal",
+            "Como jefe del ejército del Señor",
+            "Como mensajero del rey de Jericó",
+            "Como anciano de los gabaonitas"
+        ],
+        "correcta": 1,
+        "referencia": "Josué 5:13-15",
+        "complementarias": [],
+        "justificacion": "La respuesta cambia la posición de Josué, que se postra y pregunta qué orden tiene para él su señor.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-091",
+        "tema": 1191,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Josué",
+        "dificultad": "media",
+        "etiquetas": [
+            "promesa"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Dentro de Jericó, ¿a quiénes envía Josué a cumplir personalmente el juramento hecho a Rahab y a su familia?",
+        "opciones": [
+            "A los dos hombres que exploraron la ciudad",
+            "A los sacerdotes que tocaron las trompetas",
+            "A los jefes de las tribus de Israel",
+            "A los responsables de la retaguardia"
+        ],
+        "correcta": 0,
+        "referencia": "Josué 6:22-25",
+        "complementarias": [],
+        "justificacion": "Los jóvenes que habían recibido refugio en su casa son quienes la sacan con los suyos.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-092",
+        "tema": 1192,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Josué",
+        "dificultad": "media",
+        "etiquetas": [
+            "estrategia"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué entendieron los hombres ocultos cerca de Hai al ver que Josué extendía hacia la ciudad el arma que llevaba en la mano?",
+        "opciones": [
+            "Era hora de negociar con el rey",
+            "Debían reunirse con los que huían",
+            "Debían retroceder hasta el Jordán",
+            "Era momento de entrar en la ciudad"
+        ],
+        "correcta": 3,
+        "referencia": "Josué 8:18-22",
+        "complementarias": [],
+        "justificacion": "La emboscada se pone en movimiento y prende fuego a Hai cuando sus defensores están fuera persiguiendo a Israel.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-093",
+        "tema": 1193,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Josué",
+        "dificultad": "media",
+        "etiquetas": [
+            "juramento"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Por qué los dirigentes de Israel impiden atacar a los gabaonitas aun después de descubrir que viven cerca?",
+        "opciones": [
+            "Esperaban comprobar el origen de sus víveres",
+            "Habían recibido una orden del rey de Jerusalén",
+            "Habían jurado respetarlos en nombre de Dios",
+            "Necesitaban sus soldados para tomar Hai"
+        ],
+        "correcta": 2,
+        "referencia": "Josué 9:16-21",
+        "complementarias": [],
+        "justificacion": "Los dirigentes temen las consecuencias de quebrantar el juramento y proponen mantenerlos con vida.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-094",
+        "tema": 1194,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Josué",
+        "dificultad": "media",
+        "etiquetas": [
+            "territorio"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Los descendientes de José alegan ser muy numerosos para su heredad. ¿Cómo vuelve Josué ese argumento a favor de su propuesta?",
+        "opciones": [
+            "Les propone volver al este del Jordán",
+            "Les pide abrir espacio en el bosque",
+            "Les concede el valle sin combatir",
+            "Les permite ocupar las ciudades de Leví"
+        ],
+        "correcta": 1,
+        "referencia": "Josué 17:14-18",
+        "complementarias": [],
+        "justificacion": "Josué presenta su número y su fuerza como recursos para desmontar el monte y enfrentar a los cananeos.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-095",
+        "tema": 1195,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Josué",
+        "dificultad": "media",
+        "etiquetas": [
+            "reparto"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué trabajo encarga Josué a tres representantes de cada tribu antes de decidir por sorteo las herencias pendientes en Silo?",
+        "opciones": [
+            "Contar a los varones de cada familia",
+            "Reunir a los testigos de las fronteras",
+            "Medir la distancia entre los santuarios",
+            "Describir la tierra en siete partes"
+        ],
+        "correcta": 3,
+        "referencia": "Josué 18:2-10",
+        "complementarias": [],
+        "justificacion": "Los enviados recorren el territorio y registran las ciudades por secciones. Después Josué echa suertes ante Dios.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-096",
+        "tema": 1196,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Josué",
+        "dificultad": "media",
+        "etiquetas": [
+            "heredad"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué particularidad tiene la entrega de Timnat-sera a Josué en relación con el reparto dirigido por él y Eleazar?",
+        "opciones": [
+            "Comparte su parcela con los sacerdotes",
+            "Recibe su ciudad al final del reparto",
+            "Recibe dos porciones antes del sorteo",
+            "Cede su parte a los hijos de Caleb"
+        ],
+        "correcta": 1,
+        "referencia": "Josué 19:49-51",
+        "complementarias": [],
+        "justificacion": "Una vez distribuidas las heredades tribales, Israel da a Josué la ciudad que había pedido en el monte de Efraín.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-097",
+        "tema": 1197,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Jueces",
+        "dificultad": "media",
+        "etiquetas": [
+            "retribución"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué gobernante interpreta la pérdida de sus pulgares como retribución por lo que él había hecho a otros reyes?",
+        "opciones": [
+            "Adoni-bezec",
+            "Zeba",
+            "Jabín",
+            "Eglón"
+        ],
+        "correcta": 0,
+        "referencia": "Jueces 1:5-7",
+        "complementarias": [],
+        "justificacion": "El rey vencido recuerda a setenta reyes mutilados que comían bajo su mesa y relaciona su destino con el de ellos.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-098",
+        "tema": 1198,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Jueces",
+        "dificultad": "media",
+        "etiquetas": [
+            "solidaridad"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "En el canto de Débora, ¿a qué tribu se reprocha quedarse entre los rediles a escuchar los silbidos de los pastores?",
+        "opciones": [
+            "Dan",
+            "Aser",
+            "Rubén",
+            "Neftalí"
+        ],
+        "correcta": 2,
+        "referencia": "Jueces 5:15-17",
+        "complementarias": [],
+        "justificacion": "El poema contrapone las grandes deliberaciones de Rubén con su permanencia junto al ganado mientras otros combatían.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-099",
+        "tema": 1199,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Jueces",
+        "dificultad": "media",
+        "etiquetas": [
+            "señales"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué cambio pide Gedeón en la segunda prueba del vellón para confirmar que Dios salvará a Israel por medio de él?",
+        "opciones": [
+            "Lana y suelo cubiertos de rocío",
+            "Lana y suelo secos hasta el alba",
+            "Lana húmeda y suelo seco",
+            "Lana seca y suelo húmedo"
+        ],
+        "correcta": 3,
+        "referencia": "Jueces 6:36-40",
+        "complementarias": [],
+        "justificacion": "Después de exprimir agua del vellón, pide que se invierta la distribución del rocío.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-100",
+        "tema": 1200,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Jueces",
+        "dificultad": "media",
+        "etiquetas": [
+            "ánimo"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Quién acompaña a Gedeón al campamento enemigo cuando Dios le ofrece una forma de cobrar ánimo antes del combate?",
+        "opciones": [
+            "Jeter",
+            "Joás",
+            "Fura",
+            "Oreb"
+        ],
+        "correcta": 2,
+        "referencia": "Jueces 7:9-15",
+        "complementarias": [],
+        "justificacion": "El criado Fura baja con su señor. Gedeón escucha el sueño de un madianita y su interpretación antes de adorar.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-101",
+        "tema": 1201,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Jueces",
+        "dificultad": "media",
+        "etiquetas": [
+            "diplomacia"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Cómo aplaca Gedeón a los efraimitas ofendidos por no haber participado desde el principio en la lucha contra Madián?",
+        "opciones": [
+            "Destaca que capturaron a Oreb y Zeeb",
+            "Les ofrece el mando sobre Sucot",
+            "Les entrega los adornos de los camellos",
+            "Promete que reinarán sus descendientes"
+        ],
+        "correcta": 0,
+        "referencia": "Jueces 8:1-3",
+        "complementarias": [],
+        "justificacion": "Gedeón compara favorablemente el aporte de Efraín con el de su propio clan, y así calma el enojo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-102",
+        "tema": 1202,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Jueces",
+        "dificultad": "media",
+        "etiquetas": [
+            "liderazgo"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué acción de Gedeón tras rechazar el gobierno hereditario acabó siendo una trampa para él y su casa?",
+        "opciones": [
+            "Hacer un efod con el oro del botín",
+            "Repartir alimentos entre sus hombres",
+            "Derribar el altar que tenía su padre",
+            "Enviar mensajeros al monte de Efraín"
+        ],
+        "correcta": 0,
+        "referencia": "Jueces 8:22-27",
+        "complementarias": [],
+        "justificacion": "Gedeón afirma que Dios debe gobernar. Sin embargo, el efod colocado en Ofra se vuelve objeto de infidelidad.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-103",
+        "tema": 1203,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Jueces",
+        "dificultad": "media",
+        "etiquetas": [
+            "lealtad"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué funcionario advierte a Abimelec en secreto de que Gaal ha incitado a Siquem contra él y le recomienda atacar al amanecer?",
+        "opciones": [
+            "Ebed",
+            "Jotam",
+            "Zebul",
+            "Gedeón"
+        ],
+        "correcta": 2,
+        "referencia": "Jueces 9:26-33",
+        "complementarias": [],
+        "justificacion": "Zebul, gobernador de la ciudad, se enoja al oír a Gaal y envía mensajeros a Abimelec con un plan de emboscada.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-104",
+        "tema": 1204,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Jueces",
+        "dificultad": "media",
+        "etiquetas": [
+            "honor"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Por qué Abimelec pide a su escudero que lo mate cuando ya está herido de muerte en Tebes?",
+        "opciones": [
+            "Pretende salvar a sus hombres del fuego",
+            "Teme que se diga que lo mató una mujer",
+            "Quiere evitar que lo exhiban en Siquem",
+            "Busca impedir que capturen su espada"
+        ],
+        "correcta": 1,
+        "referencia": "Jueces 9:50-55",
+        "complementarias": [],
+        "justificacion": "Una mujer le ha fracturado el cráneo con una piedra de molino. Su petición revela preocupación por su reputación.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-105",
+        "tema": 1205,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Jueces",
+        "dificultad": "media",
+        "etiquetas": [
+            "frontera"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Frente al reclamo del rey de Amón, ¿a quién atribuye Jefté el dominio de la zona que Israel tomó después de que se le negara el paso?",
+        "opciones": [
+            "Al rey de Edom, vecino de Seir",
+            "A Balac, rey de los moabitas",
+            "Al propio rey de los amonitas",
+            "A Sehón, rey de los amorreos"
+        ],
+        "correcta": 3,
+        "referencia": "Jueces 11:12-23",
+        "complementarias": [],
+        "justificacion": "Jefté sostiene que Israel conquistó territorio amorreo al derrotar a Sehón y rechaza así la base del reclamo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-106",
+        "tema": 1206,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Jueces",
+        "dificultad": "media",
+        "etiquetas": [
+            "crianza"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Para qué pide Manoa que vuelva el enviado que había anunciado a su esposa el nacimiento de un hijo?",
+        "opciones": [
+            "Para saber cómo actuar con el niño",
+            "Para averiguar el nombre de su tribu",
+            "Para pedir una señal contra los filisteos",
+            "Para presentar al niño ante los ancianos"
+        ],
+        "correcta": 0,
+        "referencia": "Jueces 13:8-14",
+        "complementarias": [],
+        "justificacion": "Manoa solicita orientación sobre el hijo por nacer. El enviado vuelve a señalar lo que debe observar la madre.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-107",
+        "tema": 1207,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Jueces",
+        "dificultad": "media",
+        "etiquetas": [
+            "discernimiento"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué observación permite a la esposa de Manoa cuestionar el temor de su marido de que ambos morirán por haber visto a Dios?",
+        "opciones": [
+            "El niño ya había nacido y estaba a salvo",
+            "Dios aceptó su ofrenda y les reveló sus planes",
+            "El sacerdote declaró que ya estaban purificados",
+            "El visitante comió el cabrito que prepararon"
+        ],
+        "correcta": 1,
+        "referencia": "Jueces 13:21-23",
+        "complementarias": [],
+        "justificacion": "Ella razona que recibir la ofrenda y anunciarles lo que hará sería extraño si Dios quisiera darles muerte.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-108",
+        "tema": 1208,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Jueces",
+        "dificultad": "media",
+        "etiquetas": [
+            "dominación"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Por qué los hombres de Judá deciden atar a Sansón aunque le prometen que ellos mismos no lo matarán?",
+        "opciones": [
+            "Necesitan que responda ante los danitas",
+            "Quieren obligarlo a pagar por los cultivos",
+            "Quieren llevarlo ante su padre en Zora",
+            "Reconocen el dominio de los filisteos"
+        ],
+        "correcta": 3,
+        "referencia": "Jueces 15:9-13",
+        "complementarias": [],
+        "justificacion": "Judá le recuerda quién gobierna sobre ellos y accede a entregarlo para responder a la incursión filistea.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-109",
+        "tema": 1209,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Jueces",
+        "dificultad": "media",
+        "etiquetas": [
+            "templo"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿A quién pide Sansón que lo guíe hasta los soportes del edificio con el pretexto de que quiere apoyarse en ellos?",
+        "opciones": [
+            "Al guardia que lo sacó de la prisión",
+            "Al príncipe que organizaba la fiesta",
+            "Al muchacho que lo llevaba de la mano",
+            "Al sacerdote que ofrecía el sacrificio"
+        ],
+        "correcta": 2,
+        "referencia": "Jueces 16:25-30",
+        "complementarias": [],
+        "justificacion": "La petición al muchacho sitúa a Sansón junto a las columnas centrales antes de su última oración.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-110",
+        "tema": 1210,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Jueces",
+        "dificultad": "media",
+        "etiquetas": [
+            "sacerdocio"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Por qué cree Micaía que ahora recibirá el favor divino tras haber puesto antes a uno de sus hijos como sacerdote?",
+        "opciones": [
+            "Ha devuelto la plata al santuario de Silo",
+            "Ha destruido la imagen de su madre",
+            "Ha recibido la bendición de un juez",
+            "Ha contratado a un levita como sacerdote"
+        ],
+        "correcta": 3,
+        "referencia": "Jueces 17:7-13",
+        "complementarias": [],
+        "justificacion": "El relato atribuye la confianza a Micaía. Su conclusión sobre el levita expresa su expectativa personal.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-111",
+        "tema": 1211,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Jueces",
+        "dificultad": "media",
+        "etiquetas": [
+            "ambición"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué argumento de los danitas alegra al sacerdote de Micaía y lo convence de llevarse los objetos de culto?",
+        "opciones": [
+            "Podrá servir a una tribu entera",
+            "Podrá regresar a su familia en Belén",
+            "Recuperará las monedas de su madre",
+            "Recibirá la herencia de un hijo"
+        ],
+        "correcta": 0,
+        "referencia": "Jueces 18:18-20",
+        "complementarias": [],
+        "justificacion": "Los danitas comparan el servicio a una sola casa con el de todo un clan. El sacerdote acepta la segunda posibilidad.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-112",
+        "tema": 1212,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Rut",
+        "dificultad": "media",
+        "etiquetas": [
+            "acogida"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Rut se sorprende de recibir un trato favorable siendo extranjera. ¿Qué dice Booz que ya le han contado acerca de ella?",
+        "opciones": [
+            "Cómo negoció la compra del campo de Elimelec",
+            "Cómo enseñó a los segadores a recoger el grano",
+            "Cómo ayudó a sus padres a establecerse en Belén",
+            "Cómo dejó su tierra para acompañar a su suegra"
+        ],
+        "correcta": 3,
+        "referencia": "Rut 2:8-12",
+        "complementarias": [],
+        "justificacion": "Booz conoce la conducta de Rut tras la muerte de su esposo y su decisión de vivir entre gente desconocida.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-113",
+        "tema": 1213,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Rut",
+        "dificultad": "media",
+        "etiquetas": [
+            "rescate"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Por qué Booz no puede prometerle a Rut en la era que él mismo ejercerá el derecho de rescate sin consultar a nadie?",
+        "opciones": [
+            "El dueño del campo aún vive en Moab",
+            "Noemí debe volver a casarse antes que Rut",
+            "Un pariente más cercano tiene prioridad",
+            "Los segadores reclaman primero su pago"
+        ],
+        "correcta": 2,
+        "referencia": "Rut 3:9-13",
+        "complementarias": [],
+        "justificacion": "Booz reconoce su parentesco y promete actuar si quien tiene preferencia decide renunciar.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-114",
+        "tema": 1214,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Rut",
+        "dificultad": "media",
+        "etiquetas": [
+            "restauración"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿A quién felicitan las vecinas por haber recibido un hijo cuando el relato acaba de identificar a Rut como la madre del niño?",
+        "opciones": [
+            "A Raquel",
+            "A Lea",
+            "A Noemí",
+            "A Orfa"
+        ],
+        "correcta": 2,
+        "referencia": "Rut 4:13-17",
+        "complementarias": [],
+        "justificacion": "Las vecinas celebran la restauración de Noemí y la ayuda que el niño podrá darle en su vejez.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-115",
+        "tema": 1215,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Samuel",
+        "dificultad": "media",
+        "etiquetas": [
+            "abuso"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué hacían los hijos de Elí cuando el oferente pedía que se quemara primero la grasa antes de entregar la carne?",
+        "opciones": [
+            "Devolvían al oferente la porción reservada al sacerdote",
+            "Amenazaban por medio de su criado con tomarla a la fuerza",
+            "Esperaban a que terminara la cocción de toda la ofrenda",
+            "Pedían que el oferente consultara a su padre en el santuario"
+        ],
+        "correcta": 1,
+        "referencia": "1 Samuel 2:12-17",
+        "complementarias": [],
+        "justificacion": "El criado exigía la carne cruda antes de quemar la grasa. El relato ve en ello desprecio por la ofrenda del Señor.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-116",
+        "tema": 1216,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Samuel",
+        "dificultad": "media",
+        "etiquetas": [
+            "gloria"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Quién da a su hijo un nombre que interpreta la captura del arca como la partida de la gloria de Israel?",
+        "opciones": [
+            "La esposa de Finees",
+            "La esposa de Elí",
+            "La madre de Samuel",
+            "La esposa de Ofni"
+        ],
+        "correcta": 0,
+        "referencia": "1 Samuel 4:18-22",
+        "complementarias": [],
+        "justificacion": "La nuera de Elí llama Icabod a su hijo. Su última explicación destaca la pérdida del arca.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-117",
+        "tema": 1217,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Samuel",
+        "dificultad": "media",
+        "etiquetas": [
+            "discernimiento"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué querían averiguar los sacerdotes y adivinos filisteos al observar hacia dónde irían las vacas que transportaban el arca?",
+        "opciones": [
+            "Si las vacas conocían a sus dueños",
+            "Si Israel aceptaría un pacto de paz",
+            "Si los príncipes debían seguir al carro",
+            "Si el daño venía de Dios o del azar"
+        ],
+        "correcta": 3,
+        "referencia": "1 Samuel 6:2-9",
+        "complementarias": [],
+        "justificacion": "Si las vacas se dirigían a Bet-semes pese a quedar atrás sus crías, atribuirían la calamidad al Dios de Israel.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-118",
+        "tema": 1218,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Samuel",
+        "dificultad": "media",
+        "etiquetas": [
+            "justicia"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué conducta de Joel y Abías da a los ancianos un argumento para pedir a Samuel que establezca un rey?",
+        "opciones": [
+            "Ofrecen sacrificios sin esperar a su padre",
+            "Aceptan sobornos y tuercen el derecho",
+            "Abandonan el arca ante los filisteos",
+            "Reclutan soldados para su propia escolta"
+        ],
+        "correcta": 1,
+        "referencia": "1 Samuel 8:1-5",
+        "complementarias": [],
+        "justificacion": "Los ancianos relacionan la vejez de Samuel con la falta de integridad de sus hijos como jueces en Beerseba.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-119",
+        "tema": 1219,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Samuel",
+        "dificultad": "media",
+        "etiquetas": [
+            "elección"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué contraste subraya el relato cuando el sorteo identifica a Saúl y el pueblo tiene que buscarlo entre el equipaje?",
+        "opciones": [
+            "Se oculta pese a sobresalir por su estatura",
+            "Está enfermo pese a su fama de guerrero",
+            "Se presenta armado pese a carecer de ejército",
+            "Se declara rey pese a perder el sorteo"
+        ],
+        "correcta": 0,
+        "referencia": "1 Samuel 10:20-24",
+        "complementarias": [],
+        "justificacion": "Saúl resulta difícil de encontrar porque se ha escondido. Una vez en medio del pueblo, destaca por su altura.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-120",
+        "tema": 1220,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Samuel",
+        "dificultad": "media",
+        "etiquetas": [
+            "clemencia"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Tras la liberación de Jabes, ¿con qué argumento evita Saúl la ejecución de quienes se habían opuesto a su reinado?",
+        "opciones": [
+            "Los amonitas todavía amenazan la ciudad",
+            "El Señor ha dado salvación a Israel ese día",
+            "Los acusados han ofrecido pagar un rescate",
+            "Samuel les había concedido asilo en Gilgal"
+        ],
+        "correcta": 1,
+        "referencia": "1 Samuel 11:12-15",
+        "complementarias": [],
+        "justificacion": "Saúl interpreta la victoria como obra de Dios y rehúsa convertir la jornada de liberación en una de represalias.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-121",
+        "tema": 1221,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Samuel",
+        "dificultad": "media",
+        "etiquetas": [
+            "juramento"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué le permite a Jonatán afirmar que la prohibición de comer impuesta por Saúl ha perjudicado a las tropas?",
+        "opciones": [
+            "Recibe un aviso del sacerdote Ahías",
+            "Recobra fuerzas al probar la miel",
+            "Descubre que su padre sí ha comido",
+            "Ve que el enemigo abandona su comida"
+        ],
+        "correcta": 1,
+        "referencia": "1 Samuel 14:24-30",
+        "complementarias": [],
+        "justificacion": "Sin conocer el juramento, Jonatán come miel y experimenta el alivio que sus compañeros agotados no han tenido.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-122",
+        "tema": 1222,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Samuel",
+        "dificultad": "media",
+        "etiquetas": [
+            "obediencia"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Saúl asegura que cumplió el mandato. ¿Qué usa Samuel para cuestionar esa afirmación antes de que el rey justifique sus actos?",
+        "opciones": [
+            "El manto roto al salir del campamento",
+            "La espada del rey de Amalec",
+            "El balido y el mugido del ganado",
+            "Las huellas de carros en el camino"
+        ],
+        "correcta": 2,
+        "referencia": "1 Samuel 15:12-15",
+        "complementarias": [],
+        "justificacion": "Los animales que Samuel oye contradicen el informe de Saúl. El rey atribuye al pueblo la decisión de conservarlos.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-123",
+        "tema": 1223,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Samuel",
+        "dificultad": "media",
+        "etiquetas": [
+            "celos"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Por qué el canto de las mujeres que reciben al ejército cambia la manera en que Saúl mira a David?",
+        "opciones": [
+            "Cree que David ha pactado con los filisteos",
+            "Sospecha que Samuel ha compuesto el canto",
+            "Teme que el pueblo abandone a Jonatán herido",
+            "Ve en la comparación una amenaza al trono"
+        ],
+        "correcta": 3,
+        "referencia": "1 Samuel 18:6-9",
+        "complementarias": [],
+        "justificacion": "Al oír que a David le atribuyen diez miles y a él miles, Saúl piensa en lo único que le faltaría a David, el reino.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-124",
+        "tema": 1224,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Samuel",
+        "dificultad": "media",
+        "etiquetas": [
+            "amistad"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué recuerdo utiliza Jonatán para mostrar a su padre que matar a David equivaldría a derramar sangre inocente?",
+        "opciones": [
+            "David dejó que Saúl saliera ileso de una cueva",
+            "David arriesgó la vida al derrotar al filisteo",
+            "David devolvió las armas que recibió de Jonatán",
+            "David repartió el botín con los que se quedaron"
+        ],
+        "correcta": 1,
+        "referencia": "1 Samuel 19:1-7",
+        "complementarias": [],
+        "justificacion": "Jonatán apela a la victoria que el propio Saúl había celebrado y a que David le había hecho bien.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-125",
+        "tema": 1225,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Samuel",
+        "dificultad": "media",
+        "etiquetas": [
+            "defensa"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Ante la acusación de conspirar con David, ¿cómo explica Ahimelec que lo ayudara cuando llegó al santuario?",
+        "opciones": [
+            "Lo había reconocido ya como sucesor de Saúl",
+            "Lo confundió con uno de los hijos de Samuel",
+            "Lo creía un refugiado enviado por los profetas",
+            "Lo conocía como servidor fiel y yerno del rey"
+        ],
+        "correcta": 3,
+        "referencia": "1 Samuel 22:13-15",
+        "complementarias": [],
+        "justificacion": "Ahimelec menciona la posición de David en la corte para explicar que ayudarlo no le parecía sospechoso.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-126",
+        "tema": 1226,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Samuel",
+        "dificultad": "media",
+        "etiquetas": [
+            "consulta"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "En Keila, ¿qué sacerdote recibe de David la orden de acercar el efod para consultar si Saúl bajará y la ciudad lo entregará?",
+        "opciones": [
+            "Ahimelec",
+            "Abiatar",
+            "Sadoc",
+            "Elí"
+        ],
+        "correcta": 1,
+        "referencia": "1 Samuel 23:9-13",
+        "complementarias": [],
+        "justificacion": "Abiatar participa en la consulta. Ante la respuesta recibida, David sale de la ciudad con sus hombres.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-127",
+        "tema": 1227,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Samuel",
+        "dificultad": "media",
+        "etiquetas": [
+            "descendencia"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Cuando Saúl reconoce que David llegará a reinar, ¿qué compromiso personal le pide bajo juramento?",
+        "opciones": [
+            "Que traslade a su familia a una ciudad segura",
+            "Que devuelva el mando del ejército a Abner",
+            "Que preserve su descendencia y su nombre",
+            "Que entregue a Jonatán la mitad del reino"
+        ],
+        "correcta": 2,
+        "referencia": "1 Samuel 24:16-22",
+        "complementarias": [],
+        "justificacion": "Saúl piensa en el destino de su casa tras el cambio de dinastía. David acepta el juramento.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-128",
+        "tema": 1228,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Samuel",
+        "dificultad": "media",
+        "etiquetas": [
+            "autoridad"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué acompañante de David interpreta el sueño de Saúl como ocasión de matarlo de un solo golpe, pero recibe una negativa?",
+        "opciones": [
+            "Abisai",
+            "Amasa",
+            "Joab",
+            "Asael"
+        ],
+        "correcta": 0,
+        "referencia": "1 Samuel 26:6-11",
+        "complementarias": [],
+        "justificacion": "Abisai se ofrece a usar la lanza. David apela a la condición de ungido de Saúl para impedirlo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-129",
+        "tema": 1229,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Samuel",
+        "dificultad": "media",
+        "etiquetas": [
+            "desconfianza"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Por qué los jefes filisteos insisten en que Aquis devuelva a David aunque el rey de Gat confía en él?",
+        "opciones": [
+            "Podría retener el tributo de los amonitas",
+            "Podría exigir el mando de toda la expedición",
+            "Podría reconciliarse con Saúl atacándolos",
+            "Podría reclamar para sí la ciudad de Gat"
+        ],
+        "correcta": 2,
+        "referencia": "1 Samuel 29:3-7",
+        "complementarias": [],
+        "justificacion": "Los jefes recuerdan la fama militar de David y temen que se vuelva contra ellos en plena batalla.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-130",
+        "tema": 1230,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Samuel",
+        "dificultad": "media",
+        "etiquetas": [
+            "protección"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué garantía exige el joven egipcio abandonado antes de conducir a David hasta quienes incendiaron Siclag?",
+        "opciones": [
+            "Que lo devuelva a Egipto con su familia",
+            "Que le reserve una parte de los rebaños",
+            "Que no lo mate ni lo entregue a su amo",
+            "Que le dé tierras y lo admita en su tropa"
+        ],
+        "correcta": 2,
+        "referencia": "1 Samuel 30:11-16",
+        "complementarias": [],
+        "justificacion": "Su amo amalecita lo dejó al enfermar. Antes de servir de guía pide bajo juramento protección contra dos peligros.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-131",
+        "tema": 1231,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Samuel",
+        "dificultad": "media",
+        "etiquetas": [
+            "gratitud",
+            "memoria"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué comunidad, liberada antes por Saúl, envía a sus hombres a recuperar los cuerpos del rey y sus hijos de la muralla de Bet-sán?",
+        "opciones": [
+            "Ramá de Benjamín",
+            "Belén de Judá",
+            "Gat de los filisteos",
+            "Jabes de Galaad"
+        ],
+        "correcta": 3,
+        "referencia": "1 Samuel 31:8-13",
+        "complementarias": [
+            "1 Samuel 11:9-11"
+        ],
+        "justificacion": "Los hombres de Jabes marchan toda la noche, recuperan los cuerpos y guardan siete días de ayuno.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-132",
+        "tema": 1232,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Samuel",
+        "dificultad": "media",
+        "etiquetas": [
+            "testimonio"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Por qué considera David que el mensajero amalecita ha dado testimonio contra sí mismo al relatar la muerte de Saúl?",
+        "opciones": [
+            "Afirma haber matado al ungido del Señor",
+            "Reconoce que guio al ejército de Gat",
+            "Confiesa haber abandonado a Jonatán",
+            "Admite haber ocultado la noticia al pueblo"
+        ],
+        "correcta": 0,
+        "referencia": "2 Samuel 1:11-16",
+        "complementarias": [],
+        "justificacion": "David basa su sentencia en la afirmación del mensajero. El pasaje distingue el testimonio del hombre de la reacción del rey.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-133",
+        "tema": 1233,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Samuel",
+        "dificultad": "media",
+        "etiquetas": [
+            "persecución"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿A qué hermano de Joab intenta disuadir Abner de perseguirlo porque teme no poder mirar después a Joab a la cara?",
+        "opciones": [
+            "Abisai",
+            "Amasa",
+            "Asael",
+            "Itai"
+        ],
+        "correcta": 2,
+        "referencia": "2 Samuel 2:18-23",
+        "complementarias": [],
+        "justificacion": "Asael persiste en seguir a Abner a pesar de dos advertencias. Su muerte alimenta el conflicto entre las familias.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-134",
+        "tema": 1234,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Samuel",
+        "dificultad": "media",
+        "etiquetas": [
+            "venganza"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "David despide a Abner en paz. ¿Qué motivo atribuye el narrador a Joab y Abisai para matarlo al margen del rey?",
+        "opciones": [
+            "La pérdida de sus cargos en el ejército",
+            "La muerte de su hermano en Gabaón",
+            "El matrimonio de Mical con otro hombre",
+            "El fracaso de la negociación con Judá"
+        ],
+        "correcta": 1,
+        "referencia": "2 Samuel 3:22-30",
+        "complementarias": [],
+        "justificacion": "Aunque Joab habla de espionaje ante David, el narrador explica la muerte de Abner por la de Asael en combate.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-135",
+        "tema": 1235,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Samuel",
+        "dificultad": "media",
+        "etiquetas": [
+            "realeza"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Recab y Baana esperan una buena acogida por matar a Is-boset. ¿Cómo interpreta David lo que hicieron?",
+        "opciones": [
+            "Como victoria legítima sobre un ejército",
+            "Como cumplimiento de un encargo militar",
+            "Como asesinato de un hombre indefenso",
+            "Como señal de reconciliación con Abner"
+        ],
+        "correcta": 2,
+        "referencia": "2 Samuel 4:5-12",
+        "complementarias": [],
+        "justificacion": "David destaca que lo mataron en su casa y sobre su cama. La ventaja política no justifica el crimen.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-136",
+        "tema": 1236,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Samuel",
+        "dificultad": "media",
+        "etiquetas": [
+            "estrategia"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Ante dos incursiones filisteas en el mismo valle, ¿qué hace David que explica el cambio de táctica en la segunda batalla?",
+        "opciones": [
+            "Pide tropas al monarca de Tiro",
+            "Vuelve a consultar al Señor",
+            "Entrega el mando a sus sobrinos",
+            "Traslada el arca al frente de batalla"
+        ],
+        "correcta": 1,
+        "referencia": "2 Samuel 5:17-25",
+        "complementarias": [],
+        "justificacion": "La segunda consulta conduce a un rodeo y a esperar una señal entre los árboles en vez de repetir el ataque anterior.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-137",
+        "tema": 1237,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Samuel",
+        "dificultad": "media",
+        "etiquetas": [
+            "diplomacia"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué rey humilla a los enviados de David porque sus consejeros interpretan una visita de condolencia como espionaje?",
+        "opciones": [
+            "Hanún",
+            "Nahás",
+            "Hiram",
+            "Hadad-ezer"
+        ],
+        "correcta": 0,
+        "referencia": "2 Samuel 10:1-5",
+        "complementarias": [],
+        "justificacion": "David quería honrar la bondad del difunto Nahás. Su hijo Hanún acepta la sospecha de los príncipes amonitas.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-138",
+        "tema": 1238,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Samuel",
+        "dificultad": "media",
+        "etiquetas": [
+            "duelo"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Cómo explica David a sus servidores que vuelva a comer después de morir el hijo por quien había ayunado?",
+        "opciones": [
+            "La enfermedad impedía ofrecer sacrificios",
+            "El ayuno estaba reservado a la madre del niño",
+            "Mientras vivía aún cabía esperar misericordia",
+            "Un mensajero le había prometido otro hijo"
+        ],
+        "correcta": 2,
+        "referencia": "2 Samuel 12:15-23",
+        "complementarias": [],
+        "justificacion": "David distingue la posibilidad de que el niño sanara de la imposibilidad de hacerlo volver mediante el ayuno.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-139",
+        "tema": 1239,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Samuel",
+        "dificultad": "media",
+        "etiquetas": [
+            "mediación"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Quién prepara a una mujer de Tecoa para presentar al rey un caso familiar que lo lleve a reconsiderar el destierro de Absalón?",
+        "opciones": [
+            "Ahitofel",
+            "Joab",
+            "Husai",
+            "Natán"
+        ],
+        "correcta": 1,
+        "referencia": "2 Samuel 14:1-5",
+        "complementarias": [
+            "2 Samuel 14:18-21"
+        ],
+        "justificacion": "David reconoce la intervención de Joab y la mujer confirma que él puso las palabras en su boca.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-140",
+        "tema": 1240,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Samuel",
+        "dificultad": "media",
+        "etiquetas": [
+            "lealtad"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué extranjero recién llegado se niega a abandonar a David durante la huida y decide seguirlo tanto en vida como en muerte?",
+        "opciones": [
+            "Barzilai de Galaad",
+            "Husai el arquita",
+            "Itai de Gat",
+            "Simei de Bahurim"
+        ],
+        "correcta": 2,
+        "referencia": "2 Samuel 15:19-22",
+        "complementarias": [],
+        "justificacion": "David ofrece a Itai la posibilidad de quedarse. El geteo elige compartir la suerte del rey junto con su gente.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-141",
+        "tema": 1241,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Samuel",
+        "dificultad": "media",
+        "etiquetas": [
+            "arca"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué revela la decisión de David de pedir a Sadoc que devuelva el arca a Jerusalén cuando huye de su hijo?",
+        "opciones": [
+            "Considera a Sadoc partidario de Absalón",
+            "Deja su posible regreso en manos de Dios",
+            "Ha decidido establecer el santuario en Hebrón",
+            "Piensa que el arca ya perdió su valor"
+        ],
+        "correcta": 1,
+        "referencia": "2 Samuel 15:24-29",
+        "complementarias": [],
+        "justificacion": "David expresa que volverá a ver el arca si halla favor ante Dios y se dispone a aceptar también un desenlace adverso.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-142",
+        "tema": 1242,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Samuel",
+        "dificultad": "media",
+        "etiquetas": [
+            "insultos"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Quién acusa a David de derramar la sangre de la casa de Saúl mientras le arroja piedras durante su huida de Jerusalén?",
+        "opciones": [
+            "Mefi-boset",
+            "Siba",
+            "Simei",
+            "Abisai"
+        ],
+        "correcta": 2,
+        "referencia": "2 Samuel 16:5-12",
+        "complementarias": [],
+        "justificacion": "Simei pertenece a la familia de Saúl. David impide que Abisai lo decapite por sus maldiciones.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-143",
+        "tema": 1243,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Samuel",
+        "dificultad": "media",
+        "etiquetas": [
+            "consejo"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué consejero frustra el plan de atacar de inmediato a David al proponer que Absalón reúna a todo Israel y marche en persona?",
+        "opciones": [
+            "Amasa",
+            "Husai",
+            "Ahitofel",
+            "Abiatar"
+        ],
+        "correcta": 1,
+        "referencia": "2 Samuel 17:1-14",
+        "complementarias": [],
+        "justificacion": "Husai destaca la experiencia militar de David para desacreditar el ataque inmediato que aconsejaba Ahitofel.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-144",
+        "tema": 1244,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Samuel",
+        "dificultad": "media",
+        "etiquetas": [
+            "mensajeros"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Una mujer oculta a dos informantes en un pozo y extiende grano sobre la cubierta. ¿A quiénes protege para que puedan avisar a David?",
+        "opciones": [
+            "A Sadoc y Abiatar",
+            "A Jonatán y Ahimaas",
+            "A Joab y Abisai",
+            "A Husai y Ahitofel"
+        ],
+        "correcta": 1,
+        "referencia": "2 Samuel 17:17-21",
+        "complementarias": [],
+        "justificacion": "Los dos mensajeros salen del pozo una vez que pasan los perseguidores y advierten al rey que cruce el río.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-145",
+        "tema": 1245,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Samuel",
+        "dificultad": "media",
+        "etiquetas": [
+            "mensajeros"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué corredor insiste en llevar noticias a David aunque Joab ya envió a otro por tratarse de la muerte del hijo del rey?",
+        "opciones": [
+            "Asael",
+            "Jonatán",
+            "Ahimaas",
+            "Itai"
+        ],
+        "correcta": 2,
+        "referencia": "2 Samuel 18:19-27",
+        "complementarias": [],
+        "justificacion": "El hijo de Sadoc obtiene permiso para correr, toma el camino de la llanura y adelanta al primer enviado.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-146",
+        "tema": 1246,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Samuel",
+        "dificultad": "media",
+        "etiquetas": [
+            "gobierno"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Por qué insta Joab a David a presentarse en público cuando el rey llora por Absalón?",
+        "opciones": [
+            "Los sacerdotes se niegan a devolver el arca",
+            "Las tribus esperan que designe a otro heredero",
+            "Sus defensores sienten vergüenza pese a la victoria",
+            "Los mensajeros todavía ignoran quién venció"
+        ],
+        "correcta": 2,
+        "referencia": "2 Samuel 19:1-8",
+        "complementarias": [],
+        "justificacion": "Joab advierte que el duelo del rey desalienta a quienes salvaron su vida. David sale y se sienta a la puerta.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-147",
+        "tema": 1247,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Samuel",
+        "dificultad": "media",
+        "etiquetas": [
+            "hospitalidad"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué anciano que había sostenido a David en Mahanaim declina ir a la corte por su edad y propone que vaya Quimam en su lugar?",
+        "opciones": [
+            "Sadoc",
+            "Simei",
+            "Barzilai",
+            "Siba"
+        ],
+        "correcta": 2,
+        "referencia": "2 Samuel 19:31-40",
+        "complementarias": [],
+        "justificacion": "Barzilai desea volver a su ciudad y morir cerca de la tumba de sus padres. David acepta favorecer a Quimam.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-148",
+        "tema": 1248,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Samuel",
+        "dificultad": "media",
+        "etiquetas": [
+            "negociación"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Cómo logra la mujer sabia de Abel que Joab retire a sus tropas sin destruir una ciudad que ella llama madre en Israel?",
+        "opciones": [
+            "Demuestra que Amasa ya está muerto",
+            "Ofrece pagar un tributo al ejército",
+            "Negocia la entrega del rebelde Seba",
+            "Promete abrir las puertas al rey"
+        ],
+        "correcta": 2,
+        "referencia": "2 Samuel 20:14-22",
+        "complementarias": [],
+        "justificacion": "Joab aclara que busca a un solo hombre. La mujer convence al pueblo de actuar contra Seba y el ejército se retira.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-149",
+        "tema": 1249,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Samuel",
+        "dificultad": "media",
+        "etiquetas": [
+            "sepultura"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué madre protege de aves y fieras los restos de los ejecutados hasta las lluvias, antes de que David reúna los huesos para sepultarlos?",
+        "opciones": [
+            "Betsabé",
+            "Rizpa",
+            "Abigail",
+            "Mical"
+        ],
+        "correcta": 1,
+        "referencia": "2 Samuel 21:8-14",
+        "complementarias": [],
+        "justificacion": "Rizpa, madre de dos de los muertos, permanece sobre la peña. La noticia de su vigilia llega a David.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-018-150",
+        "tema": 1250,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Samuel",
+        "dificultad": "media",
+        "etiquetas": [
+            "sacrificio"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Por qué insiste David en pagar a Arauna por la era y los bueyes que este le ofrece gratuitamente al final de la plaga?",
+        "opciones": [
+            "Necesita probar que la era pertenece a su padre",
+            "Prefiere usar otros bueyes para el sacrificio",
+            "Desea que el terreno sea la herencia de sus hijos",
+            "No quiere ofrecer a Dios algo que nada le cueste"
+        ],
+        "correcta": 3,
+        "referencia": "2 Samuel 24:18-25",
+        "complementarias": [],
+        "justificacion": "Gad le indicó dónde levantar el altar. David rechaza la oferta gratuita y compra la era y los bueyes antes de sacrificar.",
+        "revision": "pendiente",
+        "active": false
+    }
+]

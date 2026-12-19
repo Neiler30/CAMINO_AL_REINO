@@ -76,3 +76,27 @@
 #rs-selected{border:1px solid #f3cc72;border-radius:12px;background:#fff8e6;padding:10px;margin:8px 0}
 #rs-selected p{font-weight:700;overflow-wrap:anywhere}
 @media(max-width:600px){.rs-try .rs-item{grid-template-columns:minmax(0,1fr)}.rs-try .rs-item img{display:none}.rs-try .rs-item .rs-tag{grid-column:1}}
+
+.rs-production{margin-bottom:12px}
+.rs-production details{border-top:1px solid #dfebf2;padding:12px 0 2px;margin-top:12px}
+.rs-production summary{cursor:pointer;color:#104d78;font-weight:750;font-size:14px}
+.rs-production progress{width:100%;height:10px;display:block;border:0;appearance:none;border-radius:8px;overflow:hidden;background:#dcebf2;accent-color:#167da6}
+.rs-production progress::-webkit-progress-bar{background:#dcebf2}
+.rs-production progress::-webkit-progress-value{background:linear-gradient(90deg,#11588a,#20a897);border-radius:8px}
+.rs-production .rs-percent{font-size:24px;color:#0a627c}
+.rs-total,.rs-breakdown,.rs-cell{display:grid;gap:8px;margin:10px 0;grid-template-columns:repeat(auto-fit,minmax(112px,1fr))}
+.rs-production .rs-total button,.rs-production .rs-cell button{padding:10px 6px;background:#f2f8fc;line-height:1.5}
+.rs-production .rs-total b,.rs-production .rs-cell b{display:block;color:#123b5c;font-size:17px}
+.rs-production .rs-line{font-size:14px}
+.rs-cell progress{margin:6px 0}
+.rs-breakdown button,.rs-stats button{overflow-wrap:anywhere}
+.rs-breakdown b{display:block}
+#rs-matrix{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(385px,100%),1fr));gap:8px 20px;font-size:14px}
+.rs-cell{grid-template-columns:repeat(3,minmax(0,1fr))}
+#rs-batches .rs-line{padding:12px;background:#fff6db;border-radius:12px;margin-top:10px}
+#rs-batches span{flex:1 0 min(100%,200px)}
+#rs-batches small{margin-top:4px}
+#rs-record{overflow-wrap:anywhere;color:#975318}
+#banco h3{margin-bottom:10px}
+@media(min-width:1191px){#rs-filters{grid-template-columns:repeat(4,minmax(0,1fr))}#rs-filters label:first-child{grid-column:span 2}}
+@media(max-width:480px){.rs-cell{gap:4px}.rs-production .rs-cell b{font-size:13px}.rs-production .rs-cell button{padding:6px 1px;font-size:12px}.rs-production .rs-cell small{font-size:10px}.rs-production .rs-line{font-size:12px}.rs-total{grid-template-columns:repeat(2,minmax(0,1fr))}}

@@ -1,4 +1,5 @@
 <?php
+require_once __DIR__.'/../includes/room_balance.php';
 if (!session_id()) {
     session_start();
 }
@@ -112,12 +113,14 @@ try {
         rs_check_clan($conn,$host_id,array_column($stmt->get_result()->fetch_all(MYSQLI_ASSOC),'user_id'));
     }
     $questions=room_questions($config,$studio);
+    $questionsJson=rs_encode_game($questions);
+    $config['match_id'] = bin2hex(random_bytes(8));
+    rb_start($conn,$session_id,$config);
 } catch(DomainException $e){
     $conn->rollback();
     echo json_encode(['success'=>false,'message'=>$e->getMessage()]);exit;
 }
 $config['num_preguntas'] = count($questions);
-$config['match_id'] = bin2hex(random_bytes(8));
 $config['hits'] = 0;
 $initialLives = $config['mode']==='eliminacion' || !empty($config['sistema_vidas'])
     ? ($config['mode']==='duelo' ? $config['vida_inicial'] : $config['num_vidas']) : null;
@@ -131,8 +134,6 @@ if (!$stmtMarkReady) {
 $stmtMarkReady->bind_param('i', $session_id);
 $stmtMarkReady->execute();
 $stmtMarkReady->close();
-
-$questionsJson = json_encode($questions, JSON_UNESCAPED_UNICODE);
 
 if (empty($questionsJson) || $questionsJson === 'null') {
     echo json_encode(['success' => false, 'message' => 'No hay preguntas disponibles']);

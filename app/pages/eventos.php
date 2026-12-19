@@ -25,7 +25,7 @@ $initialTab = $groups['live'] || !$groups['future'] ? 'live' : 'future';
 <link rel="stylesheet" href="css/kingdom-mobile.css?v=9">
 <link rel="stylesheet" href="css/realm-cartoon.css?v=14">
 <link rel="stylesheet" href="css/events-mobile.css?v=2">
-<script src="js/audio.js?v=11"></script>
+<script src="js/audio.js?v=16"></script>
 </head>
 <body class="kingdom-page kingdom-events game-shared-page event-hub-page">
 <div class="game-container">
@@ -47,6 +47,6 @@ $initialTab = $groups['live'] || !$groups['future'] ? 'live' : 'future';
     <?php endforeach; ?>
 </main>
 </div>
-<script src="js/events-mobile.js?v=2" defer></script>
+<script src="js/events-mobile.js?v=3" defer></script>
 </body>
 </html>

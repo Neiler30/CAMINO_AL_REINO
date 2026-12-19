@@ -1,6 +1,6 @@
 <?php
 declare(strict_types=1);
-require_once __DIR__.'/room_questions.php';
+require_once __DIR__.'/room_audit.php';
 
 const ROOM_BOOKS = ['antiguo'=>'Antiguo Testamento','nuevo'=>'Nuevo Testamento'];
 const ROOM_GRADES = ['facil'=>'Fácil','media'=>'Media','dificil'=>'Difícil'];
@@ -71,24 +71,11 @@ function rs_validate_rules(array $raw):array {
 }
 
 function rs_rows(array $doc):array {
-    $rows=[];
-    foreach(ROOM_BOOKS as $book=>$_){
-        foreach(room_bank($book) as $topic=>$parts) foreach($parts as $type=>$q){
-            $id="$book-$topic-$type";
-            $rows[$id]=$q+['testamento'=>$book,'active'=>true];
-        }
-    }
-    return array_replace($rows,$doc['edits']);
+    return rs_catalog($doc['edits']);
 }
 function rs_banks(array $doc):array {
-    $banks=['antiguo'=>[],'nuevo'=>[]];
-    foreach(rs_rows($doc) as $q){
-        if(!$q['active'])continue;
-        $book=$q['testamento'];
-        unset($q['active'],$q['testamento']);
-        $banks[$book][$q['tema']][$q['tipo']]=$q;
-    }
-    return $banks;
+    // Las partidas solo leen la base, las tandas aprobadas y las ediciones publicadas.
+    return rs_index(rs_catalog($doc['edits'],false));
 }
 function rs_count(array $banks):array {
     $counts=[];
@@ -99,17 +86,18 @@ function rs_count(array $banks):array {
     return $counts;
 }
 
-function rs_edit(array $doc,array $input):array {
+function rs_edit(array $doc,array $input,int $actor=0):array {
     $rows=rs_rows($doc);
     $id=$input['id']??'';
     rs_require($id===''||isset($rows[$id]),'Pregunta desconocida.');
     if($input['action']==='restore'){
         rs_require(isset($doc['edits'][$id]),'Esta pregunta no tiene cambios.');
+        rs_require(!isset($rows[$id]['published_at']),'Edita o pausa la pregunta publicada para conservar el registro de su tanda.');
         unset($doc['edits'][$id]);
         $restored=rs_rows($doc);
         if(isset($restored[$id])){
-            $title=mb_strtolower($restored[$id]['pregunta']);
-            foreach($restored as $key=>$q)rs_require($id===$key||mb_strtolower($q['pregunta'])!==$title,'Otra pregunta usa el enunciado original. Modifícala antes de restaurar.');
+            $title=rs_key($restored[$id]['pregunta']);
+            foreach($restored as $key=>$q)rs_require($id===$key||rs_key($q['pregunta'])!==$title,'Otra pregunta usa el enunciado original. Modifícala antes de restaurar.');
         }
     } else {
         $old=$rows[$id]??null;
@@ -122,7 +110,7 @@ function rs_edit(array $doc,array $input):array {
             return $s;
         };
         $title=$text($d['pregunta'],145,6);
-        foreach($rows as $key=>$row)rs_require($id===$key||mb_strtolower($row['pregunta'])!==mb_strtolower($title),'Ese enunciado ya existe.');
+        foreach($rows as $key=>$row)rs_require($id===$key||rs_key($row['pregunta'])!==rs_key($title),'Ese enunciado ya existe.');
         $answers=array_values(array_map(fn($a)=>$text($a,70),$d['opciones']));
         rs_require(count($answers)===4&&count(array_unique(array_map('mb_strtolower',$answers)))===4,'Escribe cuatro opciones diferentes.');
         $ref=$text($d['referencia'],45);
@@ -135,22 +123,62 @@ function rs_edit(array $doc,array $input):array {
             'dificultad'=>$d['dificultad'],'justificacion'=>$text($d['justificacion'],130,30),'testamento'=>$book,'active'=>($d['active']??false)===true];
         if($type==='versiculos'&&$answers[0]!==$ref)$q['formato']='idea';
         if(!$id)$id='extra-'.bin2hex(random_bytes(8));
+        $q=rs_metadata($id,$q);
+        foreach(['etiquetas','complementarias'] as $field){
+            $values=$d[$field]??$q[$field];
+            rs_require(is_array($values)&&count($values)<=12,'Máximo 12 etiquetas o referencias adicionales.');
+            $q[$field]=array_values(array_unique(array_map(fn($v)=>$text($v,55),$values)));
+        }
+        $q['disciplina']=$text($d['disciplina']??$q['disciplina'],65);
+        $q['tanda']=$old['tanda']??'Manual';
+        if(isset($old['published_at']))$q+=array_intersect_key($old,array_flip(['published_at','publisher']));
+        $errors=rs_errors($q);
+        rs_require(!$errors,implode(' ',$errors));
+        if(($d['reviewed']??false)===true){
+            rs_require($actor>0,'La revisión requiere un administrador.');
+            $q['revision']='revisada';
+            $q['revisor']=$actor;
+            $q['reviewed_at']=gmdate('c');
+        }
+        $batchDraft=str_starts_with($id,'sala-')&&!isset($q['published_at']);
+        $legacy=$old&&$q['tanda']==='Base'&&$old['revision']==='pendiente'&&empty($old['needs_review'])&&
+            rs_payload($old)==rs_payload($q)&&$old['testamento']===$book;
+        if(!$legacy&&$q['revision']!=='revisada')$q['needs_review']=true;
+        if($batchDraft||!empty($q['needs_review']))$q['active']=false;
         $doc['edits'][$id]=$q;
     }
+    rs_guard_size($doc);
+    return $doc;
+}
+
+function rs_publish_batch(array $doc,string $batch,int $actor):array {
+    rs_require($actor>0&&preg_match('/^SALA-\d{3,}$/D',$batch)===1,'Tanda desconocida.');
+    $rows=rs_rows($doc);
+    $report=rs_audit($rows);
+    $info=$report['batches'][$batch]??null;
+    rs_require($info&&$info['expected']>0&&$info['total']===$info['expected']&&!$info['errors']&&$info['reviewed']===$info['total']&&!$info['released'],
+        'Se requiere una tanda completa con todas sus preguntas válidas, revisadas y sin publicar.');
+    $now=gmdate('c');
+    foreach($rows as $id=>$q){
+        if($q['tanda']!==$batch)continue;
+        rs_require(!empty($q['revisor']),'Falta identificar al revisor.');
+        $doc['edits'][$id]=['active'=>true,'published_at'=>$now,'publisher'=>$actor]+$q;
+    }
+    rs_guard_size($doc);
+    return $doc;
+}
+
+function rs_guard_size(array $doc):void {
     $bytes=[];
     foreach(rs_banks($doc) as $book=>$bank){
-        $complete=0;
         foreach($bank as $parts){
-            if(count($parts)===count(ROOM_CATEGORIES))$complete++;
             foreach($parts as $q){
-                $bytes[]=strlen(json_encode($q+['testamento'=>$book,'respuesta_correcta'=>$q['opciones'][0]],JSON_UNESCAPED_UNICODE|JSON_THROW_ON_ERROR));
+                $bytes[]=strlen(json_encode(rs_compact_row($q+['testamento'=>$book]),JSON_UNESCAPED_UNICODE|JSON_THROW_ON_ERROR));
             }
         }
-        rs_require($complete>=100,'Conserva 100 temas completos por testamento para admitir partidas largas sin repetir escenas.');
     }
     rsort($bytes);
-    rs_require(array_sum(array_slice($bytes,0,100))+101<=65535,'Acorta las preguntas más largas para conservar las partidas de 100 rondas.');
-    return $doc;
+    rs_require(array_sum(array_slice($bytes,0,100))+strlen('{"v":2,"rows":[]}')+99<=65535,'Acorta las preguntas más largas para conservar las partidas de 100 rondas.');
 }
 
 // Solo la identidad pública del clan del anfitrión en las partidas cooperativas.
@@ -186,7 +214,12 @@ function rs_post_config(mysqli $db,int $host,array $input,array $members=[]):arr
     $fields=['tematica','tipo_preguntas','dificultad','num_preguntas','num_rondas','tiempo_por_pregunta','max_jugadores','num_vidas','vida_inicial','objetivo_aciertos'];
     $raw=['mode'=>$input['modo']??'puntuacion']+array_intersect_key($input,array_flip($fields));
     foreach(['activar_poderes','bonus_velocidad','sistema_vidas'] as $key)$raw[$key]=!empty($input[$key]);
-    $cfg=rs_validate_config($raw,rs_read($db)['rules'],count($members));
+    require_once __DIR__.'/room_balance.php';
+    $policy=bal_rules($db);
+    $raw['ranking']=rb_options($policy,$raw['mode'],isset($input['ranking'])?$input['ranking']==='1':$policy['default']);
+    $doc=rs_read($db);
+    $cfg=rs_validate_config($raw,$doc['rules'],count($members));
+    rs_available($cfg,rs_capacity(rs_banks($doc),$doc['rules']));
     if($cfg['mode']==='cooperativo')rs_check_clan($db,$host,$members);
     return $cfg;
 }

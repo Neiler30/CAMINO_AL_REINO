@@ -361,7 +361,7 @@
     if(!settings.flags.sound)return;
     try{
       if(localStorage.getItem('soundEnabled')==='false')return;
-      starMusic??=new AudioContext();
+      starMusic??=audio.context();
       if(starMusic.state==='suspended')starMusic.resume().catch(()=>{});
       const start=starMusic.currentTime;
       (pitch?[pitch]:[392,493.88,587.33,783.99,1174.66]).forEach((frequency,i)=>{
@@ -371,7 +371,7 @@
         gain.gain.setValueAtTime(0,at);
         gain.gain.linearRampToValueAtTime(.045-i*.005,at+.024);
         gain.gain.exponentialRampToValueAtTime(.0001,at+1.45);
-        bell.connect(gain).connect(starMusic.destination);
+        bell.connect(gain).connect(audio.output("rewards"));
         bell.start(at);bell.stop(at+1.46);
       });
     }catch{/* Web Audio is optional. */}

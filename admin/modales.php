@@ -9,7 +9,7 @@ require_once __DIR__.'/includes/release_windows.php';
 require_once __DIR__.'/includes/notice_studio.php';
 auth_require_admin($conn, '../index.php');
 $csrf=identity_csrf();
-$releases=car_releases();
+$releases=release_windows(car_releases());
 modales_ensure_schema($conn);
 release_schema($conn);
 if ($_SERVER['REQUEST_METHOD']==='POST') {

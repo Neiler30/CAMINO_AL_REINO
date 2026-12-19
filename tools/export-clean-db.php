@@ -51,7 +51,7 @@ $catalog = [
     'achievement_meta'=>'id,version,0 AS reset_generation',
     'achievement_catalog_migrations'=>"version,'{}' AS report",
     'character_migrations'=>'name', 'campaign_cinematics'=>'id,revision,settings',
-    'config_economia'=>'*', 'growth_rules'=>'*', 'growth_versions'=>'id,policy,config',
+    'balance_settings'=>'*','config_economia'=>'*', 'growth_rules'=>'*', 'growth_versions'=>'id,policy,config',
     'discipline_rules'=>"revision,config,'Configuración inicial' AS reason",
     'vault_versions'=>'revision,config', 'story_settings'=>'*', 'story_editions'=>'*',
     'eventos'=>'*'

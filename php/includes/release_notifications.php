@@ -12,7 +12,21 @@ function release_delivery_enabled(): bool {
 
 const RELEASE_WINDOW_SECONDS = 4 * 86400;
 
-function release_schema(mysqli $db): void {
+// Una revisión puede actualizar el contenido de una ventana anterior.
+// La campana y la guía conservan cada publicación con su propio identificador.
+function release_windows(array $history): array {
+    $windows = [];
+    foreach ($history as $id => $entry) {
+        $key = $entry['modal_id'] ?? $id;
+        if ($key !== $id && !isset($windows[$key])) {
+            throw new InvalidArgumentException('El aviso que se quiere actualizar no existe.');
+        }
+        $windows[$key] = $entry;
+    }
+    return $windows;
+}
+
+function release_schema(mysqli $db, ?array $history = null): void {
     $db->query("CREATE TABLE IF NOT EXISTS game_release_log (
         release_id INT PRIMARY KEY, sent_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
         recipients INT UNSIGNED NOT NULL DEFAULT 0
@@ -26,8 +40,11 @@ function release_schema(mysqli $db): void {
         release_id INT PRIMARY KEY, enabled TINYINT NOT NULL DEFAULT 1,
         ends_at BIGINT UNSIGNED NOT NULL, revision INT UNSIGNED NOT NULL DEFAULT 1
     ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4");
+    $history ??= car_releases();
+    $shared = array_diff_key($history, release_windows($history));
+    $skip = $shared ? ' AND release_id NOT IN ('.implode(',', array_map('intval', array_keys($shared))).')' : '';
     $db->query("INSERT IGNORE INTO game_release_windows(release_id,ends_at)
-        SELECT release_id, UNIX_TIMESTAMP(sent_at)+".RELEASE_WINDOW_SECONDS." FROM game_release_log WHERE release_id>1");
+        SELECT release_id, UNIX_TIMESTAMP(sent_at)+".RELEASE_WINDOW_SECONDS." FROM game_release_log WHERE release_id>1".$skip);
 }
 
 // One committed dispatch per immutable publication, even if two players sign in together.
@@ -41,7 +58,7 @@ function release_dispatch(mysqli $db, array $history): void {
     }
     if ($last >= array_key_last($history)) return;
     // Schema creation must finish before the first transaction starts.
-    release_schema($db);
+    release_schema($db, $history);
     foreach ($history as $id => $entry) {
         if ($id <= max(1, $last)) continue;
         $db->begin_transaction();
@@ -49,8 +66,13 @@ function release_dispatch(mysqli $db, array $history): void {
             $claim = $db->prepare('INSERT IGNORE INTO game_release_log (release_id) VALUES (?)');
             $claim->execute([$id]);
             if ($claim->affected_rows === 1) {
-                $db->prepare('INSERT IGNORE INTO game_release_windows(release_id,ends_at) VALUES(?,?)')
-                    ->execute([$id,time()+RELEASE_WINDOW_SECONDS]);
+                if (isset($entry['modal_id'])) {
+                    $db->prepare('UPDATE game_release_windows SET enabled=1, ends_at=GREATEST(ends_at,?), revision=revision+1 WHERE release_id=?')
+                        ->execute([time()+RELEASE_WINDOW_SECONDS,$entry['modal_id']]);
+                } else {
+                    $db->prepare('INSERT IGNORE INTO game_release_windows(release_id,ends_at) VALUES(?,?)')
+                        ->execute([$id,time()+RELEASE_WINDOW_SECONDS]);
+                }
                 $text = $entry['title'].' '.$entry['summary'];
                 $send = $db->prepare("INSERT INTO notifications (user_id, type, message, related_id)
                     SELECT id, 'game_release', ?, ? FROM users");
@@ -67,6 +89,7 @@ function release_dispatch(mysqli $db, array $history): void {
 }
 
 function release_pending(mysqli $db, int $player, array $history): array {
+    $windows = release_windows($history);
     // Receipts are lifetime statistics. Only dismissals on this visit suppress an active modal.
     $query = "SELECT release_id FROM game_release_windows
         WHERE enabled=1 AND ends_at>UNIX_TIMESTAMP() ORDER BY release_id DESC";
@@ -74,15 +97,15 @@ function release_pending(mysqli $db, int $player, array $history): array {
         $stmt = $db->prepare($query);
     } catch (mysqli_sql_exception $e) {
         if ($e->getCode() !== 1146) throw $e;
-        release_schema($db);
+        release_schema($db, $history);
         $stmt = $db->prepare($query);
     }
     $stmt->execute();
     $pending = [];
     foreach ($stmt->get_result() as $row) {
         $id = (int)$row['release_id'];
-        if (isset($history[$id]) && empty($_SESSION['release_closed'][$player][$id])) {
-            $pending[$id] = $history[$id];
+        if (isset($windows[$id]) && empty($_SESSION['release_closed'][$player][$id])) {
+            $pending[$id] = $windows[$id];
         }
     }
     return $pending;

@@ -1,0 +1,1424 @@
+[
+    {
+        "id": "sala-016-001",
+        "tema": 901,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "misión",
+            "Jerusalén"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "Después de la pregunta sobre restaurar el reino a Israel, ¿cómo se relaciona el regreso del grupo a Jerusalén con la respuesta de Jesús?",
+        "opciones": [
+            "Regresan para elegir quién gobernará primero sobre las doce tribus",
+            "Se reúnen donde se les ha prometido conocer la fecha del reino",
+            "Vuelven al punto de partida de un testimonio que se extenderá",
+            "Entienden que deben esperar en Judea hasta que Samaria los convoque"
+        ],
+        "correcta": 2,
+        "referencia": "Hechos 1:6-8",
+        "complementarias": [
+            "Hechos 1:12-14"
+        ],
+        "justificacion": "La respuesta reserva los tiempos al Padre y traza el alcance del testimonio comenzando por Jerusalén.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-016-002",
+        "tema": 902,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Judas",
+            "salmos"
+        ],
+        "disciplina": "Intertextualidad",
+        "pregunta": "¿Cómo contribuyen las dos citas de los Salmos a la propuesta de Pedro ante la vacante que deja Judas?",
+        "opciones": [
+            "Una identifica al traidor y la otra establece su parentesco",
+            "Una anuncia desolación y la otra da pie a sustituirlo",
+            "Una ordena echar suertes y la otra fija el número de candidatos",
+            "Una señala dónde comprar tierra y la otra cómo repartirla"
+        ],
+        "correcta": 1,
+        "referencia": "Hechos 1:16-22",
+        "complementarias": [
+            "Salmos 69:25",
+            "Salmos 109:8"
+        ],
+        "justificacion": "Pedro pasa de la imagen de la morada desierta a la de un oficio que otro ha de asumir.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-016-003",
+        "tema": 903,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Pentecostés",
+            "Joel"
+        ],
+        "disciplina": "Intertextualidad",
+        "pregunta": "¿Qué aspecto de la profecía de Joel emplea Pedro para ofrecer una explicación alternativa a la acusación de embriaguez?",
+        "opciones": [
+            "El Espíritu alcanza a personas de distintas edades y condición",
+            "Los campos recuperan las cosechas consumidas por la plaga",
+            "Los sacerdotes vuelven a reunir al pueblo entre el pórtico y el altar",
+            "Los ancianos convocan un ayuno y suspenden las fiestas de Israel"
+        ],
+        "correcta": 0,
+        "referencia": "Hechos 2:12-21",
+        "complementarias": [
+            "Joel 2:28-32"
+        ],
+        "justificacion": "Pedro interpreta lo oído mediante la promesa de palabra profética para hijos e hijas, ancianos y siervos.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-016-004",
+        "tema": 904,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "David",
+            "Pentecostés"
+        ],
+        "disciplina": "Intertextualidad",
+        "pregunta": "¿Qué papel cumple la tumba conocida de David en la interpretación que hace Pedro del Salmo 16 en Pentecostés?",
+        "opciones": [
+            "Identifica el sepulcro real como lugar de reunión de los testigos",
+            "Prueba que los discípulos encontraron vacía la tumba de David",
+            "Sitúa la composición del salmo después de la muerte de Salomón",
+            "Permite distinguir al salmista muerto del descendiente resucitado"
+        ],
+        "correcta": 3,
+        "referencia": "Hechos 2:25-32",
+        "complementarias": [
+            "Salmos 16:8-11"
+        ],
+        "justificacion": "Pedro presenta a David como profeta y aplica la ausencia de corrupción a Cristo, de cuya resurrección son testigos.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-016-005",
+        "tema": 905,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "David",
+            "exaltación"
+        ],
+        "disciplina": "Intertextualidad",
+        "pregunta": "¿Qué nueva cuestión aborda Pedro al pasar de la resurrección atestiguada por los discípulos a la cita sobre sentarse a la diestra?",
+        "opciones": [
+            "La exaltación de Jesús y el origen de lo que el público presencia",
+            "El momento en que Roma dejará de intervenir en el gobierno de Judea",
+            "La propiedad de la tumba de David y su conservación en la ciudad",
+            "La elección del sucesor de Judas y su autoridad sobre los Once"
+        ],
+        "correcta": 0,
+        "referencia": "Hechos 2:32-36",
+        "complementarias": [
+            "Salmos 110:1"
+        ],
+        "justificacion": "Pedro relaciona lo que ven y oyen con el Espíritu derramado por Jesús exaltado y distingue su ascenso del de David.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-016-006",
+        "tema": 906,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Moisés",
+            "templo"
+        ],
+        "disciplina": "Intertextualidad",
+        "pregunta": "En el discurso tras la sanidad del mendigo, ¿cómo se aplica la promesa de un profeta semejante a Moisés a quienes escuchan?",
+        "opciones": [
+            "Los autoriza a elegir un nuevo mediador por medio de suertes",
+            "Los hace responsables de oír al enviado y volverse del mal",
+            "Los identifica con sacerdotes que deben certificar la curación",
+            "Les exige regresar al monte donde se congregaron sus antepasados"
+        ],
+        "correcta": 1,
+        "referencia": "Hechos 3:19-26",
+        "complementarias": [
+            "Deuteronomio 18:15-19"
+        ],
+        "justificacion": "El llamado al arrepentimiento se apoya en el mandato de escuchar al profeta que Dios levantaría de entre el pueblo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-016-007",
+        "tema": 907,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "oración",
+            "persecución"
+        ],
+        "disciplina": "Intertextualidad",
+        "pregunta": "¿Qué lectura de la oposición a Jesús hace la comunidad al orar después de las amenazas contra Pedro y Juan?",
+        "opciones": [
+            "Ve en Herodes, Pilato y pueblos reunidos la alianza contra el Ungido",
+            "Interpreta el salmo como orden de abandonar la ciudad de inmediato",
+            "Limita la oposición a los gobernantes gentiles ajenos a Jerusalén",
+            "Identifica a los apóstoles con los reyes que reclaman el poder"
+        ],
+        "correcta": 0,
+        "referencia": "Hechos 4:23-30",
+        "complementarias": [
+            "Salmos 2:1-2"
+        ],
+        "justificacion": "La oración reconoce en los sucesos de la ciudad el conflicto del salmo y pide valor para seguir hablando.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-016-008",
+        "tema": 908,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Bernabé",
+            "Ananías"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "¿Qué distinción evita confundir la conducta de Bernabé y la de Ananías si ambos depositaron dinero a los pies de los apóstoles?",
+        "opciones": [
+            "Ananías estaba obligado a vender por su pertenencia a otra tribu",
+            "Una venta fue para los apóstoles y la otra para los sacerdotes",
+            "Solo Bernabé tenía permiso para disponer de una propiedad privada",
+            "Una entrega se contrapone al engaño sobre parte de la venta"
+        ],
+        "correcta": 3,
+        "referencia": "Hechos 4:34-37",
+        "complementarias": [
+            "Hechos 5:1-4"
+        ],
+        "justificacion": "La similitud externa resalta la diferencia que Pedro descubre al hablar de la parte retenida y de la mentira.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-016-009",
+        "tema": 909,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Esteban",
+            "lugar santo"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "Frente a la acusación sobre el lugar santo, ¿qué tienen en común las escenas de Abraham y Moisés que recupera Esteban?",
+        "opciones": [
+            "La presencia divina queda vinculada a la posesión de la tierra",
+            "Dios se manifiesta en lugares fuera de Jerusalén",
+            "Los dos reciben las tablas antes de salir de Mesopotamia",
+            "Los dos ofrecen sacrificios en el mismo santuario de Canaán"
+        ],
+        "correcta": 1,
+        "referencia": "Hechos 6:13-14",
+        "complementarias": [
+            "Hechos 7:2-5",
+            "Hechos 7:30-34"
+        ],
+        "justificacion": "Esteban evoca la aparición en Mesopotamia y la tierra santa junto a la zarza, anteriores al templo de Jerusalén.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-016-010",
+        "tema": 910,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "José",
+            "Moisés"
+        ],
+        "disciplina": "Lectura comparada",
+        "pregunta": "¿Qué paralelo entre José y Moisés estructura el recuento de Esteban antes de denunciar la resistencia de sus oyentes?",
+        "opciones": [
+            "Los dos conducen a sus familias fuera de Egipto durante una hambruna",
+            "Ambos se vuelven gobernantes de Egipto por un decreto del faraón",
+            "Ambos reciben el reconocimiento de sus hermanos en el primer intento",
+            "Los rechazados por los suyos acaban siendo medios de liberación"
+        ],
+        "correcta": 3,
+        "referencia": "Hechos 7:9-14",
+        "complementarias": [
+            "Hechos 7:23-35",
+            "Hechos 7:51-52"
+        ],
+        "justificacion": "Los hermanos venden a José y un israelita cuestiona a Moisés. Después José da sustento y Dios envía a Moisés a liberar.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-016-011",
+        "tema": 911,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "templo",
+            "Esteban"
+        ],
+        "disciplina": "Intertextualidad",
+        "pregunta": "¿Qué límite pone la cita final de Isaías al recorrido de Esteban desde el tabernáculo del desierto hasta la casa edificada por Salomón?",
+        "opciones": [
+            "Salomón recibió el modelo del tabernáculo al subir al monte Sinaí",
+            "La tienda solo podía entrar en la tierra después del reinado de David",
+            "La obra humana no puede contener al Creador de todas las cosas",
+            "El profeta exige reemplazar la casa por una tienda de fabricación real"
+        ],
+        "correcta": 2,
+        "referencia": "Hechos 7:44-50",
+        "complementarias": [
+            "Isaías 66:1-2"
+        ],
+        "justificacion": "Esteban reconoce la construcción de Salomón y cita el cielo como trono y la tierra como estrado de Dios.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-016-012",
+        "tema": 912,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "dispersión",
+            "Antioquía"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "¿Qué hecho enlaza el relato de Felipe en Samaria con la noticia posterior de los predicadores que alcanzaron Fenicia y Chipre?",
+        "opciones": [
+            "El envío de delegados para entregar la carta de Jerusalén",
+            "La imposición de manos a Bernabé y Saulo en Antioquía",
+            "La dispersión relacionada con la muerte de Esteban",
+            "La huida de Pedro después de la ejecución de Jacobo"
+        ],
+        "correcta": 2,
+        "referencia": "Hechos 8:1-5",
+        "complementarias": [
+            "Hechos 11:19-21"
+        ],
+        "justificacion": "Hechos retoma en el capítulo 11 el hilo de los dispersados y amplía el mapa de sus recorridos.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-016-013",
+        "tema": 913,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Felipe",
+            "Isaías"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "Al distinguir la lectura del etíope de la explicación de Felipe, ¿qué afirma expresamente el relato sobre el paso de una a otra?",
+        "opciones": [
+            "Felipe anuncia a Jesús partiendo del texto que suscitó la duda",
+            "El viajero ya identifica al siervo antes de preguntar por el profeta",
+            "Felipe descarta el pasaje leído y empieza por la historia de Abraham",
+            "El viajero pregunta por el lugar donde se cumplió el sacrificio"
+        ],
+        "correcta": 0,
+        "referencia": "Hechos 8:30-35",
+        "complementarias": [
+            "Isaías 53:7-8"
+        ],
+        "justificacion": "La pregunta versa sobre quién sufre. Lucas da el punto de partida y el tema del anuncio sin transcribir la exposición.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-016-014",
+        "tema": 914,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Damasco",
+            "Arabia"
+        ],
+        "disciplina": "Lectura comparada",
+        "pregunta": "¿Qué precaución cronológica exige comparar los muchos días de Hechos en torno a Damasco con el testimonio de Pablo en Gálatas?",
+        "opciones": [
+            "Incluir el viaje a Arabia sin asignarle una duración que Pablo no da",
+            "Atribuir los tres años completos a una estancia continua en Arabia",
+            "Descartar el viaje a Arabia porque Hechos no detalla esa etapa",
+            "Situar la visita a Pedro antes de que Pablo regresara a Damasco"
+        ],
+        "correcta": 0,
+        "referencia": "Hechos 9:19-27",
+        "complementarias": [
+            "Gálatas 1:15-19"
+        ],
+        "justificacion": "Gálatas añade una ida y vuelta antes de la visita a Pedro. Los tres años no miden solo la estancia en Arabia.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-016-015",
+        "tema": 915,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Damasco",
+            "huida"
+        ],
+        "disciplina": "Lectura comparada",
+        "pregunta": "¿Qué se puede reconstruir del escape de Damasco sin dar por demostrada una coordinación que las fuentes no describen?",
+        "opciones": [
+            "El gobernador envió soldados a Jerusalén para preparar la emboscada",
+            "Los discípulos sobornaron al gobernador para que abriera las puertas",
+            "Hubo vigilancia y una bajada en un cesto por la muralla",
+            "El rey Aretas y el consejo firmaron juntos una orden de extradición"
+        ],
+        "correcta": 2,
+        "referencia": "Hechos 9:23-25",
+        "complementarias": [
+            "2 Corintios 11:30-33"
+        ],
+        "justificacion": "Hechos menciona a opositores judíos y Pablo al gobernador de Aretas. Ambos narran la salida por el muro en un cesto.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-016-016",
+        "tema": 916,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Cornelio",
+            "ángel"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "¿Qué reparto de funciones se aprecia al comparar la visión de Cornelio con el desenlace de la reunión en Cesarea?",
+        "opciones": [
+            "El ángel impone las manos y los acompañantes explican la Ley",
+            "El ángel indica a quién buscar y Pedro comunica el mensaje",
+            "El ángel bautiza a la familia y Pedro verifica la inscripción",
+            "El ángel envía a Pedro a Jope y Cornelio interpreta su visión"
+        ],
+        "correcta": 1,
+        "referencia": "Hechos 10:1-8",
+        "complementarias": [
+            "Hechos 10:30-33",
+            "Hechos 10:44-48"
+        ],
+        "justificacion": "El oficial reúne a sus allegados para oír a Pedro. Mientras este habla, el Espíritu desciende sobre los oyentes.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-016-017",
+        "tema": 917,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Pedro",
+            "Espíritu"
+        ],
+        "disciplina": "Lectura comparada",
+        "pregunta": "Al defender su visita a Cornelio, ¿qué doble referencia convierte la experiencia de los oyentes gentiles en argumento para Pedro?",
+        "opciones": [
+            "La señal de Jonás y los tres días de ayuno de los discípulos",
+            "La promesa de bautismo en el Espíritu y lo vivido al principio",
+            "La conversión del etíope y el bautismo de Juan en el Jordán",
+            "La elección de los siete y la oración por los enfermos del templo"
+        ],
+        "correcta": 1,
+        "referencia": "Hechos 11:15-18",
+        "complementarias": [
+            "Hechos 1:4-5",
+            "Hechos 2:1-4"
+        ],
+        "justificacion": "Pedro recuerda las palabras del Señor y reconoce un don igual al recibido por su propio grupo al comienzo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-016-018",
+        "tema": 918,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Antioquía",
+            "envíos"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Cómo se distinguen las dos misiones de Bernabé y Saulo vinculadas con Antioquía antes de llegar a Chipre?",
+        "opciones": [
+            "Primero predican en Listra y luego buscan ayuda para los de Jerusalén",
+            "Primero entregan la carta a Siria y luego financian la iglesia de Jope",
+            "Primero llevan socorro a Judea y luego salen apartados para una obra",
+            "Primero llevan dinero a Roma y luego regresan para elegir a Matías"
+        ],
+        "correcta": 2,
+        "referencia": "Hechos 11:27-30",
+        "complementarias": [
+            "Hechos 12:25",
+            "Hechos 13:1-4"
+        ],
+        "justificacion": "La respuesta al hambre conduce al servicio de ayuda. Después el Espíritu pide apartarlos en la comunidad de Antioquía.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-016-019",
+        "tema": 919,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Jacobo",
+            "Jerusalén"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué impide identificar al Jacobo que interviene en el debate de Jerusalén con el hermano de Juan mencionado en Hechos 12?",
+        "opciones": [
+            "El hermano de Juan había sido enviado a recorrer Chipre con Bernabé",
+            "El debate ocurrió antes de la persecución que encabezó Herodes",
+            "Pedro y Juan estaban presos en Samaria durante la reunión de Jerusalén",
+            "El hermano de Juan ya fue ejecutado cuando Pedro manda avisar a Jacobo"
+        ],
+        "correcta": 3,
+        "referencia": "Hechos 12:1-4",
+        "complementarias": [
+            "Hechos 12:17",
+            "Hechos 15:13-19"
+        ],
+        "justificacion": "La secuencia distingue a dos personas del mismo nombre sin necesidad de resolver su parentesco por esos datos.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-016-020",
+        "tema": 920,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Pafos",
+            "Pablo"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "¿Qué permite afirmar el cambio de nombre usado por el narrador durante el encuentro con Sergio Paulo en Chipre?",
+        "opciones": [
+            "El procónsul le concede un nombre romano al aceptar la predicación",
+            "Introduce un nombre alternativo que luego emplea para el viajero",
+            "El Espíritu le ordena abandonar su nombre anterior en la sinagoga",
+            "Los habitantes de Pafos lo llaman así por haber vencido a Elimas"
+        ],
+        "correcta": 1,
+        "referencia": "Hechos 13:6-12",
+        "complementarias": [
+            "Hechos 13:13"
+        ],
+        "justificacion": "Lucas dice que Saulo también se llamaba Pablo. El relato no atribuye a la conversión del procónsul un cambio legal.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-016-021",
+        "tema": 921,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Antioquía de Pisidia",
+            "David"
+        ],
+        "disciplina": "Lectura comparada",
+        "pregunta": "¿En qué coinciden los argumentos de Pablo en Antioquía de Pisidia y de Pedro en Jerusalén al citar la promesa de no ver corrupción?",
+        "opciones": [
+            "Distinguen la muerte de David de la suerte de Jesús resucitado",
+            "Aplican el salmo a la continuidad política de la casa de Salomón",
+            "Atribuyen la preservación del cuerpo al traslado de la tumba real",
+            "Sostienen que David ascendió sin morir al concluir su servicio"
+        ],
+        "correcta": 0,
+        "referencia": "Hechos 13:32-37",
+        "complementarias": [
+            "Hechos 2:25-32",
+            "Salmos 16:10"
+        ],
+        "justificacion": "Pedro recuerda el sepulcro y Pablo el fin de la generación de David. Ambos contrastan su destino con el de Cristo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-016-022",
+        "tema": 922,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "gentiles",
+            "Iconio"
+        ],
+        "disciplina": "Lectura comparada",
+        "pregunta": "¿Por qué citar a Isaías sobre la luz a las naciones en Pisidia no implica que Pablo y Bernabé abandonen para siempre las sinagogas?",
+        "opciones": [
+            "El pasaje de Isaías limita la misión a los descendientes de Jacob",
+            "El decreto de Jerusalén ya les exige comenzar en cada sinagoga",
+            "En Iconio delegan toda predicación a los judíos en los ancianos",
+            "En Iconio vuelven a dirigirse a judíos y griegos en la sinagoga"
+        ],
+        "correcta": 3,
+        "referencia": "Hechos 13:46-48",
+        "complementarias": [
+            "Isaías 49:5-6",
+            "Hechos 14:1"
+        ],
+        "justificacion": "La apertura a los gentiles tras el rechazo local es compatible con la entrada de ambos en la sinagoga siguiente.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-016-023",
+        "tema": 923,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Listra",
+            "Atenas"
+        ],
+        "disciplina": "Lectura comparada",
+        "pregunta": "¿Qué contraste entre las situaciones de Listra y Atenas ayuda a explicar los distintos puntos de partida de Pablo al hablar del Creador?",
+        "opciones": [
+            "En una pide lluvia en el templo y en la otra discute el tributo",
+            "En una comenta el altar desconocido y en la otra rechaza ser Hermes",
+            "En una refuta a saduceos y en la otra defiende la ley de Moisés",
+            "En una frena un sacrificio y en la otra parte de una inscripción"
+        ],
+        "correcta": 3,
+        "referencia": "Hechos 14:11-18",
+        "complementarias": [
+            "Hechos 17:22-28"
+        ],
+        "justificacion": "En Listra habla de lluvias y cosechas ante quienes quieren sacrificar. En Atenas parte del altar y cita a poetas.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-016-024",
+        "tema": 924,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Jerusalén",
+            "Amós"
+        ],
+        "disciplina": "Intertextualidad",
+        "pregunta": "¿Cómo se relaciona la intervención de Jacobo sobre la tienda de David con el testimonio anterior de Pedro en Jerusalén?",
+        "opciones": [
+            "Exige que los gentiles reconstruyan el santuario antes de ingresar",
+            "Sustituye el testimonio de Pedro por un censo de familias de Judá",
+            "Ve concordancia profética con la incorporación de gentiles",
+            "Usa la caída de la tienda para invalidar la experiencia de Cesarea"
+        ],
+        "correcta": 2,
+        "referencia": "Hechos 15:6-14",
+        "complementarias": [
+            "Hechos 15:15-21",
+            "Amós 9:11-12"
+        ],
+        "justificacion": "Jacobo retoma la visita de Dios a las naciones y cita a los profetas antes de proponer que no se las inquiete.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-016-025",
+        "tema": 925,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Timoteo",
+            "Tito"
+        ],
+        "disciplina": "Lectura comparada",
+        "pregunta": "¿Qué distinción explica que Pablo circuncide a Timoteo y se oponga a que Tito sea obligado a circuncidarse?",
+        "opciones": [
+            "Tito era hijo de madre judía y Timoteo de dos padres gentiles",
+            "El acuerdo de Jerusalén exige circuncidar a todos los colaboradores",
+            "Pablo abandona el acuerdo y deja de comunicarlo durante el viaje",
+            "Una decisión por el entorno local difiere de imponerla a un griego"
+        ],
+        "correcta": 3,
+        "referencia": "Hechos 16:1-4",
+        "complementarias": [
+            "Gálatas 2:3-5",
+            "Hechos 15:23-29"
+        ],
+        "justificacion": "Hechos explica el caso de Timoteo por los judíos de la zona. Gálatas destaca la libertad en el caso del griego Tito.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-016-026",
+        "tema": 926,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Troas",
+            "narrador"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "¿Qué cambio de perspectiva ocurre al decidir la salida de Troas y qué cautela requiere al identificar a quien narra?",
+        "opciones": [
+            "Timoteo se identifica como autor al describir la llegada a Filipos",
+            "El grupo pasa a narrar en primera persona la visión que todos vieron",
+            "Aparece la primera persona plural sin nombrar allí al narrador",
+            "Un diario firmado por Silas sustituye al relato sobre Pablo"
+        ],
+        "correcta": 2,
+        "referencia": "Hechos 16:6-12",
+        "complementarias": [
+            "Hechos 16:16-19"
+        ],
+        "justificacion": "La visión se atribuye a Pablo. El paso a buscar juntos la travesía incluye al narrador en el viaje sin identificarlo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-016-027",
+        "tema": 927,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Filipos",
+            "ciudadanía"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "¿Qué ironía se hace visible al comparar la acusación de los dueños de la esclava con la salida de los presos de Filipos?",
+        "opciones": [
+            "Los magistrados que defienden a los presos acaban azotados por ellos",
+            "Los acusados de perturbar costumbres romanas invocan derechos romanos",
+            "Los ciudadanos romanos piden ser juzgados por los dueños de la esclava",
+            "Los acusadores se declaran judíos para evitar la justicia de Roma"
+        ],
+        "correcta": 1,
+        "referencia": "Hechos 16:20-23",
+        "complementarias": [
+            "Hechos 16:35-39"
+        ],
+        "justificacion": "Los dueños apelan a su identidad romana. La ciudadanía de los azotados sin condena pone en aprietos a los magistrados.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-016-028",
+        "tema": 928,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "ciudadanía",
+            "azotes"
+        ],
+        "disciplina": "Lectura comparada",
+        "pregunta": "¿Qué diferencia procesal se aprecia en el momento en que Pablo invoca su ciudadanía en Filipos y en Jerusalén?",
+        "opciones": [
+            "En ambas ciudades espera a que el magistrado ordene la liberación",
+            "En Filipos ya lo habían azotado y en Jerusalén detiene el castigo",
+            "En Jerusalén ya lo habían azotado y en Filipos lo evita al hablar",
+            "En ambas ciudades revela su ciudadanía al comenzar el juicio público"
+        ],
+        "correcta": 1,
+        "referencia": "Hechos 16:37-40",
+        "complementarias": [
+            "Hechos 22:24-29"
+        ],
+        "justificacion": "En Filipos reclama reparación pública al salir. En Jerusalén cuestiona la legalidad cuando lo preparan para azotarlo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-016-029",
+        "tema": 929,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Tesalónica",
+            "realeza"
+        ],
+        "disciplina": "Lectura comparada",
+        "pregunta": "¿Qué recurso comparten los acusadores de los huéspedes de Jasón y los que presentan a Jesús ante Pilato en Lucas?",
+        "opciones": [
+            "Denunciar una colecta ilegal para enviar dinero a otra provincia",
+            "Fundar la acusación en haber profanado el sábado en la sinagoga",
+            "Exigir la aplicación de una ley sobre el acceso al atrio del templo",
+            "Convertir la afirmación de realeza en amenaza al poder del César"
+        ],
+        "correcta": 3,
+        "referencia": "Hechos 17:2-9",
+        "complementarias": [
+            "Lucas 23:1-3"
+        ],
+        "justificacion": "En Tesalónica se denuncia a otro rey frente al César. Ante Pilato el título real se vincula con la cuestión del tributo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-016-030",
+        "tema": 930,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Berea",
+            "Corinto"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué itinerario de los colaboradores se sostiene en Hechos sin convertir la orden enviada desde Atenas en un encuentro ya narrado?",
+        "opciones": [
+            "Se embarcan hacia Siria antes de que Pablo abandone Berea",
+            "Quedan en Berea y luego se relata su llegada a Pablo en Corinto",
+            "Llegan desde Italia con Aquila y llevan noticias de los expulsados",
+            "Salen de Berea antes que Pablo y lo esperan juntos en el Areópago"
+        ],
+        "correcta": 1,
+        "referencia": "Hechos 17:10-16",
+        "complementarias": [
+            "Hechos 18:1-5"
+        ],
+        "justificacion": "Pablo pide que Silas y Timoteo acudan pronto. Hechos menciona expresamente su llegada desde Macedonia en Corinto.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-016-031",
+        "tema": 931,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Aquila",
+            "Priscila"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué trayectoria de Aquila y Priscila enlaza la orden de Claudio con su actividad posterior en Asia?",
+        "opciones": [
+            "De Éfeso a Corinto con Apolos antes de instalarse en Italia",
+            "De Corinto a Jerusalén para presentar a Apolos a los ancianos",
+            "De Roma a Antioquía y luego a Chipre, donde reciben a Marcos",
+            "De Italia a Corinto y luego a Éfeso, donde orientan a Apolos"
+        ],
+        "correcta": 3,
+        "referencia": "Hechos 18:1-3",
+        "complementarias": [
+            "Hechos 18:18-26",
+            "1 Corintios 16:19"
+        ],
+        "justificacion": "El matrimonio desplazado de Italia trabaja con Pablo y viaja a Éfeso. La carta menciona una iglesia en su casa.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-016-032",
+        "tema": 932,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Apolos",
+            "Éfeso"
+        ],
+        "disciplina": "Lectura comparada",
+        "pregunta": "¿Qué distinción entre Apolos y los discípulos que encuentra Pablo impide atribuir a ambos grupos idénticas acciones en Éfeso?",
+        "opciones": [
+            "De Apolos se relata instrucción privada y de los otros un bautismo",
+            "A ambos los bautiza Pablo antes de que partan a enseñar en Acaya",
+            "A ambos los envían a Corinto con una carta de recomendación",
+            "De Apolos se cuenta un nuevo bautismo y de los otros solo instrucción"
+        ],
+        "correcta": 0,
+        "referencia": "Hechos 18:24-28",
+        "complementarias": [
+            "Hechos 19:1-5"
+        ],
+        "justificacion": "El conocimiento del bautismo de Juan conecta las escenas. Hechos solo narra aquí el bautismo del grupo de discípulos.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-016-033",
+        "tema": 933,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Apolos",
+            "Corinto"
+        ],
+        "disciplina": "Lectura comparada",
+        "pregunta": "¿Cómo permite la secuencia de Hechos entender la imagen de plantar y regar que Pablo usa contra las facciones de Corinto?",
+        "opciones": [
+            "Pablo y Apolos dirigieron misiones rivales desde el primer día",
+            "Apolos ayudó a quienes ya creían tras la primera labor de Pablo",
+            "Apolos fundó la iglesia y Pablo llegó más tarde para bautizarla",
+            "Apolos quedó en Éfeso y solo intervino por carta en Corinto"
+        ],
+        "correcta": 1,
+        "referencia": "Hechos 18:27-28",
+        "complementarias": [
+            "Hechos 19:1",
+            "Hechos 18:8-11",
+            "1 Corintios 3:4-9"
+        ],
+        "justificacion": "La llegada de Apolos a Acaya explica la imagen del riego. Pablo presenta los servicios como complementarios.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-016-034",
+        "tema": 934,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Macedonia",
+            "itinerario"
+        ],
+        "disciplina": "Lectura comparada",
+        "pregunta": "¿Qué etapa común conecta el plan escrito a los corintios con el itinerario de Pablo después de la agitación de Éfeso?",
+        "opciones": [
+            "Pasar por Jerusalén antes de despedirse de los efesios",
+            "Navegar a Corinto sin visitar las comunidades del norte",
+            "Atravesar Macedonia antes de llegar a Grecia",
+            "Viajar a Roma desde Éfeso y volver por el istmo de Corinto"
+        ],
+        "correcta": 2,
+        "referencia": "Hechos 19:21-22",
+        "complementarias": [
+            "Hechos 20:1-3",
+            "1 Corintios 16:5-9"
+        ],
+        "justificacion": "La carta distingue la permanencia temporal en Éfeso del paso por Macedonia que Hechos narra tras el alboroto.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-016-035",
+        "tema": 935,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Éfeso",
+            "teatro"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué diferencia hay entre el intento de Alejandro y la intervención del secretario al final del tumulto en Éfeso?",
+        "opciones": [
+            "Ambos acusan a los compañeros de Pablo de robar en el templo",
+            "Ambos logran que el público presente sus reclamos contra Pablo",
+            "A Alejandro lo acallan por ser judío y al secretario lo oyen",
+            "Los artesanos oyen a Alejandro y echan al secretario del teatro"
+        ],
+        "correcta": 2,
+        "referencia": "Hechos 19:29-34",
+        "complementarias": [
+            "Hechos 19:35-41"
+        ],
+        "justificacion": "El grito en honor de Artemisa impide la defensa de Alejandro. El funcionario consigue calmar y disolver la asamblea.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-016-036",
+        "tema": 936,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Mileto",
+            "trabajo"
+        ],
+        "disciplina": "Lectura comparada",
+        "pregunta": "¿Qué dimensión del trabajo manual resalta Pablo ante los ancianos de Éfeso además de evitar ser carga, motivo recordado en Tesalónica?",
+        "opciones": [
+            "Proveer a sus compañeros y sostener a los débiles",
+            "Pagar a los responsables que lo acompañarán a Jerusalén",
+            "Financiar la construcción de una sinagoga en cada ciudad",
+            "Sustituir la enseñanza pública por un aprendizaje de oficio"
+        ],
+        "correcta": 0,
+        "referencia": "Hechos 20:17-25",
+        "complementarias": [
+            "Hechos 20:33-35",
+            "1 Tesalonicenses 2:9"
+        ],
+        "justificacion": "En Mileto señala sus manos como sustento para él y los suyos y liga ese ejemplo a la ayuda a los necesitados.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-016-037",
+        "tema": 937,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Agabo",
+            "profecía"
+        ],
+        "disciplina": "Lectura comparada",
+        "pregunta": "¿Qué diferencia hay entre la respuesta a la primera predicción de Agabo y la que provoca el gesto con el cinto de Pablo?",
+        "opciones": [
+            "Primero se suspende la colecta y después se envía el cinto a Jerusalén",
+            "En ambos casos la comunidad ordena a Pablo que no entre en Judea",
+            "Se organiza un socorro en un caso y en el otro le ruegan no subir",
+            "En ambos casos se acuerda enviar a Pablo y Bernabé a entregar ayuda"
+        ],
+        "correcta": 2,
+        "referencia": "Hechos 21:8-14",
+        "complementarias": [
+            "Hechos 11:27-30"
+        ],
+        "justificacion": "El hambre anunciada mueve a dar. Ante el anuncio de prisión los presentes intentan disuadir a Pablo, pero él insiste.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-016-038",
+        "tema": 938,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Lisias",
+            "carta"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "¿Qué detalle de la carta de Claudio Lisias a Félix requiere contrastarse con el orden del rescate de Pablo que ya narró Hechos?",
+        "opciones": [
+            "La carta afirma que el consejo desconocía la identidad del detenido",
+            "La carta sitúa el rescate en Cesarea después de la audiencia pública",
+            "La carta atribuye la captura a un juicio celebrado ante el gobernador",
+            "La carta vincula el rescate a una ciudadanía conocida más tarde"
+        ],
+        "correcta": 3,
+        "referencia": "Hechos 21:27-36",
+        "complementarias": [
+            "Hechos 22:24-29",
+            "Hechos 23:25-30"
+        ],
+        "justificacion": "Lisias presenta la ciudadanía como motivo del rescate. En la narración la conoce cuando va a interrogarlo con azotes.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-016-039",
+        "tema": 939,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Roma",
+            "promesa"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "¿Cómo se concreta en la tempestad el destino anunciado a Pablo durante su encierro en Jerusalén?",
+        "opciones": [
+            "El viaje a Roma se sustituye por una declaración ante el gobernador",
+            "La promesa de testificar se limita a los soldados de la nave",
+            "El anuncio de una audiencia garantiza que el barco llegará intacto",
+            "El deber de testificar en Roma toma la forma de comparecer ante César"
+        ],
+        "correcta": 3,
+        "referencia": "Hechos 23:11",
+        "complementarias": [
+            "Hechos 27:21-26",
+            "Hechos 28:14-16"
+        ],
+        "justificacion": "La palabra en Jerusalén señala Roma. En el mar se confirma la comparecencia pese al naufragio que se avecina.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-016-040",
+        "tema": 940,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "colecta",
+            "defensa"
+        ],
+        "disciplina": "Lectura comparada",
+        "pregunta": "¿Qué ilumina la correspondencia de Pablo sobre su declaración ante Félix de que volvió a traer ayuda a su nación?",
+        "opciones": [
+            "El tributo anual exigido a las sinagogas por el gobernador romano",
+            "La preparación de una colecta para los necesitados de Jerusalén",
+            "El pago de una fianza reunida por las comunidades de Macedonia",
+            "La compra de derechos de ciudadanía para los compañeros de viaje"
+        ],
+        "correcta": 1,
+        "referencia": "Hechos 24:11-18",
+        "complementarias": [
+            "Romanos 15:25-28",
+            "1 Corintios 16:1-4"
+        ],
+        "justificacion": "Corintios describe la preparación y Romanos identifica a Macedonia y Acaya como contribuyentes para los pobres.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-016-041",
+        "tema": 941,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "apelación",
+            "Agripa"
+        ],
+        "disciplina": "Lectura comparada",
+        "pregunta": "¿Qué diferencia hay entre la valoración de Agripa sobre una posible libertad y la explicación de Pablo en Roma acerca de su apelación?",
+        "opciones": [
+            "Agripa señala el efecto de la apelación y Pablo explica su necesidad",
+            "Agripa dicta sentencia y Pablo apela para obtener una pena menor",
+            "Agripa recomienda apelar y Pablo afirma haber rechazado la sugerencia",
+            "Agripa revoca el juicio y Pablo pide volver a Jerusalén como acusador"
+        ],
+        "correcta": 0,
+        "referencia": "Hechos 25:9-12",
+        "complementarias": [
+            "Hechos 26:30-32",
+            "Hechos 28:17-19"
+        ],
+        "justificacion": "Para Agripa pudo quedar libre sin apelar. Pablo recuerda que la oposición a su liberación lo impulsó a hacerlo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-016-042",
+        "tema": 942,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "naufragio",
+            "decisiones"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "¿Cómo se relaciona la promesa de preservar la vida de los navegantes con las decisiones que siguen durante el naufragio?",
+        "opciones": [
+            "La promesa se reduce a Pablo tras la huida de toda la tripulación",
+            "Se garantiza que los presos llegarán a tierra en el bote auxiliar",
+            "Se decide retener a los marineros y proteger a los presos",
+            "La seguridad del pasaje depende de conservar el trigo y las anclas"
+        ],
+        "correcta": 2,
+        "referencia": "Hechos 27:21-26",
+        "complementarias": [
+            "Hechos 27:30-32",
+            "Hechos 27:42-44"
+        ],
+        "justificacion": "La advertencia de Pablo retiene a los marineros. El centurión impide la matanza de presos y todos llegan a tierra.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-016-043",
+        "tema": 943,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Roma",
+            "custodia"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "¿Qué impide leer la libertad de predicar con que termina Hechos como prueba de que ya se dictó sentencia absolutoria?",
+        "opciones": [
+            "La narración describe su acogida de visitantes sin contar el fallo",
+            "Los dirigentes locales consignan su absolución en una carta de Judea",
+            "El relato indica que Pablo ya salió de Roma después de ser indultado",
+            "El libro reproduce una sentencia que lo obliga a enseñar en su casa"
+        ],
+        "correcta": 0,
+        "referencia": "Hechos 28:16-20",
+        "complementarias": [
+            "Hechos 28:30-31"
+        ],
+        "justificacion": "La cadena y el soldado sitúan la estancia bajo custodia. El cierre destaca el anuncio sin impedimento y omite el fallo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-016-044",
+        "tema": 944,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "2 Corintios",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Corinto",
+            "visitas"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "¿Qué motivo ofrece Pablo ante la sospecha de inconstancia suscitada por un cambio en su itinerario hacia Corinto?",
+        "opciones": [
+            "Había perdido toda ocasión de viajar entre Macedonia y Acaya",
+            "Le habían ordenado no volver hasta sustituir a sus colaboradores",
+            "Se había cancelado la visita porque decidió residir en Corinto",
+            "Quería evitarles otra visita dolorosa y optó por escribir"
+        ],
+        "correcta": 3,
+        "referencia": "2 Corintios 1:15-24",
+        "complementarias": [
+            "2 Corintios 2:1-4"
+        ],
+        "justificacion": "La explicación pasa del plan de dos visitas a una carta escrita con angustia para que conocieran su amor.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-016-045",
+        "tema": 945,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "2 Corintios",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Troas",
+            "Tito"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "¿Qué hilo del relato de viaje se reanuda al mencionar Pablo los temores y el consuelo experimentados en Macedonia?",
+        "opciones": [
+            "La prisión de Filipos queda resuelta con la visita del carcelero",
+            "La inquietud por no hallar a Tito en Troas se resuelve con su llegada",
+            "La búsqueda de Timoteo en Corinto termina al reunirse en Troas",
+            "La ausencia de Silas en Berea termina con la llegada de los ancianos"
+        ],
+        "correcta": 1,
+        "referencia": "2 Corintios 2:12-13",
+        "complementarias": [
+            "2 Corintios 7:5-7"
+        ],
+        "justificacion": "Pablo salió de Troas sin sosiego. En Macedonia recibe tanto a Tito como las noticias de los corintios.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-016-046",
+        "tema": 946,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Filipenses",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Epafrodito",
+            "ayuda"
+        ],
+        "disciplina": "Lectura comparada",
+        "pregunta": "¿Por qué la petición de recibir con honor a Epafrodito cobra sentido al leer también el agradecimiento final a los filipenses?",
+        "opciones": [
+            "Había llevado su ayuda y arriesgado la vida en ese servicio",
+            "Había vuelto con la colecta que Corinto destinó a Jerusalén",
+            "Había sustituido a Timoteo como fundador de la iglesia de Filipos",
+            "Había organizado en Roma el arresto de los adversarios de Pablo"
+        ],
+        "correcta": 0,
+        "referencia": "Filipenses 2:25-30",
+        "complementarias": [
+            "Filipenses 4:14-18"
+        ],
+        "justificacion": "El agradecimiento identifica al portador de la ayuda. La recomendación explica su enfermedad y el costo del servicio.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-016-047",
+        "tema": 947,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Colosenses",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Onésimo",
+            "acogida"
+        ],
+        "disciplina": "Lectura comparada",
+        "pregunta": "¿Cómo se complementan las recomendaciones sobre Onésimo en la noticia de viaje a Colosas y la petición dirigida a Filemón?",
+        "opciones": [
+            "Es presentado como uno de los suyos y se pide recibirlo como a Pablo",
+            "Se le encarga presidir la iglesia y relevar a Arquipo en el ministerio",
+            "Figura como enviado de Jerusalén que cobrará una deuda de Filemón",
+            "Se afirma que ya fue liberado legalmente antes de acompañar a Tíquico"
+        ],
+        "correcta": 0,
+        "referencia": "Colosenses 4:7-9",
+        "complementarias": [
+            "Filemón 1:10-17"
+        ],
+        "justificacion": "Colosenses lo llama hermano fiel. Pablo pide a Filemón una acogida fraterna sin narrar cuál fue la respuesta.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-016-048",
+        "tema": 948,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Apocalipsis",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Pérgamo",
+            "Balaam"
+        ],
+        "disciplina": "Intertextualidad",
+        "pregunta": "¿Qué conexión entre los dos pasajes de Números aclara la acusación sobre la enseñanza de Balaam en Pérgamo?",
+        "opciones": [
+            "Uno presenta a Balaam como sacerdote de Peor y el otro como rey",
+            "Uno cuenta la rebelión de Coré y el otro la atribuye a las moabitas",
+            "Uno narra el desvío en Peor y el otro lo asocia al consejo de Balaam",
+            "Uno relata una maldición eficaz y el otro la reparación del santuario"
+        ],
+        "correcta": 2,
+        "referencia": "Apocalipsis 2:12-16",
+        "complementarias": [
+            "Números 25:1-3",
+            "Números 31:16"
+        ],
+        "justificacion": "Comer de los sacrificios y la inmoralidad en Peor dan contenido al precedente que la carta evoca contra la seducción.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-016-049",
+        "tema": 949,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Apocalipsis",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Filadelfia",
+            "llave"
+        ],
+        "disciplina": "Intertextualidad",
+        "pregunta": "¿Qué función del encargo histórico a Eliaquim permite entender la llave de David en el mensaje a Filadelfia?",
+        "opciones": [
+            "La sucesión al trono como heredero directo del rey Ezequías",
+            "La custodia sacerdotal de los utensilios del lugar santísimo",
+            "La dirección del ejército para levantar el asedio de Jerusalén",
+            "La autoridad sobre la casa para abrir y cerrar con efecto vinculante"
+        ],
+        "correcta": 3,
+        "referencia": "Apocalipsis 3:7-8",
+        "complementarias": [
+            "Isaías 22:20-22"
+        ],
+        "justificacion": "La imagen del administrador de la casa de David reaparece al garantizar una puerta abierta que nadie puede cerrar.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-016-050",
+        "tema": 950,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Apocalipsis",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Esmirna",
+            "Laodicea"
+        ],
+        "disciplina": "Lectura comparada",
+        "pregunta": "Al comparar Esmirna con Laodicea, ¿qué inversión cuestiona que la situación económica permita juzgar el estado de una comunidad?",
+        "opciones": [
+            "Las dos reciben elogios por su riqueza pese a padecer persecución",
+            "A la perseguida se le aconseja comprar oro y a la rica sufrir prisión",
+            "A la pobre se la llama rica y a la que se cree rica se la llama pobre",
+            "Las dos se declaran pobres y reciben idéntica promesa de prosperidad"
+        ],
+        "correcta": 2,
+        "referencia": "Apocalipsis 2:8-11",
+        "complementarias": [
+            "Apocalipsis 3:14-19"
+        ],
+        "justificacion": "Esmirna recibe consuelo en la aflicción. La autosuficiencia de Laodicea contrasta con las carencias que se le señalan.",
+        "revision": "pendiente",
+        "active": false
+    }
+]

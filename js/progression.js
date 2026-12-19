@@ -68,7 +68,7 @@ function passPrize(d,i){
  const how={
   half:'En una pregunta de campaña con cuatro opciones, toca 50/50 antes de responder. Quedarán dos opciones.',
   hint:'Toca el pergamino antes de responder una pregunta con pista. No está disponible en los desafíos.',
-  heart:'Cuando te queden una o dos vidas, toca el corazón antes de responder. Puedes tener hasta tres vidas.',
+  heart:'Si te falta una vida, toca la ayuda antes de responder. El corazón recuperado se conserva entre niveles.',
   shield:'Actívalo antes de responder. Te protege de un error y se desactiva al terminar el intento.',
   sabiduria:'Abre Tesoros, elige la ayuda y confirma el intercambio. Solo se descuenta la Sabiduría indicada.'
  };
@@ -143,6 +143,7 @@ async function panel(host,tab,sheet){
    try{
     d=await api('claim-pass',{slot:i,revision:d.revision});
     render();sound('claim');
+    if(wisdom)window.audio?.playSound('wallet');
     if(box.isConnected)showPrize(i,true);
     else GameDialog.toast('Recibiste '+name+' ×'+qty);
    }catch(err){

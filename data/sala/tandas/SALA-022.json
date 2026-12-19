@@ -1,0 +1,3898 @@
+[
+    {
+        "id": "sala-022-001",
+        "tema": 1701,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Romanos",
+        "dificultad": "media",
+        "etiquetas": [
+            "Pablo"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Por qué matiza Pablo su deseo de impartir algún don a los romanos al explicar la visita que proyecta?",
+        "opciones": [
+            "Quiere recibir antes la colecta de Roma",
+            "Espera que certifiquen su apostolado",
+            "Necesita que le enseñen la Ley de Moisés",
+            "Espera ánimo mutuo por la fe compartida"
+        ],
+        "correcta": 3,
+        "referencia": "Romanos 1:9-12",
+        "complementarias": [],
+        "justificacion": "Pasa de fortalecer a los destinatarios a reconocer que su propia fe también puede ser alentada.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-002",
+        "tema": 1702,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Romanos",
+        "dificultad": "media",
+        "etiquetas": [
+            "Israel"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué explica el dolor que Pablo expresa al enumerar privilegios como los pactos y las promesas?",
+        "opciones": [
+            "Su separación física de la iglesia de Roma",
+            "Su preocupación por sus parientes israelitas",
+            "El rechazo de la colecta por los gentiles",
+            "La pérdida de sus derechos como ciudadano"
+        ],
+        "correcta": 1,
+        "referencia": "Romanos 9:1-5",
+        "complementarias": [],
+        "justificacion": "Pablo habla de sus hermanos según la carne y llega a imaginar su propia separación de Cristo por ellos.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-003",
+        "tema": 1703,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Romanos",
+        "dificultad": "media",
+        "etiquetas": [
+            "Elías"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué corrige la respuesta divina cuando Elías cree que ha quedado solo?",
+        "opciones": [
+            "Los altares se reconstruyeron en secreto",
+            "Quedan miles que no adoraron a Baal",
+            "La persecución se limita a una ciudad",
+            "Los profetas han vuelto del destierro"
+        ],
+        "correcta": 1,
+        "referencia": "Romanos 11:1-5",
+        "complementarias": [],
+        "justificacion": "Pablo usa la existencia de fieles que Elías desconoce para hablar de un remanente en su propio tiempo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-004",
+        "tema": 1704,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Romanos",
+        "dificultad": "media",
+        "etiquetas": [
+            "mesa"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué dos actitudes pide evitar Pablo a quienes discrepan sobre la comida?",
+        "opciones": [
+            "El desprecio del que come y el juicio del que se abstiene",
+            "El ayuno del que duda y la oración del que come",
+            "La hospitalidad del fuerte y el silencio del débil",
+            "La gratitud del que come y la cautela del que duda"
+        ],
+        "correcta": 0,
+        "referencia": "Romanos 14:2-4",
+        "complementarias": [],
+        "justificacion": "Pablo recuerda que Dios recibió al hermano y que un siervo responde ante su propio señor.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-005",
+        "tema": 1705,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Romanos",
+        "dificultad": "media",
+        "etiquetas": [
+            "viaje"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Por qué el proyecto de Pablo de pasar por Roma camino de España incluye antes un viaje en otra dirección?",
+        "opciones": [
+            "Debe recoger en Jerusalén cartas para España",
+            "Va a recibir instrucciones del concilio en Judea",
+            "Lleva a Jerusalén ayuda de Macedonia y Acaya",
+            "Visitará en Antioquía a sus primeros enviados"
+        ],
+        "correcta": 2,
+        "referencia": "Romanos 15:23-26",
+        "complementarias": [],
+        "justificacion": "El servicio inmediato a los pobres de Jerusalén precede a la proyectada misión hacia el oeste.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-006",
+        "tema": 1706,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Romanos",
+        "dificultad": "media",
+        "etiquetas": [
+            "Febe"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿En qué basa Pablo su petición de que los romanos ayuden a Febe en lo que necesite?",
+        "opciones": [
+            "Ha acompañado a Pablo durante su defensa ante César",
+            "Ha cedido su vivienda para hospedar a toda Roma",
+            "Los corintios le han confiado la ayuda para Judea",
+            "Ella misma ha ayudado a muchos, incluido Pablo"
+        ],
+        "correcta": 3,
+        "referencia": "Romanos 16:1-2",
+        "complementarias": [],
+        "justificacion": "La recomendación reconoce un servicio previo y pide que la acogida en Roma corresponda a ese servicio.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-007",
+        "tema": 1707,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "1 Corintios",
+        "dificultad": "media",
+        "etiquetas": [
+            "Cloe"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Según los informes de los de Cloe, ¿qué uso de nombres como Pablo y Apolos preocupa al apóstol?",
+        "opciones": [
+            "Sustituyen los nombres de los bautizados",
+            "Sirven de lemas para formar bandos",
+            "Se usan para firmar cartas apócrifas",
+            "Se invocan para sanar en nombre propio"
+        ],
+        "correcta": 1,
+        "referencia": "1 Corintios 1:11-15",
+        "complementarias": [],
+        "justificacion": "Las preguntas sobre quién fue crucificado y en qué nombre fueron bautizados cuestionan las lealtades rivales.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-008",
+        "tema": 1708,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "1 Corintios",
+        "dificultad": "media",
+        "etiquetas": [
+            "Apolos"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué límite pone Pablo al mérito que los corintios atribuyen a sus distintos maestros?",
+        "opciones": [
+            "El primero en llegar tiene todos los derechos",
+            "Solo el último obrero responde por la cosecha",
+            "Cada maestro crea la fe de sus seguidores",
+            "Los servidores trabajan, pero Dios da crecimiento"
+        ],
+        "correcta": 3,
+        "referencia": "1 Corintios 3:5-7",
+        "complementarias": [],
+        "justificacion": "La imagen del cultivo reconoce labores distintas y remite el resultado a Dios.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-009",
+        "tema": 1709,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "1 Corintios",
+        "dificultad": "media",
+        "etiquetas": [
+            "paternidad"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Al hablar de muchos instructores y pocos padres, ¿cómo explica Pablo su vínculo particular con los corintios?",
+        "opciones": [
+            "Los recibió a todos en su casa cuando eran niños",
+            "Los instruyó en la Ley antes de ir a Corinto",
+            "Los engendró en Cristo mediante el evangelio",
+            "Los bautizó personalmente al fundar la comunidad"
+        ],
+        "correcta": 2,
+        "referencia": "1 Corintios 4:14-15",
+        "complementarias": [],
+        "justificacion": "La paternidad explica el tono de amonestación a hijos queridos que Pablo da a sus palabras.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-010",
+        "tema": 1710,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "1 Corintios",
+        "dificultad": "media",
+        "etiquetas": [
+            "conflictos"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué contradicción señala Pablo a quienes se precian de sabios en Corinto y tienen pleitos entre hermanos?",
+        "opciones": [
+            "No hallan entre ellos quien medie en asuntos cotidianos",
+            "Permiten que los ancianos intervengan en causas civiles",
+            "Piden al agraviado que decida la pena de su adversario",
+            "Exigen saber la Ley para arbitrar en casos de propiedad"
+        ],
+        "correcta": 0,
+        "referencia": "1 Corintios 6:1-6",
+        "complementarias": [],
+        "justificacion": "La futura responsabilidad de juzgar contrasta con la incapacidad presente de resolver diferencias internas.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-011",
+        "tema": 1711,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "1 Corintios",
+        "dificultad": "media",
+        "etiquetas": [
+            "familia"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Si una mujer creyente tiene esposo no creyente dispuesto a convivir con ella, ¿qué le aconseja Pablo?",
+        "opciones": [
+            "Que no rompa la unión por esa diferencia",
+            "Que deje al esposo si no tienen hijos",
+            "Que se separe hasta que él pida el bautismo",
+            "Que solicite a la iglesia un nuevo matrimonio"
+        ],
+        "correcta": 0,
+        "referencia": "1 Corintios 7:12-16",
+        "complementarias": [],
+        "justificacion": "El consejo también se dirige al marido creyente. Pablo distingue el caso en que la otra parte decide irse.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-012",
+        "tema": 1712,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "1 Corintios",
+        "dificultad": "media",
+        "etiquetas": [
+            "sustento"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Por qué Pablo expone el derecho al sustento de quienes anuncian el evangelio y después explica que él no lo ha usado?",
+        "opciones": [
+            "Busca reservar todo sustento para los doce",
+            "Espera que primero le reconozcan como profeta",
+            "Quiere cobrar al final según los resultados",
+            "Desea ofrecer el mensaje sin cobrar por ello"
+        ],
+        "correcta": 3,
+        "referencia": "1 Corintios 9:13-18",
+        "complementarias": [],
+        "justificacion": "Presentar el evangelio gratuitamente es una elección de Pablo dentro de un derecho que reconoce.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-013",
+        "tema": 1713,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "1 Corintios",
+        "dificultad": "media",
+        "etiquetas": [
+            "cena"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué revela el contraste entre quien pasa hambre y quien se embriaga en la reunión de Corinto?",
+        "opciones": [
+            "Los pobres se retiran antes de partir el pan",
+            "Los anfitriones reservan el vino para el final",
+            "Cada cual se adelanta a tomar su propia cena",
+            "Cada grupo celebra en días festivos diferentes"
+        ],
+        "correcta": 2,
+        "referencia": "1 Corintios 11:20-22",
+        "complementarias": [],
+        "justificacion": "Pablo denuncia la humillación de quienes nada tienen en una reunión que debía expresar comunión.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-014",
+        "tema": 1714,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "1 Corintios",
+        "dificultad": "media",
+        "etiquetas": [
+            "cuerpo"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué error ilustra Pablo con un pie que se excluye por no ser mano?",
+        "opciones": [
+            "Considerar innecesarios a los miembros débiles",
+            "Reclamar para sí la función de todos los órganos",
+            "Confundir tener otra función con no pertenecer",
+            "Creer que la cabeza puede prescindir de los pies"
+        ],
+        "correcta": 2,
+        "referencia": "1 Corintios 12:14-18",
+        "complementarias": [],
+        "justificacion": "El pie cuestiona su propia pertenencia. La diversidad que dispuso Dios hace posible el cuerpo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-015",
+        "tema": 1715,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "1 Corintios",
+        "dificultad": "media",
+        "etiquetas": [
+            "oración"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué dificultad del oyente lleva a Pablo a pedir que quien bendice a Dios se haga entender?",
+        "opciones": [
+            "No puede decidir quién dirige el canto",
+            "No conoce el origen familiar del orador",
+            "No sabe cuándo llega su turno de hablar",
+            "No puede decir amén a lo que desconoce"
+        ],
+        "correcta": 3,
+        "referencia": "1 Corintios 14:16-17",
+        "complementarias": [],
+        "justificacion": "Una acción de gracias puede ser buena y aun así dejar sin edificación a quien no comprende.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-016",
+        "tema": 1716,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "1 Corintios",
+        "dificultad": "media",
+        "etiquetas": [
+            "gracia"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Cómo explica Pablo que se llame el menor de los apóstoles y a la vez mencione su intenso trabajo?",
+        "opciones": [
+            "Distingue su edad de los años que lleva viajando",
+            "Contrasta su salud frágil con la ayuda de sus colegas",
+            "Recuerda la persecución y atribuye su labor a la gracia",
+            "Diferencia el rango recibido de las iglesias fundadas"
+        ],
+        "correcta": 2,
+        "referencia": "1 Corintios 15:8-10",
+        "complementarias": [],
+        "justificacion": "Su pasado explica que se sienta indigno. La gracia recibida explica el fruto de su trabajo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-017",
+        "tema": 1717,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "1 Corintios",
+        "dificultad": "media",
+        "etiquetas": [
+            "Timoteo"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Por qué pide Pablo a los corintios que no menosprecien a Timoteo y lo despidan en paz?",
+        "opciones": [
+            "Lleva una orden de los ancianos de Antioquía",
+            "Tiene a su cargo los fondos de toda Macedonia",
+            "Participa como Pablo en la obra del Señor",
+            "Ha sido elegido para quedarse en lugar de Pablo"
+        ],
+        "correcta": 2,
+        "referencia": "1 Corintios 16:10-11",
+        "complementarias": [],
+        "justificacion": "El trabajo compartido fundamenta el pedido de que Timoteo pueda estar entre ellos sin temor.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-018",
+        "tema": 1718,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "1 Corintios",
+        "dificultad": "media",
+        "etiquetas": [
+            "Estéfanas"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué conducta de la casa de Estéfanas motiva la petición de que los corintios reconozcan a personas como ellos?",
+        "opciones": [
+            "Se dedicaron al servicio de los santos",
+            "Establecieron un tribunal para los hermanos",
+            "Ofrecieron alojamiento a todos los apóstoles",
+            "Invitaron a Apolos a viajar desde Jerusalén"
+        ],
+        "correcta": 0,
+        "referencia": "1 Corintios 16:15-18",
+        "complementarias": [],
+        "justificacion": "Además de ser primeros frutos de Acaya, asumieron una labor de servicio que merece cooperación.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-019",
+        "tema": 1719,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "2 Corintios",
+        "dificultad": "media",
+        "etiquetas": [
+            "Asia"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué aprendieron Pablo y sus compañeros al verse en Asia más allá de sus propias fuerzas?",
+        "opciones": [
+            "A posponer los viajes hasta contar con escolta",
+            "A limitar su misión a los lugares favorables",
+            "A defender su causa apelando a las autoridades",
+            "A confiar en Dios que resucita a los muertos"
+        ],
+        "correcta": 3,
+        "referencia": "2 Corintios 1:8-10",
+        "complementarias": [],
+        "justificacion": "El peligro llegó a hacerles perder la esperanza de vivir y cambió el objeto de su confianza.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-020",
+        "tema": 1720,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "2 Corintios",
+        "dificultad": "media",
+        "etiquetas": [
+            "Corinto"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué propósito dice tener Pablo al aplazar otra visita a Corinto?",
+        "opciones": [
+            "Esperar que Tito recaudara primero la ofrenda",
+            "Evitar explicar el cambio de sus planes de viaje",
+            "Ser considerado con ellos y colaborar en su gozo",
+            "Dar a otros autoridad para decidir sobre su fe"
+        ],
+        "correcta": 2,
+        "referencia": "2 Corintios 1:23-24",
+        "complementarias": [],
+        "justificacion": "Pablo presenta la demora como consideración hacia ellos y distingue su labor del dominio sobre la fe ajena.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-021",
+        "tema": 1721,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "2 Corintios",
+        "dificultad": "media",
+        "etiquetas": [
+            "perdón"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Por qué pide Pablo que la comunidad consuele ahora a quien ya recibió la reprensión de la mayoría?",
+        "opciones": [
+            "Para que asuma de inmediato la dirección del grupo",
+            "Para evitar que se conozca la ofensa cometida",
+            "Para revocar la autoridad de quienes intervinieron",
+            "Para que no lo abrume una tristeza excesiva"
+        ],
+        "correcta": 3,
+        "referencia": "2 Corintios 2:6-8",
+        "complementarias": [],
+        "justificacion": "Tras considerar suficiente la corrección, Pablo pide reafirmar el amor hacia la persona.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-022",
+        "tema": 1722,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "2 Corintios",
+        "dificultad": "media",
+        "etiquetas": [
+            "Tito"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Aunque se le abrió una puerta para predicar en Troas, ¿qué lleva a Pablo a salir hacia Macedonia?",
+        "opciones": [
+            "La inquietud por no encontrar allí a Tito",
+            "La negativa de los oyentes a recibir la carta",
+            "La llegada de una escolta que lo llevaría a Roma",
+            "La noticia de un arresto de Silas en Filipos"
+        ],
+        "correcta": 0,
+        "referencia": "2 Corintios 2:12-13",
+        "complementarias": [],
+        "justificacion": "Pablo distingue la oportunidad de predicar de la falta de reposo que le provoca la ausencia de su hermano.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-023",
+        "tema": 1723,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "2 Corintios",
+        "dificultad": "media",
+        "etiquetas": [
+            "cartas"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Al preguntarle por cartas de recomendación, ¿a quién señala Pablo como prueba visible de su ministerio?",
+        "opciones": [
+            "A los propios corintios como carta de Cristo",
+            "A los ancianos que le confiaron la primera misión",
+            "A los enviados que traían noticias desde Judea",
+            "A los maestros que conocían sus estudios de joven"
+        ],
+        "correcta": 0,
+        "referencia": "2 Corintios 3:1-3",
+        "complementarias": [],
+        "justificacion": "El Espíritu escribe en corazones humanos. La comunidad es la carta que otros pueden leer.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-024",
+        "tema": 1724,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "2 Corintios",
+        "dificultad": "media",
+        "etiquetas": [
+            "vasijas"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Si Pablo se presenta como servidor y compara a los mensajeros con vasijas de barro, ¿qué quiere destacar?",
+        "opciones": [
+            "Que el poder extraordinario pertenece a Dios",
+            "Que solo los maestros conocen el valor del tesoro",
+            "Que cada servidor debe ocultar lo que ha recibido",
+            "Que el mensaje depende del prestigio del predicador"
+        ],
+        "correcta": 0,
+        "referencia": "2 Corintios 4:5-7",
+        "complementarias": [],
+        "justificacion": "La fragilidad del recipiente permite distinguir la fuente del poder del instrumento humano.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-025",
+        "tema": 1725,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "2 Corintios",
+        "dificultad": "media",
+        "etiquetas": [
+            "embajadores"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué petición dirige Pablo en su función de embajador de Cristo?",
+        "opciones": [
+            "Que reconcilien a los partidos de la ciudad",
+            "Que aprueben el viaje de regreso a Jerusalén",
+            "Que lo nombren portavoz ante el gobernador",
+            "Que acepten la reconciliación con Dios"
+        ],
+        "correcta": 3,
+        "referencia": "2 Corintios 5:18-20",
+        "complementarias": [],
+        "justificacion": "Quien recibió el ministerio de reconciliación ruega en nombre de Cristo a los destinatarios.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-026",
+        "tema": 1726,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "2 Corintios",
+        "dificultad": "media",
+        "etiquetas": [
+            "carta"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué cambia la valoración de Pablo sobre la tristeza causada por su carta?",
+        "opciones": [
+            "El dolor los condujo al arrepentimiento",
+            "Los lectores le devolvieron el escrito",
+            "La iglesia dejó de discutir sus planes",
+            "El mensajero asumió la responsabilidad"
+        ],
+        "correcta": 0,
+        "referencia": "2 Corintios 7:8-10",
+        "complementarias": [],
+        "justificacion": "Pablo se alegra del resultado de la tristeza según Dios, aunque haberles causado dolor le pesó.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-027",
+        "tema": 1727,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "2 Corintios",
+        "dificultad": "media",
+        "etiquetas": [
+            "Macedonia"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Por qué la generosidad de las iglesias de Macedonia supera lo que Pablo esperaba?",
+        "opciones": [
+            "En ausencia de Pablo delegaron la donación en Tito",
+            "En plena colecta renunciaron a recibir visitas",
+            "En abundancia prestaron dinero a otras iglesias",
+            "En pobreza pidieron participar en la ayuda"
+        ],
+        "correcta": 3,
+        "referencia": "2 Corintios 8:1-5",
+        "complementarias": [],
+        "justificacion": "Su gozo en la prueba y su entrega voluntaria contrastan con la escasez de sus recursos.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-028",
+        "tema": 1728,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "2 Corintios",
+        "dificultad": "media",
+        "etiquetas": [
+            "Acaya"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué quiere evitar Pablo al enviar hermanos por delante para preparar la contribución prometida?",
+        "opciones": [
+            "Que los destinatarios viajen a Corinto a dar las gracias",
+            "Que las iglesias reserven la ofrenda para otro viaje",
+            "Que la ofrenda parezca fruto de presión de última hora",
+            "Que los macedonios tengan que informar de sus gastos"
+        ],
+        "correcta": 2,
+        "referencia": "2 Corintios 9:1-5",
+        "complementarias": [],
+        "justificacion": "La preparación protege la disposición ya expresada y evita que el don se perciba como exigencia.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-029",
+        "tema": 1729,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "2 Corintios",
+        "dificultad": "media",
+        "etiquetas": [
+            "crítica"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué diferencia que se atribuye a Pablo rechaza él al prometer coherencia entre palabras y hechos?",
+        "opciones": [
+            "Una predicación amable frente a cartas indulgentes",
+            "Una enseñanza pública frente a otra para los íntimos",
+            "Una vida austera frente a grandes gastos de viaje",
+            "Cartas fuertes frente a presencia personal débil"
+        ],
+        "correcta": 3,
+        "referencia": "2 Corintios 10:9-11",
+        "complementarias": [],
+        "justificacion": "A la crítica de que impresiona solo por escrito, Pablo responde que actuará en persona según lo que escribe.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-030",
+        "tema": 1730,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "2 Corintios",
+        "dificultad": "media",
+        "etiquetas": [
+            "Damasco"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Por qué encaja la fuga de Pablo en una canasta con el tipo de gloria que acaba de escoger?",
+        "opciones": [
+            "Prueba la elocuencia con que convenció al gobernador",
+            "Muestra el prestigio de quien entra por la puerta real",
+            "Ilustra la debilidad de quien necesita ser rescatado",
+            "Ilustra el poder de quien dirige a la guardia del rey"
+        ],
+        "correcta": 2,
+        "referencia": "2 Corintios 11:29-33",
+        "complementarias": [],
+        "justificacion": "Pablo se propone hablar de su debilidad y cuenta cómo otros lo bajaron por una ventana del muro.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-031",
+        "tema": 1731,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "2 Corintios",
+        "dificultad": "media",
+        "etiquetas": [
+            "aguijón"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué respuesta recibe Pablo tras pedir tres veces que se quite el aguijón?",
+        "opciones": [
+            "La revelación cesará hasta que recobre las fuerzas",
+            "La oración de los ancianos eliminará su dificultad",
+            "El sufrimiento terminará al volver a Jerusalén",
+            "La gracia basta y el poder se cumple en debilidad"
+        ],
+        "correcta": 3,
+        "referencia": "2 Corintios 12:7-10",
+        "complementarias": [],
+        "justificacion": "El resultado es una manera distinta de valorar la debilidad. El pasaje no identifica con precisión el aguijón.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-032",
+        "tema": 1732,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "2 Corintios",
+        "dificultad": "media",
+        "etiquetas": [
+            "paternidad"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué explica Pablo con la costumbre de que los padres ahorren para sus hijos?",
+        "opciones": [
+            "Su deber de cobrar una cuota para los huérfanos",
+            "Su deseo de darse sin ser carga a los corintios",
+            "Su intención de guardar la colecta para el futuro",
+            "Su decisión de recibir ayuda solo de sus hijos"
+        ],
+        "correcta": 1,
+        "referencia": "2 Corintios 12:14-15",
+        "complementarias": [],
+        "justificacion": "La relación paternal aclara por qué busca a las personas antes que sus posesiones.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-033",
+        "tema": 1733,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Gálatas",
+        "dificultad": "media",
+        "etiquetas": [
+            "vocación"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué giro destaca Pablo al recordar su celo por las tradiciones de sus padres?",
+        "opciones": [
+            "De perseguir a la iglesia a anunciar al Hijo entre gentiles",
+            "De aprender entre gentiles a estudiar con los ancianos",
+            "De enseñar en Jerusalén a dirigir una escuela en Tarso",
+            "De servir a los apóstoles a discutir con las iglesias"
+        ],
+        "correcta": 0,
+        "referencia": "Gálatas 1:13-16",
+        "complementarias": [],
+        "justificacion": "El cambio se explica por el llamado de Dios y la revelación de su Hijo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-034",
+        "tema": 1734,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Gálatas",
+        "dificultad": "media",
+        "etiquetas": [
+            "misión"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué compromiso concreto une a los compañeros de Pablo y a las columnas de Jerusalén al reconocer sus distintos campos de labor?",
+        "opciones": [
+            "Recordar a los pobres",
+            "Compartir una misma sede",
+            "Visitar juntos cada ciudad",
+            "Aprender el oficio de Pablo"
+        ],
+        "correcta": 0,
+        "referencia": "Gálatas 2:7-10",
+        "complementarias": [],
+        "justificacion": "La distribución de la misión deja en común una preocupación que Pablo ya procuraba atender.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-035",
+        "tema": 1735,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Gálatas",
+        "dificultad": "media",
+        "etiquetas": [
+            "gálatas"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Por qué duele tanto a Pablo sentirse tratado como enemigo al decir la verdad?",
+        "opciones": [
+            "Antes le prometieron acompañarlo en todos sus viajes",
+            "Antes lo eligieron juez de los pleitos de la región",
+            "Antes lo acogieron con afecto pese a su enfermedad",
+            "Antes lo defendieron ante las autoridades de Judea"
+        ],
+        "correcta": 2,
+        "referencia": "Gálatas 4:13-16",
+        "complementarias": [],
+        "justificacion": "Pablo contrasta la generosidad de la primera acogida con el distanciamiento que percibe al escribir.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-036",
+        "tema": 1736,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Gálatas",
+        "dificultad": "media",
+        "etiquetas": [
+            "restauración"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Por qué debe vigilarse quien intenta restaurar con mansedumbre a un compañero que cayó?",
+        "opciones": [
+            "Será testigo ante los ancianos",
+            "También puede verse tentado",
+            "Debe comparar sus propios méritos",
+            "Podría ocupar el cargo del otro"
+        ],
+        "correcta": 1,
+        "referencia": "Gálatas 6:1-2",
+        "complementarias": [],
+        "justificacion": "La corrección fraterna incluye reconocer la propia vulnerabilidad y ayudar a llevar cargas.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-037",
+        "tema": 1737,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Efesios",
+        "dificultad": "media",
+        "etiquetas": [
+            "Pablo"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué novedad sobre los gentiles dice administrar Pablo como prisionero por ellos?",
+        "opciones": [
+            "Pueden servir como huéspedes de la familia de Israel",
+            "Heredan solo después de adoptar la circuncisión",
+            "Reciben una promesa aparte para su propio pueblo",
+            "Son coherederos y miembros del mismo cuerpo"
+        ],
+        "correcta": 3,
+        "referencia": "Efesios 3:1-6",
+        "complementarias": [],
+        "justificacion": "El misterio revelado incluye la participación conjunta en la promesa en Cristo por el evangelio.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-038",
+        "tema": 1738,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Filipenses",
+        "dificultad": "media",
+        "etiquetas": [
+            "Epafrodito"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Por qué pide Pablo recibir con honra al enviado de los filipenses que estuvo enfermo?",
+        "opciones": [
+            "Llevó la defensa pública de los presos de Filipos",
+            "Arriesgó la vida para suplir el servicio de ellos",
+            "Convenció a los guardias de liberar a los hermanos",
+            "Regresó con la noticia de que Pablo estaba libre"
+        ],
+        "correcta": 1,
+        "referencia": "Filipenses 2:25-30",
+        "complementarias": [],
+        "justificacion": "Pablo presenta su enfermedad casi mortal en el contexto del servicio que prestó en nombre de la comunidad.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-039",
+        "tema": 1739,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Filipenses",
+        "dificultad": "media",
+        "etiquetas": [
+            "Evodia",
+            "Síntique"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Al pedir ayuda para Evodia y Síntique, ¿qué antecedente invoca Pablo además de exhortarlas a la concordia?",
+        "opciones": [
+            "Lucharon junto a él por el evangelio",
+            "Fundaron juntas la iglesia de Tesalónica",
+            "Financiaron el viaje de Tito a Corinto",
+            "Alojaron a los presos liberados en Roma"
+        ],
+        "correcta": 0,
+        "referencia": "Filipenses 4:2-3",
+        "complementarias": [],
+        "justificacion": "Su desacuerdo presente no borra la colaboración que Pablo reconoce junto a Clemente y otros.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-040",
+        "tema": 1740,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Colosenses",
+        "dificultad": "media",
+        "etiquetas": [
+            "Onésimo"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Cómo presenta Pablo a Onésimo para que los colosenses reciban las noticias que trae con Tíquico?",
+        "opciones": [
+            "Como portavoz de los ancianos que llegan de Judea",
+            "Como encargado de juzgar las disputas de la iglesia",
+            "Como hermano fiel y amado de su propia comunidad",
+            "Como visitante de Roma que apenas conoce la ciudad"
+        ],
+        "correcta": 2,
+        "referencia": "Colosenses 4:7-9",
+        "complementarias": [],
+        "justificacion": "Al llamarlo uno de ellos, Pablo subraya pertenencia y le confía junto a Tíquico el informe.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-041",
+        "tema": 1741,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "1 Tesalonicenses",
+        "dificultad": "media",
+        "etiquetas": [
+            "Tesalónica"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué rasgo de la estancia de los misioneros desarrolla la comparación con una mujer que cuida a sus hijos?",
+        "opciones": [
+            "El cariño que los llevó a compartir su propia vida",
+            "La distancia necesaria antes de encargarles tareas",
+            "La autoridad para decidir el oficio de cada hermano",
+            "El derecho a exigirles sustento durante la visita"
+        ],
+        "correcta": 0,
+        "referencia": "1 Tesalonicenses 2:7-9",
+        "complementarias": [],
+        "justificacion": "El afecto se tradujo en entrega personal y trabajo para evitar ser una carga.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-042",
+        "tema": 1742,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "2 Tesalonicenses",
+        "dificultad": "media",
+        "etiquetas": [
+            "ejemplo"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Cómo justifica el equipo de Pablo haber trabajado día y noche por su alimento en Tesalónica?",
+        "opciones": [
+            "Había sido excluido de las mesas de los hermanos",
+            "Quería ofrecer un modelo que pudieran imitar",
+            "Creía que ningún enviado podía recibir sustento",
+            "Intentaba reunir fondos para rescatar a un preso"
+        ],
+        "correcta": 1,
+        "referencia": "2 Tesalonicenses 3:7-10",
+        "complementarias": [],
+        "justificacion": "Los autores reconocen que tenían derecho a ayuda, pero eligieron dar ejemplo de trabajo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-043",
+        "tema": 1743,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "1 Timoteo",
+        "dificultad": "media",
+        "etiquetas": [
+            "misericordia"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué pueden ver los futuros creyentes en la experiencia de Pablo como antiguo perseguidor?",
+        "opciones": [
+            "La paciencia de Cristo con un pecador",
+            "La superioridad de su antigua formación",
+            "El mérito que le ganó su celo religioso",
+            "El rango reservado a los primeros testigos"
+        ],
+        "correcta": 0,
+        "referencia": "1 Timoteo 1:12-16",
+        "complementarias": [],
+        "justificacion": "La misericordia recibida convierte su historia en ejemplo para otros que creerán.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-044",
+        "tema": 1744,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "2 Timoteo",
+        "dificultad": "media",
+        "etiquetas": [
+            "Timoteo"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué cualidad debe buscar Timoteo además de fidelidad en quienes reciban lo que oyó de Pablo?",
+        "opciones": [
+            "Capacidad para enseñarlo a otros",
+            "Autoridad para escribir otra carta",
+            "Experiencia en viajar con los doce",
+            "Habilidad para sostener a los presos"
+        ],
+        "correcta": 0,
+        "referencia": "2 Timoteo 2:1-2",
+        "complementarias": [],
+        "justificacion": "La enseñanza ha de pasar de los testigos a personas que puedan transmitirla a su vez.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-045",
+        "tema": 1745,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "2 Timoteo",
+        "dificultad": "media",
+        "etiquetas": [
+            "defensa"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué contraste establece Pablo entre quienes faltaron a su primera defensa y la acción del Señor?",
+        "opciones": [
+            "Ellos guardaron silencio y el Señor envió a un abogado",
+            "Ellos lo dejaron y el Señor lo fortaleció para proclamar",
+            "Ellos lo acusaron y el Señor ordenó que le dieran libertad",
+            "Ellos se dispersaron y el Señor los reunió para testificar"
+        ],
+        "correcta": 1,
+        "referencia": "2 Timoteo 4:16-17",
+        "complementarias": [],
+        "justificacion": "Pablo pide que no se les tome en cuenta el abandono y describe cómo pudo anunciar el mensaje.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-046",
+        "tema": 1746,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Tito",
+        "dificultad": "media",
+        "etiquetas": [
+            "Tito"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Cómo pueden practicar buenas obras los creyentes ante el viaje de Zenas y Apolos?",
+        "opciones": [
+            "Reemplazándolos al frente de una escuela en Roma",
+            "Proveyendo lo necesario para que nada les falte",
+            "Recogiendo las cartas que dejaron en cada ciudad",
+            "Escoltándolos hasta que pase el invierno en Creta"
+        ],
+        "correcta": 1,
+        "referencia": "Tito 3:12-14",
+        "complementarias": [],
+        "justificacion": "La ayuda a los viajeros ofrece una ocasión concreta de atender necesidades y producir fruto.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-047",
+        "tema": 1747,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Filemón",
+        "dificultad": "media",
+        "etiquetas": [
+            "Filemón"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Por qué Pablo devuelve a Onésimo si deseaba que siguiera ayudándolo en prisión?",
+        "opciones": [
+            "Busca que Filemón actúe libremente y con conocimiento",
+            "Necesita que Filemón viaje con él para atender a Pablo",
+            "Ha recibido una orden para despedir a sus ayudantes",
+            "Prefiere que Onésimo solicite su apoyo en otra iglesia"
+        ],
+        "correcta": 0,
+        "referencia": "Filemón 1:12-14",
+        "complementarias": [],
+        "justificacion": "Pablo evita decidir por Filemón para que su buena acción sea voluntaria.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-048",
+        "tema": 1748,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "3 Juan",
+        "dificultad": "media",
+        "etiquetas": [
+            "Gayo"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Por qué el autor considera que Gayo colabora con la verdad al atender a hermanos desconocidos?",
+        "opciones": [
+            "Comprueba el origen de cada mensaje ante los ancianos",
+            "Impide que los viajeros enseñen sin cartas de su iglesia",
+            "Da a conocer las faltas de quien desea el primer puesto",
+            "Sostiene a enviados que no reciben ayuda de los gentiles"
+        ],
+        "correcta": 3,
+        "referencia": "3 Juan 1:5-8",
+        "complementarias": [],
+        "justificacion": "La hospitalidad y el apoyo para continuar el viaje hacen partícipe a Gayo de la misión.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-049",
+        "tema": 1749,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Mateo",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "genealogía"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué efecto tiene nombrar a la madre de Salomón de modo distinto a Tamar, Rahab y Rut en la genealogía de Mateo?",
+        "opciones": [
+            "Hace de Urías un antepasado paterno de Salomón",
+            "Identifica al padre de Betsabé por su oficio militar",
+            "Sitúa el reinado de Salomón después de la deportación",
+            "Mantiene visible a Urías en la historia de David"
+        ],
+        "correcta": 3,
+        "referencia": "Mateo 1:3-6",
+        "complementarias": [
+            "2 Samuel 11:3"
+        ],
+        "justificacion": "La expresión mujer de Urías remite al vínculo que David vulneró. Samuel la identifica como Betsabé, hija de Eliam.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-050",
+        "tema": 1750,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Mateo",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "José"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Cómo cambia la fórmula genealógica al llegar a José y qué acción suya da continuidad al relato?",
+        "opciones": [
+            "Engendra a Jesús y lo presenta a los ancianos de Judá",
+            "Es hermano de Jacob y adopta el nombre del mensajero",
+            "Figura como esposo de María y pone nombre a Jesús",
+            "Figura como padre de María y recibe al niño en Belén"
+        ],
+        "correcta": 2,
+        "referencia": "Mateo 1:11-16",
+        "complementarias": [
+            "Mateo 1:24-25"
+        ],
+        "justificacion": "La serie de engendramientos cambia al mencionar a María, de quien nació Jesús. José cumple el encargo de nombrarlo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-051",
+        "tema": 1751,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Mateo",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Egipto"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Al aplicar a Jesús la frase de Oseas sobre el hijo llamado de Egipto, ¿qué correspondencia construye Mateo?",
+        "opciones": [
+            "José reemplaza al faraón que permitió salir al pueblo",
+            "Oseas describía el viaje de un rey judío a Babilonia",
+            "Jesús recorre una etapa de la historia de Israel",
+            "Herodes cumple el papel de Moisés al reunir a los niños"
+        ],
+        "correcta": 2,
+        "referencia": "Mateo 2:13-15",
+        "complementarias": [
+            "Oseas 11:1"
+        ],
+        "justificacion": "Oseas recuerda la infancia de Israel. Mateo relee esa historia colectiva a la luz del viaje de Jesús.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-052",
+        "tema": 1752,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Mateo",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Arquelao"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Cómo intervienen la noticia política y el sueño en el itinerario de José tras la muerte de Herodes?",
+        "opciones": [
+            "Teme al rey de Galilea y busca refugio en territorio judío",
+            "Recibe aviso de ir a Jerusalén y elige quedarse en Egipto",
+            "Teme al sucesor en Judea y se retira a Galilea advertido",
+            "Descubre que Arquelao gobierna Egipto y parte para Belén"
+        ],
+        "correcta": 2,
+        "referencia": "Mateo 2:19-23",
+        "complementarias": [],
+        "justificacion": "El primer destino es la tierra de Israel. El temor a Arquelao y el aviso explican la elección de Nazaret.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-053",
+        "tema": 1753,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Mateo",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Juan"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Por qué la resistencia de Juan a bautizar a Jesús resulta coherente con su predicación y cómo se resuelve?",
+        "opciones": [
+            "Reconoce a uno mayor y accede por cumplir toda justicia",
+            "Espera ver al Espíritu y accede cuando desciende la paloma",
+            "Exige primero confesión y accede al escuchar la voz celestial",
+            "Duda de su misión y accede cuando lo reconoce la multitud"
+        ],
+        "correcta": 0,
+        "referencia": "Mateo 3:13-17",
+        "complementarias": [
+            "Mateo 3:11"
+        ],
+        "justificacion": "Juan había anunciado a uno más poderoso. La explicación de Jesús precede al bautismo y a la voz del cielo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-054",
+        "tema": 1754,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Mateo",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Galilea"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué continuidad de mensaje acompaña el relevo narrativo de Juan por Jesús tras el encarcelamiento?",
+        "opciones": [
+            "Ambos convocan al desierto para bautizar en el mismo río",
+            "Ambos comienzan citando el juicio del hacha junto al árbol",
+            "El reino cercano exige arrepentimiento en ambos anuncios",
+            "Los dos reclaman el trono al instalarse en Capernaúm"
+        ],
+        "correcta": 2,
+        "referencia": "Mateo 4:12-17",
+        "complementarias": [
+            "Mateo 3:1-2"
+        ],
+        "justificacion": "El escenario pasa del desierto a Galilea, pero Mateo reproduce el mismo núcleo de proclamación.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-055",
+        "tema": 1755,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Mateo",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "seguimiento"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué diferencia hay entre la propuesta del escriba y la del discípulo a quienes responde Jesús antes de cruzar el lago?",
+        "opciones": [
+            "El primero no pone condición expresa y el otro pide tiempo",
+            "El primero pide sepultar al padre y el segundo busca techo",
+            "Ambos exigen garantías de alojamiento antes de acompañarlo",
+            "Ambos piden permiso para regresar tras acabar su trabajo"
+        ],
+        "correcta": 0,
+        "referencia": "Mateo 8:18-22",
+        "complementarias": [],
+        "justificacion": "La promesa abierta del escriba recibe una advertencia sobre alojamiento. El discípulo antepone una sepultura.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-056",
+        "tema": 1756,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Mateo",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Oseas"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué une el uso que hace Jesús de Oseas en la mesa con publicanos y en la discusión sobre el sábado?",
+        "opciones": [
+            "La obligación de ayunar explica ambas controversias",
+            "La mesa y el sábado quedan reservados a sacerdotes",
+            "La misericordia cuestiona a quienes censuran a otros",
+            "La pureza del altar determina quién puede acompañarlo"
+        ],
+        "correcta": 2,
+        "referencia": "Mateo 9:10-13",
+        "complementarias": [
+            "Mateo 12:5-7"
+        ],
+        "justificacion": "Jesús cita la preferencia por misericordia al justificar el trato con pecadores y al defender a los inocentes.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-057",
+        "tema": 1757,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Mateo",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "doce"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué cambio de papel experimentan los discípulos entre la imagen de la mies y el envío a Israel?",
+        "opciones": [
+            "Piden obreros y pasan a ejercer la misión con autoridad",
+            "Reúnen a las ovejas y delegan las curaciones en escribas",
+            "Reciben a los pastores y luego se dedican a pagar jornales",
+            "Cosechan entre gentiles y después piden obreros para Judea"
+        ],
+        "correcta": 0,
+        "referencia": "Mateo 9:36-38",
+        "complementarias": [
+            "Mateo 10:1-8"
+        ],
+        "justificacion": "La petición al dueño de la mies prepara el envío de los doce a las ovejas perdidas de Israel.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-058",
+        "tema": 1758,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Mateo",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "enviados"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué lógica vincula al que da agua a un discípulo con el que recibe a Jesús y a quien lo envió?",
+        "opciones": [
+            "El huésped concede autoridad profética al anfitrión",
+            "La identidad del enviado da sentido al acto de acogida",
+            "El anfitrión recibe la comisión de sustituir al enviado",
+            "El valor material del don fija el rango del mensajero"
+        ],
+        "correcta": 1,
+        "referencia": "Mateo 10:40-42",
+        "complementarias": [],
+        "justificacion": "Recibir a alguien por ser discípulo importa aun en un gesto mínimo. Jesús enlaza al representante con quien lo envía.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-059",
+        "tema": 1759,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Mateo",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "generación"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué pone al descubierto Jesús al yuxtaponer las críticas a la dieta de Juan y a sus propias comidas?",
+        "opciones": [
+            "La misma generación desacredita conductas opuestas",
+            "Ambos maestros recibieron la misma acusación de exceso",
+            "Los publicanos prefieren a Juan por participar en sus mesas",
+            "Los críticos aceptan a Jesús al ver que se aleja del ayuno"
+        ],
+        "correcta": 0,
+        "referencia": "Mateo 11:16-19",
+        "complementarias": [],
+        "justificacion": "A la austeridad de Juan atribuyen un demonio y a la mesa de Jesús, exceso. Ninguna conducta los satisface.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-060",
+        "tema": 1760,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Mateo",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "discípulos"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué privilegio de los discípulos contrasta con la cita de Isaías que Jesús aplica a los oyentes de parábolas?",
+        "opciones": [
+            "Comprenden porque ya enseñaban parábolas en la sinagoga",
+            "Reciben el encargo de sellar lo oído hasta el destierro",
+            "Ven y oyen lo que anhelaron profetas y justos",
+            "Presencian la visión del trono que recibió Isaías"
+        ],
+        "correcta": 2,
+        "referencia": "Mateo 13:10-17",
+        "complementarias": [
+            "Isaías 6:9-10"
+        ],
+        "justificacion": "La cita distingue oír de entender. La bienaventuranza sitúa a los discípulos ante un cumplimiento esperado.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-061",
+        "tema": 1761,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Mateo",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "parábola"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Un lector identifica a los segadores con los discípulos enviados a predicar. ¿Qué asignación de Jesús exige corregirlo en la cizaña?",
+        "opciones": [
+            "Son ángeles que actúan al final del mundo",
+            "Son justos que brillan antes de la cosecha",
+            "Son siervos que sembraron de noche con el enemigo",
+            "Son profetas enviados antes del Hijo del Hombre"
+        ],
+        "correcta": 0,
+        "referencia": "Mateo 13:36-43",
+        "complementarias": [],
+        "justificacion": "La explicación distingue al sembrador, a los hijos del reino y a los ángeles encargados de la separación final.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-062",
+        "tema": 1762,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Mateo",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Pedro"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Cómo ordena Mateo la petición de Pedro, la intervención de Jesús y la confesión de los de la barca?",
+        "opciones": [
+            "Pedro es rescatado, el grupo lo reconoce y pide caminar",
+            "El grupo lo reconoce, Pedro pide una orden y cesa el viento",
+            "Cesa el viento, Pedro pide la orden y Jesús reprende al grupo",
+            "Pedro pide una orden, es rescatado y el grupo reconoce al Hijo"
+        ],
+        "correcta": 3,
+        "referencia": "Mateo 14:28-33",
+        "complementarias": [],
+        "justificacion": "Pedro sale por la palabra de Jesús. El rescate precede a la calma y a la adoración de los que están a bordo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-063",
+        "tema": 1763,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Mateo",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Pedro"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué explica que Pedro pase de dichoso a tropiezo en dos intervenciones contiguas?",
+        "opciones": [
+            "Recibe las llaves y luego las entrega a los dirigentes del pueblo",
+            "Reconoce a Elías y luego intenta impedir su marcha al cielo",
+            "Acepta la muerte de Jesús y después rechaza su resurrección",
+            "Confiesa por revelación del Padre y objeta desde criterios humanos"
+        ],
+        "correcta": 3,
+        "referencia": "Mateo 16:16-17",
+        "complementarias": [
+            "Mateo 16:21-23"
+        ],
+        "justificacion": "La procedencia del conocimiento cambia. Jesús atribuye la confesión al Padre y la objeción al pensar humano.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-064",
+        "tema": 1764,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Mateo",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Elías"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Cómo resuelve Mateo la pregunta de los discípulos sobre el regreso de Elías tras haberlo visto en el monte?",
+        "opciones": [
+            "Concluyen que Moisés recibió en el monte la misión de Elías",
+            "Aplazan la llegada de Juan hasta después de la resurrección",
+            "Creen que la muerte de Juan impidió a Elías venir primero",
+            "Entienden que Jesús habla de Juan y enlaza dos sufrimientos"
+        ],
+        "correcta": 3,
+        "referencia": "Mateo 17:10-13",
+        "complementarias": [
+            "Mateo 11:13-15"
+        ],
+        "justificacion": "Jesús dice que ya vino y fue maltratado. Mateo identifica al Bautista y anticipa el trato al Hijo del Hombre.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-065",
+        "tema": 1765,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Marcos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Simón"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Simón y sus compañeros encuentran a Jesús donde ora. ¿Qué revela su respuesta sobre el criterio para elegir el siguiente destino?",
+        "opciones": [
+            "El consejo de Simón establece la ruta hacia Jerusalén",
+            "La falta de enfermos justifica dirigirse a otra población",
+            "La misión de predicar en otros lugares pesa más que la demanda local",
+            "La multitud reunida determina cuánto tiempo debe quedarse allí"
+        ],
+        "correcta": 2,
+        "referencia": "Marcos 1:35-39",
+        "complementarias": [],
+        "justificacion": "La noticia de que todos lo buscan recibe como respuesta una salida a las poblaciones vecinas para predicar.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-066",
+        "tema": 1766,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Marcos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Jesús"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué explican respectivamente el médico y el esposo en las respuestas de Jesús sobre la mesa y el ayuno?",
+        "opciones": [
+            "A quién llama y por qué cambia el momento de ayunar",
+            "A quién perdona y quién debe pagar por la celebración",
+            "Qué puede comerse y quién debe presidir el banquete",
+            "Cuándo sana y por qué ayunan los discípulos de Juan"
+        ],
+        "correcta": 0,
+        "referencia": "Marcos 2:15-17",
+        "complementarias": [
+            "Marcos 2:18-20"
+        ],
+        "justificacion": "La necesidad del enfermo explica la compañía de Jesús. La presencia o ausencia del novio determina la ocasión.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-067",
+        "tema": 1767,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Marcos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "doce"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué relación entre convivencia y misión muestra Marcos al narrar la designación de los doce y su salida de dos en dos?",
+        "opciones": [
+            "La salida sustituye el encargo de predicar por el de sanar",
+            "La autoridad surge del acuerdo de cada pareja al regresar",
+            "Estar con Jesús y ser enviados son fines de la misma elección",
+            "Ser enviados es la condición previa para poder acompañarlo"
+        ],
+        "correcta": 2,
+        "referencia": "Marcos 3:13-15",
+        "complementarias": [
+            "Marcos 6:7-13"
+        ],
+        "justificacion": "Marcos anticipa predicación y autoridad al formar el grupo. El posterior envío desarrolla esas funciones.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-068",
+        "tema": 1768,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Marcos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "parábolas"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué dato impide equiparar la cercanía de los discípulos a Jesús con una comprensión inmediata de sus parábolas?",
+        "opciones": [
+            "Solo la multitud escucha completa la historia del sembrador",
+            "Reciben explicación privada tras mostrar incomprensión",
+            "Conocen el significado pero se niegan a explicarlo al grupo",
+            "Deben esperar a la resurrección para preguntar en privado"
+        ],
+        "correcta": 1,
+        "referencia": "Marcos 4:10-13",
+        "complementarias": [
+            "Marcos 4:33-34"
+        ],
+        "justificacion": "Recibir el misterio del reino coexiste con la pregunta de Jesús sobre su dificultad para entender al sembrador.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-069",
+        "tema": 1769,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Marcos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "mujer"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué aporta la noticia de doce años de flujo a la lectura del gesto de la mujer que toca el manto de Jesús?",
+        "opciones": [
+            "Una prohibición de recibir atención de cualquier médico",
+            "Un voto de abstinencia prescrito al agotarse sus recursos",
+            "Una condena legal por una falta moral cometida antes de enfermar",
+            "Una condición prolongada de impureza ritual además del dolor"
+        ],
+        "correcta": 3,
+        "referencia": "Marcos 5:25-34",
+        "complementarias": [
+            "Levítico 15:25"
+        ],
+        "justificacion": "Levítico regula el flujo prolongado como impureza. Marcos destaca su sufrimiento y la fe que Jesús reconoce.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-070",
+        "tema": 1770,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Marcos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Herodes"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué función cumple el relato de la ejecución de Juan después de oír las opiniones sobre Jesús?",
+        "opciones": [
+            "Identifica al profeta que predijo el nacimiento de Juan",
+            "Confirma la opinión de que Jesús era Elías vuelto a la vida",
+            "Describe lo que Herodes ordenará cuando Jesús sea arrestado",
+            "Explica por qué Herodes habla de alguien a quien decapitó"
+        ],
+        "correcta": 3,
+        "referencia": "Marcos 6:14-16",
+        "complementarias": [
+            "Marcos 6:26-29"
+        ],
+        "justificacion": "La narración vuelve atrás para explicar la referencia del gobernante a la muerte de Juan y su temor al retorno.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-071",
+        "tema": 1771,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Marcos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Decápolis"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué detalle del elogio de la gente en Decápolis permite relacionarlo con las señales de esperanza de Isaías?",
+        "opciones": [
+            "Los discípulos ven brotar agua en terreno seco",
+            "El sordo oye y quien no hablaba bien puede hablar",
+            "Los cautivos vuelven del destierro por una calzada",
+            "Los ciegos guían a quienes antes caminaban con dificultad"
+        ],
+        "correcta": 1,
+        "referencia": "Marcos 7:31-37",
+        "complementarias": [
+            "Isaías 35:4-6"
+        ],
+        "justificacion": "El eco se concentra en el oído y la lengua. La gente amplía a una declaración general lo visto en una persona.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-072",
+        "tema": 1772,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Marcos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Betsaida"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué lectura literaria permite la secuencia entre la reprensión a los discípulos y la curación del ciego en dos etapas?",
+        "opciones": [
+            "La visión parcial ofrece una imagen de comprensión incompleta",
+            "La falta de pan explica por qué el hombre distingue árboles",
+            "La primera curación demuestra que la gente ya reconoce al Mesías",
+            "El ciego es identificado con el discípulo que olvidó el pan"
+        ],
+        "correcta": 0,
+        "referencia": "Marcos 8:17-21",
+        "complementarias": [
+            "Marcos 8:22-26"
+        ],
+        "justificacion": "Jesús pregunta si tienen ojos sin ver. La escena siguiente distingue empezar a ver de percibir con claridad.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-073",
+        "tema": 1773,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Marcos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "discípulos"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué secuencia de respuestas a los anuncios de sufrimiento presenta Marcos durante el camino?",
+        "opciones": [
+            "Reproche de Juan, debate por el tributo, petición de puestos",
+            "Disputa por grandeza, petición de señales, reproche de Juan",
+            "Reproche de Pedro, disputa por grandeza, petición de puestos",
+            "Petición de puestos, reproche de Pedro, debate por el ayuno"
+        ],
+        "correcta": 2,
+        "referencia": "Marcos 8:29-33",
+        "complementarias": [
+            "Marcos 9:31-34",
+            "Marcos 10:32-37"
+        ],
+        "justificacion": "La resistencia al sufrimiento reaparece como preocupación por el rango cuando Jesús avanza hacia Jerusalén.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-074",
+        "tema": 1774,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Marcos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Juan"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué criterio de Juan cuestiona Jesús cuando le informan que alguien expulsa demonios en su nombre?",
+        "opciones": [
+            "Usar la pertenencia al grupo como prueba decisiva de lealtad",
+            "Preferir el testimonio de los familiares al del beneficiado",
+            "Aceptar cualquier obra aunque se practique contra Jesús",
+            "Exigir que toda liberación ocurra lejos de la multitud"
+        ],
+        "correcta": 0,
+        "referencia": "Marcos 9:38-41",
+        "complementarias": [],
+        "justificacion": "Juan objeta que el hombre no los sigue. Jesús centra la atención en la obra hecha en su nombre.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-075",
+        "tema": 1775,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Marcos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Zebedeo"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué ironía produce leer la aspiración de Jacobo y Juan a la luz de los puestos a derecha e izquierda en el Calvario?",
+        "opciones": [
+            "Los dos discípulos actúan como jueces de los condenados",
+            "Los lugares deseados en gloria evocan a dos crucificados",
+            "Los hermanos reciben los lugares al llegar ante Pilato",
+            "Los puestos pedidos son concedidos a José y a Nicodemo"
+        ],
+        "correcta": 1,
+        "referencia": "Marcos 10:35-40",
+        "complementarias": [
+            "Marcos 15:25-27"
+        ],
+        "justificacion": "El lenguaje espacial se repite con dos ladrones junto a Jesús y da otra dimensión a la pregunta sobre la copa.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-076",
+        "tema": 1776,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Marcos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Bartimeo"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Jesús pregunta qué quieren que haga por ellos. ¿Qué contraste ofrecen los hijos de Zebedeo y Bartimeo?",
+        "opciones": [
+            "Los dos buscan rango y el ciego busca ver y sigue a Jesús",
+            "Los dos buscan perdón y el ciego quiere un asiento de honor",
+            "Los dos buscan salud y el ciego pide limosna para viajar",
+            "Los dos piden autoridad y el ciego pide volver a su casa"
+        ],
+        "correcta": 0,
+        "referencia": "Marcos 10:35-37",
+        "complementarias": [
+            "Marcos 10:49-52"
+        ],
+        "justificacion": "Una pregunta casi igual hace visibles dos deseos. El que recupera la vista acompaña a Jesús por el camino.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-077",
+        "tema": 1777,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Marcos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Pedro",
+            "higuera"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué acción de Jesús queda entre lo que oyen los discípulos junto a la higuera y lo que Pedro observa al día siguiente?",
+        "opciones": [
+            "La respuesta a los delegados acerca del tributo",
+            "La denuncia del uso que se hace del templo",
+            "La entrada en Jerusalén sobre un pollino",
+            "La discusión con los saduceos sobre la resurrección"
+        ],
+        "correcta": 1,
+        "referencia": "Marcos 11:12-21",
+        "complementarias": [],
+        "justificacion": "Marcos intercala la intervención en el templo entre la búsqueda de fruto y el hallazgo del árbol seco.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-078",
+        "tema": 1778,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Gabriel"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué diferencia entre las preguntas de Zacarías y María explicita Gabriel, más allá de lo que podamos suponer sobre sus motivos?",
+        "opciones": [
+            "Atribuye incredulidad a Zacarías y explica a María cómo ocurrirá",
+            "Elogia la prudencia de Zacarías y corrige la impaciencia de María",
+            "Exige a los dos una prueba de fe antes de identificar al niño",
+            "Considera incrédulos a ambos y les impone señales de silencio"
+        ],
+        "correcta": 0,
+        "referencia": "Lucas 1:13-20",
+        "complementarias": [
+            "Lucas 1:34-38"
+        ],
+        "justificacion": "Gabriel explica por qué Zacarías quedará mudo. A María le habla de la acción del Espíritu y del caso de Elisabet.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-079",
+        "tema": 1779,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Juan"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Cómo caracteriza Gabriel la relación del hijo de Zacarías con Elías al retomar la promesa de Malaquías?",
+        "opciones": [
+            "Su ascendencia sacerdotal se remonta a los hijos de Elías",
+            "Su misión preparatoria participa del espíritu y poder de Elías",
+            "Repetirá la sequía de Elías como señal para los padres",
+            "Ocupará el puesto que Eliseo dejó en la casa del profeta"
+        ],
+        "correcta": 1,
+        "referencia": "Lucas 1:15-17",
+        "complementarias": [
+            "Malaquías 4:5-6"
+        ],
+        "justificacion": "El nexo es la misión de volver corazones y preparar al pueblo. Gabriel usa el lenguaje de espíritu y poder.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-080",
+        "tema": 1780,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Elisabet"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué contraste se crea en casa de Zacarías cuando Elisabet declara dichosa a su visitante?",
+        "opciones": [
+            "Anuncia que María guardará silencio como señal para Zacarías",
+            "Celebra la experiencia sacerdotal que Zacarías perdió por callar",
+            "Interpreta la visita como prueba de que Zacarías ya puede hablar",
+            "Celebra en María la confianza que Gabriel echó en falta en Zacarías"
+        ],
+        "correcta": 3,
+        "referencia": "Lucas 1:41-45",
+        "complementarias": [
+            "Lucas 1:20"
+        ],
+        "justificacion": "La bendición recae sobre quien creyó en el cumplimiento. La mudez de Zacarías fue vinculada a no creer.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-081",
+        "tema": 1781,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Ana",
+            "María"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué rasgo de la acción de Dios articula los cánticos de Ana y María más allá de sus propias maternidades?",
+        "opciones": [
+            "Concede el sacerdocio hereditario a los hijos de las cantoras",
+            "Traslada el arca desde la casa de los pobres hasta Sion",
+            "Reúne a las tribus dispersas para designar un nuevo juez",
+            "Invierte la suerte de poderosos, hambrientos y humildes"
+        ],
+        "correcta": 3,
+        "referencia": "Lucas 1:46-55",
+        "complementarias": [
+            "1 Samuel 2:1-8"
+        ],
+        "justificacion": "Ambas mujeres pasan del gozo personal a describir cambios de poder y sustento que atribuyen al Señor.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-082",
+        "tema": 1782,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Zacarías"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Por qué no debe atribuirse a Juan todo lo que Zacarías celebra al recuperar la voz?",
+        "opciones": [
+            "Reserva la preparación del camino al descendiente de David",
+            "Hace de Juan el rey y de David el último mensajero que lo anuncia",
+            "Distingue dos hijos de Elisabet con oficios complementarios",
+            "Distingue la salvación en casa de David del profeta que va delante"
+        ],
+        "correcta": 3,
+        "referencia": "Lucas 1:68-79",
+        "complementarias": [],
+        "justificacion": "El cántico menciona primero la casa de David. Al dirigirse al niño le asigna la tarea de preparar caminos.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-083",
+        "tema": 1783,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "familia"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué inferencia sobre los recursos de la familia de Jesús admite la ofrenda narrada por Lucas al compararla con Levítico?",
+        "opciones": [
+            "Pagaron el rescate del primogénito con dos aves en vez de plata",
+            "Recibieron el trato exclusivo de las familias sacerdotales",
+            "Escogieron la alternativa prevista si no alcanzaba para cordero",
+            "Presentaron el sacrificio adicional que se exigía a los ricos"
+        ],
+        "correcta": 2,
+        "referencia": "Lucas 2:22-24",
+        "complementarias": [
+            "Levítico 12:6-8"
+        ],
+        "justificacion": "La ley de purificación permite dos aves a quien carece de medios para el cordero. Lucas no indica ingresos exactos.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-084",
+        "tema": 1784,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Simeón",
+            "Ana"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Cómo se complementan Simeón y Ana en los destinatarios de su testimonio en el templo?",
+        "opciones": [
+            "Ambos reservan lo dicho al niño hasta su presentación como adulto",
+            "Él instruye a los sacerdotes y ella se dirige solo al padre",
+            "Él se dirige también a María y ella habla a quienes esperan redención",
+            "Ambos anuncian la señal a los pastores que habían ido a Belén"
+        ],
+        "correcta": 2,
+        "referencia": "Lucas 2:25-38",
+        "complementarias": [],
+        "justificacion": "La palabra sobre la espada se dirige a María. Ana amplía el testimonio entre quienes esperan en Jerusalén.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-085",
+        "tema": 1785,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Juan"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué rasgo de los consejos de Juan a soldados y recaudadores concreta la exigencia de frutos de arrepentimiento?",
+        "opciones": [
+            "Entregar las armas y los registros de cobro al pueblo",
+            "Cambiar de oficio antes de aceptar el bautismo de Juan",
+            "Aportar al templo una porción fija de cada ingreso",
+            "Limitar abusos relacionados con los medios de cada oficio"
+        ],
+        "correcta": 3,
+        "referencia": "Lucas 3:10-14",
+        "complementarias": [
+            "Lucas 3:8"
+        ],
+        "justificacion": "Cobrar de más, extorsionar y acusar falsamente son abusos distintos que dan concreción a la exhortación general.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-086",
+        "tema": 1786,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "filiación"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué une la voz del bautismo, el final de la genealogía y el reto del tentador en Lucas?",
+        "opciones": [
+            "La identidad de Juan como último heredero de los sacerdotes",
+            "La descendencia de Leví confirmada por la primera tentación",
+            "El origen davídico que el tentador exige acreditar en el desierto",
+            "La filiación divina declarada, evocada con Adán y puesta a prueba"
+        ],
+        "correcta": 3,
+        "referencia": "Lucas 3:21-23",
+        "complementarias": [
+            "Lucas 3:38",
+            "Lucas 4:1-3"
+        ],
+        "justificacion": "La voz llama Hijo a Jesús, la genealogía llega a Adán y a Dios, y el tentador desafía al Hijo a convertir piedra en pan.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-087",
+        "tema": 1787,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Nazaret"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué tienen en común los beneficiarios elegidos en los ejemplos de Elías y Eliseo que irritan a los vecinos de Jesús?",
+        "opciones": [
+            "Actúan como portavoces de los reyes que persiguen a los profetas",
+            "Rechazan primero al profeta para luego nombrarlo jefe de familia",
+            "Reciben ayuda fuera de Israel pese a haber necesidades en Israel",
+            "Regresan a Samaria con ofrendas para los hijos de los profetas"
+        ],
+        "correcta": 2,
+        "referencia": "Lucas 4:24-28",
+        "complementarias": [
+            "1 Reyes 17:8-10",
+            "2 Reyes 5:14"
+        ],
+        "justificacion": "La viuda de Sarepta y Naamán de Siria cuestionan que la cercanía al profeta garantice preferencia.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-088",
+        "tema": 1788,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Simón"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué movimiento semejante se observa en Simón tras la pesca y en Isaías ante la visión del Señor?",
+        "opciones": [
+            "Purificación de los labios antes de emprender un viaje",
+            "Reconocimiento de indignidad seguido de una misión",
+            "Abandono del oficio para servir en el mismo santuario",
+            "Petición de señales antes de aceptar la vocación"
+        ],
+        "correcta": 1,
+        "referencia": "Lucas 5:8-11",
+        "complementarias": [
+            "Isaías 6:5-8"
+        ],
+        "justificacion": "Simón reconoce su pecado e Isaías sus labios impuros. En escenas distintas ambos reciben una tarea.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-089",
+        "tema": 1789,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "discípulos"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Cómo distingue Lucas a los presentes y a los destinatarios inmediatos al iniciar Jesús las bienaventuranzas?",
+        "opciones": [
+            "Hay discípulos y enfermos pero Jesús mira a los escribas",
+            "El grupo abandona el llano y solo los apóstoles oyen a Jesús",
+            "Solo quedan los doce y Jesús se dirige primero a Pedro",
+            "Hay una multitud amplia y Jesús mira hacia sus discípulos"
+        ],
+        "correcta": 3,
+        "referencia": "Lucas 6:13-20",
+        "complementarias": [],
+        "justificacion": "Lucas distingue a los doce, los numerosos discípulos y el pueblo de varias regiones antes de precisar la mirada.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-090",
+        "tema": 1790,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "centurión"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿En qué divergen los argumentos de las dos delegaciones que hablan a Jesús en nombre del centurión?",
+        "opciones": [
+            "Los ancianos piden una orden y los amigos exigen una visita",
+            "Los ancianos alegan méritos y los amigos transmiten indignidad",
+            "Los ancianos afirman su fe y los amigos niegan que crea",
+            "Los ancianos invocan su rango y los amigos el pago ofrecido"
+        ],
+        "correcta": 1,
+        "referencia": "Lucas 7:2-9",
+        "complementarias": [],
+        "justificacion": "Los ancianos destacan amor al pueblo y una sinagoga. Por sus amigos el oficial expresa que no se considera digno.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-091",
+        "tema": 1791,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Naín"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué detalle narrativo refuerza la asociación de Jesús con un profeta como Elías tras la muerte del hijo de una viuda?",
+        "opciones": [
+            "En ambos relatos el hijo vivo es entregado a su madre",
+            "En ambos el profeta se tiende tres veces sobre el niño",
+            "En ambos la viuda acusa al visitante de recordar su pecado",
+            "En ambos la comitiva se detiene a la puerta de la ciudad"
+        ],
+        "correcta": 0,
+        "referencia": "Lucas 7:11-17",
+        "complementarias": [
+            "1 Reyes 17:17-24"
+        ],
+        "justificacion": "La entrega a la madre cierra ambas intervenciones. Lucas registra que la multitud reconoce a un gran profeta.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-092",
+        "tema": 1792,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "testigos"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué dos mujeres identificadas en la actividad itinerante reaparecen por nombre entre las portadoras del anuncio a los apóstoles?",
+        "opciones": [
+            "Susana y María Magdalena",
+            "María Magdalena y Juana",
+            "María de Jacobo y Susana",
+            "Juana y María de Jacobo"
+        ],
+        "correcta": 1,
+        "referencia": "Lucas 8:1-3",
+        "complementarias": [
+            "Lucas 23:49",
+            "Lucas 24:9-10"
+        ],
+        "justificacion": "Susana figura en la primera lista y María de Jacobo en la última. Juana y Magdalena aparecen en las dos.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-093",
+        "tema": 1793,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "monte"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué contenido de la conversación de Moisés y Elías permite interpretar la gloria en relación con el itinerario de Jesús?",
+        "opciones": [
+            "La construcción de las tiendas que Pedro sugiere",
+            "El regreso a Galilea para proclamar el reino",
+            "El poder conferido a los doce sobre los espíritus",
+            "La partida que iba a cumplir en Jerusalén"
+        ],
+        "correcta": 3,
+        "referencia": "Lucas 9:28-36",
+        "complementarias": [],
+        "justificacion": "Lucas identifica el tema de la conversación antes de la intervención de Pedro y sitúa su cumplimiento en Jerusalén.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-094",
+        "tema": 1794,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "enviados"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué corrección introduce Jesús en el informe gozoso de los enviados sin negar la autoridad que han recibido?",
+        "opciones": [
+            "Atribuye el éxito a que conocían el nombre de cada espíritu",
+            "Revoca su autoridad y reserva el anuncio a los primeros doce",
+            "Desplaza el gozo del dominio espiritual a sus nombres en el cielo",
+            "Reemplaza su alegría por la obligación de volver a las aldeas"
+        ],
+        "correcta": 2,
+        "referencia": "Lucas 10:17-20",
+        "complementarias": [],
+        "justificacion": "Tras reconocer autoridad sobre el enemigo, Jesús orienta la alegría a la pertenencia que expresa la inscripción celestial.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-095",
+        "tema": 1795,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "sábado"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué hace eficaz la comparación de Jesús entre la mujer y los animales que sus adversarios atienden en sábado?",
+        "opciones": [
+            "Contrasta desatar para dar agua con liberar a una hija de Abraham",
+            "Equipara el costo de curarla con el de comprar un animal herido",
+            "Exige que el principal repare primero un daño hecho al ganado",
+            "Distingue una emergencia mortal de una dolencia de pocos días"
+        ],
+        "correcta": 0,
+        "referencia": "Lucas 13:10-17",
+        "complementarias": [],
+        "justificacion": "El lenguaje de atar y soltar enlaza un cuidado habitual con la liberación de una mujer ligada durante dieciocho años.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-096",
+        "tema": 1796,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "hermano mayor"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué cambia el padre al responder a la expresión del hijo mayor sobre ese hijo tuyo que volvió?",
+        "opciones": [
+            "Acepta que el menor solo sea contado entre los jornaleros",
+            "Revoca el derecho del mayor a lo que queda en la casa",
+            "Restituye el vínculo entre ambos al llamarlo hermano suyo",
+            "Confirma la acusación sobre cómo se gastó la herencia"
+        ],
+        "correcta": 2,
+        "referencia": "Lucas 15:25-32",
+        "complementarias": [],
+        "justificacion": "El padre asegura al mayor que lo suyo le pertenece y presenta la fiesta como respuesta al regreso de su hermano.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-097",
+        "tema": 1797,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Zaqueo"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué matiz aporta Zaqueo a la pregunta sobre quién puede salvarse tras la tristeza del dirigente rico?",
+        "opciones": [
+            "Un rico responde con generosidad y Jesús anuncia salvación en su casa",
+            "El cobrador entrega el total de sus bienes según la misma orden",
+            "El dirigente vuelve a buscar a Jesús en casa del recaudador",
+            "Zaqueo recupera todo al demostrar que su oficio lo hacía pobre"
+        ],
+        "correcta": 0,
+        "referencia": "Lucas 18:22-27",
+        "complementarias": [
+            "Lucas 19:1-10"
+        ],
+        "justificacion": "La dificultad para el rico y la posibilidad para Dios preceden al encuentro con un rico dispuesto a reparar daños.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-098",
+        "tema": 1798,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Juan",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Bautista"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué contraste literario se da entre las respuestas de Juan sobre sí mismo y el efecto de su testimonio acerca de Jesús?",
+        "opciones": [
+            "Reclama ser el profeta y remite a sus discípulos al sacerdocio",
+            "Niega ser testigo y dos de sus discípulos vuelven a Jerusalén",
+            "Se describe como voz y dos de sus discípulos siguen al señalado",
+            "Se presenta como esposo y envía a buscar al amigo del esposo"
+        ],
+        "correcta": 2,
+        "referencia": "Juan 1:19-23",
+        "complementarias": [
+            "Juan 1:35-37"
+        ],
+        "justificacion": "Juan rechaza atribuirse los títulos sugeridos. Al señalar al Cordero orienta hacia otro el seguimiento.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-099",
+        "tema": 1799,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Juan",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Natanael"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Cómo amplía Jesús la confesión de Natanael al evocar lo que vio Jacob en sueños?",
+        "opciones": [
+            "Natanael toma el nombre de Israel al despertar de su sueño",
+            "Los ángeles ascienden y descienden sobre el Hijo del Hombre",
+            "La higuera se convierte en el lugar definitivo del santuario",
+            "Los ángeles anuncian al rey de Israel la herencia de Jacob"
+        ],
+        "correcta": 1,
+        "referencia": "Juan 1:45-51",
+        "complementarias": [
+            "Génesis 28:12"
+        ],
+        "justificacion": "La promesa supera el conocimiento de la higuera y sitúa en el Hijo del Hombre el movimiento angélico de la visión.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-100",
+        "tema": 1800,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Juan",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Caná"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué distribución del conocimiento entre los participantes de Caná establece el narrador?",
+        "opciones": [
+            "El encargado conoce la señal y el novio explica su significado",
+            "Los sirvientes conocen el origen del vino y el encargado lo ignora",
+            "Solo el novio y los discípulos saben de dónde se sacó el agua",
+            "Los invitados identifican la señal antes que quienes sirvieron"
+        ],
+        "correcta": 1,
+        "referencia": "Juan 2:5-11",
+        "complementarias": [],
+        "justificacion": "El encargado valora la calidad y habla al esposo. Los servidores saben la procedencia y los discípulos creen.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-101",
+        "tema": 1801,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Juan",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Nicodemo"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué ironía crea el título que Jesús devuelve a Nicodemo después de que este lo saludara como maestro venido de Dios?",
+        "opciones": [
+            "Un maestro que niega las señales exige volver al vientre materno",
+            "Un maestro de Galilea se dispone a examinar al nuevo sumo sacerdote",
+            "Un maestro pagano reconoce lo que los discípulos ya entendían",
+            "Un maestro de Israel necesita aprender del nacimiento por el Espíritu"
+        ],
+        "correcta": 3,
+        "referencia": "Juan 3:3-10",
+        "complementarias": [],
+        "justificacion": "El reconocimiento inicial basado en señales da paso a la pregunta de cómo un maestro de Israel no entiende estas cosas.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-102",
+        "tema": 1802,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Juan",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Juan"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Ante las noticias de que la gente va a Jesús, ¿qué función cumple la imagen del amigo del esposo en la respuesta de Juan?",
+        "opciones": [
+            "Convierte la aparente pérdida de seguidores en motivo de gozo",
+            "Anuncia que el bautismo de Juan crecerá al retirarse el novio",
+            "Justifica que dos esposos se disputen el mismo grupo de oyentes",
+            "Presenta al amigo como sucesor del esposo al terminar la fiesta"
+        ],
+        "correcta": 0,
+        "referencia": "Juan 3:25-30",
+        "complementarias": [],
+        "justificacion": "Al amigo le alegra oír al esposo. Juan interpreta el crecimiento de Jesús desde el papel que le ha sido dado.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-103",
+        "tema": 1803,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Juan",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "samaritana"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué inversión de papeles introduce Jesús al responder a la sorpresa de la mujer por su petición de agua?",
+        "opciones": [
+            "La mujer que pide agua descubre que debe dar comida al viajero",
+            "El que pide de beber se presenta como quien puede darle agua viva",
+            "La mujer que posee el pozo termina cediendo su propiedad a Jesús",
+            "El desconocido que no tiene recipiente ofrece restaurar el pozo"
+        ],
+        "correcta": 1,
+        "referencia": "Juan 4:7-15",
+        "complementarias": [],
+        "justificacion": "Jesús dice que si ella conociera el don de Dios y al interlocutor sería ella quien le pediría a él.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-104",
+        "tema": 1804,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Juan",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "testimonio"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué relación establece el relato entre la pregunta pública de la mujer sobre el Cristo y la confesión final de sus vecinos?",
+        "opciones": [
+            "Una confesión del pueblo hace que ella vuelva a preguntar al viajero",
+            "Una certeza impuesta por ella impide que el pueblo escuche a Jesús",
+            "Una disputa sobre el monte acaba con la adhesión de todos a Jerusalén",
+            "La invitación acaba en reconocer al Salvador del mundo"
+        ],
+        "correcta": 3,
+        "referencia": "Juan 4:28-30",
+        "complementarias": [
+            "Juan 4:39-42"
+        ],
+        "justificacion": "La pregunta moviliza a la ciudad. Tras oírlo los samaritanos expresan una conclusión de alcance universal.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-105",
+        "tema": 1805,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Juan",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "testigos"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Cómo distingue Jesús el testimonio de Juan del que considera mayor en su defensa?",
+        "opciones": [
+            "Juan fue acusado y Moisés asume su defensa ante los oyentes",
+            "Juan fue juez y la multitud confirma el fallo que pronunció",
+            "Juan fue escriba y el testimonio mayor es su relato del bautismo",
+            "Juan fue lámpara y las obras acreditan el envío del Padre"
+        ],
+        "correcta": 3,
+        "referencia": "Juan 5:31-38",
+        "complementarias": [],
+        "justificacion": "Jesús reconoce el testimonio humano de Juan y apela a las obras que el Padre le dio para realizar.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-106",
+        "tema": 1806,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Juan",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Moisés"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué inversión de expectativas contiene la apelación de Jesús a Moisés al final de su defensa?",
+        "opciones": [
+            "El profeta sustituirá al Padre como origen de las obras de Jesús",
+            "Aquel en quien esperan será su acusador porque escribió de Jesús",
+            "El legislador los absolverá por investigar tanto las Escrituras",
+            "Aquel que escribió la Ley defenderá su rechazo del testimonio"
+        ],
+        "correcta": 1,
+        "referencia": "Juan 5:39-47",
+        "complementarias": [],
+        "justificacion": "Jesús relaciona creer los escritos de Moisés con creer sus palabras y confronta la confianza de sus interlocutores.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-107",
+        "tema": 1807,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Juan",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "multitud"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué diferencia establece Jesús entre haber comido de los panes y captar la señal pese al entusiasmo por hacerlo rey?",
+        "opciones": [
+            "La proclamación como profeta demuestra que entendieron el pan de vida",
+            "La saciedad puede motivar la búsqueda sin comprender su significado",
+            "El deseo de un rey revela que ya buscaban la comida que permanece",
+            "La gente lo sigue porque presenció cómo cruzaba el mar caminando"
+        ],
+        "correcta": 1,
+        "referencia": "Juan 6:14-15",
+        "complementarias": [
+            "Juan 6:26-27"
+        ],
+        "justificacion": "Jesús se retira del intento de coronarlo y luego distingue el alimento perecedero del que permanece.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-108",
+        "tema": 1808,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Juan",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Pedro",
+            "Judas"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Cómo impide el cierre del discurso del pan que la confesión de Pedro se aplique sin reservas a todos los doce?",
+        "opciones": [
+            "Los hermanos de Jesús revelan que Judas ya dejó de seguirlo",
+            "Jesús señala a uno y el narrador identifica al futuro traidor",
+            "El grupo entero se retira después de que Pedro responde a Jesús",
+            "Pedro confiesa que solo él ha permanecido desde el principio"
+        ],
+        "correcta": 1,
+        "referencia": "Juan 6:60-71",
+        "complementarias": [],
+        "justificacion": "Pedro habla en plural sobre creer y conocer. La alusión a Judas introduce una excepción dentro del grupo escogido.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-109",
+        "tema": 1809,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Juan",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "hermanos"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué diferencia hay entre la subida que proponen los hermanos de Jesús y la que el narrador describe después?",
+        "opciones": [
+            "Le piden quedarse en Galilea y él adelanta su viaje a la fiesta",
+            "Le piden evitar Judea y él llega con ellos en procesión",
+            "Le piden acudir en secreto y él sube con los discípulos",
+            "Le piden manifestarse públicamente y él va sin publicidad"
+        ],
+        "correcta": 3,
+        "referencia": "Juan 7:3-10",
+        "complementarias": [],
+        "justificacion": "El consejo de mostrarse al mundo se enmarca en la incredulidad de sus hermanos. Jesús decide el momento y la forma.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-110",
+        "tema": 1810,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Juan",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "guardias"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué dos motivos distintos frenan la condena inmediata de Jesús al volver los guardias?",
+        "opciones": [
+            "Su manera de hablar impresiona a unos y Nicodemo invoca el proceso",
+            "El sumo sacerdote duda del cargo y los guardias piden más testigos",
+            "Un milagro convence a los guardias y Nicodemo prueba su genealogía",
+            "La multitud amenaza a los guardias y Nicodemo exige acudir a César"
+        ],
+        "correcta": 0,
+        "referencia": "Juan 7:45-52",
+        "complementarias": [],
+        "justificacion": "Los alguaciles destacan cómo habla Jesús. Nicodemo cuestiona que se juzgue sin escuchar ni averiguar lo hecho.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-111",
+        "tema": 1811,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Juan",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "hombre sanado"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué progresión puede seguirse en las palabras del hombre que nació ciego acerca de quien lo sanó?",
+        "opciones": [
+            "Hijo de David, rey de Israel, petición de otra señal",
+            "Profeta, hijo de José, rechazo de su condición de enviado",
+            "Hombre llamado Jesús, profeta, confesión de fe y adoración",
+            "Maestro de Israel, pecador, defensor de la tradición"
+        ],
+        "correcta": 2,
+        "referencia": "Juan 9:11-17",
+        "complementarias": [
+            "Juan 9:35-38"
+        ],
+        "justificacion": "Los interrogatorios muestran comprensión creciente. El encuentro posterior a la expulsión culmina en fe.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-112",
+        "tema": 1812,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Juan",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "pastor"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué rasgo de la interpretación de las palabras de Caifás recuerda la promesa del pastor sobre otras ovejas?",
+        "opciones": [
+            "La muerte del pastor entrega el rebaño al cuidado del asalariado",
+            "El pastor limita su entrega al grupo reunido dentro del primer redil",
+            "La muerte de uno se vincula con reunir a quienes están dispersos",
+            "El sumo sacerdote reúne las ovejas al abrir el recinto del templo"
+        ],
+        "correcta": 2,
+        "referencia": "Juan 10:11-18",
+        "complementarias": [
+            "Juan 11:49-52"
+        ],
+        "justificacion": "Dar la vida y reunir en uno aparecen en el discurso del pastor y en la explicación del narrador sobre la muerte.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-113",
+        "tema": 1813,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Juan",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Lázaro"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué hace insuficiente leer la demora de Jesús como indiferencia hacia la familia de Lázaro?",
+        "opciones": [
+            "Juan afirma su amor y Jesús relaciona su ausencia con la fe del grupo",
+            "Marta había pedido expresamente que tardara en regresar a Judea",
+            "Los discípulos le ocultan el mensaje por temor a la gente de Judea",
+            "Jesús no recibe la noticia hasta que los discípulos llegan a Betania"
+        ],
+        "correcta": 0,
+        "referencia": "Juan 11:4-6",
+        "complementarias": [
+            "Juan 11:14-15"
+        ],
+        "justificacion": "El narrador afirma el amor antes de mencionar los dos días. Después Jesús explica la demora a sus discípulos.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-114",
+        "tema": 1814,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Juan",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Judas"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué sabe el lector sobre Judas que complica la suposición de los discípulos de que va a socorrer a los pobres?",
+        "opciones": [
+            "El narrador ya lo acusó de sustraer de la bolsa común",
+            "El grupo había acordado dar todas las monedas a María",
+            "Los discípulos sabían que ya había vendido el perfume",
+            "Jesús le había retirado la bolsa en la cena de Betania"
+        ],
+        "correcta": 0,
+        "referencia": "Juan 12:1-8",
+        "complementarias": [
+            "Juan 13:27-29"
+        ],
+        "justificacion": "Tener la bolsa explica la suposición de los demás. El comentario previo sobre el robo orienta de otro modo al lector.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-115",
+        "tema": 1815,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Juan",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Pedro"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué dimensiones del lavamiento muestra la diferencia entre la respuesta a Pedro y la explicación final al grupo?",
+        "opciones": [
+            "Participar con Jesús e imitar su servicio mutuo",
+            "Ser reconocido como jefe y enseñar la purificación del templo",
+            "Entrar en el sacerdocio y excluir a quien no conoce la Ley",
+            "Recibir un cargo individual y transmitirlo al siguiente sucesor"
+        ],
+        "correcta": 0,
+        "referencia": "Juan 13:6-15",
+        "complementarias": [],
+        "justificacion": "A Pedro se le habla de tener parte con Jesús. A todos se les ofrece el ejemplo del Maestro que lava pies.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-116",
+        "tema": 1816,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Juan",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Tomás",
+            "Felipe"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Cómo se relacionan las dificultades de Tomás y Felipe en el diálogo sobre el Padre?",
+        "opciones": [
+            "Uno pide pruebas del Espíritu y otro desea conocer el día del regreso",
+            "Uno pregunta por el camino y otro pide ver al Padre que Jesús revela",
+            "Uno pregunta por la morada y otro exige acompañar a Jesús en la muerte",
+            "Uno quiere ver las heridas y otro pide saber el nombre del traidor"
+        ],
+        "correcta": 1,
+        "referencia": "Juan 14:5-11",
+        "complementarias": [],
+        "justificacion": "A Tomás Jesús se presenta como camino al Padre. A Felipe le explica lo que implica haberlo visto a él.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-117",
+        "tema": 1817,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Pedro"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué distingue la función de la cita del salmo de la condición histórica que añade Pedro al buscar sucesor a Judas?",
+        "opciones": [
+            "El salmo nombra a los candidatos y Pedro confirma su parentesco",
+            "El salmo fija la fecha inicial y Pedro reduce el plazo a la Pascua",
+            "El salmo ordena echar suertes y Pedro determina el día del sorteo",
+            "El salmo apoya el relevo y Pedro precisa la experiencia del testigo"
+        ],
+        "correcta": 3,
+        "referencia": "Hechos 1:15-22",
+        "complementarias": [
+            "Salmos 109:8"
+        ],
+        "justificacion": "El oficio puede pasar a otro según la cita. Pedro pide convivencia desde el bautismo de Juan hasta la ascensión.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-118",
+        "tema": 1818,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "David"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Por qué importa que Pedro pueda mencionar el sepulcro de David al interpretar el salmo sobre no ver corrupción?",
+        "opciones": [
+            "Distingue al profeta muerto del descendiente cuya resurrección previó",
+            "Identifica el lugar donde se había sepultado a Jesús con el de David",
+            "Atribuye a David la primera resurrección después de la de Jesús",
+            "Demuestra que los oyentes podían visitar la tumba vacía de David"
+        ],
+        "correcta": 0,
+        "referencia": "Hechos 2:25-32",
+        "complementarias": [
+            "Salmos 16:8-11"
+        ],
+        "justificacion": "El sepulcro conocido contrasta con la ausencia de corrupción. Pedro conecta la promesa dinástica con Cristo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-119",
+        "tema": 1819,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "exaltación"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Después de hablar del sepulcro, ¿qué nueva distinción hace Pedro entre David y su Señor al citar el salmo de la diestra?",
+        "opciones": [
+            "David aparece como el enemigo colocado bajo los pies del rey",
+            "David sube primero para reservar el trono a su descendiente",
+            "David enuncia la invitación sin ser quien ascendió a los cielos",
+            "David recibe el Espíritu y lo reparte entre los peregrinos"
+        ],
+        "correcta": 2,
+        "referencia": "Hechos 2:33-36",
+        "complementarias": [
+            "Salmos 110:1"
+        ],
+        "justificacion": "Pedro niega el ascenso de David y relaciona el derramamiento visible con la exaltación de Jesús.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-120",
+        "tema": 1820,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Pedro"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué doble inversión construye Pedro entre la elección de sus oyentes y la actuación de Dios tras la curación del cojo?",
+        "opciones": [
+            "Pidieron una curación y Dios les concedió la liberación de un preso",
+            "Eligen al homicida y Dios resucita al Autor de la vida que mataron",
+            "Entregaron al homicida y Dios libró a Jesús antes de ser juzgado",
+            "Absolvieron a Jesús y Dios permitió que Pilato soltara al culpable"
+        ],
+        "correcta": 1,
+        "referencia": "Hechos 3:12-16",
+        "complementarias": [],
+        "justificacion": "El contraste entre homicida y Autor de la vida se combina con el de dar muerte y resucitar.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-121",
+        "tema": 1821,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "oración"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Al aplicar el salmo segundo en oración, ¿cómo identifica la comunidad a quienes se reunieron contra el Ungido?",
+        "opciones": [
+            "Los soldados de Roma junto con los discípulos que huyeron",
+            "Anás y Caifás junto con los maestros llegados de Galilea",
+            "Los reyes de Judá junto con los sacerdotes de la deportación",
+            "Herodes y Pilato junto con gentiles y pueblos de Israel"
+        ],
+        "correcta": 3,
+        "referencia": "Hechos 4:23-28",
+        "complementarias": [
+            "Salmos 2:1-2"
+        ],
+        "justificacion": "La oración ve en una coalición concreta de gobernantes y pueblos la oposición descrita por David.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-122",
+        "tema": 1822,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Bernabé"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Por qué la venta de Bernabé no prueba que entregar todo el precio fuera una exigencia para Ananías?",
+        "opciones": [
+            "Los apóstoles exigieron solo a los matrimonios entregar todo el precio",
+            "Pedro afirma que Ananías podía decidir antes y después de vender",
+            "Pedro niega que los particulares pudieran vender sus propiedades",
+            "Bernabé pertenecía a una tribu exenta de las reglas comunitarias"
+        ],
+        "correcta": 1,
+        "referencia": "Hechos 4:36-37",
+        "complementarias": [
+            "Hechos 5:1-4"
+        ],
+        "justificacion": "El ejemplo generoso precede al engaño. Pedro sitúa la falta en mentir y recuerda que el dinero seguía a disposición de Ananías.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-123",
+        "tema": 1823,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Gamaliel"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Dónde termina la analogía de Gamaliel con Teudas y Judas y comienza la cautela teológica de su propuesta?",
+        "opciones": [
+            "Los fracasos prueban que Roma dará muerte también a los apóstoles",
+            "Los fracasos ilustran obras humanas, pero cabe luchar con Dios",
+            "Los seguidores dejaron sus bienes y el consejo debe hacer lo mismo",
+            "Ambos jefes fueron profetas y por eso conviene aceptar a sus sucesores"
+        ],
+        "correcta": 1,
+        "referencia": "Hechos 5:34-39",
+        "complementarias": [],
+        "justificacion": "La disolución de los movimientos sirve a una posibilidad. La otra es que el consejo no pueda destruir una obra de Dios.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-124",
+        "tema": 1824,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Esteban"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Frente a la acusación sobre el lugar santo, ¿qué hace Esteban al pasar del tabernáculo a Salomón y a Isaías?",
+        "opciones": [
+            "Presenta el templo como única morada donde Dios habló a los patriarcas",
+            "Niega que Dios ordenara la tienda y pide volver a altares egipcios",
+            "Atribuye la tienda a David y niega que Salomón construyera el templo",
+            "Reconoce la construcción y cuestiona que una casa contenga al Altísimo"
+        ],
+        "correcta": 3,
+        "referencia": "Hechos 6:8-14",
+        "complementarias": [
+            "Hechos 7:44-50"
+        ],
+        "justificacion": "La historia del santuario culmina con el cielo como trono y la tierra como estrado en la cita profética.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-125",
+        "tema": 1825,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "José",
+            "Moisés"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué pauta común a José y Moisés prepara la acusación de Esteban contra quienes resisten a los enviados de Dios?",
+        "opciones": [
+            "Rechazo por los suyos antes de desempeñar una función salvadora",
+            "Huida desde Egipto a Madián para proteger a la casa de Jacob",
+            "Elección como gobernantes por decisión unánime de los hermanos",
+            "Nombramiento por el faraón para dirigir la salida de los israelitas"
+        ],
+        "correcta": 0,
+        "referencia": "Hechos 7:9-14",
+        "complementarias": [
+            "Hechos 7:35-36"
+        ],
+        "justificacion": "Los patriarcas venden a José y un israelita rechaza a Moisés. Dios obra en favor del pueblo por ambos.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-126",
+        "tema": 1826,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Esteban"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué cambio de destinatario se observa al comparar la entrega del espíritu de Esteban con la última oración de Jesús en Lucas?",
+        "opciones": [
+            "Ambos se dirigen por nombre al ángel que recibe a los justos",
+            "Esteban invoca al Padre donde Jesús había invocado a Moisés",
+            "Jesús ruega al Padre y Esteban ruega directamente a sus jueces",
+            "Esteban invoca al Señor Jesús donde Jesús se dirige al Padre"
+        ],
+        "correcta": 3,
+        "referencia": "Hechos 7:58-60",
+        "complementarias": [
+            "Lucas 23:34",
+            "Lucas 23:46"
+        ],
+        "justificacion": "La entrega del espíritu y el perdón evocan el relato de Lucas, pero Esteban pide a Jesús que reciba su espíritu.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-127",
+        "tema": 1827,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Felipe"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué distinción de papeles hace Lucas entre los dispersados por la persecución y los apóstoles en el avance a Samaria?",
+        "opciones": [
+            "Los doce huyen primero y Felipe permanece custodiando Jerusalén",
+            "Juan bautiza y luego Felipe llega para imponer manos a los apóstoles",
+            "Felipe anuncia allí y Jerusalén envía a Pedro y Juan al saberlo",
+            "Pedro huye a Samaria y llama a los dispersos para elegir a Felipe"
+        ],
+        "correcta": 2,
+        "referencia": "Hechos 8:1-5",
+        "complementarias": [
+            "Hechos 8:14-17"
+        ],
+        "justificacion": "Los apóstoles permanecieron inicialmente en Jerusalén. El anuncio en Samaria precede a la visita de los dos.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-128",
+        "tema": 1828,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "etíope"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué problema de lectura resuelve Felipe a partir de la pregunta del funcionario sobre el pasaje del siervo?",
+        "opciones": [
+            "La región geográfica en que se sacrificaba el cordero",
+            "La identidad del sufriente del que habla el profeta",
+            "La lengua original en que el profeta se dirigió al rey",
+            "La fecha de la peregrinación donde debía leerse el texto"
+        ],
+        "correcta": 1,
+        "referencia": "Hechos 8:26-35",
+        "complementarias": [
+            "Isaías 53:7-8"
+        ],
+        "justificacion": "El lector duda entre el propio profeta y otra persona. Desde ese pasaje Felipe le anuncia a Jesús.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-129",
+        "tema": 1829,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Saulo"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué giro experimenta el nombre de Jesús entre la misión que Saulo trae y la que recibe según la respuesta a Ananías?",
+        "opciones": [
+            "Lo defiende ante reyes y después evita anunciarlo a los israelitas",
+            "Lo desconoce en el camino y recibe permiso para prohibir su invocación",
+            "Lo proclama en Jerusalén y recibe el mandato de ocultarlo en Damasco",
+            "Persigue a quienes lo invocan y luego lo llevará y sufrirá por él"
+        ],
+        "correcta": 3,
+        "referencia": "Hechos 9:1-5",
+        "complementarias": [
+            "Hechos 9:13-16"
+        ],
+        "justificacion": "El nombre identifica a los perseguidos y pasa a definir tanto el encargo como el costo para Saulo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-130",
+        "tema": 1830,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Bernabé"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué patrón de mediación de Bernabé se ve al comparar Jerusalén con Antioquía?",
+        "opciones": [
+            "Presenta a Marcos a los doce y lo envía después a enseñar en Tarso",
+            "Defiende a Pedro ante los apóstoles y lo acompaña a casa de Cornelio",
+            "Presenta a Saulo ante los apóstoles y luego lo invita a enseñar",
+            "Asume la defensa de Esteban y después instruye a Felipe en Samaria"
+        ],
+        "correcta": 2,
+        "referencia": "Hechos 9:26-30",
+        "complementarias": [
+            "Hechos 11:22-26"
+        ],
+        "justificacion": "El hombre que da testimonio por Saulo cuando inspira temor lo busca luego en Tarso para colaborar en Antioquía.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-131",
+        "tema": 1831,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Pedro"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué paso interpretativo da Pedro en casa de Cornelio respecto de la orden sobre los animales que vio en la visión?",
+        "opciones": [
+            "Deduce que cada pueblo debe conservar un comedor separado",
+            "Aplica a personas el no llamar impuro a lo que Dios limpió",
+            "Identifica a los cuatro portadores del lienzo con los enviados",
+            "Convierte la visión en una orden de sacrificar en casa del oficial"
+        ],
+        "correcta": 1,
+        "referencia": "Hechos 10:9-16",
+        "complementarias": [
+            "Hechos 10:27-29"
+        ],
+        "justificacion": "La explicación de Pedro en casa del gentil traslada el vocabulario de lo común e inmundo al trato humano.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-132",
+        "tema": 1832,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Espíritu"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué hecho permite a Pedro defender en Jerusalén la decisión de bautizar a los oyentes de Cesarea?",
+        "opciones": [
+            "Los enviados de Jerusalén ya habían autorizado el bautismo",
+            "Recibieron el mismo don mientras él aún hablaba",
+            "Habían recibido agua de Juan antes de la visita de Pedro",
+            "Los hermanos les impusieron las manos tras volver a Jope"
+        ],
+        "correcta": 1,
+        "referencia": "Hechos 10:44-48",
+        "complementarias": [
+            "Hechos 11:15-18"
+        ],
+        "justificacion": "La comparación con lo sucedido al principio sostiene la pregunta de Pedro sobre quién era él para impedir a Dios.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-133",
+        "tema": 1833,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Jacobo",
+            "Pedro"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué cautela impone el destino de Jacobo al interpretar el rescate de Pedro como promesa general para los perseguidos?",
+        "opciones": [
+            "El mismo relato incluye la ejecución de uno y la liberación del otro",
+            "El ángel promete liberar después a todos los presos de Herodes",
+            "El narrador atribuye la muerte de Jacobo a su falta de oración",
+            "Jacobo es liberado antes de que Herodes logre capturar a Pedro"
+        ],
+        "correcta": 0,
+        "referencia": "Hechos 12:1-11",
+        "complementarias": [],
+        "justificacion": "La proximidad de ambos hechos impide deducir que la fidelidad garantice escapar siempre de la muerte.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-134",
+        "tema": 1834,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Antioquía"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué distinción entre iniciativa y participación se aprecia al salir Bernabé y Saulo y al rendir cuentas en Antioquía?",
+        "opciones": [
+            "Los dos se apartan solos y piden reconocimiento recién al regresar",
+            "Los apóstoles de Judea envían y los de Antioquía juzgan los resultados",
+            "El Espíritu llama y envía, la iglesia encomienda y escucha el informe",
+            "La iglesia elige destinos y el Espíritu se limita a ratificar el viaje"
+        ],
+        "correcta": 2,
+        "referencia": "Hechos 13:1-4",
+        "complementarias": [
+            "Hechos 14:26-27"
+        ],
+        "justificacion": "La oración comunitaria acompaña la comisión del Espíritu. Al regresar cuentan lo que Dios hizo con ellos.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-135",
+        "tema": 1835,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "David"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué línea argumental comparte Pablo en Antioquía de Pisidia con Pedro en Pentecostés acerca de David?",
+        "opciones": [
+            "David edificó el templo como señal de que su cuerpo sería preservado",
+            "David experimentó corrupción y la promesa apunta al resucitado",
+            "David ascendió y concedió el don de lenguas a sus descendientes",
+            "David evitó la tumba al cumplir su servicio entre su generación"
+        ],
+        "correcta": 1,
+        "referencia": "Hechos 13:32-37",
+        "complementarias": [
+            "Hechos 2:29-32"
+        ],
+        "justificacion": "Pablo menciona el servicio y muerte de David. Pedro menciona su sepultura. Ambos contrastan su destino con el de Jesús.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-136",
+        "tema": 1836,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Pablo",
+            "Bernabé"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué paso dan Pablo y Bernabé al aplicar a su giro hacia los gentiles la frase sobre ser luz de las naciones?",
+        "opciones": [
+            "Entienden que su envío a los gentiles terminó al salir de Chipre",
+            "Concluyen que los gentiles deben ir a Jerusalén para recibir luz",
+            "Leen la vocación del siervo como mandato para su propia misión",
+            "Declaran que Isaías escribió solo para los habitantes de Pisidia"
+        ],
+        "correcta": 2,
+        "referencia": "Hechos 13:46-48",
+        "complementarias": [
+            "Isaías 49:6"
+        ],
+        "justificacion": "La respuesta a la oposición local se inscribe en un alcance hasta los extremos de la tierra mediante la cita.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-137",
+        "tema": 1837,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "predicación"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué punto de partida común eligen los enviados en Listra y Pablo en Atenas ante públicos con cultos distintos?",
+        "opciones": [
+            "La promesa de la tierra hecha a los padres de los israelitas",
+            "El Dios creador y dador de vida frente al culto humano",
+            "La genealogía de David como prueba de la identidad del rey",
+            "El relato del éxodo como fundamento de las fiestas anuales"
+        ],
+        "correcta": 1,
+        "referencia": "Hechos 14:11-17",
+        "complementarias": [
+            "Hechos 17:22-27"
+        ],
+        "justificacion": "En Listra aparecen lluvias y cosechas. En Atenas, vida y aliento. Ambas intervenciones apelan al Creador.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-138",
+        "tema": 1838,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "concilio"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Cómo se distinguen las aportaciones de Pedro y Jacobo al discutir la incorporación de gentiles?",
+        "opciones": [
+            "Pedro propone las abstenciones y Jacobo explica el yugo de los padres",
+            "Pedro recuerda el don recibido y Jacobo lo vincula con los profetas",
+            "Pedro presenta cartas de Siria y Jacobo relata su visita a Cornelio",
+            "Pedro apela a la tienda de David y Jacobo narra las señales de Listra"
+        ],
+        "correcta": 1,
+        "referencia": "Hechos 15:7-12",
+        "complementarias": [
+            "Hechos 15:13-19"
+        ],
+        "justificacion": "Jacobo retoma lo contado por Simón y cita el anuncio de la restauración y de las naciones que buscan al Señor.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-139",
+        "tema": 1839,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "viaje"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Cómo se pasa de la experiencia singular de Pablo a una decisión compartida en el relato del viaje a Macedonia?",
+        "opciones": [
+            "Silas interpreta una carta que Pablo recibió de los ancianos de Troas",
+            "Timoteo sueña y el grupo espera una segunda visión antes de salir",
+            "Pablo ve al macedonio y el grupo concluye que Dios los llama allí",
+            "El grupo ve al macedonio y Pablo decide quedarse en territorio de Asia"
+        ],
+        "correcta": 2,
+        "referencia": "Hechos 16:6-10",
+        "complementarias": [],
+        "justificacion": "La narración cambia al plural al describir la búsqueda de salida. La conclusión común sigue a la visión de Pablo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-140",
+        "tema": 1840,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Filipos"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué respuesta doméstica comparten Lidia y el carcelero tras escuchar el mensaje en circunstancias muy diferentes?",
+        "opciones": [
+            "Lavado de las heridas y liberación pública de los presos",
+            "Oración junto al río y apertura de una casa de comercio",
+            "Bautismo con los suyos y hospitalidad a los misioneros",
+            "Renuncia al oficio y salida con los misioneros a otra ciudad"
+        ],
+        "correcta": 2,
+        "referencia": "Hechos 16:13-15",
+        "complementarias": [
+            "Hechos 16:30-34"
+        ],
+        "justificacion": "Lidia insiste en hospedarlos y el carcelero les ofrece mesa. El bautismo alcanza en ambos relatos a sus casas.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-141",
+        "tema": 1841,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Atenas"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué consecuencia extrae Pablo del dicho de poetas sobre ser linaje de Dios ante el auditorio del Areópago?",
+        "opciones": [
+            "Es incoherente reducir la divinidad a una obra de artesanos",
+            "Es preciso determinar por votación la imagen del dios desconocido",
+            "Es posible identificar a los dioses mediante su parecido humano",
+            "Es suficiente pertenecer al linaje para quedar exento de juicio"
+        ],
+        "correcta": 0,
+        "referencia": "Hechos 17:28-31",
+        "complementarias": [],
+        "justificacion": "Pablo vuelve una frase familiar contra la representación de Dios en metal o piedra elaborada por el ingenio humano.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-142",
+        "tema": 1842,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Apolos"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué dato común a Apolos y a los discípulos hallados por Pablo en Éfeso recibe soluciones narrativas distintas?",
+        "opciones": [
+            "Su rechazo de la resurrección futura",
+            "Su relación con el bautismo de Juan",
+            "Su desconocimiento de las Escrituras",
+            "Su pertenencia a la escuela de Tiranno"
+        ],
+        "correcta": 1,
+        "referencia": "Hechos 18:24-28",
+        "complementarias": [
+            "Hechos 19:1-7"
+        ],
+        "justificacion": "Apolos recibe instrucción más precisa de Priscila y Aquila. De los otros se narra además el bautismo en nombre de Jesús.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-143",
+        "tema": 1843,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Éfeso"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué oposición construye Lucas entre los objetos llevados desde Pablo y el uso del nombre de Jesús por los hijos de Esceva?",
+        "opciones": [
+            "Pablo exige pago por sanar y los exorcistas ofrecen un servicio libre",
+            "Los exorcistas conocen a Jesús y Pablo apenas conoce su nombre",
+            "Los objetos tienen poder propio y la palabra solo vale en el templo",
+            "Dios obra por Pablo y la fórmula prestada no somete al espíritu"
+        ],
+        "correcta": 3,
+        "referencia": "Hechos 19:11-17",
+        "complementarias": [],
+        "justificacion": "El relato atribuye los milagros a Dios. El espíritu distingue a Jesús y Pablo de quienes repiten sus nombres.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-144",
+        "tema": 1844,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "ancianos"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué correspondencia hay entre la conciencia limpia de Pablo y la responsabilidad que encomienda a los ancianos de Éfeso?",
+        "opciones": [
+            "Él renunció a enseñar y ellos deben limitarse a proteger los recursos",
+            "Él anunció todo el consejo y ellos deben vigilarse y cuidar al rebaño",
+            "Él nombró un sucesor y ellos deben esperar su regreso desde Jerusalén",
+            "Él evitó la oposición y ellos deben marcharse antes de que llegue"
+        ],
+        "correcta": 1,
+        "referencia": "Hechos 20:24-28",
+        "complementarias": [],
+        "justificacion": "Pablo fundamenta su inocencia en no callar el mensaje. El cuidado futuro recae en los responsables del rebaño.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-145",
+        "tema": 1845,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Jerusalén"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Cómo distinguen los ancianos el rumor sobre Pablo de la decisión ya comunicada a los gentiles?",
+        "opciones": [
+            "El rumor afecta solo a gentiles y la carta solo a sacerdotes de Judea",
+            "Ambos tratan de impedir que Pablo entre con cuatro hombres al templo",
+            "El rumor afecta a judíos de la diáspora y la carta a los gentiles",
+            "Ambos exigen que los hijos de los gentiles reciban la circuncisión"
+        ],
+        "correcta": 2,
+        "referencia": "Hechos 21:20-25",
+        "complementarias": [],
+        "justificacion": "La propuesta de purificarse responde a una acusación sobre costumbres judías. La carta a los gentiles se mantiene.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-146",
+        "tema": 1846,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "resurrección"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué impide reducir la apelación de Pablo a la resurrección ante el consejo a una simple maniobra para dividirlo?",
+        "opciones": [
+            "Los saduceos se declaran de acuerdo y renuncian a toda acusación",
+            "Ante Félix vuelve a afirmarla y la relaciona con su conciencia",
+            "Ante Félix declara que solo la defendió para obtener protección",
+            "El tribuno decide que la cuestión carece de sentido para los judíos"
+        ],
+        "correcta": 1,
+        "referencia": "Hechos 23:6-10",
+        "complementarias": [
+            "Hechos 24:14-16"
+        ],
+        "justificacion": "La controversia divide al consejo, pero Pablo también presenta esa esperanza como motivo de conducta ante el gobernador.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-147",
+        "tema": 1847,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "vocación"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué lenguaje de Isaías ayuda a identificar la finalidad del envío de Pablo que él describe ante Agripa?",
+        "opciones": [
+            "Abrir el mar y guiar por una nube",
+            "Levantar muros y reedificar las puertas",
+            "Abrir ojos y pasar de oscuridad a luz",
+            "Reunir huesos y darles nuevo aliento"
+        ],
+        "correcta": 2,
+        "referencia": "Hechos 26:16-18",
+        "complementarias": [
+            "Isaías 42:6-7"
+        ],
+        "justificacion": "En el relato de Pablo la apertura de ojos se desarrolla como conversión del dominio de Satanás a Dios.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-148",
+        "tema": 1848,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "naufragio"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué matiz aporta el aviso de Pablo al centurión sobre los marineros a la promesa de supervivencia recibida del ángel?",
+        "opciones": [
+            "El intento de fuga prueba que la nave ya no podía perderse",
+            "La salida de los marineros cumpliría la instrucción del ángel",
+            "La promesa solo alcanzaba a pasajeros con ciudadanía romana",
+            "La confianza coexiste con medidas para que sigan a bordo"
+        ],
+        "correcta": 3,
+        "referencia": "Hechos 27:22-25",
+        "complementarias": [
+            "Hechos 27:30-32"
+        ],
+        "justificacion": "Pablo anuncia que las vidas se salvarán y advierte del peligro si los marineros escapan. Los soldados cortan las cuerdas.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-149",
+        "tema": 1849,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Malta"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué diferencia narrativa hay entre la reacción de los isleños ante Pablo y la de los habitantes de Listra?",
+        "opciones": [
+            "En Malta los sacerdotes preparan toros para ofrecerle sacrificio",
+            "En Listra el pueblo cambia de opinión al verlo sobrevivir al veneno",
+            "En Malta la atribución divina sigue a un juicio de culpabilidad",
+            "En Listra la multitud primero lo acusa de homicidio por una mordida"
+        ],
+        "correcta": 2,
+        "referencia": "Hechos 28:3-6",
+        "complementarias": [
+            "Hechos 14:11-15"
+        ],
+        "justificacion": "Los isleños pasan de homicida a dios. En Listra la curación de otro hombre desencadena la identificación con dioses.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-022-150",
+        "tema": 1850,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Roma"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué evita concluir que todos los oyentes judíos de Pablo en Roma rechazaron el mensaje al oír la cita final de Isaías?",
+        "opciones": [
+            "Isaías es citado únicamente ante el centurión que custodiaba a Pablo",
+            "Los dirigentes ya habían solicitado el bautismo antes de la exposición",
+            "Pablo afirma que toda la delegación aceptó el anuncio al llegar a Roma",
+            "Lucas menciona persuasión e incredulidad antes de la cita"
+        ],
+        "correcta": 3,
+        "referencia": "Hechos 28:23-28",
+        "complementarias": [
+            "Isaías 6:9-10"
+        ],
+        "justificacion": "El desacuerdo de los oyentes precede a la palabra sobre oír sin entender y al anuncio del envío a los gentiles.",
+        "revision": "pendiente",
+        "active": false
+    }
+]

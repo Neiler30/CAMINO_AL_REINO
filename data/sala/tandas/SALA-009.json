@@ -1,0 +1,1486 @@
+[
+    {
+        "id": "sala-009-001",
+        "tema": 551,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Josué",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Transjordania",
+            "reposo",
+            "compromiso"
+        ],
+        "disciplina": "Cronología bíblica",
+        "pregunta": "¿Qué diferencia entre dos momentos de reposo explica que los guerreros del este cruzaran el Jordán y luego pudieran volver a casa?",
+        "opciones": [
+            "Ya tenían tierra y debían esperar que sus hermanos también la tuvieran",
+            "Su lote era provisional hasta repartir las ciudades levíticas",
+            "Solo podían ocupar su territorio al terminar la campaña contra Og",
+            "El primer descanso duraba hasta la Pascua y el otro hasta el jubileo"
+        ],
+        "correcta": 0,
+        "referencia": "Josué 1:12-15",
+        "complementarias": [
+            "Josué 22:1-6",
+            "Deuteronomio 3:18-20"
+        ],
+        "justificacion": "Moisés ya les había dado posesión. Josué los despide al cumplirse para las otras tribus la condición que justificaba su servicio.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-009-002",
+        "tema": 552,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Josué",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Rahab",
+            "Pascua",
+            "espacio doméstico"
+        ],
+        "disciplina": "Comparación de relatos",
+        "pregunta": "¿Qué semejanza entre la casa de Rahab y las casas en la noche de Pascua se sostiene sin confundir el carácter de las señales?",
+        "opciones": [
+            "La protección sigue a cada persona aunque abandone el recinto",
+            "En ambos casos se marca la puerta para que entren los rescatadores",
+            "La misma señal de sangre acredita la pertenencia a las tribus",
+            "Una señal exterior identifica la casa y se exige permanecer dentro"
+        ],
+        "correcta": 3,
+        "referencia": "Josué 2:17-21",
+        "complementarias": [
+            "Josué 6:22-25",
+            "Éxodo 12:21-23"
+        ],
+        "justificacion": "En Egipto hay sangre en la entrada. En Jericó hay un cordón en la ventana. En ambos relatos importa quién permanece dentro.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-009-003",
+        "tema": 553,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Josué",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Jordán",
+            "mar",
+            "autoridad"
+        ],
+        "disciplina": "Sucesión histórica",
+        "pregunta": "Además de mostrar el poder divino, ¿qué efecto sobre el liderazgo vincula el cruce del Jordán con el paso del mar?",
+        "opciones": [
+            "Las dos travesías terminan con una elección popular de los dirigentes",
+            "El pueblo aclama a Josué en lugar de Moisés antes de cruzar el mar",
+            "La confianza en Moisés tras el mar tiene eco en el respeto a Josué",
+            "En ambos casos los sacerdotes pasan a asumir la dirección política"
+        ],
+        "correcta": 2,
+        "referencia": "Josué 3:7-8",
+        "complementarias": [
+            "Josué 4:14",
+            "Josué 4:23-24",
+            "Éxodo 14:30-31"
+        ],
+        "justificacion": "Éxodo asocia la liberación con creer a Moisés. Josué presenta la estima alcanzada ante Israel como cumplimiento de un anuncio.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-009-004",
+        "tema": 554,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Josué",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Jericó",
+            "Horeb",
+            "suelo santo"
+        ],
+        "disciplina": "Intertextualidad",
+        "pregunta": "¿Cómo cambia el foco del encuentro cerca de Jericó desde la pregunta militar de Josué hasta la orden que recuerda a Moisés en Horeb?",
+        "opciones": [
+            "De identificar a un enemigo a negociar el paso por territorio neutral",
+            "De ofrecer su ejército a exigir la rendición del jefe que lo visita",
+            "De pedir una señal a recibir el itinerario del asedio de Jericó",
+            "De averiguar el bando del visitante a reconocer un lugar santo"
+        ],
+        "correcta": 3,
+        "referencia": "Josué 5:13-15",
+        "complementarias": [
+            "Éxodo 3:1-6"
+        ],
+        "justificacion": "Josué pregunta a quién apoya la figura armada. La orden de quitarse el calzado evoca la postura de Moisés ante la zarza.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-009-005",
+        "tema": 555,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Josué",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Jericó",
+            "Hai",
+            "botín"
+        ],
+        "disciplina": "Historia del derecho",
+        "pregunta": "¿Qué error cronológico cometería quien justificara la plata tomada por Acán con las instrucciones para la campaña de Hai?",
+        "opciones": [
+            "Situaría el hallazgo de la plata después del reparto entre las tribus",
+            "Aplicaría a Jericó una autorización dada para la campaña posterior",
+            "Olvidaría que la orden para Hai se revocó antes de atacar Jericó",
+            "Supondría que el permiso para tomar ganado incluía los metales de Hai"
+        ],
+        "correcta": 1,
+        "referencia": "Josué 6:17-19",
+        "complementarias": [
+            "Josué 7:20-21",
+            "Josué 8:1-2",
+            "Josué 8:27"
+        ],
+        "justificacion": "La plata de Jericó estaba destinada al tesoro del Señor. La autorización para quedarse con el botín corresponde a Hai.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-009-006",
+        "tema": 556,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Josué",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Gabaón",
+            "diplomacia",
+            "información"
+        ],
+        "disciplina": "Análisis del discurso",
+        "pregunta": "¿Qué selección de noticias hace verosímil la distancia que alegan los gabaonitas, si se compara su discurso con lo que sabe el lector?",
+        "opciones": [
+            "Nombran solo las victorias al oeste y omiten lo ocurrido en Egipto",
+            "Hablan de la derrota de los cinco reyes como de un suceso remoto",
+            "Citan Egipto y las victorias al este, pero callan las de Jericó y Hai",
+            "Cuentan la toma de Hai sin mencionar que ya habían caído sus vecinos"
+        ],
+        "correcta": 2,
+        "referencia": "Josué 9:3-6",
+        "complementarias": [
+            "Josué 9:9-13",
+            "Josué 9:22-24"
+        ],
+        "justificacion": "El lector sabe que oyeron de Jericó y Hai. Los enviados citan hechos más antiguos, compatibles con un viaje largo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-009-007",
+        "tema": 557,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "2 Samuel",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Gabaón",
+            "Saúl",
+            "juramentos"
+        ],
+        "disciplina": "Historia política",
+        "pregunta": "Durante el hambre, ¿qué dos juramentos explican la reclamación de Gabaón y que David perdonara a Mefi-boset hijo de Jonatán?",
+        "opciones": [
+            "El de Josué a Rahab y el de Saúl a sus guerreros en Micmas",
+            "El de Saúl a Gabaón y el de David a los ancianos de Judá",
+            "El de Israel a Benjamín y el de David a los habitantes de Jabes",
+            "El de Israel a Gabaón y el de David a Jonatán"
+        ],
+        "correcta": 3,
+        "referencia": "2 Samuel 21:1-7",
+        "complementarias": [
+            "Josué 9:15-21",
+            "1 Samuel 20:14-17"
+        ],
+        "justificacion": "Saúl atacó a un pueblo protegido por un compromiso de Israel. David preservó al hijo de Jonatán por otro juramento.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-009-008",
+        "tema": 558,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Josué",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Hazor",
+            "coalición",
+            "ciudades"
+        ],
+        "disciplina": "Geografía histórica",
+        "pregunta": "¿Qué distinción sobre las ciudades del norte se pierde si se describe toda la campaña como una quema general de centros urbanos?",
+        "opciones": [
+            "Ardieron las ciudades elevadas y se conservaron las del llano",
+            "Hazor, cabeza de la coalición, fue excepción entre las ciudades altas",
+            "Solo ardieron las ciudades que no participaron en la alianza de Jabín",
+            "Hazor conservó sus defensas por ser la sede de los aliados"
+        ],
+        "correcta": 1,
+        "referencia": "Josué 11:1-5",
+        "complementarias": [
+            "Josué 11:10-14"
+        ],
+        "justificacion": "El relato distingue tomar ciudades de incendiarlas. Destaca la posición de Hazor entre los reinos y señala su quema particular.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-009-009",
+        "tema": 559,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Josué",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Caleb",
+            "Cades",
+            "cronología"
+        ],
+        "disciplina": "Cronología bíblica",
+        "pregunta": "¿Por qué los cuarenta y cinco años que recuerda Caleb no equivalen automáticamente a cuarenta y cinco años de marcha por el desierto?",
+        "opciones": [
+            "Los dos cómputos terminan al cruzar el Jordán, pero parten de Egipto",
+            "Su cuenta llega al reparto y la de Deuteronomio al cruce del Zered",
+            "Caleb cuenta desde su nacimiento y Moisés desde la salida de Egipto",
+            "Caleb suma los años de su padre a los que pasó entre los exploradores"
+        ],
+        "correcta": 1,
+        "referencia": "Josué 14:6-12",
+        "complementarias": [
+            "Deuteronomio 2:14",
+            "Números 14:29-34"
+        ],
+        "justificacion": "Caleb mide desde la promesa hasta su petición de Hebrón. Los treinta y ocho años hasta el Zered cubren un trayecto más corto.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-009-010",
+        "tema": 560,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Josué",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Finees",
+            "Peor",
+            "Acán"
+        ],
+        "disciplina": "Memoria histórica",
+        "pregunta": "Al investigar el altar junto al Jordán, ¿qué argumento construye la delegación de Finees al recordar juntos a Peor y Acán?",
+        "opciones": [
+            "Una infracción localizada podía acarrear juicio a toda la comunidad",
+            "Toda disputa sobre el culto debía resolverse por sorteo familiar",
+            "Una plaga indicaba que el altar ya había recibido sacrificios ilícitos",
+            "La tribu de Leví había perdido el derecho a intervenir fuera de Canaán"
+        ],
+        "correcta": 0,
+        "referencia": "Josué 22:13-20",
+        "complementarias": [
+            "Números 25:6-13",
+            "Josué 7:1-5"
+        ],
+        "justificacion": "Finees había intervenido en Peor. Los enviados recuerdan una mortandad y que Acán no fue el único afectado por su falta.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-009-011",
+        "tema": 561,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Jueces",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Adoni-bezec",
+            "derrota",
+            "voces"
+        ],
+        "disciplina": "Análisis del discurso",
+        "pregunta": "¿Qué distinción importa al evaluar si el trato dado a Adoni-bezec se presenta como una orden divina de aplicar la misma pena?",
+        "opciones": [
+            "El rey ve un pago por sus actos y la orden solo indica quién avanza",
+            "El narrador transcribe una ley sobre reyes y el cautivo pide aplicarla",
+            "El rey niega la relación con sus actos y Judá explica la sentencia",
+            "Judá recibe la instrucción después de escuchar la confesión del rey"
+        ],
+        "correcta": 0,
+        "referencia": "Jueces 1:4-7",
+        "complementarias": [
+            "Jueces 1:1-2"
+        ],
+        "justificacion": "La respuesta inicial señala quién subirá a combatir. Es el cautivo quien compara lo sufrido con su trato a otros reyes.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-009-012",
+        "tema": 562,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Jueces",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "pueblos vecinos",
+            "guerra",
+            "fidelidad"
+        ],
+        "disciplina": "Teología de la historia",
+        "pregunta": "Una lectura atribuye la permanencia de pueblos vecinos solo a la formación militar. ¿Qué otra finalidad explicita el narrador?",
+        "opciones": [
+            "Poner a prueba la fidelidad de Israel a los mandatos recibidos",
+            "Preparar alianzas matrimoniales entre las nuevas generaciones",
+            "Garantizar que cada tribu conservara un enemigo del mismo tamaño",
+            "Reservar tierras para el día en que Israel pidiera un monarca"
+        ],
+        "correcta": 0,
+        "referencia": "Jueces 2:20-23",
+        "complementarias": [
+            "Jueces 3:1-6"
+        ],
+        "justificacion": "Aprender la guerra explica una función de su presencia. El texto también pregunta si Israel guardará el camino de sus padres.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-009-013",
+        "tema": 563,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Jueces",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Cisón",
+            "Sísara",
+            "poesía"
+        ],
+        "disciplina": "Poesía e historia",
+        "pregunta": "¿Qué aporta el canto de Débora al papel del Cisón, ya señalado en el plan para atraer a las fuerzas de Sísara?",
+        "opciones": [
+            "El canto lo convierte en frontera que Barac se niega a cruzar",
+            "Allí se sitúa la tienda donde Sísara vuelve a reunir sus carros",
+            "La corriente protege la retirada del ejército cananeo hacia el Tabor",
+            "El lugar de reunión de las tropas se vuelve una fuerza que las barre"
+        ],
+        "correcta": 3,
+        "referencia": "Jueces 4:6-7",
+        "complementarias": [
+            "Jueces 4:12-16",
+            "Jueces 5:19-22"
+        ],
+        "justificacion": "El relato sitúa junto al río la concentración de carros. El poema presenta al torrente participando en la derrota.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-009-014",
+        "tema": 564,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Jueces",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Jael",
+            "Jabín",
+            "ironía"
+        ],
+        "disciplina": "Ironía narrativa",
+        "pregunta": "¿Qué ironía se aprecia al leer el diálogo de la madre de Sísara a la luz del pacto entre Jabín y la casa de Heber?",
+        "opciones": [
+            "Sus aliados ya habían informado a la madre de la rendición de Barac",
+            "El tratado ya había anunciado a la madre que Jael entregaría a su hijo",
+            "La paz obligaba a Sísara a repartir el botín antes de volver a casa",
+            "El refugio le resulta fatal mientras ella da por hecha su victoria"
+        ],
+        "correcta": 3,
+        "referencia": "Jueces 4:11",
+        "complementarias": [
+            "Jueces 4:17-22",
+            "Jueces 5:24-30"
+        ],
+        "justificacion": "Sísara busca amparo en una casa en paz con su rey y muere allí. En el canto se explica su tardanza imaginando un reparto de botín.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-009-015",
+        "tema": 565,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Jueces",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Gedeón",
+            "efectivos",
+            "victoria"
+        ],
+        "disciplina": "Teología narrativa",
+        "pregunta": "¿Qué peligro opuesto a la inseguridad de Gedeón al ser llamado explica que se reduzcan sus tropas antes del ataque?",
+        "opciones": [
+            "Evita que Israel atribuya el rescate a su propia fuerza",
+            "Muestra que el clan de Gedeón podía reunir por sí solo un ejército",
+            "Permite atribuir el éxito a la superioridad numérica de Abiezer",
+            "Excluye de la persecución a los que regresaron de la fuente"
+        ],
+        "correcta": 0,
+        "referencia": "Jueces 6:11-16",
+        "complementarias": [
+            "Jueces 7:1-8",
+            "Jueces 7:19-22"
+        ],
+        "justificacion": "Gedeón se veía pequeño. Israel corría el riesgo de presumir de su fuerza. El desenlace destaca la lucha entre madianitas.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-009-016",
+        "tema": 566,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Jueces",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Jotam",
+            "Siquem",
+            "Tebes"
+        ],
+        "disciplina": "Lenguaje figurado",
+        "pregunta": "¿Cómo interpreta el final del relato la advertencia de Jotam sobre el fuego que saldría de Abimelec y de Siquem?",
+        "opciones": [
+            "La violencia desatada entre los aliados acaba por destruir a ambos",
+            "Dos incendios en Tebes acaban con quienes financiaron al rey",
+            "Los habitantes queman a Abimelec dentro de la misma torre que él atacó",
+            "Jotam vuelve para quemar la casa de Millo y la de su hermano"
+        ],
+        "correcta": 0,
+        "referencia": "Jueces 9:16-24",
+        "complementarias": [
+            "Jueces 9:46-57"
+        ],
+        "justificacion": "Abimelec quema el refugio de Siquem y cae al intentar repetir la acción en Tebes. El cierre interpreta la ruina mutua.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-009-017",
+        "tema": 567,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Jueces",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Jefté",
+            "Amón",
+            "Arnón"
+        ],
+        "disciplina": "Diplomacia antigua",
+        "pregunta": "¿Qué distinción territorial sostiene la defensa de Jefté ante la acusación de que Israel tomó la tierra de Amón al salir de Egipto?",
+        "opciones": [
+            "Afirma que Amón vendió a Moisés la franja entre el Arnón y el Jaboc",
+            "Sostiene que Edom cedió esas ciudades como precio por evitar la guerra",
+            "Distingue lo respetado a Amón del territorio ganado al amorreo Sehón",
+            "Identifica a Sehón como rey amonita que entregó su tierra sin combatir"
+        ],
+        "correcta": 2,
+        "referencia": "Jueces 11:12-23",
+        "complementarias": [
+            "Números 21:21-25",
+            "Deuteronomio 2:17-19"
+        ],
+        "justificacion": "Jefté reconstruye la ruta y el combate con Sehón. Importa identificar al vencido porque Israel debía respetar a los amonitas.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-009-018",
+        "tema": 568,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Jueces",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Efraín",
+            "Gedeón",
+            "Jefté"
+        ],
+        "disciplina": "Historia política",
+        "pregunta": "¿Qué diferencia en la respuesta al reproche de Efraín ayuda a explicar que una crisis se calme y la otra desemboque en lucha interna?",
+        "opciones": [
+            "Ambos ofrecen a Efraín la jefatura de las tribus que cruzaron el río",
+            "Gedeón destaca el mérito de Efraín y Jefté denuncia su falta de ayuda",
+            "Ambos niegan haber combatido antes de recibir permiso de Efraín",
+            "Gedeón dice que pidió ayuda y Jefté elogia la captura de príncipes"
+        ],
+        "correcta": 1,
+        "referencia": "Jueces 8:1-3",
+        "complementarias": [
+            "Jueces 12:1-6"
+        ],
+        "justificacion": "Gedeón compara favorablemente lo logrado por Efraín. Jefté afirma que pidió ayuda sin recibirla y la disputa acaba en batalla.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-009-019",
+        "tema": 569,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Jueces",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Sansón",
+            "Timnat",
+            "filisteos"
+        ],
+        "disciplina": "Perspectiva narrativa",
+        "pregunta": "¿Cómo distingue el relato el motivo de Sansón para casarse en Timnat del alcance político que sus padres desconocían?",
+        "opciones": [
+            "Él habla de su gusto y el narrador de una ocasión contra los filisteos",
+            "Los padres pactan una alianza que Sansón rompe al conocer la opresión",
+            "Él anuncia un plan militar y el narrador descubre un intento de paz",
+            "Los jefes de Judá encargan a Sansón infiltrarse mediante el matrimonio"
+        ],
+        "correcta": 0,
+        "referencia": "Jueces 13:5",
+        "complementarias": [
+            "Jueces 14:1-4",
+            "Jueces 15:9-13"
+        ],
+        "justificacion": "La elección agrada a Sansón. El narrador la sitúa bajo el dominio filisteo y el anuncio de que el hijo iniciaría la liberación.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-009-020",
+        "tema": 570,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Jueces",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Benjamín",
+            "Mizpa",
+            "juramentos"
+        ],
+        "disciplina": "Historia social",
+        "pregunta": "¿Qué diferencia entre dar y tomar esposas usan los ancianos ante el conflicto creado por el juramento de Mizpa?",
+        "opciones": [
+            "Afirman que los padres de Silo anularon públicamente el juramento",
+            "Alegan que los padres de Silo no entregaron a las jóvenes raptadas",
+            "Exigen entregar a las hijas por mandato del pacto original",
+            "Sostienen que el juramento regía solo para los ausentes de Mizpa"
+        ],
+        "correcta": 1,
+        "referencia": "Jueces 21:1-8",
+        "complementarias": [
+            "Jueces 21:14-23"
+        ],
+        "justificacion": "Los ancianos proponen un rapto y preparan una defensa ante los padres. Exponer su razonamiento no equivale a aprobar la violencia.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-009-021",
+        "tema": 571,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Rut",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Noemí",
+            "cebada",
+            "restauración"
+        ],
+        "disciplina": "Motivos narrativos",
+        "pregunta": "¿Qué función cumple la cebada que Rut lleva a su suegra al recordar cómo Noemí describió su regreso y cómo termina su historia?",
+        "opciones": [
+            "El grano reemplaza legalmente a la descendencia perdida de Noemí",
+            "El regalo acredita que Noemí ya ha vendido definitivamente su campo",
+            "La entrega prueba que el plazo del rescate venció antes de la siega",
+            "Evita otro regreso vacío y anticipa el cuidado anunciado al final"
+        ],
+        "correcta": 3,
+        "referencia": "Rut 1:19-22",
+        "complementarias": [
+            "Rut 3:15-17",
+            "Rut 4:13-17"
+        ],
+        "justificacion": "Noemí se decía vacía. Booz evita que Rut vuelva vacía a ella y las vecinas celebran después el sustento para su vejez.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-009-022",
+        "tema": 572,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Rut",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Booz",
+            "refugio",
+            "parentesco"
+        ],
+        "disciplina": "Intertextualidad",
+        "pregunta": "¿Cómo transforma la petición de Rut en la era la imagen de protección usada por Booz cuando la conoció en el campo?",
+        "opciones": [
+            "Sustituye la protección del Dios de Israel por el retorno a su familia",
+            "Solicita un contrato para espigar como jornalera durante la siega",
+            "Pide a Booz que abandone Belén para vivir bajo la tutela de Moab",
+            "Pide al pariente que participe en el amparo que él deseó para ella"
+        ],
+        "correcta": 3,
+        "referencia": "Rut 2:10-12",
+        "complementarias": [
+            "Rut 3:8-13"
+        ],
+        "justificacion": "Booz habló de refugio bajo las alas de Dios. Rut le pide extender su manto sobre ella y apela a su responsabilidad familiar.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-009-023",
+        "tema": 573,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Rut",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "sandalia",
+            "puerta",
+            "testigos"
+        ],
+        "disciplina": "Historia del derecho",
+        "pregunta": "¿Qué impide identificar sin más la entrega de la sandalia ante Booz con el rito de denuncia de Deuteronomio 25?",
+        "opciones": [
+            "El pariente se descalza él mismo para confirmar una transacción",
+            "Un juez quita la sandalia tras declarar culpable al comprador",
+            "El pariente descalza a Booz para acusarlo de abandonar a la familia",
+            "La viuda quita la sandalia en ambos, pero solo Rut reúne ancianos"
+        ],
+        "correcta": 0,
+        "referencia": "Rut 4:7-10",
+        "complementarias": [
+            "Deuteronomio 25:7-10"
+        ],
+        "justificacion": "Rut explica una costumbre de contratación. En la ley, la viuda quita la sandalia y denuncia la negativa del cuñado.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-009-024",
+        "tema": 574,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Rut",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Tamar",
+            "Fares",
+            "Belén"
+        ],
+        "disciplina": "Memoria familiar",
+        "pregunta": "¿Por qué el recuerdo de Tamar y Fares resulta pertinente en la bendición de los testigos tras el acuerdo de Booz?",
+        "opciones": [
+            "Recuerda que Fares nació de una segunda unión de Tamar con Sela",
+            "Presenta a Tamar como compradora del mismo campo que recibe Booz",
+            "Invoca un caso en que los ancianos de Belén obligaron a Judá a casarse",
+            "Evoca un linaje en peligro que una viuda ayudó a preservar"
+        ],
+        "correcta": 3,
+        "referencia": "Rut 4:11-12",
+        "complementarias": [
+            "Génesis 38:11-14",
+            "Génesis 38:26-30"
+        ],
+        "justificacion": "La espera de Tamar parecía cerrar la descendencia. Los testigos evocan a Fares, nacido de ella y Judá, al desear hijos a Booz.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-009-025",
+        "tema": 575,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Rut",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "espigueo",
+            "protección",
+            "cosecha"
+        ],
+        "disciplina": "Historia económica",
+        "pregunta": "¿Qué distingue la práctica de Booz hacia Rut de los mínimos de cosecha que la Ley deja a extranjeros y personas vulnerables?",
+        "opciones": [
+            "Permite recoger en los bordes solo tras pagar la renta de la parcela",
+            "Permite espigar entre gavillas y manda dejar producto a propósito",
+            "Ofrece a Rut el derecho exclusivo a recibir la décima parte del campo",
+            "Impone un contrato de trabajo continuo en lugar de permitir espigar"
+        ],
+        "correcta": 1,
+        "referencia": "Rut 2:8-16",
+        "complementarias": [
+            "Levítico 19:9-10",
+            "Deuteronomio 24:19-22"
+        ],
+        "justificacion": "La ley protege restos y haces olvidados. Booz pide a sus hombres que dejen producto deliberadamente y que no avergüencen a Rut.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-009-026",
+        "tema": 576,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "1 Samuel",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Ana",
+            "cántico",
+            "descendencia"
+        ],
+        "disciplina": "Género literario",
+        "pregunta": "¿Qué precaución exige comparar los siete hijos de la estéril en el canto de Ana con el relato del crecimiento de su familia?",
+        "opciones": [
+            "El séptimo nacimiento permite por fin llevar a Samuel al santuario",
+            "El poema expresa una inversión y la narración cuenta nacimientos",
+            "El canto cuenta únicamente varones y el relato solo menciona hijas",
+            "Los siete son hermanos de Samuel nacidos tras su llegada a Silo"
+        ],
+        "correcta": 1,
+        "referencia": "1 Samuel 1:4-8",
+        "complementarias": [
+            "1 Samuel 2:1-8",
+            "1 Samuel 2:20-21"
+        ],
+        "justificacion": "El poema contrapone abundancia y carencia. La narración menciona a Samuel y después a otros tres hijos y dos hijas de Ana.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-009-027",
+        "tema": 577,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "1 Samuel",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Elí",
+            "hijos",
+            "autoridad"
+        ],
+        "disciplina": "Responsabilidad institucional",
+        "pregunta": "Elí sí reprochó a sus hijos su conducta. ¿Cómo se entiende entonces la acusación que recibe Samuel contra la casa sacerdotal?",
+        "opciones": [
+            "Samuel descubre por primera vez lo que los habitantes callaron a Elí",
+            "La sentencia se funda en que Elí prohibió a sus hijos servir en Silo",
+            "Haberlos reprendido no implicaba haber frenado los abusos conocidos",
+            "La acusación supone que Elí murió antes de conocer las denuncias"
+        ],
+        "correcta": 2,
+        "referencia": "1 Samuel 2:22-25",
+        "complementarias": [
+            "1 Samuel 2:27-30",
+            "1 Samuel 3:11-14"
+        ],
+        "justificacion": "Elí cuestiona a sus hijos. La revelación destaca que conocía el mal y no lo contuvo. La amonestación previa no agota su deber.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-009-028",
+        "tema": 578,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "1 Samuel",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "filisteos",
+            "Egipto",
+            "arca"
+        ],
+        "disciplina": "Recepción histórica",
+        "pregunta": "¿Cómo cambia el uso que los filisteos hacen de la memoria del éxodo entre la batalla y la consulta sobre devolver el arca?",
+        "opciones": [
+            "Los consejeros piden retener el arca para repetir el triunfo egipcio",
+            "Primero proponen imitar al faraón y luego niegan las plagas",
+            "Primero el temor anima a combatir y luego Egipto sirve de advertencia",
+            "El recuerdo los lleva a devolver el arca antes de que entre en Asdod"
+        ],
+        "correcta": 2,
+        "referencia": "1 Samuel 4:5-11",
+        "complementarias": [
+            "1 Samuel 6:1-9"
+        ],
+        "justificacion": "Al oír el clamor recuerdan las plagas y se arman de valor. Más tarde sus consejeros advierten contra la obstinación del faraón.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-009-029",
+        "tema": 579,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "1 Samuel",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Bet-semes",
+            "vacas",
+            "causalidad"
+        ],
+        "disciplina": "Razonamiento histórico",
+        "pregunta": "¿Qué explicación alternativa a la acción divina querían evaluar los jefes filisteos al separar a las vacas de sus crías y observar la ruta?",
+        "opciones": [
+            "Que los becerros pudieran conducir el carro mejor que sus madres",
+            "Que los israelitas hubieran adiestrado antes a las vacas para el viaje",
+            "Que el desastre hubiera sido casual y no obra del Dios de Israel",
+            "Que los sacerdotes de Bet-semes hubieran pedido el arca en secreto"
+        ],
+        "correcta": 2,
+        "referencia": "1 Samuel 6:7-12",
+        "complementarias": [
+            "1 Samuel 6:16"
+        ],
+        "justificacion": "Sin yugo previo y con las crías retenidas, las vacas siguen hacia Bet-semes. Los consejeros habían fijado esa ruta como criterio.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-009-030",
+        "tema": 580,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "1 Samuel",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Samuel",
+            "monarquía",
+            "cuentas públicas"
+        ],
+        "disciplina": "Historia política",
+        "pregunta": "¿Qué contraste político refuerza Samuel al pedir testimonio sobre bueyes, asnos y sobornos después de ungir a un rey?",
+        "opciones": [
+            "Pide para su retiro la misma porción de ganado que recibiría el rey",
+            "Contrasta su gestión con la de sus hijos y las cargas anunciadas",
+            "Prueba que sus hijos devolvieron lo cobrado al cesar como jueces",
+            "Justifica el reclutamiento real alegando que él también lo practicó"
+        ],
+        "correcta": 1,
+        "referencia": "1 Samuel 8:11-18",
+        "complementarias": [
+            "1 Samuel 12:1-5",
+            "1 Samuel 8:1-3"
+        ],
+        "justificacion": "Los hijos aceptaban sobornos y Samuel había advertido qué tomaría el rey. Pide que se examine qué tomó él de sus vecinos.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-009-031",
+        "tema": 581,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "1 Samuel",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Jabes",
+            "Benjamín",
+            "convocatoria"
+        ],
+        "disciplina": "Intertextualidad",
+        "pregunta": "¿Qué inversión histórica destaca al comparar el envío de los bueyes cortados de Saúl con la antigua convocatoria contra Benjamín?",
+        "opciones": [
+            "Un benjamita convoca a Israel a salvar a la ciudad antes ausente",
+            "Saúl reúne solo a Benjamín para vengar el antiguo ataque de Jabes",
+            "Jabes encabeza otra campaña para excluir a Benjamín de la asamblea",
+            "Las dos convocatorias buscan sancionar a Jabes por no enviar soldados"
+        ],
+        "correcta": 0,
+        "referencia": "1 Samuel 11:1-8",
+        "complementarias": [
+            "1 Samuel 9:21",
+            "Jueces 19:29-30",
+            "Jueces 20:1-2",
+            "Jueces 21:8-12"
+        ],
+        "justificacion": "Jabes faltó a la asamblea en Jueces. Ahora Saúl usa otra convocatoria dramática para reunir a Israel en defensa de esa ciudad.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-009-032",
+        "tema": 582,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "1 Samuel",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Saúl",
+            "juramento",
+            "sangre"
+        ],
+        "disciplina": "Historia del derecho",
+        "pregunta": "¿Qué ironía relaciona el ayuno militar impuesto por Saúl con las dos infracciones que el capítulo distingue?",
+        "opciones": [
+            "El rey acusa de comer sangre a Jonatán y de probar miel a sus soldados",
+            "La miel estaba prohibida por la Ley y la sangre solo por orden del rey",
+            "El pueblo jura abstenerse de sangre y Jonatán lo obliga a comer carne",
+            "Jonatán viola sin saberlo la orden y el pueblo exhausto come sangre"
+        ],
+        "correcta": 3,
+        "referencia": "1 Samuel 14:24-35",
+        "complementarias": [
+            "1 Samuel 14:38-45",
+            "Levítico 17:10-14"
+        ],
+        "justificacion": "La miel infringía el juramento que Jonatán no oyó. El hambre colectiva llevó a otra falta, comer carne con sangre.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-009-033",
+        "tema": 583,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "1 Samuel",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Saúl",
+            "rechazo",
+            "lenguaje profético"
+        ],
+        "disciplina": "Hermenéutica narrativa",
+        "pregunta": "¿Qué distinción contextual permite leer el pesar por haber hecho rey a Saúl junto a la negativa de Samuel a revocar la sentencia?",
+        "opciones": [
+            "Samuel revoca el rechazo al comprobar la tristeza del rey en Gilgal",
+            "El narrador limita el rechazo a una campaña sin tocar la sucesión",
+            "El pesar se refiere al nombramiento y la firmeza al rechazo anunciado",
+            "El pesar pertenece solo al pueblo y la sentencia solo a Samuel"
+        ],
+        "correcta": 2,
+        "referencia": "1 Samuel 15:10-11",
+        "complementarias": [
+            "1 Samuel 15:26-29",
+            "1 Samuel 15:34-35"
+        ],
+        "justificacion": "El relato expresa pesar por la conducta del rey. En el diálogo, Samuel afirma que la decisión de quitarle el reino se mantiene.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-009-034",
+        "tema": 584,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "1 Samuel",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Goliat",
+            "Nob",
+            "espada"
+        ],
+        "disciplina": "Cultura material",
+        "pregunta": "¿Qué secuencia evita ver una contradicción entre la victoria de David sin espada propia y la entrega de una espada en Nob?",
+        "opciones": [
+            "Recibe en Nob la espada de Saúl antes de devolverla en el campamento",
+            "David lleva su espada al duelo y la cambia por la del filisteo en Nob",
+            "Tras derribar al rival toma su espada y vuelve a recibirla en Nob",
+            "El sacerdote le ofrece una réplica hecha por los herreros de Israel"
+        ],
+        "correcta": 2,
+        "referencia": "1 Samuel 17:45-51",
+        "complementarias": [
+            "1 Samuel 21:8-10"
+        ],
+        "justificacion": "David usa la honda y luego la espada del caído. El sacerdote de Nob identifica el arma por su antiguo dueño.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-009-035",
+        "tema": 585,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "1 Samuel",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Abiatar",
+            "efod",
+            "consulta"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "¿Qué contraste se desarrolla tras la matanza de Nob al comparar la consulta de David en Keila con la de Saúl antes de Gilboa?",
+        "opciones": [
+            "El sacerdote fugitivo asiste a David y Saúl no obtiene respuesta",
+            "Abiatar vuelve a Saúl con el efod y David queda sin medio de consulta",
+            "Ambos reciben la misma orden mediante los sacerdotes supervivientes",
+            "David consulta a la mujer de Endor mientras Saúl escucha a Abiatar"
+        ],
+        "correcta": 0,
+        "referencia": "1 Samuel 22:16-23",
+        "complementarias": [
+            "1 Samuel 23:6-12",
+            "1 Samuel 28:4-7"
+        ],
+        "justificacion": "Abiatar escapa con el efod y David lo llama para consultar. Saúl no recibe respuesta por sueños, Urim ni profetas.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-009-036",
+        "tema": 586,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "1 Samuel",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Nabal",
+            "Saúl",
+            "justicia"
+        ],
+        "disciplina": "Ética narrativa",
+        "pregunta": "¿Qué principio que Abigail defiende ante David reaparece cuando Abisai le ofrece matar a Saúl mientras duerme?",
+        "opciones": [
+            "Renunciar a vengarse y dejar el desenlace en manos de Dios",
+            "Exigir a la familia del ofensor un juramento antes de dejarlo con vida",
+            "Reservar la ejecución al soldado más próximo en lugar del rey",
+            "Suspender toda acción hasta recibir compensación en alimentos"
+        ],
+        "correcta": 0,
+        "referencia": "1 Samuel 25:26-33",
+        "complementarias": [
+            "1 Samuel 25:36-39",
+            "1 Samuel 26:8-11"
+        ],
+        "justificacion": "Abigail evita una venganza y David atribuye a Dios la muerte de Nabal. Luego rechaza que Abisai mate al ungido.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-009-037",
+        "tema": 587,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "1 Samuel",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Aquis",
+            "Siclag",
+            "Judá"
+        ],
+        "disciplina": "Perspectiva narrativa",
+        "pregunta": "¿Qué información posee el lector para cuestionar la certeza de Aquis de que David se había hecho odioso a su propio pueblo?",
+        "opciones": [
+            "Saúl había nombrado a David gobernador de Siclag antes de su huida",
+            "Los jefes filisteos ya le habían ofrecido a David la corona de Israel",
+            "David había entregado a Aquis cartas de apoyo de los ancianos de Judá",
+            "Los blancos reales de las incursiones y el envío de regalos a Judá"
+        ],
+        "correcta": 3,
+        "referencia": "1 Samuel 27:8-12",
+        "complementarias": [
+            "1 Samuel 29:3-6",
+            "1 Samuel 30:26-31"
+        ],
+        "justificacion": "Aquis cree los informes de ataques contra Judá. El narrador indica otros blancos y muestra que David envía regalos a Judá.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-009-038",
+        "tema": 588,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "2 Samuel",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Gilboa",
+            "amalecita",
+            "testimonio"
+        ],
+        "disciplina": "Crítica de fuentes",
+        "pregunta": "¿En qué se basa David para sentenciar al mensajero amalecita si su versión de la muerte de Saúl difiere de la narración de la batalla?",
+        "opciones": [
+            "En las marcas de la espada que David pudo examinar en el cuerpo",
+            "En el informe independiente que entregó el escudero al escapar",
+            "En la coincidencia exacta entre el parte del ejército y su relato",
+            "En lo que el propio mensajero declara haber hecho al ungido"
+        ],
+        "correcta": 3,
+        "referencia": "2 Samuel 1:5-16",
+        "complementarias": [
+            "1 Samuel 31:3-6"
+        ],
+        "justificacion": "El relato previo describe la caída sobre la espada. El mensajero se atribuye la muerte y David lo juzga por sus palabras.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-009-039",
+        "tema": 589,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "2 Samuel",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Asael",
+            "Abner",
+            "Joab"
+        ],
+        "disciplina": "Historia del derecho",
+        "pregunta": "¿Por qué el recuerdo de las circunstancias de la muerte de Asael importa para entender el juicio final de David sobre Joab?",
+        "opciones": [
+            "Indica que Abner mató a Asael durante una reunión de paz",
+            "Prueba que Joab recibió autorización real para vengarse en Hebrón",
+            "Sitúa ambas muertes dentro de una misma persecución militar",
+            "Distingue una muerte en combate de una represalia en tiempo de paz"
+        ],
+        "correcta": 3,
+        "referencia": "2 Samuel 2:18-23",
+        "complementarias": [
+            "2 Samuel 3:22-30",
+            "1 Reyes 2:5"
+        ],
+        "justificacion": "Abner advierte a su perseguidor en batalla. Joab aparta a Abner para hablar tras su despedida en paz y lo mata.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-009-040",
+        "tema": 590,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "2 Samuel",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Mical",
+            "matrimonio",
+            "diplomacia"
+        ],
+        "disciplina": "Historia social",
+        "pregunta": "¿Por qué la cifra que David cita para reclamar a Mical no invalida el número mayor que se narra en su matrimonio?",
+        "opciones": [
+            "La segunda cifra añade una multa que Abner impone al nuevo marido",
+            "David invoca el precio exigido y el relato cuenta lo entregado",
+            "David suma las bajas de dos campañas posteriores a la muerte de Saúl",
+            "Una cifra cuenta el pago de David y la otra el de Palti por su boda"
+        ],
+        "correcta": 1,
+        "referencia": "2 Samuel 3:12-16",
+        "complementarias": [
+            "1 Samuel 18:25-27",
+            "1 Samuel 25:44"
+        ],
+        "justificacion": "Saúl exigió cien. David presentó doscientos. Al negociar el retorno de Mical recuerda la condición fijada para desposarla.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-009-041",
+        "tema": 591,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "2 Samuel",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Refaim",
+            "filisteos",
+            "táctica"
+        ],
+        "disciplina": "Geografía militar",
+        "pregunta": "¿Qué error cometería un mapa que trazara una única maniobra de David contra las dos incursiones filisteas en Refaim?",
+        "opciones": [
+            "Situar ambos ataques en un valle solo mencionado en la primera ocasión",
+            "Confundir el avance inicial con el rodeo posterior sujeto a una señal",
+            "Asignar la primera acción a David cuando todavía mandaba Saúl",
+            "Separar dos consultas que Crónicas atribuye a un solo combate"
+        ],
+        "correcta": 1,
+        "referencia": "2 Samuel 5:17-25",
+        "complementarias": [
+            "1 Crónicas 14:8-16"
+        ],
+        "justificacion": "Las dos incursiones llevan a consultar de nuevo. La segunda respuesta ordena rodear y esperar el ruido sobre los árboles.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-009-042",
+        "tema": 592,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "2 Samuel",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Mical",
+            "arca",
+            "legitimidad"
+        ],
+        "disciplina": "Historia política",
+        "pregunta": "¿Cómo convierte la respuesta de David a la crítica de Mical por su danza una disputa de decoro en otra sobre legitimidad?",
+        "opciones": [
+            "Pide que las mujeres que lo vieron decidan a qué dinastía obedecer",
+            "Sostiene que su matrimonio con Mical fue el único título para reinar",
+            "Invoca la elección divina frente a la casa del padre de Mical",
+            "Apela al privilegio sacerdotal que heredó de la familia de Saúl"
+        ],
+        "correcta": 2,
+        "referencia": "2 Samuel 6:16-23",
+        "complementarias": [
+            "1 Samuel 18:20-21"
+        ],
+        "justificacion": "Mical ironiza sobre el honor ante las criadas. David remite su actuación al Dios que lo eligió por encima de la casa de Saúl.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-009-043",
+        "tema": 593,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "2 Samuel",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Mefi-boset",
+            "Hanún",
+            "lealtad"
+        ],
+        "disciplina": "Lectura contextual",
+        "pregunta": "¿Qué contraste une las iniciativas de David hacia los hijos de Jonatán y de Nahas en dos capítulos consecutivos?",
+        "opciones": [
+            "Ambos interpretan el acercamiento como una maniobra de espionaje",
+            "Solo la visita a Hanún responde a un vínculo anterior con el padre",
+            "Gestos de lealtad llevan a una acogida y a un conflicto diplomático",
+            "Ambos hijos reciben tierras tras aceptar un pacto de vasallaje"
+        ],
+        "correcta": 2,
+        "referencia": "2 Samuel 9:1-7",
+        "complementarias": [
+            "2 Samuel 10:1-6"
+        ],
+        "justificacion": "David honra su vínculo con Jonatán y recuerda el favor de Nahas. Los consejeros de Hanún ven espionaje donde David envió consuelo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-009-044",
+        "tema": 594,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "2 Samuel",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Urías",
+            "Tebes",
+            "mensajero"
+        ],
+        "disciplina": "Memoria militar",
+        "pregunta": "¿Qué función cumple el recuerdo de Abimelec en las instrucciones de Joab al mensajero que informará de las bajas ante el muro?",
+        "opciones": [
+            "Sugerir que Urías murió por una piedra arrojada por una mujer",
+            "Prever un reproche táctico que la noticia de Urías podría acallar",
+            "Aconsejar que se oculte al rey la muerte de Urías junto al muro",
+            "Presentar el asedio de Tebes como modelo de victoria sin bajas"
+        ],
+        "correcta": 1,
+        "referencia": "2 Samuel 11:14-25",
+        "complementarias": [
+            "Jueces 9:50-54"
+        ],
+        "justificacion": "Joab imagina que el rey recordará el riesgo de acercarse al muro. Prepara al mensajero para responder que Urías ha muerto.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-009-045",
+        "tema": 595,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "2 Samuel",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Natán",
+            "Absalón",
+            "publicidad"
+        ],
+        "disciplina": "Intertextualidad",
+        "pregunta": "¿Qué dimensión del anuncio de Natán adquiere relieve al situar la tienda de Absalón en la azotea ante todo Israel?",
+        "opciones": [
+            "El deseo de Absalón de ocultar a sus aliados el cambio de mando",
+            "El cumplimiento de una reconciliación privada acordada con David",
+            "La inversión entre la conducta secreta del padre y la afrenta pública",
+            "La sustitución de una advertencia familiar por un ataque extranjero"
+        ],
+        "correcta": 2,
+        "referencia": "2 Samuel 12:9-12",
+        "complementarias": [
+            "2 Samuel 16:20-23",
+            "2 Samuel 15:16"
+        ],
+        "justificacion": "Natán contrapone secreto y exposición pública. Ahitofel busca que todo Israel sepa que Absalón ha roto con su padre.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-009-046",
+        "tema": 596,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "2 Samuel",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Tecoa",
+            "Absalón",
+            "regreso"
+        ],
+        "disciplina": "Cronología narrativa",
+        "pregunta": "¿Qué límite de la intervención de la mujer de Tecoa se hace visible al distinguir el regreso de Absalón de su audiencia con David?",
+        "opciones": [
+            "Recuperar la residencia en Jerusalén no le dio acceso inmediato al rey",
+            "Joab tuvo que pasar dos años fuera del país antes de verlo",
+            "La mujer obtuvo una declaración pública de inocencia y un cargo real",
+            "El rey le concedió audiencia en Gesur antes de autorizar su regreso"
+        ],
+        "correcta": 0,
+        "referencia": "2 Samuel 14:4-17",
+        "complementarias": [
+            "2 Samuel 14:21-24",
+            "2 Samuel 14:28-33"
+        ],
+        "justificacion": "David permite el retorno, pero impide que Absalón vea su rostro. Pasan dos años antes de la nueva intervención de Joab.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-009-047",
+        "tema": 597,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "2 Samuel",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Husai",
+            "Ahitofel",
+            "consejo"
+        ],
+        "disciplina": "Causalidad narrativa",
+        "pregunta": "¿Cómo relaciona el narrador la súplica de David al conocer la defección de Ahitofel con la decisión posterior de Absalón?",
+        "opciones": [
+            "La misión de Husai sirve a la petición de frustrar un consejo acertado",
+            "David pide ser informado, pero prohíbe a Husai intervenir en la corte",
+            "El narrador tacha de absurdo el primer plan antes de que hable Husai",
+            "El ruego se cumple cuando Ahitofel acepta servir otra vez a David"
+        ],
+        "correcta": 0,
+        "referencia": "2 Samuel 15:31-37",
+        "complementarias": [
+            "2 Samuel 17:5-16"
+        ],
+        "justificacion": "David ora y encarga a Husai contrarrestar al consejero. El narrador atribuye a Dios el fracaso del consejo que considera bueno.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-009-048",
+        "tema": 598,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "2 Samuel",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Siba",
+            "Mefi-boset",
+            "tierras"
+        ],
+        "disciplina": "Método histórico",
+        "pregunta": "¿Qué cautela exige reconstruir la conducta de Mefi-boset durante la rebelión a partir de la decisión de David sobre las tierras?",
+        "opciones": [
+            "La primera concesión a Siba ya incorpora la defensa de Mefi-boset",
+            "La división final no determina por sí sola qué versión es cierta",
+            "Mefi-boset admite su intento de reinar y pide retener media propiedad",
+            "Siba retira públicamente su acusación cuando el rey cruza el Jordán"
+        ],
+        "correcta": 1,
+        "referencia": "2 Samuel 16:1-4",
+        "complementarias": [
+            "2 Samuel 19:24-30"
+        ],
+        "justificacion": "Siba alega ambición y Mefi-boset denuncia engaño. David había dado todo a Siba y luego ordena dividir, sin explicar su veredicto.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-009-049",
+        "tema": 599,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "2 Samuel",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Seba",
+            "tribus",
+            "ruptura"
+        ],
+        "disciplina": "Historia política",
+        "pregunta": "¿Qué cambio en la disputa por David anticipa el lenguaje que las tribus usarán después ante Roboam?",
+        "opciones": [
+            "De seguir a Seba pasan a exigir que el hijo de David gobierne el norte",
+            "De reclamar tierras a Judá pasan a pedir la reconstrucción del templo",
+            "De reclamar diez partes en el rey pasan a negar tener parte en su casa",
+            "De negar el parentesco con David pasan a invocarlo para exigir tributo"
+        ],
+        "correcta": 2,
+        "referencia": "2 Samuel 19:40-43",
+        "complementarias": [
+            "2 Samuel 20:1-2",
+            "1 Reyes 12:16"
+        ],
+        "justificacion": "Israel protesta por su participación en el retorno del rey. Seba proclama la ruptura con palabras que reaparecen ante Roboam.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-009-050",
+        "tema": 600,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "2 Samuel",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "censo",
+            "David",
+            "responsabilidad"
+        ],
+        "disciplina": "Comparación de relatos",
+        "pregunta": "¿Qué varía y qué permanece al comparar el comienzo de los dos relatos del censo ordenado por David?",
+        "opciones": [
+            "Crónicas omite al instigador y presenta el censo como idea del pueblo",
+            "Difiere quién incita al censo y ambos conservan la confesión de David",
+            "Cambia quién ordena el censo y ambos atribuyen la falta solo a Joab",
+            "Samuel omite el reparo de Joab y Crónicas suprime el arrepentimiento"
+        ],
+        "correcta": 1,
+        "referencia": "2 Samuel 24:1-10",
+        "complementarias": [
+            "1 Crónicas 21:1-8"
+        ],
+        "justificacion": "Samuel abre con la ira divina contra Israel. Crónicas nombra a Satanás como instigador. En ambos David reconoce haber pecado.",
+        "revision": "pendiente",
+        "active": false
+    }
+]

@@ -22,6 +22,11 @@ function notice_rows(mysqli $db, array $history): array {
     foreach ($db->query($sql) as $row) $result[(int)$row['release_id']]=$row;
     foreach ($history as $id=>$entry) {
         $result[$id] ??= ['enabled'=>0,'ends_at'=>0,'revision'=>0,'closed'=>0,'recipients'=>0];
+        if (isset($entry['modal_id'])) {
+            $sent = $db->prepare('SELECT recipients FROM game_release_log WHERE release_id=?');
+            $sent->execute([$entry['id']]);
+            $result[$id]['recipients'] = (int)($sent->get_result()->fetch_row()[0] ?? 0);
+        }
     }
     return array_intersect_key($result,$history);
 }

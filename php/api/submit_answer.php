@@ -1,4 +1,5 @@
 <?php
+require_once __DIR__.'/../includes/room_balance.php';
 if (!session_id()) {
     session_start();
 }
@@ -6,6 +7,7 @@ header('Content-Type: application/json');
 
 require_once __DIR__ . '/../includes/db.php';
 require_once __DIR__ . '/../includes/combat_room_helpers.php';
+require_once __DIR__ . '/../includes/room_catalog.php';
 require_once __DIR__ . '/../includes/economia.php';
 economia_bootstrap($conn);
 
@@ -101,7 +103,7 @@ try {
         throw new RuntimeException('Ya has respondido esta pregunta');
     }
 
-    $questions = json_decode($questionsJson, true);
+    $questions = rs_decode_game($questionsJson);
     if (!is_array($questions) || !isset($questions[$currentQuestionIndex])) {
         throw new RuntimeException('Pregunta no disponible');
     }
@@ -116,6 +118,7 @@ try {
     $isCorrect = ($answer === $correctAnswer);
     $fast = !empty($config['bonus_velocidad']) && ($serverNowMs-$start)*2<$duration;
     $award = $isCorrect ? ($fast ? 15 : 10) : 0;
+    rb_answer($conn,$config,$currentQuestionIndex,$user_id,$isCorrect,$serverNowMs-$start);
     $newScore = $currentScore + $award;
     $correctValue = $isCorrect ? 1 : 0;
 
@@ -144,13 +147,16 @@ try {
         $config['award'] = $award;
         $config['hits'] = 1 + ($config['hits']??0);
         $config = mark_question_resolved($config, $currentQuestionIndex, $user_id, $serverNowMs);
-        $sabiduriaCorrecta = economia_get_config($conn, 'sabiduria_respuesta_correcta', 2);
-        ach_q($conn,'SELECT id FROM users WHERE id=? FOR UPDATE',[$user_id]);
-        $used=(int)gp_rows($conn,"SELECT SUM(delta) n FROM growth_log WHERE user_id=? AND source='room' AND resource='sabiduria' AND created_at>=CURRENT_DATE",[$user_id])[0]['n'];
-        $GLOBALS['gp_operation']="room-{$config['match_id']}-$currentQuestionIndex";
-        gp_change($conn,$user_id,'points',$award,'room',"Sala $room_code · Ronda ".($currentQuestionIndex+1),null,$GLOBALS['gp_operation']);
-        $wisdom = max(0,min($sabiduriaCorrecta,economia_get_config($conn,'sala_tope',20)-$used));
-        if (!ganarSabiduria($conn,$user_id,$wisdom,'Respuesta correcta en sala '.$room_code)) $wisdom = 0;
+        $wisdom=0;
+        // Only legacy rounds still issue wisdom immediately. No score-to-rank conversion.
+        if(empty($config['balanceV'])){
+            $sabiduriaCorrecta = economia_get_config($conn, 'sabiduria_respuesta_correcta', 2);
+            ach_q($conn,'SELECT id FROM users WHERE id=? FOR UPDATE',[$user_id]);
+            $used=(int)gp_rows($conn,"SELECT SUM(delta) n FROM growth_log WHERE user_id=? AND source='room' AND resource='sabiduria' AND created_at>=CURRENT_DATE",[$user_id])[0]['n'];
+            $GLOBALS['gp_operation']="room-{$config['match_id']}-$currentQuestionIndex";
+            $wisdom = max(0,min($sabiduriaCorrecta,economia_get_config($conn,'sala_tope',20)-$used));
+            if (!ganarSabiduria($conn,$user_id,$wisdom,'Respuesta correcta en sala '.$room_code)) $wisdom = 0;
+        }
         $totals = $config['totals'][$user_id] ?? ['hits'=>0,'bonus'=>0,'wisdom'=>0];
         $totals['hits']++;
         $totals['bonus'] += $award - 10;

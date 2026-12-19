@@ -1,0 +1,1331 @@
+[
+    {
+        "id": "sala-005-001",
+        "tema": 351,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "2 Samuel",
+        "dificultad": "media",
+        "etiquetas": [
+            "Hebrón",
+            "sucesión"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Por qué la proclamación de David en Hebrón no puso fin inmediato a la disputa por el trono de Saúl?",
+        "opciones": [
+            "Los ancianos de Hebrón rechazaron la unción de David",
+            "Los filisteos instalaron a Jonatán en Jerusalén",
+            "Abner estableció a Is-boset como rey sobre otras tribus",
+            "Samuel suspendió la elección hasta consultar a Judá"
+        ],
+        "correcta": 2,
+        "referencia": "2 Samuel 2:1-10",
+        "complementarias": [],
+        "justificacion": "Judá reconoció a David. Abner, antiguo jefe del ejército de Saúl, sostuvo la autoridad de un hijo del rey caído.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-005-002",
+        "tema": 352,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "2 Samuel",
+        "dificultad": "media",
+        "etiquetas": [
+            "Abner",
+            "duelo"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué entendió el pueblo al ver que David acompañaba el entierro de Abner y se negaba a comer antes del anochecer?",
+        "opciones": [
+            "Que Abner había nombrado a Joab su sucesor",
+            "Que el rey no había ordenado su muerte",
+            "Que se había declarado un ayuno anual",
+            "Que el rey pensaba abandonar el trono"
+        ],
+        "correcta": 1,
+        "referencia": "2 Samuel 3:27-37",
+        "complementarias": [],
+        "justificacion": "Joab había matado a Abner. El lamento y el ayuno de David ayudaron a distinguir la acción de Joab de la voluntad del rey.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-005-003",
+        "tema": 353,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "2 Samuel",
+        "dificultad": "media",
+        "etiquetas": [
+            "Is-boset",
+            "justicia"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Por qué fracasó el intento de los asesinos de Is-boset de obtener el favor de David?",
+        "opciones": [
+            "El ejército se negó a reconocer la identidad del muerto",
+            "David consideró un crimen matarlo indefenso en su casa",
+            "David había prometido el trono a los hijos de Is-boset",
+            "Los hombres no pudieron demostrar que habían entrado solos"
+        ],
+        "correcta": 1,
+        "referencia": "2 Samuel 4:8-12",
+        "complementarias": [],
+        "justificacion": "Los asesinos presentaron el hecho como venganza a favor de David. El rey juzgó lo que habían hecho a un hombre en su cama.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-005-004",
+        "tema": 354,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "2 Samuel",
+        "dificultad": "media",
+        "etiquetas": [
+            "Tiro",
+            "diplomacia"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué entendió David sobre la finalidad de su reinado al recibir ayuda del rey de Tiro para construir su casa?",
+        "opciones": [
+            "Que Tiro sustituiría a Judá como centro del gobierno",
+            "Que debía someter todas las ciudades de la costa",
+            "Que Dios había fortalecido el reino por amor a Israel",
+            "Que su primera obligación era construir una flota"
+        ],
+        "correcta": 2,
+        "referencia": "2 Samuel 5:11-12",
+        "complementarias": [],
+        "justificacion": "La llegada de cedro y artesanos confirmó a David en el trono. El relato vincula ese reconocimiento con el bien de su pueblo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-005-005",
+        "tema": 355,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "2 Samuel",
+        "dificultad": "media",
+        "etiquetas": [
+            "arca",
+            "Jerusalén"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué noticia llevó a David a reanudar el traslado del arca después de interrumpirlo por temor?",
+        "opciones": [
+            "La casa de Obed-edom había recibido bendición",
+            "Los habitantes de Silo reclamaban el arca",
+            "Los filisteos habían abandonado la zona de Jerusalén",
+            "Los sacerdotes habían terminado de construir el templo"
+        ],
+        "correcta": 0,
+        "referencia": "2 Samuel 6:6-12",
+        "complementarias": [],
+        "justificacion": "La muerte de Uza hizo que David desviara el arca a una casa. Tres meses después supo lo ocurrido allí y retomó el traslado.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-005-006",
+        "tema": 356,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "2 Samuel",
+        "dificultad": "media",
+        "etiquetas": [
+            "Urías",
+            "campaña"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Por qué la lealtad de Urías hacia sus compañeros frustró el plan de David de enviarlo a su casa?",
+        "opciones": [
+            "Convenció a los guardias de que lo llevaran al santuario",
+            "Exigió que sus compañeros volvieran con él a Jerusalén",
+            "Decidió revelar a Joab el contenido de la carta del rey",
+            "Rehusó disfrutar en casa de lo que no tenían los soldados"
+        ],
+        "correcta": 3,
+        "referencia": "2 Samuel 11:6-13",
+        "complementarias": [],
+        "justificacion": "Urías recordó que el arca y los soldados estaban en tiendas. Incluso después del banquete durmió entre los servidores del rey.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-005-007",
+        "tema": 357,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "2 Samuel",
+        "dificultad": "media",
+        "etiquetas": [
+            "Natán",
+            "parábola"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "¿Qué consiguió Natán al contar a David la historia de un rico que tomó la única oveja de un pobre?",
+        "opciones": [
+            "Que los ancianos eligieran un juez para la familia pobre",
+            "Que David fijara el precio del ganado de Jerusalén",
+            "Que David juzgara el abuso antes de reconocerse en él",
+            "Que el rey interrogara a los testigos del banquete"
+        ],
+        "correcta": 2,
+        "referencia": "2 Samuel 12:1-7",
+        "complementarias": [],
+        "justificacion": "David se indignó por la conducta del rico. Natán dirigió entonces el juicio del rey hacia las propias acciones de David.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-005-008",
+        "tema": 358,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "2 Samuel",
+        "dificultad": "media",
+        "etiquetas": [
+            "Absalón",
+            "justicia"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Cómo aprovechó Absalón las visitas de quienes buscaban justicia a la entrada de la ciudad?",
+        "opciones": [
+            "Exigía testigos de la tribu de Benjamín",
+            "Remitía a los litigantes a los sacerdotes de Hebrón",
+            "Insinuaba que él atendería mejor sus demandas",
+            "Cobraba por acelerar el acceso al tribunal"
+        ],
+        "correcta": 2,
+        "referencia": "2 Samuel 15:1-6",
+        "complementarias": [],
+        "justificacion": "Al mostrarse cercano y sugerir que faltaba quien escuchara las causas, Absalón fue ganando la lealtad de los israelitas.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-005-009",
+        "tema": 359,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "2 Samuel",
+        "dificultad": "media",
+        "etiquetas": [
+            "arca",
+            "exilio"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "Al huir de Absalón, ¿por qué mandó David que Sadoc devolviera el arca a Jerusalén?",
+        "opciones": [
+            "Dejó su regreso a la ciudad en manos del Señor",
+            "Esperaba que el pueblo coronara a Sadoc en su lugar",
+            "Quería que Absalón trasladara el arca a Hebrón",
+            "Había decidido instalar otro santuario en Galaad"
+        ],
+        "correcta": 0,
+        "referencia": "2 Samuel 15:24-29",
+        "complementarias": [],
+        "justificacion": "David separó su suerte personal del traslado del arca. Si Dios le concedía volver, vería de nuevo el santuario.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-005-010",
+        "tema": 360,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "2 Samuel",
+        "dificultad": "media",
+        "etiquetas": [
+            "Husai",
+            "consejo"
+        ],
+        "disciplina": "Estrategia militar",
+        "pregunta": "¿Qué diferencia práctica había entre los planes de Ahitofel y Husai para perseguir a David?",
+        "opciones": [
+            "El primero planeaba cruzar el mar y el segundo bloquear los puertos",
+            "El primero quería negociar y el segundo ocultar al rey",
+            "El primero quería rendirse y el segundo defender Jerusalén",
+            "El primero proponía atacar de inmediato y el segundo reunir tropas"
+        ],
+        "correcta": 3,
+        "referencia": "2 Samuel 17:1-14",
+        "complementarias": [],
+        "justificacion": "Ahitofel contaba con el cansancio de David. La movilización general propuesta por Husai daba más tiempo al fugitivo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-005-011",
+        "tema": 361,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "2 Samuel",
+        "dificultad": "media",
+        "etiquetas": [
+            "Absalón",
+            "batalla"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Por qué el hombre que encontró a Absalón atrapado en un árbol se negó a matarlo aun ante la oferta de Joab?",
+        "opciones": [
+            "Había jurado lealtad a Absalón en Hebrón",
+            "Esperaba un pago mayor del ejército rebelde",
+            "Había oído al rey pedir que protegieran al joven",
+            "Creía que solo un sacerdote podía juzgar al príncipe"
+        ],
+        "correcta": 2,
+        "referencia": "2 Samuel 18:5-15",
+        "complementarias": [],
+        "justificacion": "La orden de David se dio ante las tropas. El hombre recordó que una desobediencia no quedaría oculta al rey.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-005-012",
+        "tema": 362,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "2 Samuel",
+        "dificultad": "media",
+        "etiquetas": [
+            "duelo",
+            "ejército"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Por qué Joab insistió en que David saliera a hablar con el ejército después de la muerte de Absalón?",
+        "opciones": [
+            "Los vencedores regresaban avergonzados por el duelo del rey",
+            "La tropa se negaba a entrar mientras viviera Absalón",
+            "Los mensajeros desconocían todavía el resultado de la batalla",
+            "El ejército exigía el pago de un tributo a Jerusalén"
+        ],
+        "correcta": 0,
+        "referencia": "2 Samuel 19:1-8",
+        "complementarias": [],
+        "justificacion": "La tristeza del padre había cambiado el ánimo de quienes lo defendieron. David se sentó a la puerta y el pueblo acudió a él.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-005-013",
+        "tema": 363,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "media",
+        "etiquetas": [
+            "sucesión",
+            "Salomón"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué propósito compartían Betsabé y Natán al presentarse por separado ante el anciano David?",
+        "opciones": [
+            "Obtener una decisión sobre el trono ante el ascenso de Adonías",
+            "Trasladar la residencia del rey a la ciudad de Hebrón",
+            "Confiar el mando de Judá a los hijos de Natán",
+            "Pedir que Adonías y Salomón gobernaran juntos"
+        ],
+        "correcta": 0,
+        "referencia": "1 Reyes 1:11-31",
+        "complementarias": [],
+        "justificacion": "Betsabé recordó el juramento a favor de Salomón. Natán informó de la celebración de Adonías y David confirmó su decisión.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-005-014",
+        "tema": 364,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "media",
+        "etiquetas": [
+            "Gihón",
+            "coronación"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Por qué el sonido de la trompeta y el alboroto en Jerusalén terminaron por dispersar a los invitados de Adonías?",
+        "opciones": [
+            "Recibieron la orden de marchar a la frontera de Egipto",
+            "Pensaron que la ciudad sufría una invasión filistea",
+            "Supieron que el rey había muerto sin nombrar sucesor",
+            "Se enteraron de que Salomón ya había sido ungido rey"
+        ],
+        "correcta": 3,
+        "referencia": "1 Reyes 1:38-49",
+        "complementarias": [],
+        "justificacion": "El ruido procedía de la celebración por Salomón. El informe de Jonatán cambió el ambiente del banquete de Adonías.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-005-015",
+        "tema": 365,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "media",
+        "etiquetas": [
+            "Salomón",
+            "administración"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Cómo se distribuyó entre los doce gobernadores el sostenimiento de la casa de Salomón?",
+        "opciones": [
+            "Cada uno abastecía la corte durante un mes del año",
+            "Los gobernadores pagaban solo cuando se celebraban fiestas",
+            "La corte se trasladaba cada semana a un distrito distinto",
+            "Cada uno entregaba una clase de alimento todo el año"
+        ],
+        "correcta": 0,
+        "referencia": "1 Reyes 4:7",
+        "complementarias": [
+            "1 Reyes 4:27-28"
+        ],
+        "justificacion": "El sistema de turnos mantenía abastecida la mesa del rey. También se llevaban cebada y paja para los animales.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-005-016",
+        "tema": 366,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "media",
+        "etiquetas": [
+            "templo",
+            "reinados"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "En su mensaje a Hiram, ¿qué cambio señaló Salomón para explicar por qué podía emprender la obra del templo?",
+        "opciones": [
+            "Había paz en las fronteras después de las guerras de David",
+            "Jerusalén había pasado a manos de Israel por primera vez",
+            "Los reyes vecinos habían enviado el plano del edificio",
+            "Los levitas habían sustituido a los soldados en la frontera"
+        ],
+        "correcta": 0,
+        "referencia": "1 Reyes 5:3-6",
+        "complementarias": [],
+        "justificacion": "Salomón contrastó las guerras de su padre con el descanso que disfrutaba. En ese contexto solicitó madera a Hiram.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-005-017",
+        "tema": 367,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "media",
+        "etiquetas": [
+            "Líbano",
+            "trabajo"
+        ],
+        "disciplina": "Contexto cultural",
+        "pregunta": "¿Qué forma de organizar el trabajo permitía que los israelitas enviados al Líbano pasaran parte del tiempo en casa?",
+        "opciones": [
+            "Las familias se mudaban al Líbano cada verano",
+            "Cada tribu enviaba un solo grupo por siete años",
+            "Los obreros viajaban cada día desde Jerusalén",
+            "Tres grupos se relevaban cada mes"
+        ],
+        "correcta": 3,
+        "referencia": "1 Reyes 5:13-14",
+        "complementarias": [],
+        "justificacion": "De treinta mil hombres salían diez mil por turno. A un mes en el Líbano seguían dos meses en casa.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-005-018",
+        "tema": 368,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "media",
+        "etiquetas": [
+            "templo",
+            "naciones"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "En la dedicación del templo, ¿para qué pidió Salomón que Dios escuchara al extranjero que orara hacia aquella casa?",
+        "opciones": [
+            "Para que las naciones sometidas pagaran tributo",
+            "Para que otros pueblos conocieran el nombre del Señor",
+            "Para que los comerciantes se establecieran en Israel",
+            "Para que el extranjero asumiera un cargo en Jerusalén"
+        ],
+        "correcta": 1,
+        "referencia": "1 Reyes 8:41-43",
+        "complementarias": [],
+        "justificacion": "La oración contempla a quien viene de lejos después de oír las obras de Dios. Salomón mira más allá de las fronteras del reino.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-005-019",
+        "tema": 369,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "media",
+        "etiquetas": [
+            "Salomón",
+            "división"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Por qué la sentencia de dividir el reino no se cumpliría por completo durante la vida de Salomón?",
+        "opciones": [
+            "Jeroboam había renunciado a gobernar las tribus del norte",
+            "Dios tendría en cuenta a David y actuaría en tiempos del hijo",
+            "Los ancianos habían conseguido anular el anuncio profético",
+            "Salomón ya había repartido el reino entre sus funcionarios"
+        ],
+        "correcta": 1,
+        "referencia": "1 Reyes 11:9-13",
+        "complementarias": [],
+        "justificacion": "El relato vincula la división con la infidelidad de Salomón. La memoria de David explica el aplazamiento y el límite del juicio.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-005-020",
+        "tema": 370,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "media",
+        "etiquetas": [
+            "Ahías",
+            "profecía"
+        ],
+        "disciplina": "Acciones simbólicas",
+        "pregunta": "¿Qué anticipaba el gesto de Ahías al romper un manto nuevo y entregar diez pedazos a Jeroboam?",
+        "opciones": [
+            "Jeroboam dirigiría diez meses de trabajo en Jerusalén",
+            "Jeroboam recibiría el gobierno de diez tribus",
+            "Las tribus pagarían al rey la décima parte de su cosecha",
+            "El templo tardaría diez años en ser reconstruido"
+        ],
+        "correcta": 1,
+        "referencia": "1 Reyes 11:28-35",
+        "complementarias": [],
+        "justificacion": "El profeta explicó el gesto como anuncio de la división del reino. El cambio afectaría al sucesor de Salomón.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-005-021",
+        "tema": 371,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "media",
+        "etiquetas": [
+            "Siquem",
+            "gobierno"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué relación establecían los ancianos entre aliviar al pueblo y consolidar el reinado de Roboam?",
+        "opciones": [
+            "Exigir más trabajo impediría que las tribus buscaran otro rey",
+            "Aplazar la respuesta obligaría a Jeroboam a volver a Egipto",
+            "Retirar a los funcionarios del norte acabaría con el tributo",
+            "Servir al pueblo ese día podía ganarle su lealtad duradera"
+        ],
+        "correcta": 3,
+        "referencia": "1 Reyes 12:3-11",
+        "complementarias": [],
+        "justificacion": "Los ancianos propusieron una respuesta amable a la petición de alivio. El consejo de los jóvenes apuntó en la dirección contraria.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-005-022",
+        "tema": 372,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "media",
+        "etiquetas": [
+            "Judá",
+            "guerra civil"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Por qué el ejército reunido por Roboam para recuperar el reino del norte regresó a casa sin combatir?",
+        "opciones": [
+            "Semaías comunicó la orden de no luchar contra sus hermanos",
+            "Jeroboam había aceptado devolver las diez tribus",
+            "Los ancianos de Siquem nombraron a Roboam rey del norte",
+            "Los egipcios ya habían ocupado las ciudades de Benjamín"
+        ],
+        "correcta": 0,
+        "referencia": "1 Reyes 12:21-24",
+        "complementarias": [],
+        "justificacion": "Semaías presentó la división como un hecho permitido por Dios. Judá y Benjamín obedecieron el mensaje y desistieron.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-005-023",
+        "tema": 373,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "media",
+        "etiquetas": [
+            "Betel",
+            "autoridad"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "Cuando Jeroboam ordenó apresar al mensajero que denunció el altar de Betel, ¿qué lo llevó a pedirle ayuda poco después?",
+        "opciones": [
+            "Los guardias liberaron al hombre y arrestaron al rey",
+            "El ejército de Judá se acercó a Betel",
+            "Los sacerdotes del altar abandonaron el santuario",
+            "La mano que había extendido quedó inmóvil"
+        ],
+        "correcta": 3,
+        "referencia": "1 Reyes 13:1-6",
+        "complementarias": [],
+        "justificacion": "La mano usada para ordenar la captura no volvió a su posición. El rey pidió al mismo mensajero que intercediera por él.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-005-024",
+        "tema": 374,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "media",
+        "etiquetas": [
+            "Egipto",
+            "tesoros"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué cambio en las ceremonias de Roboam dejó ver la pérdida de riqueza causada por la incursión del rey de Egipto?",
+        "opciones": [
+            "La guardia pasó a usar escudos de bronce en lugar de oro",
+            "Se sustituyeron los carros por caballos de Tiro",
+            "El rey empezó a recibir a los enviados fuera de Jerusalén",
+            "Se dejaron de presentar ofrendas en el templo"
+        ],
+        "correcta": 0,
+        "referencia": "1 Reyes 14:25-28",
+        "complementarias": [],
+        "justificacion": "Sisac se llevó los escudos de oro hechos por Salomón. Roboam encargó otros de bronce para las salidas del rey al templo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-005-025",
+        "tema": 375,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "media",
+        "etiquetas": [
+            "Ramá",
+            "diplomacia"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Cómo consiguió Asa que Baasa abandonara la fortificación de Ramá que restringía el paso a Judá?",
+        "opciones": [
+            "Pagó al rey de Siria para que rompiera su alianza con Baasa",
+            "Pidió a los filisteos que ocuparan las ciudades de Judá",
+            "Cedió Jerusalén al ejército de Israel durante un año",
+            "Nombró a Baasa gobernador de la frontera del sur"
+        ],
+        "correcta": 0,
+        "referencia": "1 Reyes 15:16-22",
+        "complementarias": [],
+        "justificacion": "Ben-adad atacó ciudades del norte y Baasa dejó Ramá. Asa aprovechó los materiales abandonados para fortificar otras plazas.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-005-026",
+        "tema": 376,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "media",
+        "etiquetas": [
+            "Sarepta",
+            "sequía"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué diferencia había entre la expectativa de la viuda al recoger leña y lo que ocurrió después de recibir a Elías?",
+        "opciones": [
+            "Esperaba recibir grano de Tiro y tuvo que comprarlo en Israel",
+            "Planeaba abandonar Sarepta y encontró trabajo en el palacio",
+            "Esperaba una última comida y pudo alimentar a su casa muchos días",
+            "Contaba con una buena cosecha y tuvo que vender su campo"
+        ],
+        "correcta": 2,
+        "referencia": "1 Reyes 17:8-16",
+        "complementarias": [],
+        "justificacion": "La viuda describió su escasez. El relato presenta la continuidad de la harina y el aceite como cumplimiento de su palabra.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-005-027",
+        "tema": 377,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "media",
+        "etiquetas": [
+            "Acab",
+            "sequía"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Por qué el rey Acab y Abdías se repartieron el territorio para buscar fuentes y arroyos durante la sequía?",
+        "opciones": [
+            "Querían identificar los lugares donde se escondían los profetas",
+            "Preparaban una ruta de peregrinación al monte Carmelo",
+            "Querían encontrar pasto para salvar a los caballos y las mulas",
+            "Necesitaban fijar una frontera con las ciudades de Siria"
+        ],
+        "correcta": 2,
+        "referencia": "1 Reyes 18:3-6",
+        "complementarias": [],
+        "justificacion": "La sequía afectó también al ganado real. La búsqueda de pasto explica por qué Abdías iba solo cuando vio a Elías.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-005-028",
+        "tema": 378,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "media",
+        "etiquetas": [
+            "Eliseo",
+            "llamado"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué hizo Eliseo entre el momento en que Elías le echó el manto y el comienzo de su servicio al profeta?",
+        "opciones": [
+            "Vendió el arado para pagar el viaje hasta el monte Horeb",
+            "Preparó una comida con los bueyes y la compartió con la gente",
+            "Dejó los bueyes al cuidado de los profetas de Betel",
+            "Completó la siembra de la temporada antes de despedirse"
+        ],
+        "correcta": 1,
+        "referencia": "1 Reyes 19:19-21",
+        "complementarias": [],
+        "justificacion": "Eliseo usó los aperos como leña y repartió la carne. El relato marca así el paso de su trabajo en el campo al servicio de Elías.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-005-029",
+        "tema": 379,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "media",
+        "etiquetas": [
+            "Siria",
+            "geografía"
+        ],
+        "disciplina": "Geografía bíblica",
+        "pregunta": "¿Por qué los consejeros del rey de Siria propusieron combatir en una llanura tras su derrota en las montañas?",
+        "opciones": [
+            "Un tratado impedía que Israel desplegara tropas en el valle",
+            "Querían situarse cerca de los barcos de su propia flota",
+            "Pensaban que los arqueros israelitas se negarían a bajar",
+            "Creían que los dioses de Israel solo tenían ventaja en los montes"
+        ],
+        "correcta": 3,
+        "referencia": "1 Reyes 20:23-28",
+        "complementarias": [],
+        "justificacion": "Los consejeros atribuían la victoria al ámbito de acción de la divinidad. La respuesta profética cuestionó esa limitación.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-005-030",
+        "tema": 380,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "media",
+        "etiquetas": [
+            "Nabot",
+            "herencia"
+        ],
+        "disciplina": "Contexto cultural",
+        "pregunta": "Acab ofreció una viña mejor o dinero. ¿Qué motivo dio Nabot para rechazar ambas propuestas?",
+        "opciones": [
+            "Quería que el palacio comprara también su casa",
+            "Consideraba la viña una herencia recibida de sus padres",
+            "Necesitaba recibir el pago antes de que acabara la vendimia",
+            "Había prometido vender primero la viña al rey de Judá"
+        ],
+        "correcta": 1,
+        "referencia": "1 Reyes 21:1-4",
+        "complementarias": [],
+        "justificacion": "Acab veía un terreno conveniente para una huerta. Nabot explicó su negativa por el vínculo entre la tierra y la herencia familiar.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-005-031",
+        "tema": 381,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "media",
+        "etiquetas": [
+            "Josafat",
+            "profecía"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "Aunque cientos de profetas aprobaron la campaña contra Ramot, ¿por qué no habían consultado aún a Micaías?",
+        "opciones": [
+            "El profeta estaba de viaje con el ejército sirio",
+            "El rey de Israel detestaba los anuncios desfavorables de Micaías",
+            "La corte exigía que todos hablaran por orden de edad",
+            "Josafat había prohibido a los profetas de Judá intervenir"
+        ],
+        "correcta": 1,
+        "referencia": "1 Reyes 22:5-9",
+        "complementarias": [],
+        "justificacion": "Josafat preguntó por otro profeta del Señor. El rey admitió que conocía a uno, pero le desagradaba lo que anunciaba.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-005-032",
+        "tema": 382,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "2 Reyes",
+        "dificultad": "media",
+        "etiquetas": [
+            "Jericó",
+            "profetas"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "Los profetas de Jericó reconocieron que el espíritu de Elías reposaba sobre Eliseo. ¿Por qué insistieron en enviar una expedición?",
+        "opciones": [
+            "Buscaban la capa que había caído cerca del Jordán",
+            "Pensaban que Elías podía haber sido dejado en algún monte o valle",
+            "Necesitaban avisar a los reyes que cruzarían el río",
+            "Querían conseguir agua para el manantial de la ciudad"
+        ],
+        "correcta": 1,
+        "referencia": "2 Reyes 2:15-18",
+        "complementarias": [],
+        "justificacion": "Cincuenta hombres buscaron a Elías durante tres días. Regresaron sin encontrarlo, tal como Eliseo había anticipado.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-005-033",
+        "tema": 383,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "2 Reyes",
+        "dificultad": "media",
+        "etiquetas": [
+            "Gilgal",
+            "hambre"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "En medio del hambre en Gilgal, ¿qué problema surgió al utilizar plantas silvestres para preparar la comida de los profetas?",
+        "opciones": [
+            "Un hombre añadió frutos desconocidos y el guiso resultó peligroso",
+            "El fuego se apagó antes de que pudieran cocinar las verduras",
+            "Los recolectores perdieron el camino de regreso al campamento",
+            "Los vecinos reclamaron los frutos como parte de sus diezmos"
+        ],
+        "correcta": 0,
+        "referencia": "2 Reyes 4:38-41",
+        "complementarias": [],
+        "justificacion": "El hambre explica la búsqueda de alimento en el campo. Cuando probaron el guiso dieron la alarma y Eliseo intervino.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-005-034",
+        "tema": 384,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "2 Reyes",
+        "dificultad": "media",
+        "etiquetas": [
+            "Naamán",
+            "diplomacia"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Por qué el rey de Israel sospechó que la carta del rey de Siria buscaba provocar un conflicto?",
+        "opciones": [
+            "La carta le pedía curar a Naamán y se sentía incapaz de hacerlo",
+            "Se le pedía devolver las ciudades tomadas por su padre",
+            "La carta exigía entregar al profeta como rehén de guerra",
+            "La carta prohibía a los israelitas acercarse al Jordán"
+        ],
+        "correcta": 0,
+        "referencia": "2 Reyes 5:1-8",
+        "complementarias": [],
+        "justificacion": "La muchacha había hablado de un profeta. La petición oficial llegó al rey, que vio en ella una exigencia imposible de cumplir.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-005-035",
+        "tema": 385,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "2 Reyes",
+        "dificultad": "media",
+        "etiquetas": [
+            "Giezi",
+            "engaño"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué versión dio Giezi a Naamán para conseguir regalos que Eliseo ya había rechazado?",
+        "opciones": [
+            "Que acababan de llegar dos jóvenes de los profetas y necesitaban ayuda",
+            "Que los ancianos de Samaria pedían una ofrenda para el altar",
+            "Que Eliseo saldría hacia Damasco y necesitaba caballos",
+            "Que el rey reclamaba un impuesto por cruzar el Jordán"
+        ],
+        "correcta": 0,
+        "referencia": "2 Reyes 5:20-27",
+        "complementarias": [],
+        "justificacion": "Giezi usó el nombre de su maestro para pedir plata y ropa. Luego escondió los regalos y negó haber salido.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-005-036",
+        "tema": 386,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "2 Reyes",
+        "dificultad": "media",
+        "etiquetas": [
+            "Samaria",
+            "cautivos"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "Cuando el ejército sirio se vio dentro de Samaria, ¿qué alternativa propuso Eliseo al rey que quería matarlos?",
+        "opciones": [
+            "Retener a sus capitanes como garantía de paz",
+            "Ponerlos a reparar la muralla que rodeaba la ciudad",
+            "Darles comida y agua antes de enviarlos a su señor",
+            "Intercambiarlos por los israelitas que vivían en Damasco"
+        ],
+        "correcta": 2,
+        "referencia": "2 Reyes 6:18-23",
+        "complementarias": [],
+        "justificacion": "El rey preparó un banquete y los dejó regresar. El narrador señala que cesaron las incursiones de aquellas bandas.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-005-037",
+        "tema": 387,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "2 Reyes",
+        "dificultad": "media",
+        "etiquetas": [
+            "Samaria",
+            "asedio"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Por qué se enviaron carros a inspeccionar el camino antes de que la población saliera al campamento sirio abandonado?",
+        "opciones": [
+            "Los mercaderes querían fijar el precio del grano antes de salir",
+            "El ejército buscaba un lugar más seguro para acampar",
+            "El rey esperaba que llegaran refuerzos desde Egipto",
+            "El rey temía que la retirada ocultara una emboscada"
+        ],
+        "correcta": 3,
+        "referencia": "2 Reyes 7:12-16",
+        "complementarias": [],
+        "justificacion": "Los enviados siguieron el rastro de objetos abandonados hasta el Jordán. Su informe permitió comprobar la huida de los sirios.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-005-038",
+        "tema": 388,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "2 Reyes",
+        "dificultad": "media",
+        "etiquetas": [
+            "Sunem",
+            "propiedad"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Cómo ayudó a la mujer de Sunem que el rey estuviera escuchando las historias de Eliseo cuando ella llegó a reclamar sus bienes?",
+        "opciones": [
+            "El relato sirvió para probar que nunca había salido del país",
+            "Giezi pudo identificarla como la madre del hijo devuelto a la vida",
+            "El rey supo que ella había prestado dinero al ejército de Israel",
+            "Eliseo estaba allí para mostrar la escritura de su terreno"
+        ],
+        "correcta": 1,
+        "referencia": "2 Reyes 8:1-6",
+        "complementarias": [],
+        "justificacion": "El rey oyó a la mujer y ordenó devolverle su propiedad y el rendimiento del campo durante sus años de ausencia.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-005-039",
+        "tema": 389,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Génesis",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Egipto",
+            "anticipación"
+        ],
+        "disciplina": "Intertextualidad",
+        "pregunta": "¿Qué dos extremos del relato de Éxodo evocan el destino anunciado a los descendientes de Abram en Génesis 15?",
+        "opciones": [
+            "Hambre en Canaán y compra de tierras en Egipto",
+            "Trabajo en el santuario y reparto de ciudades levíticas",
+            "Pérdida del ganado y regreso sin posesiones",
+            "Servidumbre en tierra ajena y salida con bienes"
+        ],
+        "correcta": 3,
+        "referencia": "Génesis 15:13-16",
+        "complementarias": [
+            "Éxodo 1:8-14",
+            "Éxodo 12:35-36"
+        ],
+        "justificacion": "Génesis anticipa opresión y salida con riqueza. Éxodo narra los trabajos forzados y la entrega de bienes al partir Israel.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-005-040",
+        "tema": 390,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Génesis",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Gosén",
+            "cambio político"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "¿Cómo cambia el significado político del crecimiento de Israel al pasar del final de Génesis al comienzo de Éxodo?",
+        "opciones": [
+            "El crecimiento lleva al faraón a ampliar los privilegios de José",
+            "La riqueza de Israel hace innecesario que trabaje para Egipto",
+            "La prosperidad de los residentes se vuelve una amenaza a ojos del rey",
+            "El crecimiento se presenta como prueba de una rebelión ya ocurrida"
+        ],
+        "correcta": 2,
+        "referencia": "Génesis 47:27",
+        "complementarias": [
+            "Éxodo 1:7-10"
+        ],
+        "justificacion": "Génesis relata que las familias se multiplicaron. El nuevo rey interpreta esa misma realidad como riesgo en caso de guerra.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-005-041",
+        "tema": 391,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Éxodo",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "justicia",
+            "organización"
+        ],
+        "disciplina": "Intertextualidad",
+        "pregunta": "¿Qué distinción se conserva al comparar el consejo de Jetro y el recuerdo de Moisés sobre el nombramiento de jueces?",
+        "opciones": [
+            "Moisés oye al pueblo y los jueces juzgan solo a los sacerdotes",
+            "Los jueces atienden a extranjeros y Moisés solo a los israelitas",
+            "Los jueces resuelven causas ordinarias y Moisés recibe las difíciles",
+            "Los jefes militares fijan las penas y Moisés ejecuta sus decisiones"
+        ],
+        "correcta": 2,
+        "referencia": "Éxodo 18:17-23",
+        "complementarias": [
+            "Deuteronomio 1:12-18"
+        ],
+        "justificacion": "Los relatos destacan aspectos distintos de la selección de jefes. Ambos reservan para Moisés los asuntos difíciles.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-005-042",
+        "tema": 392,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Números",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Cades",
+            "generaciones"
+        ],
+        "disciplina": "Cronología bíblica",
+        "pregunta": "¿Qué relación guarda el intervalo entre Cades-barnea y el arroyo Zered con la sentencia pronunciada tras la negativa a entrar en Canaán?",
+        "opciones": [
+            "Señala el tiempo que emplearon los exploradores en volver de Canaán",
+            "Marca el fin de la generación de guerreros condenada a morir en ruta",
+            "Corresponde al período de gobierno de Josué después de morir Moisés",
+            "Cumple el plazo fijado para que Edom cediera el paso a Israel"
+        ],
+        "correcta": 1,
+        "referencia": "Números 14:28-35",
+        "complementarias": [
+            "Deuteronomio 2:14-16"
+        ],
+        "justificacion": "Deuteronomio vincula los treinta y ocho años de ese tramo con la desaparición de los hombres de guerra, conforme al juramento.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-005-043",
+        "tema": 393,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Números",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Sehón",
+            "historia y teología"
+        ],
+        "disciplina": "Teología bíblica",
+        "pregunta": "¿Qué añade el discurso de Moisés en Deuteronomio al relato de la negativa de Sehón a dejar pasar a Israel en Números 21?",
+        "opciones": [
+            "Convierte a Israel en el primero que rechaza una propuesta de paz",
+            "Interpreta la obstinación del rey a la luz de la acción de Dios",
+            "Sitúa el combate después de que Israel cruzara el Jordán",
+            "Presenta a Sehón como aliado de Israel frente a los moabitas"
+        ],
+        "correcta": 1,
+        "referencia": "Números 21:21-24",
+        "complementarias": [
+            "Deuteronomio 2:26-33"
+        ],
+        "justificacion": "Ambos relatos conservan la solicitud de paso y la batalla. Deuteronomio añade una explicación teológica de la resistencia del rey.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-005-044",
+        "tema": 394,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Josué",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Rahab",
+            "memoria del éxodo"
+        ],
+        "disciplina": "Intertextualidad",
+        "pregunta": "¿Qué eco del canto de Éxodo 15 aparece en el testimonio de Rahab antes de la toma de Jericó?",
+        "opciones": [
+            "Los habitantes de Canaán celebran la derrota del ejército egipcio",
+            "Los egipcios persiguen a Israel hasta el interior de Canaán",
+            "Los habitantes de Canaán pierden el ánimo al oír las obras de Dios",
+            "Los jefes de Edom piden un pacto para defender el paso del Jordán"
+        ],
+        "correcta": 2,
+        "referencia": "Josué 2:9-11",
+        "complementarias": [
+            "Éxodo 15:14-16"
+        ],
+        "justificacion": "El canto anticipa el temor de los pueblos. Rahab, desde una ciudad cananea, describe el efecto de las noticias sobre el mar.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-005-045",
+        "tema": 395,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Josué",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Canaán",
+            "territorio"
+        ],
+        "disciplina": "Análisis literario",
+        "pregunta": "¿Cómo se pueden leer juntas la noticia del descanso de la guerra en Josué 11 y la lista de territorios pendientes en Josué 13?",
+        "opciones": [
+            "El descanso significa que las tribus renunciaron a las zonas listadas",
+            "La primera noticia describe el fin de las campañas de Moisés",
+            "La segunda lista se refiere solo a ciudades al este del Jordán",
+            "El balance de la campaña general deja tareas de ocupación regional"
+        ],
+        "correcta": 3,
+        "referencia": "Josué 11:23",
+        "complementarias": [
+            "Josué 13:1-6"
+        ],
+        "justificacion": "El resumen cierra una etapa de combates. La lista posterior especifica regiones aún por ocupar al organizar la herencia.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-005-046",
+        "tema": 396,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Jueces",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "transición",
+            "generaciones"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "Jueces empieza después de la muerte de Josué. ¿Qué función cumple volver en el capítulo 2 a la despedida del pueblo por Josué?",
+        "opciones": [
+            "Fechar la muerte de Josué al final de la dominación filistea",
+            "Indicar que la despedida sucedió después del primer juez de Israel",
+            "Explicar el cambio generacional retomando el cierre de Josué",
+            "Presentar una segunda asamblea dirigida por un nuevo Josué"
+        ],
+        "correcta": 2,
+        "referencia": "Jueces 2:6-10",
+        "complementarias": [
+            "Josué 24:28-31",
+            "Jueces 1:1"
+        ],
+        "justificacion": "El relato vuelve atrás para comparar a los testigos de las obras de Dios con la generación que les siguió.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-005-047",
+        "tema": 397,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Jueces",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Abimelec",
+            "sucesión"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "¿Qué ironía surge al comparar el razonamiento de Abimelec ante Siquem con lo que Gedeón había dicho sobre la sucesión familiar?",
+        "opciones": [
+            "Usa su parentesco para conseguir el poder que rechazó su padre",
+            "Siquem rechaza el argumento familiar y elige a un sacerdote levita",
+            "Gedeón había elegido a Abimelec y Siquem impuso un candidato ajeno",
+            "Abimelec quiere compartir el poder que Gedeón quería para sí"
+        ],
+        "correcta": 0,
+        "referencia": "Jueces 8:22-23",
+        "complementarias": [
+            "Jueces 9:1-6"
+        ],
+        "justificacion": "Gedeón descartó que su hijo gobernara. Abimelec se apoyó en sus parientes maternos y persuadió a Siquem de elegirlo rey.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-005-048",
+        "tema": 398,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Rut",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Belén",
+            "genealogía"
+        ],
+        "disciplina": "Géneros literarios",
+        "pregunta": "¿Qué perspectiva añade la genealogía final de Rut al propósito que Booz expresó ante los testigos en la puerta de Belén?",
+        "opciones": [
+            "La línea de David sustituye el derecho del pariente a adquirir tierras",
+            "La propiedad familiar se convierte en una posesión del santuario",
+            "El derecho de rescate pasa a ser exclusivo de los futuros reyes",
+            "La preservación de una familia local se enlaza con el linaje de David"
+        ],
+        "correcta": 3,
+        "referencia": "Rut 4:9-10",
+        "complementarias": [
+            "Rut 4:17-22"
+        ],
+        "justificacion": "Booz habla de mantener el nombre del difunto. El narrador amplía el horizonte al seguir la línea de Obed hasta David.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-005-049",
+        "tema": 399,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "1 Samuel",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Jabes",
+            "lealtad"
+        ],
+        "disciplina": "Intertextualidad",
+        "pregunta": "¿Qué antecedente ilumina la lealtad de Jabes hacia Saúl que David reconoció al comenzar su reinado en Hebrón?",
+        "opciones": [
+            "Jabes había recibido tierras que Saúl quitó a los gabaonitas",
+            "Saúl había librado a Jabes del asedio amonita al empezar a reinar",
+            "Saúl había trasladado a Jabes el santuario destruido en Silo",
+            "Jabes había ungido a David antes que los ancianos de Judá"
+        ],
+        "correcta": 1,
+        "referencia": "1 Samuel 11:9-11",
+        "complementarias": [
+            "1 Samuel 31:11-13",
+            "2 Samuel 2:4-6"
+        ],
+        "justificacion": "La ciudad liberada por Saúl recuperó sus restos tras la derrota. David elogió esa lealtad a su predecesor.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-005-050",
+        "tema": 400,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "2 Samuel",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "David",
+            "dinastía"
+        ],
+        "disciplina": "Análisis literario",
+        "pregunta": "En el relato de Natán y el discurso de Salomón, ¿qué doble sentido de la palabra «casa» organiza la historia de la construcción del templo?",
+        "opciones": [
+            "La corte cambia de ciudad y la tienda se traslada a la casa de Natán",
+            "David construye dos palacios y Salomón convierte uno en santuario",
+            "El sacerdocio recibe un territorio y los levitas fundan una dinastía",
+            "Dios establece una dinastía y el hijo de David edifica el santuario"
+        ],
+        "correcta": 3,
+        "referencia": "2 Samuel 7:1-16",
+        "complementarias": [
+            "1 Reyes 8:17-20"
+        ],
+        "justificacion": "David quiere edificar para Dios. El anuncio invierte la iniciativa al prometerle descendencia y reserva la obra para su hijo.",
+        "revision": "pendiente",
+        "active": false
+    }
+]

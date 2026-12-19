@@ -170,15 +170,15 @@ header_remove('Access-Control-Allow-Origin');
 <link rel="preload" as="image" href="imgs/mobile/world/v4/genesis-dawn-v1.webp">
 <?php endif; ?>
 
-<script src="js/audio.js?v=13"></script>
+<script src="js/audio.js?v=16"></script>
 
 <style><?= user_badge_render_styles() ?></style>
 
 <link rel="stylesheet" href="css/victory-results.css?v=5"><link rel="stylesheet" href="css/level-preview.css?v=2">
 <link rel="stylesheet" href="css/wisdom.css?v=1">
 <link rel="stylesheet" href="css/level-entry.css?v=1">
-<script src="js/level-entry.js?v=1" defer></script>
-<?php if($isLoggedIn&&!$campaignPreview): ?><meta name="story-token" content="<?= identity_csrf() ?>"><link rel="stylesheet" href="css/stories.css?v=4"><script defer src="js/stories.js?v=7"></script><?php endif; ?>
+<script src="js/level-entry.js?v=3" defer></script>
+<?php if($isLoggedIn&&!$campaignPreview): ?><meta name="story-token" content="<?= identity_csrf() ?>"><link rel="stylesheet" href="css/stories.css?v=4"><script defer src="js/stories.js?v=10"></script><link rel="stylesheet" href="css/balance.css?v=1"><script defer src="js/campaign-hearts.js?v=1"></script><?php endif; ?>
 </head>
 
 <body class="kingdom-page kingdom-map kingdom-saga game-shared-page<?= $campaign['opening']?' campaign-arrival':'' ?><?= $campaignPreview?' campaign-preview':'' ?>">
@@ -208,6 +208,9 @@ header_remove('Access-Control-Allow-Origin');
   </header>
 
   <div class="saga-viewport">
+    <?php if($isLoggedIn&&!$campaignPreview): ?>
+      <button id="heart-map" type="button" data-heart-hud aria-haspopup="dialog"><img src="imgs/mobile/icons/heart-v1.webp" alt=""><span data-heart-time>…</span></button>
+    <?php endif; ?>
 
     <div id="mapWrapper" class="saga-scroll" tabindex="0" aria-label="Mapa del libro. Desliza para explorar. Usa las flechas del encabezado para visitar otros libros.">
 
@@ -377,10 +380,10 @@ header_remove('Access-Control-Allow-Origin');
 <script src="js/saga/view.js?v=8" defer></script>
 
 <script id="campaign-data" type="application/json"><?= json_encode($campaign,JSON_HEX_TAG|JSON_HEX_AMP|JSON_UNESCAPED_UNICODE|JSON_THROW_ON_ERROR) ?></script>
-<?php if($campaign['opening'] || $campaign['guides']): ?><script src="js/saga/voice.js?v=6" defer></script><?php endif; ?>
+<?php if($campaign['opening'] || $campaign['guides']): ?><script src="js/saga/voice.js?v=7" defer></script><?php endif; ?>
 <script src="js/saga/campaign.js?v=6" defer></script>
-<?php if($campaign['guides']): ?><script src="js/saga/peregrino.js?v=3" defer></script><?php endif; ?>
-<script src="js/saga/controller.js?v=20" defer></script>
+<?php if($campaign['guides']): ?><script src="js/saga/peregrino.js?v=4" defer></script><?php endif; ?>
+<script src="js/saga/controller.js?v=21" defer></script>
 
 </body>
 

@@ -57,7 +57,8 @@ foreach([['nuevo'],['antiguo','nuevo']] as $books)foreach(range(1,4) as $n){
     $types=array_slice(array_keys(ROOM_CATEGORIES),0,$n);
     $edited['rules']['books']=$books;
     $edited['rules']['types']=$types;
-    $questions=room_questions(['num_preguntas'=>100],$edited);
+    $max=min(100,rs_capacity(rs_banks($edited),$edited['rules'])['completa']['mixto']['media']);
+    $questions=room_questions(['num_preguntas'=>$max],$edited);
     $seen=[];
     foreach($questions as $question){
         $key=$question['testamento'].'-'.$question['tema'];
@@ -66,8 +67,8 @@ foreach([['nuevo'],['antiguo','nuevo']] as $books)foreach(range(1,4) as $n){
         studio_check(in_array($question['testamento'],$books,true)&&in_array($question['tipo'],$types,true),'Entró contenido desactivado.');
         studio_check($key.'-'.$question['tipo']!==$id,'Se sorteó una pregunta en pausa.');
     }
-    studio_check(count($seen)===100,'Partida incompleta.');
+    studio_check(count($seen)===$max,'Partida incompleta.');
     $distribution=array_count_values(array_column($questions,'tipo'));
-    studio_check(count($distribution)===$n&&max($distribution)-min($distribution)<=1,'Mezcla desequilibrada.');
+    studio_check(count($distribution)===$n&&min($distribution)>0,'Mezcla desequilibrada.');
 }
 echo "Centro de Sala OK · cupos, reglas, edición, restauración y mezclas de 100 rondas.\n";

@@ -1,4 +1,5 @@
 <?php
+require_once __DIR__.'/../includes/room_balance.php';
 if (!session_id()) {
     session_start();
 }
@@ -88,6 +89,11 @@ $roomSync = sync_room_loading_state($conn, $session_id, $roomStatus, $config, $s
 $roomStatus = $roomSync['status'];
 $config = $roomSync['config'];
 
+if(!empty($config['balanceV']) && in_array($roomStatus,['loading','in_game'],true)
+    && ($config['seen'][$user_id]??0)<=time()-10){
+    $config['seen'][$user_id]=time();
+    persist_room_config($conn,$session_id,$config);
+}
 $hasLastAnswerText = game_session_players_has_last_answer_text($conn);
 $lastAnswerTextSelect = $hasLastAnswerText
     ? 'gsp.last_answer_text'
@@ -119,8 +125,10 @@ $stmt->bind_param('ii', $session_id, $user_id);
 $stmt->execute();
 $playersResult = $stmt->get_result();
 $players = [];
+$memberLives=[];
 $art = array_column(character_catalog(),'assets','id');
 while ($player = $playersResult->fetch_assoc()) {
+    $memberLives[(int)$player['user_id']]=$player['lives']===null||(int)$player['lives']>0;
     $players[] = [
         'player_id' => $player['player_id'],
         'name' => (string)$player['username'],
@@ -147,7 +155,7 @@ if ($questionTimeLimit <= 0) {
 }
 $questionTimeLimitMs = $questionTimeLimit * 1000;
 
-$decodedQuestions = json_decode($questionsJson, true);
+$decodedQuestions = rs_decode_game($questionsJson);
 if (!is_array($decodedQuestions)) {
     $decodedQuestions = [];
 }
@@ -183,6 +191,11 @@ if ($roomStatus==='in_game' && isset($decodedQuestions[$currentQuestionIndex])) 
         $currentQuestionIndex++;
         $goal = ($config['mode']??'')==='cooperativo' && ($config['hits']??0)>=$config['objetivo_aciertos'];
         if ($currentQuestionIndex >= $totalQuestions || $goal || count($active)<2) {
+            rb_settle($conn,$session_id,$config,$memberLives);
+            persist_room_config($conn,$session_id,$config);
+            foreach(array_keys($memberLives) as $k=>$uid){
+                if(isset($config['totals'][$uid]))$players[$k]['totals']=$config['totals'][$uid];
+            }
             $roomStatus = 'complete';
             $conn->prepare("UPDATE game_sessions SET status='complete',current_question_index=?,question_start_time=NULL WHERE id=?")
                 ->execute([$currentQuestionIndex,$session_id]);

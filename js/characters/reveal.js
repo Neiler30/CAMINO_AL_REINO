@@ -1,7 +1,6 @@
 // Shared by the selector and the Hall. Only start audio on a claim gesture.
 window.CompanionFX=(()=>{
  const root=new URL('../../',document.currentScript.src);
- let context;
  function badge(element,c,caption=c.tier.name){
   paint(element,c);
   const emblem=new Image(32,32);
@@ -10,10 +9,7 @@ window.CompanionFX=(()=>{
   element.replaceChildren(emblem,document.createTextNode(caption));
   return element;
  }
- function prepare(){
-  if(localStorage.getItem('soundEnabled')==='false'||!window.AudioContext)return;
-  try{context??=new AudioContext();context.resume().catch(()=>{});}catch{}
- }
+ function prepare(){window.audio?.prepareSound('reward');}
  function paint(element,c){
   element.style.setProperty('--edge',c.tier.color);
   element.style.setProperty('--ink',c.tier.ink);
@@ -31,14 +27,7 @@ window.CompanionFX=(()=>{
    const spark=document.createElement('i');spark.textContent='✦';spark.ariaHidden='true';
    spark.style.setProperty('--turn',i*180/notes+'deg');layer.append(spark);
   }
-  if(context?.state==='running'&&localStorage.getItem('soundEnabled')!=='false'){
-   [523,659,784,988,1047,1568].slice(0,notes).forEach((hz,i)=>{
-    const osc=context.createOscillator(),gain=context.createGain(),t=context.currentTime+i*.095;
-    osc.frequency.value=hz;gain.gain.setValueAtTime(0,t);gain.gain.linearRampToValueAtTime(.045,t+.02);
-    gain.gain.exponentialRampToValueAtTime(.0001,t+.53);
-    osc.connect(gain).connect(context.destination);osc.start(t);osc.stop(t+.55);
-   });
-  }
+  window.audio?.playSound('reward');
   return new Promise(resolve=>setTimeout(()=>{layer.remove();resolve()},duration));
  }
  return {prepare,paint,badge,reveal};

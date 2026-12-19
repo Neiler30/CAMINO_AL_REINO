@@ -120,6 +120,6 @@ function ev_claim(mysqli $db,int $uid,int $id,string $version):array{
   $summary=ev_summary($bundle,$items).($existing?' (ya en tu colección)':'');
   $receipt=compact('summary','bundle','existing','version')+['name'=>$row['nombre'],'progress'=>$p];
   ach_q($db,'INSERT INTO event_claims(event_id,user_id,receipt) VALUES (?,?,?)',[$id,$uid,st_json($receipt)]);
-  $db->commit();return ['summary'=>$summary,'already'=>false];
+  $db->commit();return ['summary'=>$summary,'already'=>false,'wallet_changed'=>(bool)array_intersect_key($bundle,EV_WALLET)];
  }catch(Throwable $e){$db->rollback();throw $e;}
 }

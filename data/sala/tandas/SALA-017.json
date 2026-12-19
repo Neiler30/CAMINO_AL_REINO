@@ -1,0 +1,4177 @@
+[
+    {
+        "id": "sala-017-001",
+        "tema": 951,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Mateo",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "genealogía",
+            "David"
+        ],
+        "disciplina": "Lectura comparada",
+        "pregunta": "¿Qué parentesco se pierde si se lee la lista final de Rut como si ya incluyera todo el tramo de Mateo hasta Salomón?",
+        "opciones": [
+            "Rut es bisabuela de David, padre de Salomón",
+            "Rut es abuela de David y madre de Isaí",
+            "Rut es bisabuela de Salomón por vía de Urías",
+            "Rut es madre de Booz y abuela de Obed"
+        ],
+        "correcta": 0,
+        "referencia": "Mateo 1:3-6",
+        "complementarias": [
+            "Rut 4:13-22",
+            "2 Samuel 12:24"
+        ],
+        "justificacion": "Rut termina con Obed, Isaí y David. Mateo prosigue hasta Salomón y recuerda a la que fue mujer de Urías.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-002",
+        "tema": 952,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "anunciación",
+            "cronología"
+        ],
+        "disciplina": "Cronología",
+        "pregunta": "Al reconstruir la visita de María a Elisabet, ¿qué conclusión respeta tanto el dato del sexto mes como el orden del relato?",
+        "opciones": [
+            "El sexto mes corresponde al embarazo de María cuando salió de Nazaret",
+            "La visita es hacia el final, sin constancia de que viera el parto",
+            "María asistió al parto porque se quedó tres meses exactos",
+            "La visita empezó una vez que Zacarías recuperó el habla en el parto"
+        ],
+        "correcta": 1,
+        "referencia": "Lucas 1:23-27",
+        "complementarias": [
+            "Lucas 1:36-39",
+            "Lucas 1:56-57"
+        ],
+        "justificacion": "El sexto mes es de Elisabet. Lucas dice que María se quedó unos tres meses y narra su regreso antes de contar el parto.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-003",
+        "tema": 953,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "esperanza",
+            "Jerusalén"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "¿Qué vínculo une el canto de Zacarías con los encuentros del niño Jesús en el templo sin confundir a los protagonistas?",
+        "opciones": [
+            "Simeón identifica al hijo de Zacarías como la luz de las naciones",
+            "Los tres pronuncian sus anuncios al presentar a Juan en el templo",
+            "Ana encarga al niño de María preparar el camino de su primo",
+            "La redención anunciada en casa resuena entre quienes la esperan"
+        ],
+        "correcta": 3,
+        "referencia": "Lucas 1:67-76",
+        "complementarias": [
+            "Lucas 2:25-32",
+            "Lucas 2:36-38"
+        ],
+        "justificacion": "Zacarías celebra la redención de Israel. Simeón espera su consuelo y Ana habla a quienes esperan la redención en Jerusalén.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-004",
+        "tema": 954,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Mateo",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Raquel",
+            "Belén"
+        ],
+        "disciplina": "Intertextualidad",
+        "pregunta": "¿Cómo se relacionan la tumba junto al camino de Efrata, el llanto en Ramá y la matanza que narra Mateo?",
+        "opciones": [
+            "Mateo traslada a Ramá el entierro de los niños de la región de Belén",
+            "Ramá es otro nombre de Belén en el relato de Génesis",
+            "Jeremías sitúa la muerte de Raquel durante la deportación a Babilonia",
+            "Mateo evoca el duelo de Raquel al narrar las muertes en Belén"
+        ],
+        "correcta": 3,
+        "referencia": "Mateo 2:16-18",
+        "complementarias": [
+            "Jeremías 31:15-17",
+            "Génesis 35:16-20"
+        ],
+        "justificacion": "Génesis vincula a Raquel con Belén. Mateo toma el lamento de Jeremías sin convertir Ramá en escenario de la matanza.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-005",
+        "tema": 955,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Pascua",
+            "peregrinación"
+        ],
+        "disciplina": "Lectura comparada",
+        "pregunta": "¿Qué diferencia hay entre el alcance de la norma de peregrinación y la costumbre familiar que Lucas narra cuando Jesús tenía doce años?",
+        "opciones": [
+            "La Ley enumera tres fiestas y Lucas destaca la Pascua anual familiar",
+            "La Ley manda un viaje anual y Lucas añade dos estancias en el templo",
+            "La Ley fija los doce años y Lucas certifica que era su primer viaje",
+            "Lucas atribuye a la Ley los tres días que tardaron en encontrarlo"
+        ],
+        "correcta": 0,
+        "referencia": "Lucas 2:39-46",
+        "complementarias": [
+            "Deuteronomio 16:15-17"
+        ],
+        "justificacion": "Deuteronomio cita tres comparecencias de los varones. Lucas describe la práctica de los padres sin fechar la primera de Jesús.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-006",
+        "tema": 956,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Bautista",
+            "secuencia"
+        ],
+        "disciplina": "Cronología",
+        "pregunta": "¿Por qué sería arriesgado fechar el bautismo de Jesús después del encarcelamiento de Juan solo por el orden de Lucas 3?",
+        "opciones": [
+            "Lucas cierra el relato de Juan y Marcos aún lo muestra bautizando",
+            "Lucas dice que Herodes soltó a Juan para que bautizara en el Jordán",
+            "Marcos identifica dos bautismos de Jesús a ambos lados del arresto",
+            "Mateo atribuye el bautismo en el Jordán a los discípulos de Juan"
+        ],
+        "correcta": 0,
+        "referencia": "Lucas 3:18-22",
+        "complementarias": [
+            "Marcos 1:9-14",
+            "Mateo 3:13-16"
+        ],
+        "justificacion": "Lucas agrupa las noticias de Juan hasta su prisión. Marcos y Mateo lo identifican expresamente como quien bautizó a Jesús.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-007",
+        "tema": 957,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Juan",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Elías",
+            "Juan"
+        ],
+        "disciplina": "Lectura comparada",
+        "pregunta": "¿Qué distinción permite leer la negativa de Juan ante los enviados de Jerusalén junto a la identificación que hace Jesús con Elías?",
+        "opciones": [
+            "Identidad personal y misión en el espíritu y poder de Elías",
+            "Identidad sacerdotal y sucesión de Elías en el cargo de sumo sacerdote",
+            "Dos enviados de nombre Juan que ejercen en orillas opuestas del Jordán",
+            "Una negativa a ser profeta y la aceptación de ser Mesías"
+        ],
+        "correcta": 0,
+        "referencia": "Juan 1:19-23",
+        "complementarias": [
+            "Lucas 1:13-17",
+            "Mateo 11:12-15"
+        ],
+        "justificacion": "Juan niega ser Elías. El anuncio a Zacarías ofrece una clave para la comparación de Jesús al describir la misión de su hijo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-008",
+        "tema": 958,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Juan",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Simón",
+            "seguimiento"
+        ],
+        "disciplina": "Lectura comparada",
+        "pregunta": "¿Qué introduce Juan en la historia de Simón que no conviene situar automáticamente en la escena de las redes junto al mar?",
+        "opciones": [
+            "Andrés lo presenta a Jesús al salir juntos de la sinagoga de Capernaúm",
+            "Andrés le comunica su hallazgo y Jesús anuncia el nombre Cefas",
+            "Jesús le propone pescar hombres mientras repara las redes de su padre",
+            "El nuevo nombre nace del asombro por la pesca en Galilea"
+        ],
+        "correcta": 1,
+        "referencia": "Juan 1:35-42",
+        "complementarias": [
+            "Marcos 1:16-18"
+        ],
+        "justificacion": "En Juan el encuentro parte del testimonio de Andrés. Marcos describe el llamado de ambos mientras trabajan en el lago.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-009",
+        "tema": 959,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Nazaret",
+            "Capernaúm"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "¿Qué indicio dentro del propio Lucas impide confundir la primera escena detallada en Capernaúm con la primera actividad de Jesús allí?",
+        "opciones": [
+            "El narrador ya ha descrito antes del bautismo la curación del siervo",
+            "En Nazaret ya leen una carta enviada por los ancianos de Capernaúm",
+            "Los vecinos de Nazaret ya habían oído de sus obras en Capernaúm",
+            "El jefe de la sinagoga afirma haber acompañado a Jesús en el lago"
+        ],
+        "correcta": 2,
+        "referencia": "Lucas 4:14-16",
+        "complementarias": [
+            "Lucas 4:22-23",
+            "Lucas 4:30-36"
+        ],
+        "justificacion": "Antes de narrar la liberación en la sinagoga de Capernaúm, Lucas alude a noticias de aquella ciudad llegadas a Nazaret.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-010",
+        "tema": 960,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Juan",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Galilea",
+            "señales"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "¿Qué tensión surge al explicar Juan la acogida de Jesús por los galileos a la luz de la Pascua anterior en Jerusalén?",
+        "opciones": [
+            "La asistencia a la fiesta impide que los galileos reconozcan a Jesús",
+            "Los de Caná rechazaron las señales realizadas en la fiesta",
+            "El relato del oficial origina la fe de los galileos en Jerusalén",
+            "Las señales motivan la acogida sin asegurar que Jesús se fíe"
+        ],
+        "correcta": 3,
+        "referencia": "Juan 2:23-25",
+        "complementarias": [
+            "Juan 4:43-50"
+        ],
+        "justificacion": "En la fiesta muchos creyeron al ver señales y Jesús no se fiaba de ellos. En Galilea vuelve a cuestionar esa dependencia.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-011",
+        "tema": 961,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Marcos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "pureza",
+            "sacerdotes"
+        ],
+        "disciplina": "Lectura comparada",
+        "pregunta": "Al comparar las instrucciones a los enfermos de Lucas 17 y Marcos 1, ¿qué cambia respecto a la inspección prescrita en Levítico?",
+        "opciones": [
+            "En Marcos ya está limpio al ser enviado y en Lucas se limpian al ir",
+            "En ambos el sacrificio sacerdotal provoca la curación antes del viaje",
+            "En Lucas van tras quedar limpios y en Marcos sana al llegar al altar",
+            "En Marcos el sacerdote sana al hombre y en Lucas solo lo declara puro"
+        ],
+        "correcta": 0,
+        "referencia": "Marcos 1:40-45",
+        "complementarias": [
+            "Levítico 14:2-8",
+            "Lucas 17:12-14"
+        ],
+        "justificacion": "Levítico prevé examinar si el mal ha sanado. Los dos relatos difieren en cuándo aparece la limpieza respecto al envío.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-012",
+        "tema": 962,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Marcos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "recaudación",
+            "banquete"
+        ],
+        "disciplina": "Lectura comparada",
+        "pregunta": "Si se comparan el llamado en el puesto de impuestos y la comida posterior, ¿qué dato identifica de manera explícita al anfitrión?",
+        "opciones": [
+            "Lucas presenta expresamente a Leví como anfitrión del banquete",
+            "Mateo afirma que el banquete se celebró en casa de Simón",
+            "Marcos identifica al padre de Leví como quien prepara la mesa",
+            "Los tres nombran a Mateo como propietario de la casa de la comida"
+        ],
+        "correcta": 0,
+        "referencia": "Marcos 2:14-17",
+        "complementarias": [
+            "Lucas 5:27-32",
+            "Mateo 9:9-13"
+        ],
+        "justificacion": "Mateo nombra al recaudador Mateo y Marcos lo llama Leví. Lucas además precisa quién ofrece la recepción.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-013",
+        "tema": 963,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Mateo",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "misión",
+            "naciones"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "¿Qué horizonte aparece ya dentro del envío restringido a Israel antes de la comisión final dirigida a todas las naciones?",
+        "opciones": [
+            "Los enviados deben solicitar a los reyes permiso para ir a Galilea",
+            "Las comparecencias forzadas darán testimonio ante gentiles",
+            "Los Doce deben comenzar fundando comunidades en ciudades samaritanas",
+            "Los enviados deben recorrer primero la costa gentil"
+        ],
+        "correcta": 1,
+        "referencia": "Mateo 10:5-6",
+        "complementarias": [
+            "Mateo 10:17-18",
+            "Mateo 28:16-20"
+        ],
+        "justificacion": "Mateo distingue a quiénes deben buscar primero de aquellos ante quienes podrán testificar al ser llevados a juicio.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-014",
+        "tema": 964,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Marcos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "viajes",
+            "provisiones"
+        ],
+        "disciplina": "Lectura comparada",
+        "pregunta": "¿Qué reconstrucción distingue las instrucciones del envío de los Doce de la conversación posterior sobre la bolsa en Lucas?",
+        "opciones": [
+            "Lucas permite dinero al principio y Marcos exige llevar pan",
+            "Ambos evangelistas permiten la bolsa desde el primer viaje por parejas",
+            "En la cena se exige devolver el dinero que los Doce llevaron al salir",
+            "Al principio viajan sin bolsa y más tarde Jesús cambia esa indicación"
+        ],
+        "correcta": 3,
+        "referencia": "Marcos 6:7-11",
+        "complementarias": [
+            "Lucas 9:1-5",
+            "Lucas 22:35-36"
+        ],
+        "justificacion": "Lucas recuerda que antes nada les faltó y luego introduce otra consigna. Marcos también había descrito un envío sin dinero.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-015",
+        "tema": 965,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Mateo",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Herodes",
+            "Juan"
+        ],
+        "disciplina": "Lectura comparada",
+        "pregunta": "¿Cómo distribuyen Mateo y Marcos el deseo de matar a Juan y los frenos que retrasan la ejecución antes del banquete?",
+        "opciones": [
+            "Mateo presenta a Herodías como protectora y Marcos al pueblo como juez",
+            "En Marcos lo impide el pueblo y en Mateo interviene Felipe",
+            "Ambos atribuyen el retraso a que la hija ignoraba el deseo de su madre",
+            "Mateo menciona el temor al pueblo y Marcos la protección de Herodes"
+        ],
+        "correcta": 3,
+        "referencia": "Mateo 14:3-10",
+        "complementarias": [
+            "Marcos 6:17-26"
+        ],
+        "justificacion": "En Mateo Herodes quiere matarlo y teme al pueblo. En Marcos Herodías quiere su muerte y Herodes respeta al preso.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-016",
+        "tema": 966,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Juan",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "lago",
+            "Capernaúm"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "¿Qué información sobre las barcas explica la pregunta de la gente al encontrar a Jesús al otro lado del lago?",
+        "opciones": [
+            "Sabían que Jesús había viajado de noche en las barcas de Tiberias",
+            "Habían visto a Jesús ir sobre el agua y querían saber por qué volvió",
+            "Lo vieron quedarse cuando sus discípulos salieron en la única barca",
+            "Lo vieron salir con sus discípulos y luego volver por las sobras"
+        ],
+        "correcta": 2,
+        "referencia": "Juan 6:15-25",
+        "complementarias": [
+            "Juan 6:59"
+        ],
+        "justificacion": "El lector conoce la travesía sobre el agua. La multitud sabe que Jesús no embarcó con el grupo y pregunta cuándo llegó.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-017",
+        "tema": 967,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Juan",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Tabernáculos",
+            "publicidad"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "¿Cómo varía la visibilidad de Jesús entre la propuesta de sus hermanos y la reacción de los habitantes de Jerusalén en la fiesta?",
+        "opciones": [
+            "Acepta mostrarse desde el viaje, pero evita hablar en el templo",
+            "Permanece oculto hasta que los dirigentes lo presentan como Mesías",
+            "Sube discretamente y luego enseña en público pese a las amenazas",
+            "Envía a sus hermanos a enseñar mientras aguarda el final de la fiesta"
+        ],
+        "correcta": 2,
+        "referencia": "Juan 7:2-5",
+        "complementarias": [
+            "Juan 7:10-14",
+            "Juan 7:25-26"
+        ],
+        "justificacion": "Sus hermanos le proponen exhibir sus obras. Sube sin publicidad y a mitad de la fiesta sorprende al enseñar abiertamente.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-018",
+        "tema": 968,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "juicio",
+            "Nínive"
+        ],
+        "disciplina": "Intertextualidad",
+        "pregunta": "¿Qué respuestas históricas contrasta Jesús con las de su generación al presentar juntos a la reina del Sur y a los ninivitas?",
+        "opciones": [
+            "Rechazar la fama de Salomón y huir al oír el anuncio de destrucción",
+            "Viajar para oír sabiduría y cambiar de conducta ante un pregón",
+            "Pedir una señal para viajar y consultar al rey antes de creer",
+            "Ofrecer sacrificios en el templo y obedecer la ley de Moisés"
+        ],
+        "correcta": 1,
+        "referencia": "Lucas 11:29-32",
+        "complementarias": [
+            "1 Reyes 10:1-9",
+            "Jonás 3:4-10"
+        ],
+        "justificacion": "La reina va a comprobar la sabiduría de Salomón y Nínive se arrepiente ante Jonás. Ambos ejemplos cuestionan a los oyentes.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-019",
+        "tema": 969,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Herodes",
+            "Jerusalén"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "¿Qué inversión se observa entre la amenaza atribuida a Herodes durante el viaje y su encuentro con Jesús en el proceso?",
+        "opciones": [
+            "Jesús sigue hacia Jerusalén y allí Herodes lo devuelve a Pilato",
+            "Pilato anuncia la amenaza y luego impide que Herodes lo interrogue",
+            "Herodes lo manda llamar a Galilea y después lo remite a los sacerdotes",
+            "Jesús evita Jerusalén y Herodes ordena juzgarlo en su tierra"
+        ],
+        "correcta": 0,
+        "referencia": "Lucas 13:31-33",
+        "complementarias": [
+            "Lucas 23:6-11"
+        ],
+        "justificacion": "Advertido de que Herodes quiere matarlo, Jesús mantiene su rumbo. Herodes llega a interrogarlo en la ciudad de destino.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-020",
+        "tema": 970,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Juan",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Efraín",
+            "Pascua"
+        ],
+        "disciplina": "Cronología",
+        "pregunta": "¿Qué secuencia permite reconstruir Juan entre la decisión del consejo contra Jesús y la entrada pública en Jerusalén?",
+        "opciones": [
+            "Retiro en Betania, entrada en la ciudad y cena posterior en Efraín",
+            "Retiro en Efraín, llegada a Betania y recibimiento al día siguiente",
+            "Cena en Jerusalén, retirada a Efraín y regreso tras concluir la fiesta",
+            "Llegada a Efraín seis días antes y marcha directa al templo"
+        ],
+        "correcta": 1,
+        "referencia": "Juan 11:53-57",
+        "complementarias": [
+            "Juan 12:1-2",
+            "Juan 12:12-13"
+        ],
+        "justificacion": "Juan intercala el retiro cerca del desierto y la cena en Betania antes de narrar la salida de la multitud a recibirlo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-021",
+        "tema": 971,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "paz",
+            "Jerusalén"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "¿Qué cambio de perspectiva enlaza la alabanza en la entrada de Jerusalén con el anuncio a los pastores y el llanto sobre la ciudad?",
+        "opciones": [
+            "Se aclama paz en el cielo y la ciudad no reconoce lo que le da paz",
+            "Los discípulos repiten paz en la tierra y la ciudad la acoge",
+            "Los ángeles anuncian paz en el cielo y Jesús declara pacificada Judea",
+            "Los pastores anticipan la caída que los discípulos celebran"
+        ],
+        "correcta": 0,
+        "referencia": "Lucas 19:37-44",
+        "complementarias": [
+            "Lucas 2:13-14"
+        ],
+        "justificacion": "Al nacer Jesús se anuncia paz en la tierra. Al entrar se canta paz en el cielo y él llora por lo oculto a Jerusalén.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-022",
+        "tema": 972,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Mateo",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "aclamación",
+            "templo"
+        ],
+        "disciplina": "Intertextualidad",
+        "pregunta": "¿Qué distingue la función de los dos salmos evocados en la entrada a Jerusalén y la respuesta posterior a los sacerdotes?",
+        "opciones": [
+            "Uno justifica las ventas en el atrio y el otro anuncia su abolición",
+            "Ambos se citan para exigir que solo los levitas canten en el templo",
+            "Uno nutre la bienvenida y el otro legitima la voz de los niños",
+            "Uno reprende al pueblo y el otro ordena acallar a los niños"
+        ],
+        "correcta": 2,
+        "referencia": "Mateo 21:9-16",
+        "complementarias": [
+            "Salmos 118:25-26",
+            "Salmos 8:2"
+        ],
+        "justificacion": "La bienvenida al que viene recuerda el Salmo 118. Jesús recurre al Salmo 8 al defender la alabanza infantil.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-023",
+        "tema": 973,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Marcos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "viña",
+            "arrendatarios"
+        ],
+        "disciplina": "Intertextualidad",
+        "pregunta": "¿Qué cambio en la responsabilidad por el fracaso de la viña se advierte al comparar la parábola de Marcos con el canto de Isaías?",
+        "opciones": [
+            "De los viñadores que matan al hijo se pasa a la esterilidad del suelo",
+            "En ambos el juicio recae sobre los jornaleros por abandonar la torre",
+            "De las uvas malas se pasa a los arrendatarios que retienen el fruto",
+            "En ambos fracasa el propietario por omitir la cerca y el lagar"
+        ],
+        "correcta": 2,
+        "referencia": "Marcos 12:1-9",
+        "complementarias": [
+            "Isaías 5:1-7"
+        ],
+        "justificacion": "Isaías describe una viña que produce lo contrario de lo esperado. Marcos dirige el juicio contra quienes la administran.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-024",
+        "tema": 974,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "tributo",
+            "acusación"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "Si se contrasta la pregunta de los espías con la denuncia ante Pilato, ¿qué distancia hay entre la respuesta de Jesús y la acusación?",
+        "opciones": [
+            "Se le atribuye reservar al templo un tributo que destinó a los pobres",
+            "La denuncia repite la orden de romper las monedas del César",
+            "Se le imputa prohibir el pago tras distinguir lo de César y lo de Dios",
+            "Se le imputa exigir dos impuestos cuando solo había pedido un denario"
+        ],
+        "correcta": 2,
+        "referencia": "Lucas 20:19-26",
+        "complementarias": [
+            "Lucas 23:1-2"
+        ],
+        "justificacion": "Los acusadores convierten en prohibición del tributo una respuesta que mandaba dar al César lo que le correspondía.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-025",
+        "tema": 975,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Mateo",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Zacarías",
+            "templo"
+        ],
+        "disciplina": "Lectura comparada",
+        "pregunta": "¿Qué cautela exige relacionar al Zacarías que menciona Jesús en Mateo con el profeta apedreado por orden de Joás en Crónicas?",
+        "opciones": [
+            "Coincide el ámbito del templo, pero los padres nombrados difieren",
+            "Coincide el nombre del padre, pero Crónicas lo sitúa en Babilonia",
+            "Mateo y Crónicas atribuyen la muerte al mismo rey de forma expresa",
+            "Crónicas omite el parentesco y Mateo lo llama hijo de Joiada"
+        ],
+        "correcta": 0,
+        "referencia": "Mateo 23:34-36",
+        "complementarias": [
+            "2 Crónicas 24:20-22"
+        ],
+        "justificacion": "Crónicas nombra a Joiada y Mateo a Berequías. El escenario afín no basta para resolver la identidad de ambos.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-026",
+        "tema": 976,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "asedio",
+            "Judea"
+        ],
+        "disciplina": "Lectura comparada",
+        "pregunta": "¿Cómo especifica Lucas la situación que precede a la orden de huir a los montes, compartida con el discurso de Marcos?",
+        "opciones": [
+            "Menciona el regreso del rey desde una provincia distante",
+            "Describe a una multitud que intenta coronar al Mesías",
+            "Jerusalén cercada por ejércitos señala la desolación inminente",
+            "Describe la caída de la torre de Siloé sobre los peregrinos"
+        ],
+        "correcta": 2,
+        "referencia": "Lucas 21:20-24",
+        "complementarias": [
+            "Marcos 13:14-18"
+        ],
+        "justificacion": "Lucas habla de ejércitos que rodean la ciudad. En el punto correspondiente Marcos emplea la imagen de la abominación.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-027",
+        "tema": 977,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Pascua",
+            "preparativos"
+        ],
+        "disciplina": "Lectura comparada",
+        "pregunta": "¿Qué rasgo permite distinguir las instrucciones para preparar la Pascua en Lucas de las dadas para conseguir la cabalgadura en Marcos?",
+        "opciones": [
+            "La llegada de un criado con pan señala dónde desatar la montura",
+            "Los vecinos les señalan el aposento al preguntar por el asno",
+            "Seguir a un portador de agua conduce a la casa de la cena",
+            "Preguntar por el aposento conduce al animal atado a la puerta"
+        ],
+        "correcta": 2,
+        "referencia": "Lucas 22:7-13",
+        "complementarias": [
+            "Marcos 11:1-6"
+        ],
+        "justificacion": "En Lucas la señal es un hombre con un cántaro. En Marcos los enviados hallan el animal y responden a quienes preguntan.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-028",
+        "tema": 978,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Juan",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "cena",
+            "traición"
+        ],
+        "disciplina": "Lectura comparada",
+        "pregunta": "¿Qué dato de Juan impide deducir que toda la mesa comprendió a la vez la identidad del traidor y el motivo de su salida?",
+        "opciones": [
+            "Tras recibir Judas el bocado, los demás aún interpretan mal su encargo",
+            "En Marcos los Doce siguen a Judas para averiguar quién lo acompaña",
+            "Juan sitúa la señal del bocado antes de que Pedro haga su gesto",
+            "Marcos afirma que todos reconocen al traidor al compartir el plato"
+        ],
+        "correcta": 0,
+        "referencia": "Juan 13:21-30",
+        "complementarias": [
+            "Marcos 14:17-21"
+        ],
+        "justificacion": "Juan distingue la respuesta al discípulo cercano de las conjeturas sobre la salida. Marcos recoge la inquietud de los Doce.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-029",
+        "tema": 979,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Marcos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Getsemaní",
+            "vigilancia"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "¿Cómo pone Getsemaní a prueba la instrucción dada al final del discurso de Marcos 13 sobre la llegada del dueño de casa?",
+        "opciones": [
+            "El portero avisa de la llegada de Judas antes del sueño",
+            "Los discípulos calculan la hora a partir de las señales del cielo",
+            "Los siervos fijan una hora y se mantienen despiertos hasta el alba",
+            "Los encargados de velar son hallados dormidos al regresar Jesús"
+        ],
+        "correcta": 3,
+        "referencia": "Marcos 14:32-42",
+        "complementarias": [
+            "Marcos 13:32-37"
+        ],
+        "justificacion": "La parábola previene contra ser sorprendido durmiendo. En el huerto Jesús vuelve varias veces y los encuentra vencidos.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-030",
+        "tema": 980,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Juan",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "testigos",
+            "interrogatorio"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "¿Qué contraste crea Juan al colocar las últimas negaciones de Pedro junto al interrogatorio sobre la enseñanza de Jesús?",
+        "opciones": [
+            "El sumo sacerdote llama a Pedro y este confirma la enseñanza pública",
+            "Pedro pide testigos y Jesús descarta consultar a los oyentes",
+            "Jesús remite a sus oyentes y uno de ellos niega ser discípulo",
+            "Jesús afirma haber enseñado en secreto y Pedro revela lo dicho"
+        ],
+        "correcta": 2,
+        "referencia": "Juan 18:19-24",
+        "complementarias": [
+            "Juan 18:25-27"
+        ],
+        "justificacion": "Jesús apela a lo oído en público. La narración vuelve entonces al discípulo que rehúsa reconocer su vínculo con él.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-031",
+        "tema": 981,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Marcos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Pilato",
+            "Barrabás"
+        ],
+        "disciplina": "Lectura comparada",
+        "pregunta": "¿Qué elemento intercala Mateo entre la percepción de Pilato de que hay envidia y la intervención de los sacerdotes ante la multitud?",
+        "opciones": [
+            "El aviso que su esposa le envía al tribunal tras un sueño",
+            "La devolución del acusado por orden de Herodes",
+            "El lavado de manos delante de los acusadores",
+            "La explicación de Jesús sobre el origen de su reino"
+        ],
+        "correcta": 0,
+        "referencia": "Marcos 15:6-15",
+        "complementarias": [
+            "Mateo 27:15-24"
+        ],
+        "justificacion": "El sueño aparece antes de que los jefes persuadan a la gente. Marcos pasa de la envidia a la agitación del pueblo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-032",
+        "tema": 982,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Juan",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "reino",
+            "César"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "¿En qué cambia el criterio de realeza al pasar de la conversación privada sobre los servidores de Jesús al reclamo público ante Pilato?",
+        "opciones": [
+            "Jesús reclama una guardia romana y los jefes ofrecen la del templo",
+            "Jesús apela al voto popular y los jefes impugnan la edad del candidato",
+            "Pilato y los sacerdotes reconocen dos autoridades legítimas",
+            "Jesús habla del origen de su reino y los jefes de lealtad imperial"
+        ],
+        "correcta": 3,
+        "referencia": "Juan 18:33-38",
+        "complementarias": [
+            "Juan 19:12-16"
+        ],
+        "justificacion": "Jesús razona desde la ausencia de lucha de sus servidores. Los sacerdotes terminan proclamando al César como único rey.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-033",
+        "tema": 983,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Marcos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "crucifixión",
+            "testigos"
+        ],
+        "disciplina": "Lectura comparada",
+        "pregunta": "¿Qué añade Lucas al mencionar a los ajusticiados junto a Jesús frente al resumen colectivo de las burlas en Marcos?",
+        "opciones": [
+            "Distingue al que escribe el título de aquel que intenta borrarlo",
+            "Distingue a uno que reconoce su culpa y defiende la inocencia de Jesús",
+            "Atribuye a ambos la petición de que recuerde sus nombres en el reino",
+            "Presenta a los dos pidiendo juntos un lugar a la derecha del rey"
+        ],
+        "correcta": 1,
+        "referencia": "Marcos 15:26-32",
+        "complementarias": [
+            "Lucas 23:35-43"
+        ],
+        "justificacion": "Marcos incluye a los crucificados entre los que insultan. Lucas desarrolla un intercambio con dos posturas distintas.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-034",
+        "tema": 984,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Juan",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "sed",
+            "cruz"
+        ],
+        "disciplina": "Intertextualidad",
+        "pregunta": "¿Qué antecedente inmediato distingue la escena del vinagre en Juan de la de Marcos y la acerca a la queja del Salmo 69?",
+        "opciones": [
+            "En Marcos Jesús dice tener sed y en Juan esperan a Elías",
+            "En Juan lo ofrece el centurión después de reconocer la muerte de Jesús",
+            "En Juan Jesús expresa sed y en Marcos algunos creen que llama a Elías",
+            "En ambos el ofrecimiento responde al ruego de uno de los condenados"
+        ],
+        "correcta": 2,
+        "referencia": "Juan 19:28-30",
+        "complementarias": [
+            "Marcos 15:34-37",
+            "Salmos 69:21"
+        ],
+        "justificacion": "El salmo vincula la sed al vinagre. Juan menciona la sed expresamente y Marcos relata la confusión en torno al grito.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-035",
+        "tema": 985,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Marcos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "sepultura",
+            "mujeres"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "¿Qué permite afirmar la variación de nombres entre las listas de la cruz, la sepultura y la visita al sepulcro en Marcos?",
+        "opciones": [
+            "Solo Salomé figura en el entierro y en la visita con aromas",
+            "Las tres listas coinciden en nombrar expresamente a Salomé y a Juana",
+            "Magdalena aparece en las tres y Salomé en la primera y la última",
+            "Juana está junto a la cruz y desaparece de las dos listas siguientes"
+        ],
+        "correcta": 2,
+        "referencia": "Marcos 15:40-47",
+        "complementarias": [
+            "Marcos 16:1-5"
+        ],
+        "justificacion": "Marcos incluye a Salomé junto a la cruz y al comprar aromas. Para el lugar del entierro menciona a dos Marías.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-036",
+        "tema": 986,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Juan",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "sepulcro",
+            "anuncio"
+        ],
+        "disciplina": "Lectura comparada",
+        "pregunta": "¿Cómo difiere la noticia que precede a la carrera de Pedro al sepulcro en Juan de la comunicada por las mujeres en Lucas?",
+        "opciones": [
+            "En Lucas Pedro corre antes de que las mujeres entren en la tumba",
+            "En Juan se informa del cuerpo ausente antes de oír a los ángeles",
+            "En Juan María ya ha hablado con Jesús cuando avisa por primera vez",
+            "En ambos Pedro conoce el mensaje de los ángeles antes de salir"
+        ],
+        "correcta": 1,
+        "referencia": "Juan 20:1-13",
+        "complementarias": [
+            "Lucas 24:1-12"
+        ],
+        "justificacion": "En Juan María sospecha un traslado. En Lucas la visita de Pedro sigue al informe que incluye el anuncio de resurrección.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-037",
+        "tema": 987,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "resurrección",
+            "comida"
+        ],
+        "disciplina": "Lectura comparada",
+        "pregunta": "¿Qué distinto papel desempeña el pescado en la aparición al grupo reunido en Lucas y en la escena junto al lago de Juan?",
+        "opciones": [
+            "En ambos Jesús pide alimento para disipar el temor de ver un espíritu",
+            "En Lucas Jesús come ante ellos y en Juan les reparte el desayuno",
+            "En Lucas reparten una pesca recién hecha y en Juan le ofrecen sobras",
+            "En ambos se narra que comió a solas antes de dejarse reconocer"
+        ],
+        "correcta": 1,
+        "referencia": "Lucas 24:36-43",
+        "complementarias": [
+            "Juan 21:9-14"
+        ],
+        "justificacion": "Lucas subraya que come en presencia de quienes dudan. Juan describe al resucitado dando pan y pescado a sus discípulos.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-038",
+        "tema": 988,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Juan",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Pedro",
+            "brasas"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "¿Qué relación narrativa permite observar la repetición del fuego de brasas en el patio y a la orilla del lago en Juan?",
+        "opciones": [
+            "El entorno de una negación reaparece antes de confiarle un rebaño",
+            "En ambos lugares Pedro se niega a reconocer a quien le pregunta",
+            "En el patio recibe el encargo que rechaza tras el desayuno del lago",
+            "La misma portera interroga a Pedro durante la segunda comida"
+        ],
+        "correcta": 0,
+        "referencia": "Juan 18:17-18",
+        "complementarias": [
+            "Juan 21:9-17"
+        ],
+        "justificacion": "Pedro se calienta junto a las brasas tras negar ser discípulo. En la orilla hay brasas antes de su diálogo con Jesús.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-039",
+        "tema": 989,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Mateo",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "guardia",
+            "sepulcro"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "¿Qué ironía enlaza la razón original para custodiar el sepulcro con la versión que después se paga a los soldados por difundir?",
+        "opciones": [
+            "Los soldados acusan a los sacerdotes de retirar el cuerpo de noche",
+            "El gobernador paga por ocultar que había prohibido sellar la piedra",
+            "El robo que debían impedir pasa a ser la explicación que deben dar",
+            "La orden de vigilar se transforma en una invitación a ir a Galilea"
+        ],
+        "correcta": 2,
+        "referencia": "Mateo 28:8-15",
+        "complementarias": [
+            "Mateo 27:62-66"
+        ],
+        "justificacion": "Los jefes habían temido que los discípulos robaran el cuerpo. Luego promueven el relato del robo durante el sueño.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-040",
+        "tema": 990,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "ascensión",
+            "cronología"
+        ],
+        "disciplina": "Cronología",
+        "pregunta": "¿Qué dato aporta Hechos para evitar deducir de la transición rápida al final de Lucas que todo ocurrió en una sola jornada?",
+        "opciones": [
+            "Fija cuarenta días entre la ascensión y la llegada a Jerusalén",
+            "Sitúa las apariciones y la enseñanza del reino a lo largo de 40 días",
+            "Sitúa la última aparición el mismo día de la elección de Matías",
+            "Señala una segunda ascensión después de la fiesta de Pentecostés"
+        ],
+        "correcta": 1,
+        "referencia": "Hechos 1:1-5",
+        "complementarias": [
+            "Lucas 24:44-53"
+        ],
+        "justificacion": "Lucas enlaza enseñanza, despedida y regreso sin cuantificar allí el intervalo. Hechos aporta una duración a las apariciones.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-041",
+        "tema": 991,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Jerusalén",
+            "cifras"
+        ],
+        "disciplina": "Análisis histórico",
+        "pregunta": "¿Por qué no se obtiene un total fiable de creyentes sumando los ciento veinte, los tres mil y los cinco mil de estos relatos?",
+        "opciones": [
+            "Cada cifra cuenta bautismos nuevos realizados en la misma jornada",
+            "Los cinco mil son peregrinos censados antes de Pentecostés",
+            "Los tres números corresponden a hogares de tres regiones distintas",
+            "Se mezclan una reunión, incorporaciones y un total de varones"
+        ],
+        "correcta": 3,
+        "referencia": "Hechos 1:12-15",
+        "complementarias": [
+            "Hechos 2:41-47",
+            "Hechos 4:4"
+        ],
+        "justificacion": "Hechos distingue reunidos, personas añadidas y número alcanzado por los hombres. Las cifras no son tres aumentos sucesivos.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-042",
+        "tema": 992,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Pentecostés",
+            "diáspora"
+        ],
+        "disciplina": "Lectura comparada",
+        "pregunta": "¿Qué impide equiparar sin matices la diversidad de Pentecostés con la novedad que causó controversia tras la visita a Cesarea?",
+        "opciones": [
+            "Los de Cesarea ya eran prosélitos según la objeción dirigida a Pedro",
+            "En Jerusalén hay prosélitos y en Cesarea incircuncisos",
+            "En ambas se discute quién debe interpretar las lenguas",
+            "Todos en Jerusalén son galileos y en Cesarea, romanos"
+        ],
+        "correcta": 1,
+        "referencia": "Hechos 2:5-11",
+        "complementarias": [
+            "Hechos 10:44-48",
+            "Hechos 11:1-3"
+        ],
+        "justificacion": "La variedad de lugares de origen en Pentecostés no resuelve la cuestión posterior de recibir en la mesa a incircuncisos.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-043",
+        "tema": 993,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "templo",
+            "casas"
+        ],
+        "disciplina": "Análisis histórico",
+        "pregunta": "¿Qué reconstrucción de los lugares de reunión resiste la comparación entre Pentecostés y los días posteriores a los azotes del consejo?",
+        "opciones": [
+            "Las casas sustituyen al templo desde el primer reparto de pan",
+            "Los azotes limitan la enseñanza al pórtico de Salomón",
+            "Después de la sanidad solo se ora en las casas",
+            "El templo y las casas siguen siendo espacios de actividad"
+        ],
+        "correcta": 3,
+        "referencia": "Hechos 2:46",
+        "complementarias": [
+            "Hechos 3:1",
+            "Hechos 5:40-42"
+        ],
+        "justificacion": "Los apóstoles todavía suben a orar. Tras la prohibición, el relato vuelve a reunir la enseñanza en el templo y en casas.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-044",
+        "tema": 994,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "sanidad",
+            "consejo"
+        ],
+        "disciplina": "Cronología",
+        "pregunta": "¿Qué se puede establecer sobre la duración de la discapacidad del hombre de la puerta Hermosa a partir de los dos capítulos?",
+        "opciones": [
+            "Superaba los cuarenta años, sin fecha precisa de inicio en la puerta",
+            "Comenzó ya adulto al dejar de trabajar para dedicarse a pedir limosna",
+            "Coincidió con todo el tiempo que Pedro y Juan lo llevaban a la puerta",
+            "Duró cuarenta años exactos desde la primera visita diaria al templo"
+        ],
+        "correcta": 0,
+        "referencia": "Hechos 3:2-10",
+        "complementarias": [
+            "Hechos 4:19-22"
+        ],
+        "justificacion": "El hombre era cojo de nacimiento y tenía más de cuarenta años. No se fecha el comienzo de su traslado diario al templo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-045",
+        "tema": 995,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "viudas",
+            "distribución"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "¿Cómo se debe matizar el resumen sobre la ausencia de necesitados al leer la queja posterior de los de habla griega?",
+        "opciones": [
+            "Se abolió la entrega según necesidades para repartir por patrimonio",
+            "Las viudas de habla griega quedaron fuera del grupo",
+            "Los siete se eligieron antes de la primera venta para evitar la queja",
+            "La ayuda común no impidió desatenciones en el reparto cotidiano"
+        ],
+        "correcta": 3,
+        "referencia": "Hechos 4:32-35",
+        "complementarias": [
+            "Hechos 6:1-7"
+        ],
+        "justificacion": "El ideal de atender la necesidad se pone a prueba al crecer el grupo. La queja identifica a unas viudas desatendidas.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-046",
+        "tema": 996,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Pedro",
+            "Pablo"
+        ],
+        "disciplina": "Lectura comparada",
+        "pregunta": "¿Qué diferencia de precisión hay entre el relato de la sombra de Pedro y el de los paños que habían tocado a Pablo?",
+        "opciones": [
+            "Se afirma el efecto de la sombra y solo se desea el de los paños",
+            "En ambos el narrador atribuye el poder a los objetos por sí mismos",
+            "En ambos los apóstoles ordenan repartir objetos para sanar a distancia",
+            "Se espera el paso de la sombra y se describe el efecto de los paños"
+        ],
+        "correcta": 3,
+        "referencia": "Hechos 5:12-16",
+        "complementarias": [
+            "Hechos 19:11-12"
+        ],
+        "justificacion": "Hechos cuenta por qué colocaban enfermos al paso de Pedro. En Éfeso vincula expresamente los paños con las curaciones.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-047",
+        "tema": 997,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "sacerdotes",
+            "Jerusalén"
+        ],
+        "disciplina": "Análisis histórico",
+        "pregunta": "¿Qué problema plantea la noticia sobre los sacerdotes de Hechos 6 a una reconstrucción que les atribuya una única postura ante los apóstoles?",
+        "opciones": [
+            "Todos los sacerdotes aceptaron el mensaje después del primer arresto",
+            "Los sacerdotes que creyeron ya habían abandonado Jerusalén con Felipe",
+            "El sumo sacerdote encabezó a quienes se adhirieron",
+            "Hubo oposición institucional y adhesiones dentro del sacerdocio"
+        ],
+        "correcta": 3,
+        "referencia": "Hechos 5:27-33",
+        "complementarias": [
+            "Hechos 6:7",
+            "Hechos 4:1-3"
+        ],
+        "justificacion": "El consejo interroga y amenaza. Más adelante muchos sacerdotes obedecen a la fe sin que Lucas identifique a cada uno.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-048",
+        "tema": 998,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Abraham",
+            "Harán"
+        ],
+        "disciplina": "Lectura comparada",
+        "pregunta": "¿Qué precisión aporta Esteban al distinguir la llamada de Abraham de la etapa familiar en Harán y del ingreso en Canaán?",
+        "opciones": [
+            "Atribuye a Lot la decisión de trasladar a Taré desde Canaán a Ur",
+            "Cuenta que Taré acompañó a Abraham desde Harán hasta Siquem",
+            "Sitúa una aparición en Mesopotamia antes de residir en Harán",
+            "Sitúa la primera aparición en Canaán después de adquirir la tierra"
+        ],
+        "correcta": 2,
+        "referencia": "Hechos 7:2-5",
+        "complementarias": [
+            "Génesis 11:31-32",
+            "Génesis 12:4-5"
+        ],
+        "justificacion": "Génesis narra el viaje de Taré hasta Harán y la salida de Abram. Esteban retrocede a la revelación en Mesopotamia.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-049",
+        "tema": 999,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "pacto",
+            "cronología"
+        ],
+        "disciplina": "Cronología",
+        "pregunta": "¿Por qué no se deben intercambiar sin explicación los cuatrocientos años de Esteban y los cuatrocientos treinta que cita Pablo?",
+        "opciones": [
+            "Ambos fechan la esclavitud desde el nacimiento del primer hijo de José",
+            "Uno habla de la suerte de los descendientes y otro del pacto a la Ley",
+            "Esteban cuenta desde el Sinaí y Pablo desde el cruce del mar",
+            "Los dos calculan la duración de la monarquía hasta el exilio de Judá"
+        ],
+        "correcta": 1,
+        "referencia": "Hechos 7:6-7",
+        "complementarias": [
+            "Génesis 15:13-16",
+            "Gálatas 3:16-17"
+        ],
+        "justificacion": "Esteban recupera la predicción de Génesis sobre la descendencia. Pablo argumenta que la Ley es posterior a la promesa.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-050",
+        "tema": 1000,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Esteban",
+            "exilio"
+        ],
+        "disciplina": "Intertextualidad",
+        "pregunta": "En la Reina-Valera 1909, ¿qué cambio geográfico presenta el cierre de la cita de Amós que emplea Esteban al recordar la idolatría?",
+        "opciones": [
+            "Ambos nombran a Nínive como destino final de la deportación",
+            "Amós menciona el destierro en Egipto y Esteban el de Samaria",
+            "Amós dice más allá de Babilonia y Esteban más allá de Damasco",
+            "Amós dice más allá de Damasco y Esteban más allá de Babilonia"
+        ],
+        "correcta": 3,
+        "referencia": "Hechos 7:39-43",
+        "complementarias": [
+            "Amós 5:25-27"
+        ],
+        "justificacion": "La pregunta sobre los sacrificios del desierto es común. La referencia geográfica al concluir la amenaza de exilio cambia.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-051",
+        "tema": 1001,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Samaria",
+            "Cesarea"
+        ],
+        "disciplina": "Lectura comparada",
+        "pregunta": "¿Qué secuencia distingue a Cesarea de Samaria y Éfeso en la narración del bautismo y la recepción del Espíritu?",
+        "opciones": [
+            "En las tres ciudades el bautismo de agua precede al Espíritu",
+            "En Cesarea el Espíritu llega mientras oyen, antes del bautismo",
+            "Solo en Cesarea se impusieron manos después del bautismo",
+            "Solo en Samaria se oye hablar en lenguas antes del bautismo"
+        ],
+        "correcta": 1,
+        "referencia": "Hechos 8:12-17",
+        "complementarias": [
+            "Hechos 10:44-48",
+            "Hechos 19:5-6"
+        ],
+        "justificacion": "En Samaria y Éfeso se describen bautismo e imposición de manos. En Cesarea el Espíritu llega mientras Pedro habla.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-052",
+        "tema": 1002,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Felipe",
+            "Cesarea"
+        ],
+        "disciplina": "Lectura comparada",
+        "pregunta": "¿Qué permite vincular al anfitrión de Pablo en Cesarea con el recorrido posterior al encuentro del etíope sin confundirlo con un apóstol?",
+        "opciones": [
+            "El encargo de los apóstoles de imponer las manos junto con Juan",
+            "El título de uno de los Doce y la llegada de su familia desde Betsaida",
+            "La mención de sus hijas como viajeras en el carro del funcionario",
+            "Ser uno de los siete y haber llegado a Cesarea predicando desde Azoto"
+        ],
+        "correcta": 3,
+        "referencia": "Hechos 8:39-40",
+        "complementarias": [
+            "Hechos 21:8-9",
+            "Hechos 6:5"
+        ],
+        "justificacion": "El evangelista recibe a Pablo en la ciudad hasta donde llegó predicando. Lucas lo identifica como uno de los siete.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-053",
+        "tema": 1003,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Pablo",
+            "comisión"
+        ],
+        "disciplina": "Lectura comparada",
+        "pregunta": "¿Cómo cambia la presentación del envío a los gentiles en las tres narraciones de la vocación de Saulo?",
+        "opciones": [
+            "Solo ante Agripa se atribuye la misión a una decisión de Bernabé",
+            "Las tres lo sitúan en una imposición de manos en casa de Judas",
+            "Ananías lo oye, Pablo lo sitúa en el templo y ante Agripa en la ruta",
+            "En Jerusalén Pablo dice que recibió el encargo de los Doce en Damasco"
+        ],
+        "correcta": 2,
+        "referencia": "Hechos 9:13-17",
+        "complementarias": [
+            "Hechos 22:12-21",
+            "Hechos 26:12-18"
+        ],
+        "justificacion": "Hechos 9 informa a Ananías, el discurso de Hechos 22 incluye una visión en el templo y el de Hechos 26 concentra el envío.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-054",
+        "tema": 1004,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Jope",
+            "testigos"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "¿Qué precisión añade Pedro en Jerusalén acerca de quienes viajaron a Cesarea, distinta del número de enviados que lo buscaron?",
+        "opciones": [
+            "Los tres testigos de Jope no entraron en la casa del centurión",
+            "Seis hermanos lo acompañaron tras la llegada de tres hombres",
+            "Los seis viajeros eran siervos de la casa de Cornelio",
+            "Tres hermanos salieron con él tras la llegada de seis enviados"
+        ],
+        "correcta": 1,
+        "referencia": "Hechos 10:19-23",
+        "complementarias": [
+            "Hechos 10:44-46",
+            "Hechos 11:11-15"
+        ],
+        "justificacion": "El relato primero menciona a hermanos de Jope sin contarlos. Pedro distingue después a los seis de los tres mensajeros.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-055",
+        "tema": 1005,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Herodes",
+            "ángel"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "¿Qué inversión da unidad al capítulo al comparar el toque del ángel en la cárcel y su intervención tras la aclamación en Cesarea?",
+        "opciones": [
+            "Ambos reciben libertad tras confundir la intervención con una visión",
+            "El guardia despierta a Pedro y después hiere a Herodes por blasfemia",
+            "Pedro es despertado para salir y el gobernante es herido de muerte",
+            "El ángel recibe honores del rey y desata al preso por orden suya"
+        ],
+        "correcta": 2,
+        "referencia": "Hechos 12:6-11",
+        "complementarias": [
+            "Hechos 12:19-24"
+        ],
+        "justificacion": "El ángel golpea el costado del preso y caen las cadenas. Luego hiere al rey que no dio gloria a Dios.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-056",
+        "tema": 1006,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Pisidia",
+            "monarquía"
+        ],
+        "disciplina": "Intertextualidad",
+        "pregunta": "¿Cómo enlaza Pablo la demanda de un rey con la llegada del Salvador en su discurso de Antioquía de Pisidia?",
+        "opciones": [
+            "Vincula la promesa a la tribu de Benjamín por medio del rey David",
+            "Pasa de Saúl a la elección de David y de su descendencia a Jesús",
+            "Presenta a Samuel como fundador de la dinastía a la que nace Jesús",
+            "Hace de la familia de Saúl la portadora de la promesa"
+        ],
+        "correcta": 1,
+        "referencia": "Hechos 13:16-23",
+        "complementarias": [
+            "1 Samuel 8:4-9",
+            "1 Samuel 16:1-13"
+        ],
+        "justificacion": "Pablo distingue al hijo de Cis, benjamita, del hijo de Isaí. En la línea del segundo sitúa el cumplimiento de la promesa.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-057",
+        "tema": 1007,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "viajes",
+            "regreso"
+        ],
+        "disciplina": "Cronología",
+        "pregunta": "¿Qué itinerario de retorno ilustra que la expulsión, el intento de apedreamiento y la lapidación no cerraron esas ciudades a nuevas visitas?",
+        "opciones": [
+            "Derbe, Listra, Iconio y Antioquía de Pisidia",
+            "Derbe, Iconio, Listra y Antioquía de Siria",
+            "Iconio, Antioquía de Siria, Derbe y Listra",
+            "Listra, Derbe, Perge y Antioquía de Pisidia"
+        ],
+        "correcta": 0,
+        "referencia": "Hechos 13:49-52",
+        "complementarias": [
+            "Hechos 14:4-7",
+            "Hechos 14:19-23"
+        ],
+        "justificacion": "Tras evangelizar Derbe, vuelven en orden inverso por las tres ciudades donde habían sufrido oposición para animar a los suyos.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-058",
+        "tema": 1008,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Antioquía",
+            "carta"
+        ],
+        "disciplina": "Análisis histórico",
+        "pregunta": "¿Qué diferencia establece la carta de Jerusalén entre quienes llegaron antes a Antioquía y los que ahora viajan con Pablo y Bernabé?",
+        "opciones": [
+            "Los primeros traían el decreto y los segundos debían anularlo",
+            "Unos representan a Pedro y otros exigen la circuncisión",
+            "Los primeros salieron sin mandato y los nuevos delegados lo acreditan",
+            "Los dos grupos recibieron el mismo encargo para ciudades diferentes"
+        ],
+        "correcta": 2,
+        "referencia": "Hechos 15:1-5",
+        "complementarias": [
+            "Hechos 15:22-29"
+        ],
+        "justificacion": "Proceder de Jerusalén no equivalía a hablar por ella. Judas y Silas sí son escogidos para confirmar el contenido de la carta.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-059",
+        "tema": 1009,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Filipos",
+            "hogares"
+        ],
+        "disciplina": "Lectura comparada",
+        "pregunta": "¿Qué detalle impide convertir las dos recepciones domésticas de Filipos en relatos idénticos sobre la primera audiencia del mensaje?",
+        "opciones": [
+            "La familia del carcelero escucha por primera vez en la reunión del río",
+            "Solo en casa de Lidia se dice que la familia oyó la palabra",
+            "Ambos hogares son instruidos por las mujeres a la salida de la ciudad",
+            "Lidia oye junto al río y el carcelero escucha con los suyos"
+        ],
+        "correcta": 3,
+        "referencia": "Hechos 16:13-15",
+        "complementarias": [
+            "Hechos 16:29-34",
+            "Hechos 16:40"
+        ],
+        "justificacion": "Pablo habla a las reunidas junto al río y Lidia escucha. En el otro caso se dice que la palabra alcanzó a toda la casa.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-060",
+        "tema": 1010,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Tesalónica",
+            "Atenas"
+        ],
+        "disciplina": "Lectura comparada",
+        "pregunta": "¿Qué núcleo permanece al pasar de la argumentación en la sinagoga de Tesalónica a la conclusión ante los atenienses?",
+        "opciones": [
+            "La reconstrucción del templo, evocada en ambas para anunciar el juicio",
+            "La alianza con David, demostrada en ambas mediante el mismo salmo",
+            "La resurrección, ligada al Mesías en una y al juez designado en otra",
+            "La promesa a Abraham, expuesta en ambas con la figura del heredero"
+        ],
+        "correcta": 2,
+        "referencia": "Hechos 17:1-4",
+        "complementarias": [
+            "Hechos 17:16-18",
+            "Hechos 17:30-32"
+        ],
+        "justificacion": "En Tesalónica razona que el Cristo debía resucitar. En Atenas la resurrección respalda la designación de quien juzgará.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-061",
+        "tema": 1011,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Corinto",
+            "bautismo"
+        ],
+        "disciplina": "Lectura comparada",
+        "pregunta": "¿Qué distinción evita una contradicción aparente entre los muchos bautismos de Corinto y la lista breve que Pablo recuerda en su carta?",
+        "opciones": [
+            "La carta niega que Crispo se bautizara tras creer con su familia",
+            "La carta restringe todos los bautismos de Acaya a los de Estéfanas",
+            "Hechos cuenta bautizados y Pablo precisa a quiénes bautizó él",
+            "Hechos enumera hogares y Pablo solo cuenta a sus jefes"
+        ],
+        "correcta": 2,
+        "referencia": "Hechos 18:7-8",
+        "complementarias": [
+            "1 Corintios 1:13-17"
+        ],
+        "justificacion": "El pasivo de Hechos no nombra a un único bautizador. Pablo distingue su actividad personal al combatir las facciones.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-062",
+        "tema": 1012,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Corinto",
+            "sustento"
+        ],
+        "disciplina": "Lectura comparada",
+        "pregunta": "¿Qué explicación de la manutención de Pablo en Corinto hace justicia al oficio indicado en Hechos y a lo que recuerda en su defensa?",
+        "opciones": [
+            "El trabajo manual fue compatible con recibir ayuda de Macedonia",
+            "Macedonia pagó el salario acordado con los corintios",
+            "El oficio le permitió rechazar todo apoyo de cualquier otra iglesia",
+            "Aquila sufragó toda la estancia con una colecta enviada desde Roma"
+        ],
+        "correcta": 0,
+        "referencia": "Hechos 18:1-5",
+        "complementarias": [
+            "2 Corintios 11:7-9"
+        ],
+        "justificacion": "Hechos narra el trabajo con Aquila y Priscila. Pablo reconoce que hermanos llegados de Macedonia cubrieron lo que le faltó.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-063",
+        "tema": 1013,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Sóstenes",
+            "identidad"
+        ],
+        "disciplina": "Análisis histórico",
+        "pregunta": "¿Qué límite hay al relacionar al Sóstenes golpeado ante el tribunal de Galión con el que figura en el saludo dirigido a los corintios?",
+        "opciones": [
+            "La carta confirma que antes presidió la sinagoga",
+            "Pablo explica en el saludo que Galión lo envió a representar a Corinto",
+            "Hechos describe su bautismo después de que Galión abandona el tribunal",
+            "Comparten nombre, pero los pasajes no demuestran que sean el mismo"
+        ],
+        "correcta": 3,
+        "referencia": "Hechos 18:12-17",
+        "complementarias": [
+            "1 Corintios 1:1-3"
+        ],
+        "justificacion": "Uno es jefe de sinagoga y el otro es llamado hermano. Identificarlos es una posibilidad que requiere más datos.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-064",
+        "tema": 1014,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Éfeso",
+            "duración"
+        ],
+        "disciplina": "Cronología",
+        "pregunta": "¿Cómo se pueden leer los dos años en la escuela de Tirano junto a los tres años que Pablo recuerda ante los ancianos de Éfeso?",
+        "opciones": [
+            "La cifra menor corresponde solo a su visita inicial a Jerusalén",
+            "La enseñanza en la escuela es solo una etapa de su labor en Éfeso",
+            "La estancia en la escuela comienza al concluir los tres años de visita",
+            "La mayor incluye dos años en la cárcel de Cesarea antes del discurso"
+        ],
+        "correcta": 1,
+        "referencia": "Hechos 19:8-10",
+        "complementarias": [
+            "Hechos 20:17-20",
+            "Hechos 20:31"
+        ],
+        "justificacion": "Lucas separa los tres meses en la sinagoga de los dos años en la escuela. Pablo recuerda el conjunto de su labor pastoral.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-065",
+        "tema": 1015,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Éfeso",
+            "economía"
+        ],
+        "disciplina": "Análisis histórico",
+        "pregunta": "¿Qué contraste económico distingue las reacciones al avance del mensaje en los episodios de los libros y de Demetrio en Éfeso?",
+        "opciones": [
+            "Unos destruyen bienes valiosos y otros se movilizan por sus ganancias",
+            "Demetrio pide quemar los libros porque amenazan su oficio de copista",
+            "Los artesanos compran los libros para compensar la pérdida de clientes",
+            "Los conversos venden sus libros para financiar el culto de Artemisa"
+        ],
+        "correcta": 0,
+        "referencia": "Hechos 19:13-20",
+        "complementarias": [
+            "Hechos 19:23-27"
+        ],
+        "justificacion": "Los antiguos practicantes asumen una pérdida al quemar los libros. Demetrio apela al oficio amenazado y al culto local.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-066",
+        "tema": 1016,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Troas",
+            "viajes"
+        ],
+        "disciplina": "Cronología",
+        "pregunta": "¿Qué comparación de etapas evita atribuir la misma duración a los dos cruces entre Troas y la zona de Filipos?",
+        "opciones": [
+            "La ida menciona Samotracia y la vuelta cinco días de navegación",
+            "El primer viaje comienza en Filipos y el de regreso sale de Neápolis",
+            "Ambas travesías duran siete días y hacen escala en Samotracia",
+            "La ida dura siete días y al volver pasan cinco reunidos en Troas"
+        ],
+        "correcta": 0,
+        "referencia": "Hechos 16:11-12",
+        "complementarias": [
+            "Hechos 20:5-7"
+        ],
+        "justificacion": "En la ida llegan a Neápolis al día siguiente de Samotracia. Al volver tardan cinco días y luego permanecen siete en Troas.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-067",
+        "tema": 1017,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Troas",
+            "Asón"
+        ],
+        "disciplina": "Cronología",
+        "pregunta": "¿Cómo se distribuyen el tiempo y los medios de viaje entre la reunión de Troas y la incorporación de Pablo al barco en Asón?",
+        "opciones": [
+            "Todos zarpan al partir el pan y desembarcan juntos para ir a pie",
+            "Los demás van a pie a Mitilene y Pablo navega solo desde Troas",
+            "Se embarca a medianoche y recibe en Asón la noticia sobre Eutico",
+            "Habla hasta el alba y cubre a pie el tramo que otros hacen en barco"
+        ],
+        "correcta": 3,
+        "referencia": "Hechos 20:7-14",
+        "complementarias": [],
+        "justificacion": "Tras atender al joven, Pablo continúa conversando. El grupo lo recoge en Asón según el plan de viajar por separado.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-068",
+        "tema": 1018,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Mileto",
+            "ancianos"
+        ],
+        "disciplina": "Análisis histórico",
+        "pregunta": "¿Qué relación entre los convocados en Mileto y la vigilancia del rebaño puede establecerse sin proyectar una estructura posterior?",
+        "opciones": [
+            "Pablo convoca primero a los ancianos y los despide antes de hablar",
+            "A los mismos ancianos se les atribuye supervisar y pastorear",
+            "Los supervisores llegan de Jerusalén para sustituir a los efesios",
+            "La última exhortación se dirige a otros pastores"
+        ],
+        "correcta": 1,
+        "referencia": "Hechos 20:17-18",
+        "complementarias": [
+            "Hechos 20:28-31"
+        ],
+        "justificacion": "Lucas identifica a los convocados al inicio. Pablo les encarga vigilarse y cuidar el rebaño incluso ante amenazas internas.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-069",
+        "tema": 1019,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Jerusalén",
+            "votos"
+        ],
+        "disciplina": "Lectura comparada",
+        "pregunta": "¿Por qué la participación de Pablo en el rito de Jerusalén no equivale en el relato a revocar la carta sobre los creyentes gentiles?",
+        "opciones": [
+            "Pablo afirma que la carta había caducado al empezar su tercer viaje",
+            "La carta trataba solo de votos pagados fuera de la tierra de Israel",
+            "Los ancianos sustituyen la circuncisión gentil por cuatro votos",
+            "Los ancianos reiteran la decisión sobre gentiles al tratar otro rumor"
+        ],
+        "correcta": 3,
+        "referencia": "Hechos 21:17-26",
+        "complementarias": [
+            "Hechos 15:23-29"
+        ],
+        "justificacion": "La inquietud se refiere a lo enseñado a judíos del extranjero. Los dirigentes distinguen de ello lo acordado para gentiles.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-070",
+        "tema": 1020,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Agabo",
+            "cadenas"
+        ],
+        "disciplina": "Lectura comparada",
+        "pregunta": "¿Qué matiz exige comparar la imagen de Agabo con la secuencia concreta de violencia y arresto en el recinto del templo?",
+        "opciones": [
+            "Los soldados lo entregaron a la multitud para que cumpliera el anuncio",
+            "Los sacerdotes le pusieron las dos cadenas antes de entregarlo a Félix",
+            "El tribuno recibe el cinto de Agabo como prueba del delito",
+            "La multitud lo apresó y el tribuno ordenó ponerle las cadenas"
+        ],
+        "correcta": 3,
+        "referencia": "Hechos 21:10-11",
+        "complementarias": [
+            "Hechos 21:27-33"
+        ],
+        "justificacion": "El anuncio resume captura y paso a manos gentiles. El relato detalla la agresión y quién da la orden de encadenarlo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-071",
+        "tema": 1021,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Tarso",
+            "ciudadanía"
+        ],
+        "disciplina": "Análisis histórico",
+        "pregunta": "¿Qué secuencia distingue las identificaciones de Pablo al pedir hablar, defenderse ante el pueblo y detener el interrogatorio con azotes?",
+        "opciones": [
+            "Ciudadano de Tarso, formado en Jerusalén y romano de nacimiento",
+            "Romano por compra, formado en Tarso y ciudadano de Jerusalén",
+            "Discípulo de Gamaliel, nacido en Jerusalén y ciudadano por compra",
+            "Natural de Egipto, ciudadano de Tarso y liberto del tribuno"
+        ],
+        "correcta": 0,
+        "referencia": "Hechos 21:37-40",
+        "complementarias": [
+            "Hechos 22:1-3",
+            "Hechos 22:25-29"
+        ],
+        "justificacion": "Pablo corrige la sospecha del tribuno, señala su educación al pueblo y alega su condición romana ante el castigo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-072",
+        "tema": 1022,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "consejo",
+            "autoridad"
+        ],
+        "disciplina": "Intertextualidad",
+        "pregunta": "¿Qué diferencia mantiene el relato entre la protesta de Pablo por el golpe ordenado y su posterior cita de la Ley ante el consejo?",
+        "opciones": [
+            "Objeta el proceder del juez y reconoce un límite al hablar del jefe",
+            "Entiende que la norma solo ampara a las autoridades romanas",
+            "Aprueba el golpe al conocer el cargo y retira su defensa de conciencia",
+            "Usa el mandato de Éxodo para justificar que un acusado golpee al juez"
+        ],
+        "correcta": 0,
+        "referencia": "Hechos 23:1-5",
+        "complementarias": [
+            "Éxodo 22:28"
+        ],
+        "justificacion": "Pablo denuncia una orden contraria a la Ley y luego cita la prohibición de hablar mal del gobernante al saber su oficio.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-073",
+        "tema": 1023,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Félix",
+            "Festo"
+        ],
+        "disciplina": "Lectura comparada",
+        "pregunta": "¿Qué cambio de énfasis hay entre la acusación de Tértulo ante Félix y el resumen de Festo cuando pide orientación a Agripa?",
+        "opciones": [
+            "De sedición y profanación a cuestiones religiosas sobre Jesús vivo",
+            "De una deuda de la colecta a la rebelión de los artesanos de Éfeso",
+            "De una disputa sucesoria del consejo a la usurpación de ciudadanía",
+            "Del quebranto del sábado a la negativa a pagar tributos"
+        ],
+        "correcta": 0,
+        "referencia": "Hechos 24:1-9",
+        "complementarias": [
+            "Hechos 24:17-21",
+            "Hechos 25:18-20"
+        ],
+        "justificacion": "Tértulo perfila un peligro público. Festo destaca un desacuerdo sobre la religión y la afirmación de Pablo de que Jesús vive.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-074",
+        "tema": 1024,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Agripa",
+            "profetas"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "¿Cómo responde Pablo a la interrupción de Festo sin perder el hilo de su defensa ante Agripa sobre el anuncio a Israel y a las naciones?",
+        "opciones": [
+            "Invoca el secreto de la visión para eximir al rey de tomar postura",
+            "Solicita a Agripa que juzgue primero la validez de su ciudadanía",
+            "Abandona el argumento bíblico y exige que Festo cite a sus acusadores",
+            "Apela al conocimiento del rey y le pregunta si cree a los profetas"
+        ],
+        "correcta": 3,
+        "referencia": "Hechos 26:19-23",
+        "complementarias": [
+            "Hechos 26:24-27"
+        ],
+        "justificacion": "Pablo había apelado a Moisés y los profetas. Insiste en el carácter público de los hechos e interpela al rey sobre esas fuentes.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-075",
+        "tema": 1025,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "navegación",
+            "Italia"
+        ],
+        "disciplina": "Cronología",
+        "pregunta": "¿Qué detalle impide identificar la nave alejandrina hallada en Mira con la que llevó a los náufragos desde Malta hacia Italia?",
+        "opciones": [
+            "La de Mira navegaba hacia Asia y la de Malta volvía a Alejandría",
+            "La nave de Mira desembarcó a Pablo en Malta antes de volver a Creta",
+            "La primera se rompió al encallar y la otra pasó el invierno en Malta",
+            "La primera era la de Cástor y Pólux y la segunda la de Adramitio"
+        ],
+        "correcta": 2,
+        "referencia": "Hechos 27:1-6",
+        "complementarias": [
+            "Hechos 27:39-44",
+            "Hechos 28:11-14"
+        ],
+        "justificacion": "El viaje comenzó en otra nave, la de Adramitio. Las dos alejandrinas pertenecen a etapas separadas por el naufragio.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-076",
+        "tema": 1026,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Roma",
+            "audiencia"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "¿Por qué la despedida de los interlocutores judíos en Roma no basta para afirmar que desde entonces Pablo excluyó a todo judío de su casa?",
+        "opciones": [
+            "La notificación a los gentiles se canceló al salir los que discrepaban",
+            "Hubo respuestas distintas y luego recibía a cuantos acudían",
+            "Tras la carta de Judea ya no se recibían visitas en casa",
+            "Los dirigentes aceptaron el mensaje unánimemente y se quedaron allí"
+        ],
+        "correcta": 1,
+        "referencia": "Hechos 28:21-24",
+        "complementarias": [
+            "Hechos 28:28-31"
+        ],
+        "justificacion": "El anuncio a los gentiles sigue a reacciones divididas. La última noticia sobre las visitas no establece una exclusión.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-077",
+        "tema": 1027,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Romanos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Roma",
+            "misión"
+        ],
+        "disciplina": "Lectura comparada",
+        "pregunta": "¿Cómo concreta el final de Romanos el impedimento mencionado al principio de la carta para visitar a la comunidad de Roma?",
+        "opciones": [
+            "La labor pionera en otras regiones había demorado el viaje",
+            "La prisión en Roma había interrumpido sus viajes hacia Oriente",
+            "La prohibición de predicar en casa ajena había cerrado Italia",
+            "El naufragio en Malta había impedido llegar antes del invierno"
+        ],
+        "correcta": 0,
+        "referencia": "Romanos 1:9-15",
+        "complementarias": [
+            "Romanos 15:19-24"
+        ],
+        "justificacion": "Pablo explica su prioridad de anunciar donde Cristo no era conocido. Al cambiar la situación proyecta pasar por Roma.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-078",
+        "tema": 1028,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Romanos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Judea",
+            "colecta"
+        ],
+        "disciplina": "Lectura comparada",
+        "pregunta": "¿Qué cautela exige comparar las dos peticiones de oración de Romanos 15 con la llegada de Pablo a Jerusalén en Hechos 21?",
+        "opciones": [
+            "La detención prueba que las iglesias devolvieron los fondos",
+            "Hechos dice que se rechazó la colecta por proceder de Acaya",
+            "Se narra acogida y peligro, sin detallar allí la recepción del dinero",
+            "La acogida de los hermanos prueba que ningún adversario lo amenazó"
+        ],
+        "correcta": 2,
+        "referencia": "Romanos 15:25-32",
+        "complementarias": [
+            "Hechos 21:17-20",
+            "Hechos 21:27-33"
+        ],
+        "justificacion": "Pablo pide protección y aceptación de su servicio. Hechos relata el recibimiento y el ataque sin dar cuentas de la colecta.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-079",
+        "tema": 1029,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Romanos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "casas",
+            "Priscila"
+        ],
+        "disciplina": "Lectura comparada",
+        "pregunta": "Al seguir las casas de reunión de Priscila y Aquila, ¿qué distingue el sentido de los saludos en las dos cartas?",
+        "opciones": [
+            "Las dos cartas los identifican como anfitriones en la misma ciudad",
+            "En Corintios envían saludos desde Asia y en Romanos los reciben",
+            "En Romanos saludan desde Cencrea y en Corintios reciben a Febe",
+            "En ambas envían saludos como portadores de una colecta para Jerusalén"
+        ],
+        "correcta": 1,
+        "referencia": "Romanos 16:1-5",
+        "complementarias": [
+            "1 Corintios 16:19",
+            "Hechos 18:18-19"
+        ],
+        "justificacion": "La dirección del saludo cambia. Ese dato encaja con la movilidad de la pareja, que Hechos muestra viajando a Éfeso.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-080",
+        "tema": 1030,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "1 Corintios",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Corinto",
+            "fuentes"
+        ],
+        "disciplina": "Análisis histórico",
+        "pregunta": "¿Qué distinción de fuentes debe conservarse al reconstruir cómo conoció Pablo las divisiones y las consultas de los corintios?",
+        "opciones": [
+            "Pablo atribuye a Estéfanas la carta y el informe sobre los pleitos",
+            "La casa de Cloé informa de pleitos y Pablo también recibió un escrito",
+            "Todas las noticias se atribuyen a una sola carta dictada por Fortunato",
+            "Apolos firma la consulta y los de Cloé denuncian solo el caso familiar"
+        ],
+        "correcta": 1,
+        "referencia": "1 Corintios 1:10-12",
+        "complementarias": [
+            "1 Corintios 5:1",
+            "1 Corintios 7:1",
+            "1 Corintios 16:17"
+        ],
+        "justificacion": "Pablo identifica la fuente de las discordias y menciona una consulta escrita. No especifica aquí quién transportó la carta.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-081",
+        "tema": 1031,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "1 Corintios",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Estéfanas",
+            "Acaya"
+        ],
+        "disciplina": "Análisis histórico",
+        "pregunta": "¿Qué permite reconstruir la aparición de Estéfanas al principio y al final de la carta sobre su familia y su presencia ante Pablo?",
+        "opciones": [
+            "Su casa estuvo entre los primeros de Acaya y él visitó a Pablo",
+            "Pablo lo conoció al recibir la carta sin haber bautizado a su familia",
+            "A su llegada tomó el puesto de Crispo en la sinagoga",
+            "Fue bautizado por Apolos y llegó solo para pedir su regreso a Corinto"
+        ],
+        "correcta": 0,
+        "referencia": "1 Corintios 1:14-16",
+        "complementarias": [
+            "1 Corintios 16:15-18"
+        ],
+        "justificacion": "Pablo recuerda haber bautizado a los de su casa, elogia su servicio y menciona su llegada con Fortunato y Acaico.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-082",
+        "tema": 1032,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "1 Corintios",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Apolos",
+            "facciones"
+        ],
+        "disciplina": "Lectura comparada",
+        "pregunta": "¿Qué dato del cierre de la carta impide atribuir sin más a Pablo y Apolos la rivalidad que expresaban sus partidarios en Corinto?",
+        "opciones": [
+            "Pablo prohibió que Apolos regresara hasta cesar las divisiones",
+            "Apolos reclamó que Timoteo le cediera la supervisión de la iglesia",
+            "Pablo le pidió insistentemente a Apolos que visitara a los corintios",
+            "Los dos acordaron visitar la ciudad juntos en una fecha determinada"
+        ],
+        "correcta": 2,
+        "referencia": "1 Corintios 3:3-9",
+        "complementarias": [
+            "1 Corintios 16:10-12"
+        ],
+        "justificacion": "Pablo los presenta como colaboradores con funciones diferentes. Al final deja constancia de su insistencia y de la demora.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-083",
+        "tema": 1033,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "2 Corintios",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Acaya",
+            "Macedonia"
+        ],
+        "disciplina": "Análisis histórico",
+        "pregunta": "¿Cómo se explica que Pablo use a Macedonia como ejemplo para Acaya si ya había elogiado a Acaya ante los macedonios?",
+        "opciones": [
+            "La iniciativa de Acaya animó a otros y su don aún debía completarse",
+            "La colecta de Acaya se destinaba a rescatar deudas de los macedonios",
+            "Acaya ya había pagado y Macedonia aún se negaba a comenzar",
+            "La ofrenda macedonia sustituyó la de Acaya tras cancelarse el viaje"
+        ],
+        "correcta": 0,
+        "referencia": "2 Corintios 8:1-6",
+        "complementarias": [
+            "2 Corintios 8:10-11",
+            "2 Corintios 9:1-5"
+        ],
+        "justificacion": "El entusiasmo previo había estimulado a muchos. La generosidad macedonia y la visita prevista urgen a terminar lo iniciado.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-084",
+        "tema": 1034,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Gálatas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Judea",
+            "contactos"
+        ],
+        "disciplina": "Lectura comparada",
+        "pregunta": "¿Qué distinción geográfica permite leer la estancia de Pablo en Jerusalén sin contradecir su afirmación sobre las iglesias de Judea?",
+        "opciones": [
+            "El traslado a Tarso ocurrió antes de conocer a Pedro y a Jacobo",
+            "Viajar a Jerusalén equivale a recorrer personalmente toda Judea",
+            "Tratar con algunos en la capital no implica ser conocido en la región",
+            "Las iglesias de Judea supieron de su cambio solo tras su muerte"
+        ],
+        "correcta": 2,
+        "referencia": "Gálatas 1:18-24",
+        "complementarias": [
+            "Hechos 9:26-30"
+        ],
+        "justificacion": "Gálatas distingue contactos concretos en Jerusalén de comunidades que conocían su historia de oídas, sin verlo en persona.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-085",
+        "tema": 1035,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Gálatas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Antioquía",
+            "Bernabé"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "¿Qué tensión pone de manifiesto el cambio de conducta de Bernabé en Antioquía tras la reunión con las columnas en Jerusalén?",
+        "opciones": [
+            "Quien rechazó el acuerdo sobre los pobres pasa a organizarlo",
+            "El encargado de la misión a los circuncisos exige partir hacia Galacia",
+            "Quien pidió circuncidar a Tito pasa a comer con gentiles",
+            "El compañero reconocido en la misión gentil se suma al retraimiento"
+        ],
+        "correcta": 3,
+        "referencia": "Gálatas 2:1-10",
+        "complementarias": [
+            "Gálatas 2:11-14"
+        ],
+        "justificacion": "Bernabé recibe la diestra junto a Pablo para la misión gentil. En Antioquía acaba arrastrado por la separación en la mesa.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-086",
+        "tema": 1036,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Gálatas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Galacia",
+            "salud"
+        ],
+        "disciplina": "Análisis histórico",
+        "pregunta": "¿Qué límite histórico conviene mantener al relacionar la primera estancia de Pablo en Galacia con la mención de ojos y letras grandes?",
+        "opciones": [
+            "Los destinatarios certifican que ya escribía así antes de convertirse",
+            "Se especifica que sus ojos enfermaron por una lapidación en Galacia",
+            "La carta identifica expresamente la causa del tamaño de la escritura",
+            "Se menciona una dolencia sin identificar un diagnóstico ocular seguro"
+        ],
+        "correcta": 3,
+        "referencia": "Gálatas 4:12-16",
+        "complementarias": [
+            "Gálatas 6:11"
+        ],
+        "justificacion": "Pablo recuerda su debilidad y la generosidad de ellos. La imagen de dar los ojos y el tamaño de letra no fijan la enfermedad.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-087",
+        "tema": 1037,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Filipenses",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Filipos",
+            "enviados"
+        ],
+        "disciplina": "Cronología",
+        "pregunta": "¿Qué diferencia hay entre la situación de los dos colaboradores que Pablo deseaba enviar a Filipos al escribir desde su prisión?",
+        "opciones": [
+            "Los dos partieron juntos antes de que Pablo recibiera ayuda de Filipos",
+            "Epafrodito esperaba un indulto y Timoteo volvía tras una enfermedad",
+            "Epafrodito ya llevó la ayuda y el viaje de Timoteo está pendiente",
+            "Timoteo llevó el don y Epafrodito espera la sentencia de Pablo"
+        ],
+        "correcta": 2,
+        "referencia": "Filipenses 2:19-30",
+        "complementarias": [
+            "Filipenses 4:18"
+        ],
+        "justificacion": "Epafrodito ya había llevado la ayuda. El envío de Timoteo dependía de que Pablo viera cómo se resolvían sus asuntos.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-088",
+        "tema": 1038,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Colosenses",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "prisión",
+            "saludos"
+        ],
+        "disciplina": "Lectura comparada",
+        "pregunta": "Sin suponer que una lista agota todas las funciones, ¿a quién se aplica expresamente la designación de compañero de prisión en cada saludo?",
+        "opciones": [
+            "A Demas en Colosenses y a Marcos en Filemón",
+            "A Aristarco en Colosenses y a Epafras en Filemón",
+            "A Marcos en Colosenses y a Lucas en Filemón",
+            "A Epafras en Colosenses y a Aristarco en Filemón"
+        ],
+        "correcta": 1,
+        "referencia": "Colosenses 4:10-14",
+        "complementarias": [
+            "Filemón 1:23-24"
+        ],
+        "justificacion": "Los dos nombres aparecen en ambas listas, pero Pablo no les aplica en ellas exactamente las mismas descripciones.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-089",
+        "tema": 1039,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Colosenses",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Laodicea",
+            "cartas"
+        ],
+        "disciplina": "Análisis histórico",
+        "pregunta": "¿Qué se puede inferir de la circulación de escritos entre Colosas y Laodicea sin identificar indebidamente los documentos?",
+        "opciones": [
+            "Se pide lectura mutua, sin indicar que la otra carta sea Apocalipsis 3",
+            "La amonestación de Apocalipsis identifica a Arquipo como su copista",
+            "Colosenses atribuye expresamente a Juan la carta que deben pedir",
+            "La carta de Laodicea debía guardarse sin leerse fuera de la ciudad"
+        ],
+        "correcta": 0,
+        "referencia": "Colosenses 4:12-17",
+        "complementarias": [
+            "Apocalipsis 3:14-19"
+        ],
+        "justificacion": "Colosenses alude a una carta procedente de Laodicea. La coincidencia de ciudad no establece la identidad del documento.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-090",
+        "tema": 1040,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "1 Tesalonicenses",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Filipos",
+            "Tesalónica"
+        ],
+        "disciplina": "Lectura comparada",
+        "pregunta": "¿Qué función recibe en la carta el maltrato de Filipos que precedió al paso por Anfípolis y Apolonia en Hechos?",
+        "opciones": [
+            "Fundamenta el derecho a cobrar una indemnización a los tesalonicenses",
+            "Muestra el riesgo ya conocido al volver a predicar con valentía",
+            "Explica por qué evitaron entrar en una sinagoga en Tesalónica",
+            "Justifica que el grupo regresara a Filipos sin anunciar el mensaje"
+        ],
+        "correcta": 1,
+        "referencia": "1 Tesalonicenses 2:1-4",
+        "complementarias": [
+            "Hechos 16:35-40",
+            "Hechos 17:1-5"
+        ],
+        "justificacion": "Hechos reconstruye la salida y la ruta. La carta usa la afrenta sufrida para valorar el ánimo con que siguieron hablando.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-091",
+        "tema": 1041,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "2 Tesalonicenses",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "cartas",
+            "autenticidad"
+        ],
+        "disciplina": "Análisis histórico",
+        "pregunta": "¿Qué relación prudente se puede trazar entre el aviso sobre mensajes inquietantes y el saludo escrito por la propia mano de Pablo?",
+        "opciones": [
+            "El aviso exige rechazar toda comunicación oral en adelante",
+            "El saludo prueba que un escriba concreto había falsificado una carta",
+            "La señal ayuda a reconocer cartas sin identificar a un falsificador",
+            "Solo serían válidas cartas escritas enteramente por Pablo"
+        ],
+        "correcta": 2,
+        "referencia": "2 Tesalonicenses 2:1-3",
+        "complementarias": [
+            "2 Tesalonicenses 3:17-18"
+        ],
+        "justificacion": "El aviso contempla una carta atribuida a los remitentes. La firma se presenta como distintivo sin documentar quién engañó.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-092",
+        "tema": 1042,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "1 Timoteo",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Éfeso",
+            "Creta"
+        ],
+        "disciplina": "Lectura comparada",
+        "pregunta": "¿Qué diferencia entre las tareas locales de Timoteo y Tito se conserva al comparar los encargos que reciben al quedar atrás?",
+        "opciones": [
+            "Designar ancianos en Macedonia y llevar dinero a Creta",
+            "Llevar a Éfeso el informe de Tito y sustituir a Timoteo en Nicópolis",
+            "Frenar otra enseñanza en Éfeso y nombrar ancianos en Creta",
+            "Aguardar juntos en Creta hasta que llegara una carta desde Éfeso"
+        ],
+        "correcta": 2,
+        "referencia": "1 Timoteo 1:3-5",
+        "complementarias": [
+            "1 Timoteo 3:14-15",
+            "Tito 1:5"
+        ],
+        "justificacion": "Timoteo debe intervenir ante ciertos maestros incluso si Pablo tarda. Tito recibe una tarea organizativa por ciudades.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-093",
+        "tema": 1043,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "2 Timoteo",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Marcos",
+            "colaboración"
+        ],
+        "disciplina": "Lectura comparada",
+        "pregunta": "¿Qué reconstrucción del vínculo de Marcos con Pablo evita tratar el desacuerdo con Bernabé como desenlace definitivo?",
+        "opciones": [
+            "Pablo atribuye el abandono de Panfilia a que Marcos amó este mundo",
+            "Primero rehusó llevarlo y después lo pidió como colaborador útil",
+            "El viaje de Pablo con Marcos a Chipre resolvió el conflicto",
+            "Bernabé lo reincorporó de inmediato al grupo que salió con Silas"
+        ],
+        "correcta": 1,
+        "referencia": "2 Timoteo 4:9-13",
+        "complementarias": [
+            "Hechos 15:36-40",
+            "Hechos 13:13"
+        ],
+        "justificacion": "En Hechos el abandono pesa contra un nuevo viaje. En la carta se solicita a Marcos sin contar cómo ocurrió el acercamiento.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-094",
+        "tema": 1044,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Tito",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "invierno",
+            "colaboradores"
+        ],
+        "disciplina": "Cronología",
+        "pregunta": "¿Qué diferencia entre los dos planes de invierno impide ubicar automáticamente a ambos destinatarios en una misma reunión en Nicópolis?",
+        "opciones": [
+            "Ambas cartas fijan el mismo puerto y nombran al mismo acompañante",
+            "Timoteo debe llegar a Nicópolis y Tito a Mileto antes del invierno",
+            "Tito ya estaba en Nicópolis y debía recoger a Timoteo en Corinto",
+            "A Tito le señala Nicópolis y a Timoteo un plazo antes del invierno"
+        ],
+        "correcta": 3,
+        "referencia": "Tito 3:12-14",
+        "complementarias": [
+            "2 Timoteo 4:9-12",
+            "2 Timoteo 4:20-21"
+        ],
+        "justificacion": "A Tito se le comunica dónde se proyecta invernar. A Timoteo se le insta a llegar antes del invierno sin nombrar Nicópolis.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-095",
+        "tema": 1045,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hebreos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Melquisedec",
+            "Abraham"
+        ],
+        "disciplina": "Intertextualidad",
+        "pregunta": "¿Cómo se distingue el dato narrado en Génesis del uso de los silencios del relato en el argumento de Hebreos sobre Melquisedec?",
+        "opciones": [
+            "El salmo fija la edad del rey y Hebreos la usa para fechar la victoria",
+            "El salmo narra la batalla y Génesis da la sucesión sacerdotal",
+            "Génesis narra el diezmo y Hebreos resalta la falta de genealogía",
+            "Génesis narra su nacimiento y Hebreos nombra la tribu del padre"
+        ],
+        "correcta": 2,
+        "referencia": "Hebreos 7:1-4",
+        "complementarias": [
+            "Génesis 14:14-20",
+            "Salmos 110:4"
+        ],
+        "justificacion": "Génesis no ofrece una lista de antepasados del rey sacerdote. Hebreos da relieve a esa ausencia en su comparación.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-096",
+        "tema": 1046,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hebreos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "José",
+            "éxodo"
+        ],
+        "disciplina": "Cronología",
+        "pregunta": "¿Qué secuencia completa el gesto de fe que Hebreos atribuye a José al morir, sin confundirlo con la sepultura de Jacob?",
+        "opciones": [
+            "Encargo a Josué, traslado desde Jericó y sepultura junto a Raquel",
+            "Traslado inmediato con sus hermanos y sepultura en Macpela",
+            "Salida con Jacob, descanso en Hebrón y traslado posterior a Egipto",
+            "Encargo en Egipto, traslado con Moisés y sepultura en Siquem"
+        ],
+        "correcta": 3,
+        "referencia": "Hebreos 11:21-22",
+        "complementarias": [
+            "Génesis 50:24-26",
+            "Éxodo 13:19",
+            "Josué 24:32"
+        ],
+        "justificacion": "José anticipa la salida de Israel. Moisés lleva sus restos y Josué registra el entierro en la parcela de Siquem.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-097",
+        "tema": 1047,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hebreos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Rahab",
+            "Jericó"
+        ],
+        "disciplina": "Lectura comparada",
+        "pregunta": "¿Qué detalle adicional de la actuación de Rahab destaca Santiago respecto a la acogida pacífica de los espías citada en Hebreos?",
+        "opciones": [
+            "Los encaminó por una ruta distinta después de acogerlos",
+            "Repartió el botín de Jericó con la familia de los mensajeros",
+            "Consiguió que los sacerdotes suspendieran la marcha",
+            "Salió de la ciudad antes de que entraran los espías"
+        ],
+        "correcta": 0,
+        "referencia": "Hebreos 11:30-31",
+        "complementarias": [
+            "Santiago 2:24-26",
+            "Josué 2:4-6",
+            "Josué 2:15-16"
+        ],
+        "justificacion": "Santiago incorpora la salida de los enviados. Josué cuenta cómo los hizo descender y les indicó dónde ocultarse.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-098",
+        "tema": 1048,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Santiago",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Elías",
+            "sequía"
+        ],
+        "disciplina": "Lectura comparada",
+        "pregunta": "¿Qué dato de la sequía comparten Santiago y Lucas y qué énfasis distingue el uso de ese dato en Santiago?",
+        "opciones": [
+            "Solo Lucas sitúa la sequía en los días de Elías",
+            "Cuarenta días sin lluvia ilustran el ayuno del profeta en Horeb",
+            "Tres años y medio enmarcan el ejemplo de oración de Elías",
+            "Siete años de hambre explican el juicio contra los profetas de Baal"
+        ],
+        "correcta": 2,
+        "referencia": "Santiago 5:16-18",
+        "complementarias": [
+            "1 Reyes 17:1",
+            "1 Reyes 18:41-45",
+            "Lucas 4:25"
+        ],
+        "justificacion": "Lucas evoca la escasez y la viuda. Santiago destaca la oración antes de la sequía y al volver la lluvia.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-099",
+        "tema": 1049,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Apocalipsis",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Pérgamo",
+            "Tiatira"
+        ],
+        "disciplina": "Lectura comparada",
+        "pregunta": "¿Qué diferencia hay en la forma de aplicar los precedentes de Israel a las conductas toleradas en Pérgamo y Tiatira?",
+        "opciones": [
+            "Se identifica al obispo con Balac y a la profetisa con Elías",
+            "Se llama Balaam a Antipas y se identifica a Jezabel con una ciudad",
+            "Se evoca el consejo de Balaam y se llama Jezabel a una profetisa",
+            "En las dos se relata la intervención de un rey que encarga maldecir"
+        ],
+        "correcta": 2,
+        "referencia": "Apocalipsis 2:12-16",
+        "complementarias": [
+            "Apocalipsis 2:18-23"
+        ],
+        "justificacion": "Ambos mensajes reprueban comida ofrecida a ídolos e inmoralidad. Un caso cita a Balac y el otro denuncia a una maestra local.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-100",
+        "tema": 1050,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Apocalipsis",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Éfeso",
+            "Sardis"
+        ],
+        "disciplina": "Lectura comparada",
+        "pregunta": "Al comparar la llamada a recordar dirigida a Éfeso y a Sardis, ¿qué contraste revela el motivo de cada exhortación?",
+        "opciones": [
+            "Éfeso recibe fama de vida y Sardis ha olvidado su primer amor",
+            "Éfeso se cree rica y Sardis teme una prisión anunciada para diez días",
+            "Éfeso tolera a los falsos apóstoles y Sardis es elogiada sin reservas",
+            "Éfeso dejó su primer amor y Sardis vive de su reputación de estar viva"
+        ],
+        "correcta": 3,
+        "referencia": "Apocalipsis 2:1-6",
+        "complementarias": [
+            "Apocalipsis 3:1-5"
+        ],
+        "justificacion": "A Éfeso se le pide volver a sus primeras obras. Sardis debe despertar y afirmar lo que queda pese a su buena fama.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-101",
+        "tema": 1051,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Génesis",
+        "dificultad": "facil",
+        "etiquetas": [
+            "hermanos",
+            "responsabilidad"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿A quién preguntó Dios por su hermano después de que los dos salieran al campo y uno perdiera la vida?",
+        "opciones": [
+            "A Enoc",
+            "A Set",
+            "A Caín",
+            "A Lamec"
+        ],
+        "correcta": 2,
+        "referencia": "Génesis 4:3-10",
+        "complementarias": [],
+        "justificacion": "Caín respondió preguntando si era guardián de su hermano. Dios lo confrontó con la sangre de Abel.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-102",
+        "tema": 1052,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Génesis",
+        "dificultad": "facil",
+        "etiquetas": [
+            "familia",
+            "Abel"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué hijo de Adán y Eva recibió un nombre que su madre relacionó con haber recibido descendencia en lugar de Abel?",
+        "opciones": [
+            "Enoc",
+            "Jabal",
+            "Enós",
+            "Set"
+        ],
+        "correcta": 3,
+        "referencia": "Génesis 4:25-26",
+        "complementarias": [],
+        "justificacion": "Eva explicó así el nacimiento de Set. Enós aparece después como hijo de Set.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-103",
+        "tema": 1053,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Génesis",
+        "dificultad": "facil",
+        "etiquetas": [
+            "genealogía",
+            "Matusalén"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué padre de Matusalén es recordado por caminar con Dios y desaparecer porque Dios se lo llevó?",
+        "opciones": [
+            "Jared",
+            "Lamec",
+            "Enoc",
+            "Enós"
+        ],
+        "correcta": 2,
+        "referencia": "Génesis 5:21-24",
+        "complementarias": [],
+        "justificacion": "En medio de una genealogía que repite la muerte de cada generación, el relato de Enoc termina de otra manera.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-104",
+        "tema": 1054,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Génesis",
+        "dificultad": "facil",
+        "etiquetas": [
+            "Noé",
+            "hermanos"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué dos hermanos caminaron hacia atrás para cubrir a su padre Noé sin mirar su desnudez?",
+        "opciones": [
+            "Sem y Jafet",
+            "Cam y Sem",
+            "Cam y Canaán",
+            "Jafet y Cam"
+        ],
+        "correcta": 0,
+        "referencia": "Génesis 9:20-23",
+        "complementarias": [],
+        "justificacion": "Cam contó a sus hermanos lo que había visto. Sem y Jafet llevaron el manto sobre los hombros para cubrir a Noé.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-105",
+        "tema": 1055,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Génesis",
+        "dificultad": "facil",
+        "etiquetas": [
+            "Babel",
+            "reino"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué descendiente de Cus aparece como poderoso cazador y vinculado al inicio de un reino en Babel?",
+        "opciones": [
+            "Jafet",
+            "Nimrod",
+            "Asur",
+            "Canaán"
+        ],
+        "correcta": 1,
+        "referencia": "Génesis 10:8-10",
+        "complementarias": [],
+        "justificacion": "El relato pasa de la fama de Nimrod como cazador a enumerar las primeras ciudades de su reino en Sinar.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-106",
+        "tema": 1056,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Génesis",
+        "dificultad": "facil",
+        "etiquetas": [
+            "Agar",
+            "desierto"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué hijo de Agar recibió un nombre que recordaba que el Señor había oído su aflicción?",
+        "opciones": [
+            "Ismael",
+            "Esaú",
+            "Isaac",
+            "Madián"
+        ],
+        "correcta": 0,
+        "referencia": "Génesis 16:10-16",
+        "complementarias": [],
+        "justificacion": "El mensajero anunció el nombre junto a la fuente. Al nacer el niño, Abram lo llamó Ismael.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-107",
+        "tema": 1057,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Génesis",
+        "dificultad": "facil",
+        "etiquetas": [
+            "Sodoma",
+            "huida"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Quién quedó convertida en estatua de sal al mirar atrás durante la huida de Sodoma?",
+        "opciones": [
+            "La esposa de Abraham",
+            "La esposa de Lot",
+            "La hija mayor de Lot",
+            "La hija menor de Lot"
+        ],
+        "correcta": 1,
+        "referencia": "Génesis 19:15-17",
+        "complementarias": [
+            "Génesis 19:26"
+        ],
+        "justificacion": "La familia recibió la orden de escapar sin mirar atrás. El relato identifica por su parentesco a la mujer que se volvió.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-108",
+        "tema": 1058,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Génesis",
+        "dificultad": "facil",
+        "etiquetas": [
+            "viaje",
+            "familia"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿A qué joven le preguntaron si aceptaba marcharse con el siervo de Abraham cuando su familia quería retrasar la partida?",
+        "opciones": [
+            "A Dina",
+            "A Rebeca",
+            "A Lea",
+            "A Raquel"
+        ],
+        "correcta": 1,
+        "referencia": "Génesis 24:55-61",
+        "complementarias": [],
+        "justificacion": "La familia propuso esperar unos días. Al ser consultada, Rebeca decidió partir con el enviado.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-109",
+        "tema": 1059,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Génesis",
+        "dificultad": "facil",
+        "etiquetas": [
+            "Lea",
+            "Judá"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué madre dijo que esta vez alabaría al Señor y llamó Judá a su cuarto hijo?",
+        "opciones": [
+            "Raquel",
+            "Zilpa",
+            "Lea",
+            "Bilha"
+        ],
+        "correcta": 2,
+        "referencia": "Génesis 29:31-35",
+        "complementarias": [],
+        "justificacion": "Después de Rubén, Simeón y Leví, Lea relacionó el nacimiento de Judá con su alabanza al Señor.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-110",
+        "tema": 1060,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Génesis",
+        "dificultad": "facil",
+        "etiquetas": [
+            "Raquel",
+            "Belén"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿A qué hijo llamó su madre Benoni al morir y su padre le dio el nombre por el que conocemos a una tribu de Israel?",
+        "opciones": [
+            "Neftalí",
+            "Benjamín",
+            "Dan",
+            "José"
+        ],
+        "correcta": 1,
+        "referencia": "Génesis 35:16-20",
+        "complementarias": [],
+        "justificacion": "Raquel murió en el camino a Efrata. Jacob dio al recién nacido el nombre de Benjamín.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-111",
+        "tema": 1061,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Génesis",
+        "dificultad": "facil",
+        "etiquetas": [
+            "Judá",
+            "justicia"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué mujer presentó el anillo, el manto y el bastón que llevaron a Judá a reconocer que había sido injusto con ella?",
+        "opciones": [
+            "Zilpa",
+            "Tamar",
+            "Bilha",
+            "Dina"
+        ],
+        "correcta": 1,
+        "referencia": "Génesis 38:13-18",
+        "complementarias": [
+            "Génesis 38:24-26"
+        ],
+        "justificacion": "Judá reconoció los objetos que había dejado en prenda y admitió que no le había dado a su hijo Sela.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-112",
+        "tema": 1062,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Génesis",
+        "dificultad": "facil",
+        "etiquetas": [
+            "Egipto",
+            "José"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Quién fue la esposa egipcia de José y madre de los dos hijos que tuvo antes de los años de hambre?",
+        "opciones": [
+            "Betsabé",
+            "Agar",
+            "Séfora",
+            "Asenat"
+        ],
+        "correcta": 3,
+        "referencia": "Génesis 41:45",
+        "complementarias": [
+            "Génesis 41:50-52"
+        ],
+        "justificacion": "El faraón dio a José por esposa a Asenat, hija del sacerdote de On. Sus hijos fueron Manasés y Efraín.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-113",
+        "tema": 1063,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Génesis",
+        "dificultad": "facil",
+        "etiquetas": [
+            "José",
+            "primogénito"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿A qué hijo de José se refiere el relato cuando explica que su nombre recuerda el alivio de las penas pasadas?",
+        "opciones": [
+            "A Manasés",
+            "A Rubén",
+            "A Efraín",
+            "A Benjamín"
+        ],
+        "correcta": 0,
+        "referencia": "Génesis 41:50-52",
+        "complementarias": [],
+        "justificacion": "José relacionó a Manasés, el primero, con olvidar sus trabajos. El nombre de Efraín recuerda la fecundidad en la aflicción.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-114",
+        "tema": 1064,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Génesis",
+        "dificultad": "facil",
+        "etiquetas": [
+            "hermanos",
+            "Egipto"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué hermano quedó preso en Egipto mientras los demás regresaban a Canaán con grano y la orden de traer al menor?",
+        "opciones": [
+            "Judá",
+            "Benjamín",
+            "Rubén",
+            "Simeón"
+        ],
+        "correcta": 3,
+        "referencia": "Génesis 42:18-24",
+        "complementarias": [
+            "Génesis 43:23"
+        ],
+        "justificacion": "José hizo atar a Simeón delante de sus hermanos. Cuando volvieron con Benjamín, el encargado lo sacó para reunirlo con ellos.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-115",
+        "tema": 1065,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Éxodo",
+        "dificultad": "facil",
+        "etiquetas": [
+            "Madián",
+            "Moisés"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Con cuál de las hijas del sacerdote de Madián se casó Moisés después de defender a las pastoras junto al pozo?",
+        "opciones": [
+            "María",
+            "Elisabet",
+            "Séfora",
+            "Jocabed"
+        ],
+        "correcta": 2,
+        "referencia": "Éxodo 2:15-22",
+        "complementarias": [
+            "Éxodo 3:1"
+        ],
+        "justificacion": "Moisés dio de beber al rebaño y fue acogido por la familia. Séfora fue la madre de Gersón.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-116",
+        "tema": 1066,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Éxodo",
+        "dificultad": "facil",
+        "etiquetas": [
+            "Leví",
+            "familia"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué mujer de la familia de Leví fue madre de María, Aarón y Moisés?",
+        "opciones": [
+            "Séfora",
+            "Jocabed",
+            "Elisabet",
+            "Sifra"
+        ],
+        "correcta": 1,
+        "referencia": "Éxodo 6:20",
+        "complementarias": [
+            "Números 26:59"
+        ],
+        "justificacion": "Éxodo la nombra al presentar a los dos hermanos. El recuento de Números también menciona a su hermana María.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-117",
+        "tema": 1067,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Éxodo",
+        "dificultad": "facil",
+        "etiquetas": [
+            "Amalec",
+            "batalla"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Mientras Aarón y Hur sostenían las manos de Moisés en el monte, ¿quién dirigía la lucha contra Amalec?",
+        "opciones": [
+            "Caleb",
+            "Josué",
+            "Fineés",
+            "Eleazar"
+        ],
+        "correcta": 1,
+        "referencia": "Éxodo 17:8-13",
+        "complementarias": [],
+        "justificacion": "Moisés encargó a Josué elegir hombres y salir a combatir. Aarón y Hur sostuvieron las manos de Moisés.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-118",
+        "tema": 1068,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Éxodo",
+        "dificultad": "facil",
+        "etiquetas": [
+            "tabernáculo",
+            "cuentas"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿A qué hijo de Aarón se vincula con las cuentas de los materiales del tabernáculo ordenadas por Moisés?",
+        "opciones": [
+            "Itamar",
+            "Nadab",
+            "Abiú",
+            "Eleazar"
+        ],
+        "correcta": 0,
+        "referencia": "Éxodo 38:21-23",
+        "complementarias": [],
+        "justificacion": "Itamar aparece ligado al trabajo de los levitas en el inventario. Después se recuerda la labor de los artesanos.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-119",
+        "tema": 1069,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Levítico",
+        "dificultad": "facil",
+        "etiquetas": [
+            "santuario",
+            "parentesco"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿A qué dos familiares de Aarón llamó Moisés para retirar del santuario los cuerpos de Nadab y Abiú?",
+        "opciones": [
+            "Misael y Elzafán",
+            "Eleazar e Itamar",
+            "Moisés y Aarón",
+            "Coré y Abirám"
+        ],
+        "correcta": 0,
+        "referencia": "Levítico 10:4-5",
+        "complementarias": [],
+        "justificacion": "Moisés encargó a los hijos de Uziel sacar a sus parientes fuera del campamento. Los llevaron todavía con sus túnicas.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-120",
+        "tema": 1070,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Números",
+        "dificultad": "facil",
+        "etiquetas": [
+            "Aarón",
+            "sucesión"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿A qué hijo vistió Moisés con las vestiduras sacerdotales de Aarón en el monte Hor antes de que muriera su padre?",
+        "opciones": [
+            "Itamar",
+            "Nadab",
+            "Abiú",
+            "Eleazar"
+        ],
+        "correcta": 3,
+        "referencia": "Números 20:25-29",
+        "complementarias": [],
+        "justificacion": "Aarón subió con Moisés y Eleazar. El cambio de vestiduras señala la continuidad del oficio al morir Aarón.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-121",
+        "tema": 1071,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Números",
+        "dificultad": "facil",
+        "etiquetas": [
+            "Moab",
+            "Balaam"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué rey de Moab, alarmado por lo ocurrido a los amorreos, mandó buscar a Balaam para que maldijera a Israel?",
+        "opciones": [
+            "Balac",
+            "Og",
+            "Sehón",
+            "Eglón"
+        ],
+        "correcta": 0,
+        "referencia": "Números 22:2-6",
+        "complementarias": [],
+        "justificacion": "Balac, hijo de Zipor, temía la fuerza de Israel y esperaba que una maldición le permitiera derrotarlo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-122",
+        "tema": 1072,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Números",
+        "dificultad": "facil",
+        "etiquetas": [
+            "herencia",
+            "Manasés"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Cinco hermanas pidieron una herencia para preservar el nombre de su padre, que murió sin hijos varones. ¿Quién era él?",
+        "opciones": [
+            "Coré",
+            "Aarón",
+            "Jefone",
+            "Zelofehad"
+        ],
+        "correcta": 3,
+        "referencia": "Números 27:1-7",
+        "complementarias": [],
+        "justificacion": "Las cinco hijas de Zelofehad expusieron su caso ante Moisés. Dios reconoció que su petición era justa.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-123",
+        "tema": 1073,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Josué",
+        "dificultad": "facil",
+        "etiquetas": [
+            "Caleb",
+            "herencia"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué hija de Caleb pidió fuentes de agua además de la tierra que su padre le había dado en el sur?",
+        "opciones": [
+            "Acsa",
+            "Milca",
+            "Rahab",
+            "Tirsa"
+        ],
+        "correcta": 0,
+        "referencia": "Josué 15:16-19",
+        "complementarias": [],
+        "justificacion": "Acsa presentó su petición a Caleb y recibió las fuentes de arriba y las de abajo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-124",
+        "tema": 1074,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Josué",
+        "dificultad": "facil",
+        "etiquetas": [
+            "Debir",
+            "jueces"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué vencedor de la ciudad de Quiriat Séfer aparece también como libertador de Israel al comienzo de Jueces?",
+        "opciones": [
+            "Gedeón",
+            "Otoniel",
+            "Barac",
+            "Aod"
+        ],
+        "correcta": 1,
+        "referencia": "Josué 15:16-17",
+        "complementarias": [
+            "Jueces 3:7-11"
+        ],
+        "justificacion": "Otoniel se casó con Acsa después de tomar la ciudad. Jueces lo presenta más adelante como libertador.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-125",
+        "tema": 1075,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Jueces",
+        "dificultad": "facil",
+        "etiquetas": [
+            "Moab",
+            "liberación"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué juez benjamita llevó el tributo al rey Eglón y usó la mano izquierda para sacar el arma que ocultaba?",
+        "opciones": [
+            "Aod",
+            "Jefté",
+            "Samgar",
+            "Otoniel"
+        ],
+        "correcta": 0,
+        "referencia": "Jueces 3:14-21",
+        "complementarias": [],
+        "justificacion": "Aod llevaba la espada ceñida al muslo derecho. Después de entregar el tributo volvió para hablar a solas con el rey.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-126",
+        "tema": 1076,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Jueces",
+        "dificultad": "facil",
+        "etiquetas": [
+            "Débora",
+            "Tabor"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué jefe militar respondió a Débora que iría a reunir a los combatientes si ella lo acompañaba?",
+        "opciones": [
+            "Jefté",
+            "Gedeón",
+            "Barac",
+            "Sísara"
+        ],
+        "correcta": 2,
+        "referencia": "Jueces 4:4-10",
+        "complementarias": [],
+        "justificacion": "Débora llamó a Barac para reunir tropas de Neftalí y Zabulón. Él puso como condición que la profetisa fuera con él.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-127",
+        "tema": 1077,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Jueces",
+        "dificultad": "facil",
+        "etiquetas": [
+            "Siquem",
+            "fábula"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué hijo de Gedeón escapó de la matanza de sus hermanos y contó la historia de los árboles que buscaban rey?",
+        "opciones": [
+            "Abimelec",
+            "Jefté",
+            "Barac",
+            "Jotam"
+        ],
+        "correcta": 3,
+        "referencia": "Jueces 9:5-8",
+        "complementarias": [
+            "Jueces 8:35",
+            "Jueces 9:14-16"
+        ],
+        "justificacion": "Jotam se ocultó y luego habló a Siquem desde el monte Gerizim. La fábula cuestionó la elección de Abimelec.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-128",
+        "tema": 1078,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Jueces",
+        "dificultad": "facil",
+        "etiquetas": [
+            "Galaad",
+            "Amón"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿A qué guerrero expulsado por sus hermanos fueron a buscar los ancianos de Galaad cuando los amonitas les hicieron la guerra?",
+        "opciones": [
+            "A Jefté",
+            "A Sansón",
+            "A Barac",
+            "A Samgar"
+        ],
+        "correcta": 0,
+        "referencia": "Jueces 11:1-11",
+        "complementarias": [],
+        "justificacion": "Jefté les recordó que lo habían rechazado. Acordaron que sería su jefe y él expuso lo pactado ante el Señor en Mizpa.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-129",
+        "tema": 1079,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Jueces",
+        "dificultad": "facil",
+        "etiquetas": [
+            "Timnat",
+            "enigma"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Quién convirtió su encuentro con un león y el hallazgo de miel en un enigma durante su fiesta de bodas?",
+        "opciones": [
+            "Abimelec",
+            "Jefté",
+            "Gedeón",
+            "Sansón"
+        ],
+        "correcta": 3,
+        "referencia": "Jueces 14:5-18",
+        "complementarias": [],
+        "justificacion": "Camino de Timnat, Sansón venció al león. Más adelante encontró miel en su cuerpo y usó ambos hechos para su enigma.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-130",
+        "tema": 1080,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Rut",
+        "dificultad": "facil",
+        "etiquetas": [
+            "Moab",
+            "despedida"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué nuera se despidió de Noemí con un beso y regresó a su pueblo mientras la otra decidió quedarse con ella?",
+        "opciones": [
+            "Orfa",
+            "Rut",
+            "Tamar",
+            "Raquel"
+        ],
+        "correcta": 0,
+        "referencia": "Rut 1:8-15",
+        "complementarias": [],
+        "justificacion": "Las dos nueras lloraron. Tras la insistencia de Noemí, Orfa volvió a su pueblo y Rut permaneció a su lado.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-131",
+        "tema": 1081,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Rut",
+        "dificultad": "facil",
+        "etiquetas": [
+            "Belén",
+            "duelo"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué mujer pidió a las vecinas de Belén que la llamaran Mara por la amargura con la que regresaba de Moab?",
+        "opciones": [
+            "Noemí",
+            "Orfa",
+            "Ana",
+            "Rut"
+        ],
+        "correcta": 0,
+        "referencia": "Rut 1:19-22",
+        "complementarias": [],
+        "justificacion": "Noemí relacionó el nombre Mara con su dolor. Había salido con su familia y sentía que volvía vacía.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-132",
+        "tema": 1082,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Rut",
+        "dificultad": "facil",
+        "etiquetas": [
+            "familia",
+            "David"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué niño nacido de Rut y Booz recibió de las vecinas un nombre y llegó a ser el abuelo de David?",
+        "opciones": [
+            "Obed",
+            "Elimelec",
+            "Isaí",
+            "Salmón"
+        ],
+        "correcta": 0,
+        "referencia": "Rut 4:13-17",
+        "complementarias": [],
+        "justificacion": "Las vecinas celebraron el nacimiento junto a Noemí. Obed fue padre de Isaí, y este de David.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-133",
+        "tema": 1083,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Samuel",
+        "dificultad": "facil",
+        "etiquetas": [
+            "Silo",
+            "oración"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué mujer oró en silencio en Silo y después presentó ante Elí al niño que había pedido al Señor?",
+        "opciones": [
+            "Abigail",
+            "Mical",
+            "Ana",
+            "Penina"
+        ],
+        "correcta": 2,
+        "referencia": "1 Samuel 1:9-18",
+        "complementarias": [
+            "1 Samuel 1:24-28"
+        ],
+        "justificacion": "Elí vio moverse sus labios sin oír su voz. Cuando Samuel fue destetado, Ana regresó con él para cumplir su voto.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-134",
+        "tema": 1084,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Samuel",
+        "dificultad": "facil",
+        "etiquetas": [
+            "Belén",
+            "unción"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué padre hizo pasar a siete hijos ante Samuel antes de mandar buscar al menor, que estaba cuidando las ovejas?",
+        "opciones": [
+            "Obed",
+            "Elcana",
+            "Isaí",
+            "Cis"
+        ],
+        "correcta": 2,
+        "referencia": "1 Samuel 16:6-13",
+        "complementarias": [],
+        "justificacion": "Samuel preguntó si quedaba algún hijo. Isaí hizo venir a David del rebaño y el profeta lo ungió.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-135",
+        "tema": 1085,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Samuel",
+        "dificultad": "facil",
+        "etiquetas": [
+            "amistad",
+            "Saúl"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Quién usó unas flechas y las instrucciones a un muchacho para avisar a David de que corría peligro junto al rey Saúl?",
+        "opciones": [
+            "Abisai",
+            "Joab",
+            "Abner",
+            "Jonatán"
+        ],
+        "correcta": 3,
+        "referencia": "1 Samuel 20:18-23",
+        "complementarias": [
+            "1 Samuel 20:35-42"
+        ],
+        "justificacion": "Jonatán acordó con David una señal. El muchacho recogió las flechas sin saber lo que los amigos se estaban comunicando.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-136",
+        "tema": 1086,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Samuel",
+        "dificultad": "facil",
+        "etiquetas": [
+            "Carmel",
+            "David"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué esposo de Abigail rechazó dar provisiones a los enviados de David durante la esquila de sus ovejas?",
+        "opciones": [
+            "Saúl",
+            "Barzilai",
+            "Urías",
+            "Nabal"
+        ],
+        "correcta": 3,
+        "referencia": "1 Samuel 25:2-13",
+        "complementarias": [],
+        "justificacion": "Nabal cuestionó quién era David y se negó a compartir el pan, el agua y la carne que había preparado para los esquiladores.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-137",
+        "tema": 1087,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Samuel",
+        "dificultad": "facil",
+        "etiquetas": [
+            "David",
+            "soldados"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué soldado se negó a disfrutar de su casa mientras el arca y sus compañeros permanecían en campaña?",
+        "opciones": [
+            "Abisai",
+            "Urías el hitita",
+            "Joab",
+            "Ittai el geteo"
+        ],
+        "correcta": 1,
+        "referencia": "2 Samuel 11:6-13",
+        "complementarias": [],
+        "justificacion": "David lo hizo volver del frente. Urías explicó que no podía disfrutar de esas comodidades mientras los demás acampaban.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-138",
+        "tema": 1088,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Samuel",
+        "dificultad": "facil",
+        "etiquetas": [
+            "Jerusalén",
+            "justicia"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué hijo de David se colocaba junto a la puerta para escuchar a quienes buscaban justicia y ganarse su apoyo?",
+        "opciones": [
+            "Adonías",
+            "Salomón",
+            "Amnón",
+            "Absalón"
+        ],
+        "correcta": 3,
+        "referencia": "2 Samuel 15:1-6",
+        "complementarias": [],
+        "justificacion": "Absalón insinuaba que necesitaban un juez como él y recibía con un abrazo a quienes se acercaban.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-139",
+        "tema": 1089,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "facil",
+        "etiquetas": [
+            "sucesión",
+            "David"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué hijo de David se proclamó aspirante al trono con el apoyo de Joab y del sacerdote Abiatar mientras su padre aún vivía?",
+        "opciones": [
+            "Salomón",
+            "Adonías",
+            "Jonatán",
+            "Absalón"
+        ],
+        "correcta": 1,
+        "referencia": "1 Reyes 1:5-11",
+        "complementarias": [],
+        "justificacion": "Adonías reunió carros y seguidores. Natán advirtió a Betsabé de lo que sucedía sin conocimiento de David.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-140",
+        "tema": 1090,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "facil",
+        "etiquetas": [
+            "Tiro",
+            "templo"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué rey, antiguo amigo de David, acordó suministrar madera del Líbano a Salomón para la construcción del templo?",
+        "opciones": [
+            "Asa",
+            "Hiram",
+            "Ben-adad",
+            "Roboam"
+        ],
+        "correcta": 1,
+        "referencia": "1 Reyes 5:1-10",
+        "complementarias": [],
+        "justificacion": "Salomón pidió cedros al rey de Tiro. Hiram propuso enviar la madera por mar y recibir provisiones para su casa.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-141",
+        "tema": 1091,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "facil",
+        "etiquetas": [
+            "Betel",
+            "Dan"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué rey instaló becerros de oro en Betel y Dan por temor a que las visitas a Jerusalén devolvieran el pueblo a la casa de David?",
+        "opciones": [
+            "Roboam",
+            "Omri",
+            "Jeroboam",
+            "Acab"
+        ],
+        "correcta": 2,
+        "referencia": "1 Reyes 12:25-30",
+        "complementarias": [],
+        "justificacion": "Jeroboam temía perder la lealtad de Israel si el pueblo seguía subiendo a ofrecer sacrificios al templo de Jerusalén.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-142",
+        "tema": 1092,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "facil",
+        "etiquetas": [
+            "viña",
+            "Nabot"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué reina escribió cartas en nombre de Acab para acusar falsamente a Nabot y conseguir su viña?",
+        "opciones": [
+            "Atalía",
+            "Jezabel",
+            "Betsabé",
+            "Vasti"
+        ],
+        "correcta": 1,
+        "referencia": "1 Reyes 21:5-16",
+        "complementarias": [],
+        "justificacion": "Jezabel empleó el sello del rey y pidió falsos testigos. Tras la muerte de Nabot, animó a Acab a tomar la tierra.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-143",
+        "tema": 1093,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Reyes",
+        "dificultad": "facil",
+        "etiquetas": [
+            "Judá",
+            "protección"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿A qué niño de la familia real escondió su tía Josaba para salvarlo de la matanza ordenada por Atalía?",
+        "opciones": [
+            "A Josías",
+            "A Joás",
+            "A Manasés",
+            "A Ezequías"
+        ],
+        "correcta": 1,
+        "referencia": "2 Reyes 11:1-3",
+        "complementarias": [],
+        "justificacion": "El pequeño Joás quedó oculto con su nodriza y estuvo seis años en la casa del Señor mientras Atalía reinaba.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-144",
+        "tema": 1094,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Reyes",
+        "dificultad": "facil",
+        "etiquetas": [
+            "libro",
+            "Josías"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué escriba recibió de Hilcías el libro de la Ley hallado en el templo y se lo leyó al rey Josías?",
+        "opciones": [
+            "Safán",
+            "Esdras",
+            "Baruc",
+            "Eliaquim"
+        ],
+        "correcta": 0,
+        "referencia": "2 Reyes 22:8-11",
+        "complementarias": [],
+        "justificacion": "Hilcías encontró el libro y lo entregó a Safán. El rey rasgó sus vestidos al escuchar la lectura del escriba.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-145",
+        "tema": 1095,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Crónicas",
+        "dificultad": "facil",
+        "etiquetas": [
+            "Judá",
+            "sacerdotes"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué rey de Judá quiso quemar incienso pese a la advertencia de los sacerdotes y fue herido con lepra en la frente?",
+        "opciones": [
+            "Asa",
+            "Josafat",
+            "Jotam",
+            "Uzías"
+        ],
+        "correcta": 3,
+        "referencia": "2 Crónicas 26:16-21",
+        "complementarias": [],
+        "justificacion": "Uzías entró al santuario con el incensario. El sacerdote Azarías y sus compañeros le recordaron a quién correspondía esa labor.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-146",
+        "tema": 1096,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Nehemías",
+        "dificultad": "facil",
+        "etiquetas": [
+            "Jerusalén",
+            "exilio"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué hermano de Nehemías llegó con hombres de Judá y le dio noticias de las murallas derribadas y las puertas quemadas?",
+        "opciones": [
+            "Tobías",
+            "Hanani",
+            "Sanbalat",
+            "Eliasib"
+        ],
+        "correcta": 1,
+        "referencia": "Nehemías 1:1-4",
+        "complementarias": [],
+        "justificacion": "Nehemías preguntó a Hanani y sus compañeros por los sobrevivientes del cautiverio y por Jerusalén. El informe lo llevó a llorar.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-147",
+        "tema": 1097,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Ester",
+        "dificultad": "facil",
+        "etiquetas": [
+            "Persia",
+            "reina"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué reina se negó a comparecer ante los invitados de Asuero cuando el rey quiso exhibir su belleza en el banquete?",
+        "opciones": [
+            "Ester",
+            "Atalía",
+            "Zeres",
+            "Vasti"
+        ],
+        "correcta": 3,
+        "referencia": "Ester 1:9-14",
+        "complementarias": [
+            "Ester 1:19"
+        ],
+        "justificacion": "Vasti había ofrecido su propio banquete. Su negativa a presentarse ante el rey dio lugar a la consulta con sus consejeros.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-148",
+        "tema": 1098,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Cantares",
+        "dificultad": "facil",
+        "etiquetas": [
+            "poesía",
+            "coro"
+        ],
+        "disciplina": "Contexto literario",
+        "pregunta": "¿Cómo llaman a la mujer a la que unas voces piden repetidamente que vuelva para poder contemplarla en Cantares 6?",
+        "opciones": [
+            "La moabita",
+            "La sulamita",
+            "La samaritana",
+            "La sunamita"
+        ],
+        "correcta": 1,
+        "referencia": "Cantares 6:13",
+        "complementarias": [],
+        "justificacion": "El poema la llama sulamita en la invitación a volver. El pasaje no proporciona un nombre personal ni una genealogía.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-149",
+        "tema": 1099,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Daniel",
+        "dificultad": "facil",
+        "etiquetas": [
+            "Babilonia",
+            "oración"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿A qué tres compañeros pidió Daniel que buscaran con él la misericordia de Dios para conocer el misterio del sueño del rey?",
+        "opciones": [
+            "Josué, Caleb y Eleazar",
+            "Ananías, Misael y Azarías",
+            "Esdras, Nehemías y Zorobabel",
+            "Hageo, Zacarías y Malaquías"
+        ],
+        "correcta": 1,
+        "referencia": "Daniel 1:6-7",
+        "complementarias": [
+            "Daniel 2:17-19"
+        ],
+        "justificacion": "Daniel expuso el peligro a sus tres compañeros de Judá y les pidió orar. Esa noche recibió la revelación en una visión.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-017-150",
+        "tema": 1100,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Jonás",
+        "dificultad": "facil",
+        "etiquetas": [
+            "profetas",
+            "mar"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué profeta pidió a los marineros que lo arrojaran al mar y después oró al Señor desde el vientre de un gran pez?",
+        "opciones": [
+            "Eliseo",
+            "Elías",
+            "Jonás",
+            "Jeremías"
+        ],
+        "correcta": 2,
+        "referencia": "Jonás 1:7-16",
+        "complementarias": [
+            "Jonás 2:1-3"
+        ],
+        "justificacion": "Jonás reconoció su responsabilidad en la tormenta. Ya dentro del pez, recordó cómo había clamado al Señor en su angustia.",
+        "revision": "pendiente",
+        "active": false
+    }
+]

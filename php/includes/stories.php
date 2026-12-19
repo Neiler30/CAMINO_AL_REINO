@@ -4,6 +4,7 @@ require_once __DIR__.'/achievements.php';
 require_once __DIR__.'/campaign.php';
 require_once __DIR__.'/economia.php';
 require_once __DIR__.'/discipline.php';
+require_once __DIR__.'/balance.php';
 const ST_ITEMS=['half','hint','heart','shield'];
 function st_json($v):string{return json_encode($v,JSON_UNESCAPED_UNICODE|JSON_THROW_ON_ERROR);}
 function st_check($ok,string $error='La acción ya no está disponible.'):void{if(!$ok)throw new DomainException($error);}
@@ -60,9 +61,11 @@ function st_attempt(mysqli $db,int $uid,string $token,bool $lock=true):array{
 function st_start(mysqli $db,int $uid,int $level,array $questions):string{
  st_check($level>=1&&$level<=1980&&count($questions)===10,'El nivel aún no está completo.');
  foreach($questions as &$q)shuffle($q['opciones']);unset($q);
+ $h=bal_hearts($db,$uid);
+ st_check($h['count']>0,'Necesitas recuperar un corazón.');
  $token=bin2hex(random_bytes(32));
  $run=['level'=>$level,'at'=>time(),'generation'=>(int)st_one($db,'SELECT reset_generation FROM achievement_meta WHERE id=1')['reset_generation'],
- 'count'=>count($questions),'questions'=>$questions,'answers'=>[],'effects'=>[],'uses'=>[],'lives'=>3,'shield'=>false];
+ 'count'=>count($questions),'questions'=>$questions,'answers'=>[],'effects'=>[],'uses'=>[],'lives'=>$h['count'],'capacity'=>$h['capacity'],'shield'=>false];
  ach_q($db,'INSERT INTO story_runs(attempt,user_id,level_id,payload) VALUES(?,?,?,?)',[$token,$uid,$level,st_json($run)]);
 
  st_event($db,$uid,'start-'.$token,'start',['level'=>$level]);
@@ -83,7 +86,7 @@ function st_restrictions(array $cfg,array $run,array $bag):array{
    count($run['uses'][$i]??[])>=$cfg['perQuestion']=>'Límite de ayudas de esta pregunta.',
    $key==='half'&&(count(array_unique($q['opciones']))!==4||count($q['opciones'])!==4||!in_array($q['respuesta_correcta'],$q['opciones'],true))=>'Se requieren cuatro opciones.',
    $key==='hint'&&empty($q['pista'])=>'Esta pregunta aún no tiene pista.',
-   $key==='heart'&&$run['lives']>=3=>'Ya tienes las tres vidas.',
+   $key==='heart'&&$run['lives']>=($run['capacity']??PHP_INT_MAX)=>'Ya tienes todas las vidas.',
    $bag[$key]<1=>'Sin unidades. Descubre historias en el Camino.',
    default=>''
   };
@@ -91,12 +94,15 @@ function st_restrictions(array $cfg,array $run,array $bag):array{
  return $off;
 }
 function st_public_run(mysqli $db,int $uid,array $cfg,array $r):array{
+ $h=bal_hearts($db,$uid);
  $bag=st_bag($db,$uid);$i=count($r['answers']);
+ if($r['lives'] && $i<$r['count'])$r['lives']=$h['count'];
+ $r['capacity']=$h['capacity'];
  $review=[];
  foreach($r['answers'] as $n=>$answer){
   $q=$r['questions'][$n];$review[]=['selected'=>$answer,'correct'=>$q['respuesta_correcta'],'explanation'=>$q['justificacion']];
  }
- return ['index'=>$i,'lives'=>$r['lives'],'shield'=>$r['shield'],'protectSpecial'=>$cfg['protectSpecial'],'bag'=>$bag,
+ return ['hearts'=>$h,'index'=>$i,'lives'=>$r['lives'],'shield'=>$r['shield'],'protectSpecial'=>$cfg['protectSpecial'],'bag'=>$bag,
  'disabled'=>st_restrictions($cfg,$r,$bag),'applied'=>$r['uses'][$i]??[],'review'=>$review,
  'ended'=>$i===$r['count']||!$r['lives']];
 }
@@ -104,6 +110,10 @@ function st_play(mysqli $db,int $uid,array $d):array{
  return st_tx($db,$uid,function($p,$cfg)use($db,$uid,$d){
   $token=$d['attempt']??'';$r=st_attempt($db,$uid,$token);
   $i=$d['index']??null;st_check(is_int($i)&&isset($r['questions'][$i])&&$r['level']<=(int)$p['level']);
+  // A terminal snapshot is a result, never revive it from the account.
+  $h=bal_hearts($db,$uid);
+  if($r['lives']&&count($r['answers'])<$r['count'])$r['lives']=$h['count'];
+  $r['capacity']=$h['capacity'];
   $q=$r['questions'][$i];$key=$d['item']??'';
   if($d['action']==='answer'&&isset($r['answers'][$i])){
    st_check($r['answers'][$i]===($d['answer']??null),'Esta respuesta ya está registrada.');
@@ -118,7 +128,9 @@ function st_play(mysqli $db,int $uid,array $d):array{
      $wrong=array_values(array_diff($q['opciones'],[$q['respuesta_correcta']]));shuffle($wrong);$effect=array_slice($wrong,0,2);
     }
     if($key==='hint')$effect=$q['pista'];
-    if($key==='heart')$r['lives']++;
+    if($key==='heart'){
+     bal_save_heart($db,$uid,$h,++$r['lives'],'aid',"Nivel {$r['level']} · ".($i+1));
+    }
     if($key==='shield')$r['shield']=true;
     $op="use-$token-$i-$key";
     st_check(st_move($db,$uid,$key,-1,'campaign',$token,$op));
@@ -131,7 +143,7 @@ function st_play(mysqli $db,int $uid,array $d):array{
     if($answer!==$q['respuesta_correcta']){
      if($r['shield']&&(!$q['is_wisdom_challenge']||$cfg['protectSpecial'])){
       $r['shield']=false;$r['effects'][$i]='absorbed';
-     }else $r['lives']--;
+     }else bal_save_heart($db,$uid,$h,--$r['lives'],'loss',"Nivel {$r['level']} · ".($i+1));
     }
     if(!$r['lives']||count($r['answers'])===$r['count'])$r['shield']=false;
    }

@@ -1,6 +1,6 @@
 <?php
 require_once __DIR__.'/player_identity.php';
-function room_public_config(array $config): array { unset($config['resolved_by_user_id'], $config['arrivals'], $config['totals']);return $config; }
+function room_public_config(array $config): array { unset($config['seen'],$config['resolved_by_user_id'], $config['arrivals'], $config['totals']);return $config; }
 
 
 function decode_room_config($rawConfig): array

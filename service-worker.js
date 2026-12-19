@@ -1,5 +1,5 @@
 const PREFIX = 'camino-reino-pwa-';
-const SHELL = PREFIX + 'v86';
+const SHELL = PREFIX + 'v88';
 const ASSETS = SHELL + '-assets';
 const OFFLINE = new URL('offline.html', self.registration.scope).href;
 const CORE = [OFFLINE, './imgs/app-192.png', './imgs/mobile/icons/home-logo-v1.webp'];
@@ -39,7 +39,11 @@ self.addEventListener('fetch', event => {
   const { request } = event;
   if (request.method !== 'GET' || !request.url.startsWith(self.registration.scope) || request.headers.has('range')) return;
   if (request.mode === 'navigate') {
-    event.respondWith(fetch(request).catch(() => caches.match(OFFLINE, { cacheName: SHELL })));
+    // Some engines send Sec-Fetch-Dest: empty when the worker relays a navigation.
+    // This hint only selects the shell. The normal PHP controller still authorizes the page.
+    const headers = new Headers(request.headers);
+    headers.set('X-Camino-Dest', request.destination);
+    event.respondWith(fetch(request, {headers}).catch(() => caches.match(OFFLINE, { cacheName: SHELL })));
     return;
   }
   const path = request.url.slice(self.registration.scope.length).split('?')[0];

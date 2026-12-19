@@ -1,4 +1,5 @@
 <?php
+require_once __DIR__.'/../includes/room_balance.php';
 if (!session_id()) session_start();
 if (!isset($_SERVER['HTTP_X_REQUESTED_WITH'])) header('Content-Type: application/json');
 
@@ -26,8 +27,9 @@ if (empty($room_code) || strlen($room_code) != 6) {
     exit;
 }
 
+$conn->begin_transaction();
 // Check if room exists and user is host
-$stmt = $conn->prepare("SELECT id FROM game_sessions WHERE room_code = ? AND host_id = ? AND status IN ('waiting', 'complete', 'loading', 'in_game')");
+$stmt = $conn->prepare("SELECT id FROM game_sessions WHERE room_code = ? AND host_id = ? AND status IN ('waiting', 'complete', 'loading', 'in_game') FOR UPDATE");
 $stmt->bind_param("si", $room_code, $user_id);
 $stmt->execute();
 $result = $stmt->get_result();
@@ -41,6 +43,7 @@ if ($result->num_rows == 0) {
 $session_id = $result->fetch_assoc()['id'];
 $stmt->close();
 
+rb_abandon($conn,$session_id);
 // Delete players and session
 $stmt = $conn->prepare("DELETE FROM game_session_players WHERE session_id = ?");
 $stmt->bind_param("i", $session_id);
@@ -52,5 +55,6 @@ $stmt->bind_param("i", $session_id);
 $stmt->execute();
 $stmt->close();
 
+$conn->commit();
 echo json_encode(['success' => true, 'message' => 'Sala cerrada exitosamente']);
 ?>

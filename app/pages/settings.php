@@ -58,7 +58,7 @@ $difficulty = 'normal';
     <link rel="stylesheet" href="css/game-ui.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="icon" href="imgs/icono.jpg" type="image/jpeg">
-    <script src="js/audio.js?v=11"></script>
+    <script src="js/audio.js?v=16"></script>
     <style>
         .settings-modal {
             position: fixed;
@@ -263,6 +263,7 @@ $difficulty = 'normal';
                 <button class="settings-toggle active" id="musicToggle" onclick="toggleMusic()">
                     <div class="toggle-circle"></div>
                 </button>
+                <div class="realm-mix-row"><input type="range" min="0" max="100" data-mix="music" aria-label="Volumen de música"><output aria-hidden="true"></output></div>
             </div>
 
             <!-- EFECTOS DE SONIDO -->
@@ -277,11 +278,13 @@ $difficulty = 'normal';
                 <button class="settings-toggle active" id="soundToggle" onclick="toggleSound()">
                     <div class="toggle-circle"></div>
                 </button>
+                <div class="realm-mix-row"><input type="range" min="0" max="100" data-mix="sound" aria-label="Volumen de efectos"><output aria-hidden="true"></output></div>
             </div>
 
             <div class="divider"></div>
 
 
+            <?php include dirname(__DIR__,2).'/includes/audio-mixer.php'; ?>
             <!-- IDIOMA -->
             <div class="settings-item">
                 <div class="settings-icon">

@@ -1,0 +1,4040 @@
+[
+    {
+        "id": "sala-019-001",
+        "tema": 1251,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "media",
+        "etiquetas": [
+            "sucesión"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Cómo se coordinan Natán y Betsabé para que David se entere de lo ocurrido en el banquete de Adonías?",
+        "opciones": [
+            "Él presenta a Salomón y ella convoca a los guardias",
+            "Él unge al heredero y ella lo anuncia ante la corte",
+            "Ella recuerda el juramento y él confirma el informe",
+            "Ella interroga a Joab y él lleva ante David a Sadoc"
+        ],
+        "correcta": 2,
+        "referencia": "1 Reyes 1:11-27",
+        "complementarias": [],
+        "justificacion": "Natán propone entrar mientras Betsabé aún habla. Su testimonio refuerza la noticia de la proclamación rival.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-002",
+        "tema": 1252,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "media",
+        "etiquetas": [
+            "unción"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué acción comparten Sadoc y Natán con Benaía antes de que el pueblo aclame a Salomón en Gihón?",
+        "opciones": [
+            "Convocar a los ancianos en Hebrón",
+            "Llevar el arca hasta la tienda del rey",
+            "Reunir a los invitados de Adonías",
+            "Escoltar al heredero en la mula de David"
+        ],
+        "correcta": 3,
+        "referencia": "1 Reyes 1:32-40",
+        "complementarias": [],
+        "justificacion": "David dispone el traslado en su propia montura. Una vez en Gihón, Sadoc toma el aceite y unge a Salomón.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-003",
+        "tema": 1253,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "media",
+        "etiquetas": [
+            "clemencia"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Adonías se aferra al altar por miedo a Salomón. ¿De qué hace depender el nuevo rey que conserve la vida?",
+        "opciones": [
+            "De que revele dónde se esconde Joab",
+            "De que demuestre una conducta leal",
+            "De que entregue su herencia a Sadoc",
+            "De que renuncie a volver a Jerusalén"
+        ],
+        "correcta": 1,
+        "referencia": "1 Reyes 1:49-53",
+        "complementarias": [],
+        "justificacion": "Salomón le permite regresar a casa, pero distingue entre mostrarse digno e incurrir en maldad.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-004",
+        "tema": 1254,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "media",
+        "etiquetas": [
+            "corte"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Betsabé considera pequeña la petición de Adonías de casarse con Abisag. ¿Cómo la interpreta su hijo Salomón?",
+        "opciones": [
+            "Como un intento de ir al exilio",
+            "Como una aspiración al trono",
+            "Como una disputa por la dote",
+            "Como una ofensa a la sunamita"
+        ],
+        "correcta": 1,
+        "referencia": "1 Reyes 2:13-22",
+        "complementarias": [],
+        "justificacion": "Salomón recuerda que Adonías es su hermano mayor y menciona a sus aliados al equiparar la petición con pedir el reino.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-005",
+        "tema": 1255,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "media",
+        "etiquetas": [
+            "sacerdocio"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Por qué Salomón perdona la vida a Abiatar aunque lo destituye del sacerdocio y lo envía a Anatot?",
+        "opciones": [
+            "Había protegido a Natán de los rebeldes",
+            "Había ungido a Salomón por orden del rey",
+            "Había llevado el arca y sufrido con David",
+            "Había avisado a Betsabé de la conspiración"
+        ],
+        "correcta": 2,
+        "referencia": "1 Reyes 2:26-27",
+        "complementarias": [],
+        "justificacion": "Salomón toma en cuenta los servicios prestados a su padre aunque aparta a Abiatar de su cargo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-006",
+        "tema": 1256,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "media",
+        "etiquetas": [
+            "juramento"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué circunstancia lleva a Simei a romper el compromiso de permanecer en Jerusalén que había aceptado ante Salomón?",
+        "opciones": [
+            "Dos siervos suyos huyen a Gat",
+            "Un pariente lo llama desde Bahurim",
+            "Dos acreedores le confiscan sus tierras",
+            "Joab le pide auxilio en la tienda"
+        ],
+        "correcta": 0,
+        "referencia": "1 Reyes 2:36-46",
+        "complementarias": [],
+        "justificacion": "Simei sale a buscar a sus siervos. Al enterarse del viaje, el rey le recuerda el juramento y la advertencia recibida.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-007",
+        "tema": 1257,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "media",
+        "etiquetas": [
+            "gobierno"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué rasgo de la situación de Salomón explica que pida un corazón capaz de escuchar y discernir en Gabaón?",
+        "opciones": [
+            "Se ve inexperto ante un pueblo numeroso",
+            "Se considera incapaz de levantar un altar",
+            "Se sabe amenazado por un ejército vecino",
+            "Se siente rechazado por los sacerdotes"
+        ],
+        "correcta": 0,
+        "referencia": "1 Reyes 3:5-10",
+        "complementarias": [],
+        "justificacion": "El rey describe su juventud y la magnitud del pueblo. Lo que pide responde a la responsabilidad de juzgarlo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-008",
+        "tema": 1258,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "media",
+        "etiquetas": [
+            "funcionarios"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué oficio distingue a los hermanos Elihoref y Ahías de Josafat hijo de Ahilud entre los funcionarios de Salomón?",
+        "opciones": [
+            "Eran gobernadores y Josafat cuidaba el palacio",
+            "Eran jueces y Josafat dirigía el ejército",
+            "Eran escribas y Josafat era canciller",
+            "Eran sacerdotes y Josafat cobraba tributos"
+        ],
+        "correcta": 2,
+        "referencia": "1 Reyes 4:2-6",
+        "complementarias": [],
+        "justificacion": "El listado separa a los dos hijos de Sisa del canciller Josafat, a quien se distingue por el nombre de su padre.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-009",
+        "tema": 1259,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "media",
+        "etiquetas": [
+            "intercambio"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Hiram se compromete a hacer bajar madera hasta el mar. ¿Qué espera recibir de Salomón para sostener su propia casa?",
+        "opciones": [
+            "Metales como hierro y cobre",
+            "Alimentos como trigo y aceite",
+            "Marineros para llevar las balsas",
+            "Herramientas y carros de carga"
+        ],
+        "correcta": 1,
+        "referencia": "1 Reyes 5:7-11",
+        "complementarias": [],
+        "justificacion": "El acuerdo aprovecha recursos diferentes. Hiram organiza el transporte y Salomón abastece su casa cada año.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-010",
+        "tema": 1260,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "media",
+        "etiquetas": [
+            "artesanos"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué labor permite distinguir al Hiram de madre israelita del rey de Tiro que también colaboró con Salomón?",
+        "opciones": [
+            "Enviar madera desde el Líbano",
+            "Fundir columnas de bronce",
+            "Recibir ciudades de Galilea",
+            "Negociar el pago en alimentos"
+        ],
+        "correcta": 1,
+        "referencia": "1 Reyes 7:13-16",
+        "complementarias": [],
+        "justificacion": "El hijo de una viuda de Neftalí y de un broncista de Tiro llega como especialista en trabajos de metal.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-011",
+        "tema": 1261,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "media",
+        "etiquetas": [
+            "bendición"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Cuando Salomón se levanta de orar de rodillas y bendice en voz alta a la asamblea, ¿qué pide que Dios haga con los corazones de Israel?",
+        "opciones": [
+            "Que los incline a seguir sus caminos",
+            "Que les oculte los errores de sus padres",
+            "Que les inspire otra obra para la ciudad",
+            "Que los haga temibles ante las naciones"
+        ],
+        "correcta": 0,
+        "referencia": "1 Reyes 8:54-61",
+        "complementarias": [],
+        "justificacion": "La petición de que Dios incline los corazones acompaña la exhortación del rey a mantener una entrega plena.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-012",
+        "tema": 1262,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "media",
+        "etiquetas": [
+            "alianzas"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Cómo reacciona Hiram cuando inspecciona las ciudades de Galilea que Salomón le ha entregado tras las obras reales?",
+        "opciones": [
+            "Construye una flota en sus puertos",
+            "Las elige como sede de su corte",
+            "Expresa desagrado por lo recibido",
+            "Pide que las habiten los levitas"
+        ],
+        "correcta": 2,
+        "referencia": "1 Reyes 9:10-14",
+        "complementarias": [],
+        "justificacion": "El rey de Tiro sale a ver las veinte ciudades y cuestiona el regalo de quien llama hermano.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-013",
+        "tema": 1263,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "media",
+        "etiquetas": [
+            "sabiduría"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué lleva a la reina de Sabá a decir que los informes sobre Salomón se habían quedado cortos?",
+        "opciones": [
+            "Sus respuestas y el orden de su corte",
+            "Sus victorias y la fama de sus generales",
+            "Su ejército y la extensión de sus dominios",
+            "Su habilidad para pactar con Egipto"
+        ],
+        "correcta": 0,
+        "referencia": "1 Reyes 10:1-9",
+        "complementarias": [],
+        "justificacion": "La visitante pone a prueba al rey con preguntas y observa su casa, la mesa y el servicio antes de emitir su juicio.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-014",
+        "tema": 1264,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "media",
+        "etiquetas": [
+            "exilio"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué adversario de Salomón, acogido de niño en Egipto, pide regresar a su tierra al saber de las muertes de David y Joab?",
+        "opciones": [
+            "Hadad de Edom",
+            "Simei de Benjamín",
+            "Rezón de Damasco",
+            "Jeroboam de Efraín"
+        ],
+        "correcta": 0,
+        "referencia": "1 Reyes 11:14-22",
+        "complementarias": [],
+        "justificacion": "Hadad había escapado de la campaña contra Edom. Aun con las ventajas recibidas en Egipto, pide al faraón volver.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-015",
+        "tema": 1265,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "media",
+        "etiquetas": [
+            "profecía"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué profeta usa un manto nuevo para anunciar al encargado de los trabajos de la casa de José que gobernará diez tribus?",
+        "opciones": [
+            "Ahías de Silo",
+            "Natán",
+            "Iddo",
+            "Semaías"
+        ],
+        "correcta": 0,
+        "referencia": "1 Reyes 11:28-33",
+        "complementarias": [],
+        "justificacion": "Ahías encuentra a Jeroboam fuera de Jerusalén y le indica que tome diez pedazos del manto que acaba de rasgar.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-016",
+        "tema": 1266,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "media",
+        "etiquetas": [
+            "ruptura"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué le ocurre al funcionario que Roboam envía a los israelitas justo antes de huir en su carro a Jerusalén?",
+        "opciones": [
+            "Retienen como rehén al capitán de la guardia",
+            "Apedrean al encargado de los tributos",
+            "Proclaman rey al administrador del palacio",
+            "Expulsan al sacerdote que llevaba el arca"
+        ],
+        "correcta": 1,
+        "referencia": "1 Reyes 12:18-20",
+        "complementarias": [],
+        "justificacion": "La muerte de Adoram, responsable de los tributos, revela el alcance de la ruptura con la casa de David.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-017",
+        "tema": 1267,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "media",
+        "etiquetas": [
+            "sepultura"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué petición hace a sus hijos el anciano de Betel después de recoger el cadáver del profeta al que había engañado?",
+        "opciones": [
+            "Que entreguen sus restos a los sacerdotes del altar",
+            "Que devuelvan los dos cuerpos a la tierra de Judá",
+            "Que guarden en secreto la identidad del fallecido",
+            "Que pongan sus huesos junto a los de aquel hombre"
+        ],
+        "correcta": 3,
+        "referencia": "1 Reyes 13:18-32",
+        "complementarias": [],
+        "justificacion": "El anciano lo llora como hermano y desea compartir su sepultura porque da por cierta la denuncia contra el altar.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-018",
+        "tema": 1268,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "media",
+        "etiquetas": [
+            "discernimiento"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué convence al hombre de Dios de volver a comer en Betel pese a la orden que había recibido?",
+        "opciones": [
+            "Sus acompañantes aseguran que ya es tarde",
+            "El rey promete devolverle sus posesiones",
+            "Un sacerdote le muestra una nueva señal",
+            "Otro profeta alega un mensaje de un ángel"
+        ],
+        "correcta": 3,
+        "referencia": "1 Reyes 13:14-19",
+        "complementarias": [],
+        "justificacion": "El anciano invoca su propia condición de profeta y una supuesta revelación. El narrador aclara que miente.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-019",
+        "tema": 1269,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "media",
+        "etiquetas": [
+            "consulta"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Por qué el disfraz de la esposa de Jeroboam fracasa ante Ahías a pesar de que el profeta ya no puede ver?",
+        "opciones": [
+            "El hijo enfermo la llama por su nombre",
+            "Dios le anticipa quién viene y a qué",
+            "Ella menciona el palacio al saludarlo",
+            "Un criado identifica los regalos del rey"
+        ],
+        "correcta": 1,
+        "referencia": "1 Reyes 14:1-6",
+        "complementarias": [],
+        "justificacion": "Ahías recibe de antemano la identidad de la visitante. Al oír sus pasos se dirige a ella como esposa del rey.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-020",
+        "tema": 1270,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "media",
+        "etiquetas": [
+            "sucesión"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué relación guardaba con Jeroboam el rey atacado por Baasa durante el asedio israelita de Gibetón?",
+        "opciones": [
+            "Era su aliado en Judá",
+            "Era su jefe de guardia",
+            "Era su hijo y sucesor",
+            "Era su padre desterrado"
+        ],
+        "correcta": 2,
+        "referencia": "1 Reyes 15:24-28",
+        "complementarias": [],
+        "justificacion": "Nadab había heredado el reino del norte de su padre Jeroboam. Baasa conspira contra él mientras Israel asedia la ciudad.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-021",
+        "tema": 1271,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "media",
+        "etiquetas": [
+            "sucesión"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Al saber que Zimri ha matado al rey, ¿a quién proclaman los soldados que estaban acampados contra Gibetón?",
+        "opciones": [
+            "A Tibni, hijo de Ginat",
+            "A Baasa, hijo de Ahías",
+            "A Omri, su jefe militar",
+            "A Acab, hijo de Omri"
+        ],
+        "correcta": 2,
+        "referencia": "1 Reyes 16:15-18",
+        "complementarias": [],
+        "justificacion": "El ejército proclama a Omri y marcha con él contra Tirsa, donde Zimri termina incendiando el palacio.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-022",
+        "tema": 1272,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "media",
+        "etiquetas": [
+            "confianza"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué experiencia lleva a la viuda de Sarepta a afirmar que reconoce la verdad de la palabra en boca de Elías?",
+        "opciones": [
+            "Encontrar grano a la puerta de la ciudad",
+            "Recuperar la tierra de su familia ante el rey",
+            "Recibir vivo a su hijo tras la oración del profeta",
+            "Ver llegar la lluvia anunciada por el profeta"
+        ],
+        "correcta": 2,
+        "referencia": "1 Reyes 17:17-24",
+        "complementarias": [
+            "1 Reyes 17:9"
+        ],
+        "justificacion": "Tras acusar a Elías de traer a memoria su pecado, la madre cambia su juicio al recibir de vuelta al muchacho.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-023",
+        "tema": 1273,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "media",
+        "etiquetas": [
+            "riesgo"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Por qué teme Abdías morir si informa a Acab que ha encontrado a Elías, tal como le pide el propio profeta?",
+        "opciones": [
+            "Los profetas escondidos podrían salir mientras él está ausente",
+            "El Espíritu podría llevarse a Elías antes de que llegue Acab",
+            "Los servidores de Jezabel podrían confundirlo con un profeta",
+            "El rey podría enviar a Elías de regreso a la ciudad de Sarepta"
+        ],
+        "correcta": 1,
+        "referencia": "1 Reyes 18:7-14",
+        "complementarias": [],
+        "justificacion": "Acab ha buscado a Elías por todas partes. Abdías teme anunciar un encuentro que después el rey no pueda comprobar.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-024",
+        "tema": 1274,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "media",
+        "etiquetas": [
+            "servicio"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué hace Elías tras avisar a Acab del aguacero, cuando el rey ya ha emprendido en carro el regreso a Jezreel?",
+        "opciones": [
+            "Corre delante de Acab hasta la entrada de la ciudad",
+            "Sube al carro de Acab y se refugia en el palacio",
+            "Vuelve al altar para convocar de nuevo al pueblo",
+            "Envía a su criado a guiar los caballos por el valle"
+        ],
+        "correcta": 0,
+        "referencia": "1 Reyes 18:41-46",
+        "complementarias": [],
+        "justificacion": "El narrador atribuye a la mano del Señor sobre Elías la fuerza con que el profeta se adelanta al carro.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-025",
+        "tema": 1275,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "media",
+        "etiquetas": [
+            "cuidado"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Cuando Elías pide morir bajo un arbusto, ¿qué motivo da el ángel para despertarlo por segunda vez y ofrecerle comida?",
+        "opciones": [
+            "El rey lo espera para escuchar su mensaje",
+            "Los habitantes de la ciudad necesitan ayuda",
+            "El camino será demasiado largo para él",
+            "Su criado ya ha salido a buscar provisiones"
+        ],
+        "correcta": 2,
+        "referencia": "1 Reyes 19:1-8",
+        "complementarias": [],
+        "justificacion": "La segunda invitación a comer anticipa el trayecto hasta Horeb. El relato sitúa el cuidado físico antes del diálogo en el monte.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-026",
+        "tema": 1276,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "media",
+        "etiquetas": [
+            "diplomacia"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué expresión de Acab aprovechan los mensajeros de Ben-adad como señal de que el rey vencido podría sobrevivir?",
+        "opciones": [
+            "Lo llama servidor",
+            "Lo llama heredero",
+            "Lo llama vecino",
+            "Lo llama hermano"
+        ],
+        "correcta": 3,
+        "referencia": "1 Reyes 20:31-34",
+        "complementarias": [],
+        "justificacion": "Los enviados captan la palabra de Acab y la repiten enseguida. Poco después ambos monarcas hacen un pacto.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-027",
+        "tema": 1277,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "media",
+        "etiquetas": [
+            "asedio"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Ante el ejército de Ben-adad, ¿cómo reparte el profeta entre Acab y los servidores de los jefes provinciales las tareas del combate?",
+        "opciones": [
+            "Acab inicia la batalla y los jóvenes salen primero",
+            "Los jefes ofrecen tributo y Acab espera a los refuerzos",
+            "Los jóvenes dan la señal y Acab sale solo de la ciudad",
+            "Acab negocia la paz y los jóvenes vigilan las puertas"
+        ],
+        "correcta": 0,
+        "referencia": "1 Reyes 20:13-17",
+        "complementarias": [],
+        "justificacion": "Acab pregunta quién será el instrumento de la victoria y quién iniciará la acción. El profeta distingue ambas funciones.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-028",
+        "tema": 1278,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "media",
+        "etiquetas": [
+            "humillación"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Cuando Acab oye su sentencia y se viste de cilicio, ¿qué cambio anuncia Dios a Elías respecto al desastre sobre su casa?",
+        "opciones": [
+            "Lo aplaza hasta los días de su hijo",
+            "Lo sustituye por un nuevo destierro",
+            "Lo limita a los campos de Jezreel",
+            "Lo cancela para toda su descendencia"
+        ],
+        "correcta": 0,
+        "referencia": "1 Reyes 21:27-29",
+        "complementarias": [],
+        "justificacion": "Dios toma en cuenta la humillación de Acab y modifica el momento en que traerá el mal sobre su dinastía.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-029",
+        "tema": 1279,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "media",
+        "etiquetas": [
+            "profecía"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Cómo responde Micaías al enviado que le aconseja coincidir con los demás profetas para agradar al rey?",
+        "opciones": [
+            "Acepta guardar silencio hasta después del combate",
+            "Se compromete a decir lo que Dios le comunique",
+            "Pide ver los cuernos de hierro antes de responder",
+            "Solicita que Josafat le dicte su respuesta a Acab"
+        ],
+        "correcta": 1,
+        "referencia": "1 Reyes 22:11-14",
+        "complementarias": [],
+        "justificacion": "El mensajero apela al consenso favorable de los profetas. Micaías sitúa su obligación en otra fuente.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-030",
+        "tema": 1280,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "media",
+        "etiquetas": [
+            "identidad"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Por qué los capitanes sirios se dirigen primero contra Josafat y después dejan de perseguirlo?",
+        "opciones": [
+            "Lo oyen ofrecer la rendición de Judá",
+            "Lo ven quitarse el traje de soldado",
+            "Lo reconocen como aliado de Damasco",
+            "Lo confunden con el rey de Israel"
+        ],
+        "correcta": 3,
+        "referencia": "1 Reyes 22:29-33",
+        "complementarias": [],
+        "justificacion": "Acab se disfraza mientras Josafat conserva sus vestiduras reales. Los capitanes tenían orden de atacar solo a Acab.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-031",
+        "tema": 1281,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Reyes",
+        "dificultad": "media",
+        "etiquetas": [
+            "súplica"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿En qué se distingue el tercer capitán de los enviados antes por Ocozías para hacer bajar a Elías del monte?",
+        "opciones": [
+            "Renuncia a llevar el mensaje del rey",
+            "Se arrodilla y ruega por sus hombres",
+            "Pide una señal de fuego para creer",
+            "Sube desarmado y sin sus soldados"
+        ],
+        "correcta": 1,
+        "referencia": "2 Reyes 1:9-15",
+        "complementarias": [
+            "2 Reyes 1:2"
+        ],
+        "justificacion": "En lugar de exigir que el profeta baje, el capitán suplica por su vida y la de sus cincuenta hombres.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-032",
+        "tema": 1282,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Reyes",
+        "dificultad": "media",
+        "etiquetas": [
+            "sucesión"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Cómo responde Eliseo cada vez que Elías le propone quedarse atrás durante su último recorrido juntos?",
+        "opciones": [
+            "Pide volver a casa a despedir a su familia",
+            "Pide que los profetas decidan por él",
+            "Acepta quedarse hasta recibir una señal",
+            "Jura que no se separará de él"
+        ],
+        "correcta": 3,
+        "referencia": "2 Reyes 2:2-6",
+        "complementarias": [],
+        "justificacion": "La misma negativa se repite en las etapas hacia Betel, Jericó y el Jordán. Eliseo persiste en acompañar a su maestro.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-033",
+        "tema": 1283,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Reyes",
+        "dificultad": "media",
+        "etiquetas": [
+            "mediación"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Ante los tres reyes que se han quedado sin agua, ¿por consideración a cuál de ellos accede Eliseo a atender la consulta?",
+        "opciones": [
+            "El rey de Edom",
+            "Joram de Israel",
+            "Josafat de Judá",
+            "Mesa de Moab"
+        ],
+        "correcta": 2,
+        "referencia": "2 Reyes 3:9-14",
+        "complementarias": [],
+        "justificacion": "Eliseo remite al rey de Israel a los profetas de sus padres y declara que lo atiende por respeto a Josafat.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-034",
+        "tema": 1284,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Reyes",
+        "dificultad": "media",
+        "etiquetas": [
+            "determinación"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "La sunamita evita explicar su dolor a Giezi. ¿Qué hace cuando Eliseo propone mandar al criado con su báculo?",
+        "opciones": [
+            "Solicita que los ancianos vayan a verla",
+            "Pide a su esposo que acompañe al criado",
+            "Insiste en que no dejará al profeta",
+            "Corre sola a preparar la habitación"
+        ],
+        "correcta": 2,
+        "referencia": "2 Reyes 4:22-31",
+        "complementarias": [],
+        "justificacion": "La madre jura que no se apartará de Eliseo. Él se levanta y la sigue hasta su casa.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-035",
+        "tema": 1285,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Reyes",
+        "dificultad": "media",
+        "etiquetas": [
+            "provisión"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué objeción plantea el criado cuando Eliseo le pide repartir las primicias que ha traído un hombre de Baal-salisa?",
+        "opciones": [
+            "La harina se ha mezclado con hierbas tóxicas",
+            "Los huéspedes ya han partido hacia Gilgal",
+            "Los panes parecen pocos para cien hombres",
+            "La cebada está reservada para los sacerdotes"
+        ],
+        "correcta": 2,
+        "referencia": "2 Reyes 4:42-44",
+        "complementarias": [],
+        "justificacion": "El criado compara la cantidad de pan con los comensales. Eliseo insiste en repartir y anuncia que sobrará.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-036",
+        "tema": 1286,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Reyes",
+        "dificultad": "media",
+        "etiquetas": [
+            "testimonio"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué papel desempeña la muchacha israelita cautiva en la cadena de decisiones que lleva a Naamán a viajar a Samaria?",
+        "opciones": [
+            "Lleva a Eliseo la carta del monarca de Siria",
+            "Pide al rey de Israel que reciba al jefe sirio",
+            "Convence a los siervos de ir al Jordán con su amo",
+            "Habla a su señora del profeta que podría sanarlo"
+        ],
+        "correcta": 3,
+        "referencia": "2 Reyes 5:1-6",
+        "complementarias": [],
+        "justificacion": "La joven menciona al profeta ante la esposa de Naamán. La noticia llega al rey sirio, que autoriza el viaje.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-037",
+        "tema": 1287,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Reyes",
+        "dificultad": "media",
+        "etiquetas": [
+            "gratitud"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Tras la negativa de Eliseo a recibir un regalo, ¿para qué pide Naamán llevarse tierra de Israel en dos mulas?",
+        "opciones": [
+            "Para construir un monumento a su victoria",
+            "Para preparar un baño para otros enfermos",
+            "Para rendir culto únicamente al Señor",
+            "Para presentarla al rey como prueba de salud"
+        ],
+        "correcta": 2,
+        "referencia": "2 Reyes 5:15-17",
+        "complementarias": [],
+        "justificacion": "El sirio explica su petición con el compromiso de dirigir en adelante sus sacrificios al Dios de Israel.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-038",
+        "tema": 1288,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Reyes",
+        "dificultad": "media",
+        "etiquetas": [
+            "responsabilidad"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué explica la especial angustia del discípulo de los profetas cuando cae al Jordán el hierro con que cortaba un árbol?",
+        "opciones": [
+            "El hierro era una ofrenda",
+            "El hacha era prestada",
+            "Era un regalo de su padre",
+            "Era su última herramienta"
+        ],
+        "correcta": 1,
+        "referencia": "2 Reyes 6:1-7",
+        "complementarias": [],
+        "justificacion": "El hombre destaca que usaba algo ajeno. Eliseo pregunta dónde cayó y le indica que lo recoja cuando sale a flote.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-039",
+        "tema": 1289,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Reyes",
+        "dificultad": "media",
+        "etiquetas": [
+            "información"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Por qué el rey de Siria pasa de buscar a un traidor entre sus hombres a ordenar que averigüen dónde está Eliseo?",
+        "opciones": [
+            "Un soldado admite que avisó al ejército de Samaria",
+            "Un vigía encuentra mensajes de Eliseo en la tienda",
+            "Un servidor explica que el profeta revela sus planes",
+            "Un cautivo confiesa que compró informes al profeta"
+        ],
+        "correcta": 2,
+        "referencia": "2 Reyes 6:8-13",
+        "complementarias": [],
+        "justificacion": "El rey sospecha de sus oficiales porque fracasan las emboscadas. Uno atribuye a Eliseo el conocimiento de sus palabras privadas.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-040",
+        "tema": 1290,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Reyes",
+        "dificultad": "media",
+        "etiquetas": [
+            "incredulidad"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Cómo llega el oficial que duda del anuncio de Eliseo a ver los nuevos precios de Samaria sin disfrutar de la comida?",
+        "opciones": [
+            "Sale con la caballería y perece junto al río",
+            "Cae prisionero mientras inspecciona el camino",
+            "Muere atropellado por la gente en la puerta",
+            "El rey lo destierra por cuestionar al profeta"
+        ],
+        "correcta": 2,
+        "referencia": "2 Reyes 7:1-2",
+        "complementarias": [
+            "2 Reyes 7:16-20"
+        ],
+        "justificacion": "El rey lo pone a cargo de la puerta. La multitud que sale al campamento lo pisotea, como explica el cierre del relato.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-041",
+        "tema": 1291,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Reyes",
+        "dificultad": "media",
+        "etiquetas": [
+            "migración"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué decisión de la sunamita explica que deba acudir al rey a reclamar su casa y su campo años después de la visita de Eliseo?",
+        "opciones": [
+            "Viaja a Damasco para cuidar a su hijo enfermo",
+            "Cede sus terrenos a la escuela de los profetas",
+            "Se instala en tierra filistea durante el hambre",
+            "Entrega su propiedad para saldar una deuda"
+        ],
+        "correcta": 2,
+        "referencia": "2 Reyes 8:1-3",
+        "complementarias": [],
+        "justificacion": "Por consejo del profeta se ausenta con su familia durante siete años. La reclamación tiene lugar a su regreso.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-042",
+        "tema": 1292,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Reyes",
+        "dificultad": "media",
+        "etiquetas": [
+            "poder"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué enviado de Ben-adad pregunta a Eliseo por la enfermedad del rey y acaba ocupando su trono al día siguiente de regresar?",
+        "opciones": [
+            "Hazael",
+            "Jehú",
+            "Zimri",
+            "Naamán"
+        ],
+        "correcta": 0,
+        "referencia": "2 Reyes 8:7-15",
+        "complementarias": [],
+        "justificacion": "Eliseo llora por el daño que prevé para Israel. Hazael vuelve a su señor y al día siguiente lo asfixia con un paño.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-043",
+        "tema": 1293,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Reyes",
+        "dificultad": "media",
+        "etiquetas": [
+            "vigilancia"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Dos mensajeros salen de Jezreel y ninguno vuelve. ¿Qué pista permite al vigía sugerir que quien se acerca es Jehú?",
+        "opciones": [
+            "Su manera impetuosa de conducir",
+            "La escolta que le asignó el rey",
+            "El estandarte de su casa paterna",
+            "El sonido de su trompeta de guerra"
+        ],
+        "correcta": 0,
+        "referencia": "2 Reyes 9:16-20",
+        "complementarias": [],
+        "justificacion": "Desde la torre, el centinela reconoce el modo de conducir atribuido a Jehú, aunque aún no ha hablado con él.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-044",
+        "tema": 1294,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Reyes",
+        "dificultad": "media",
+        "etiquetas": [
+            "alianza"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿A quién invita Jehú a subir a su carro después de preguntarle si comparte su disposición de corazón y estrecharle la mano?",
+        "opciones": [
+            "Eliseo hijo de Safat",
+            "Jonadab hijo de Recab",
+            "Ocozías hijo de Joram",
+            "Joram hijo de Acab"
+        ],
+        "correcta": 1,
+        "referencia": "2 Reyes 10:15-17",
+        "complementarias": [],
+        "justificacion": "Jehú quiere que Jonadab vea su celo por el Señor. Ambos continúan juntos hacia Samaria.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-045",
+        "tema": 1295,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Reyes",
+        "dificultad": "media",
+        "etiquetas": [
+            "coronación"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Quién organiza los turnos de los guardias y les entrega armas de David para proteger al heredero que va a ser coronado?",
+        "opciones": [
+            "El escriba Safán",
+            "El rey Jehú",
+            "El profeta Eliseo",
+            "El sacerdote Joiada"
+        ],
+        "correcta": 3,
+        "referencia": "2 Reyes 11:1-12",
+        "complementarias": [],
+        "justificacion": "Joiada muestra al hijo del rey a los jefes, distribuye la guardia y dispone que rodeen a Joás al presentarlo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-046",
+        "tema": 1296,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Reyes",
+        "dificultad": "media",
+        "etiquetas": [
+            "reparaciones"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Al comprobar que el templo sigue sin reparar, ¿qué recurso introduce Joiada para reunir el dinero de los que entran en él?",
+        "opciones": [
+            "Un censo de las familias de Jerusalén",
+            "Un cofre con abertura junto al altar",
+            "Un impuesto sobre los puestos del mercado",
+            "Una venta de objetos del tesoro real"
+        ],
+        "correcta": 1,
+        "referencia": "2 Reyes 12:4-10",
+        "complementarias": [],
+        "justificacion": "El sacerdote coloca el cofre a la entrada. El escriba del rey y el sumo sacerdote cuentan lo recaudado.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-047",
+        "tema": 1297,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Reyes",
+        "dificultad": "media",
+        "etiquetas": [
+            "memoria"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿De quién toma Joás la imagen de los carros y jinetes de Israel al llorar junto al lecho del enfermo Eliseo?",
+        "opciones": [
+            "De Hazael al recibir a Ben-adad",
+            "De Jehú al entrar en Jezreel",
+            "De Eliseo al despedirse de Elías",
+            "De Elías al enfrentarse a Acab"
+        ],
+        "correcta": 2,
+        "referencia": "2 Reyes 13:14",
+        "complementarias": [
+            "2 Reyes 2:11-12"
+        ],
+        "justificacion": "El rey aplica a Eliseo la misma imagen que el profeta había empleado cuando vio partir a su maestro.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-048",
+        "tema": 1298,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Reyes",
+        "dificultad": "media",
+        "etiquetas": [
+            "lengua"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Por qué Eliacim, Sebna y Joa piden al portavoz asirio que les hable en arameo durante las negociaciones?",
+        "opciones": [
+            "Necesitan que el rey asirio oiga su respuesta",
+            "No conocen la lengua del pueblo de Judá",
+            "Desean que los extranjeros sirvan de testigos",
+            "Quieren que los de la muralla no entiendan"
+        ],
+        "correcta": 3,
+        "referencia": "2 Reyes 18:26-28",
+        "complementarias": [],
+        "justificacion": "Los delegados entienden el arameo. El portavoz rechaza la petición y habla en voz alta en la lengua de Judá.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-049",
+        "tema": 1299,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Reyes",
+        "dificultad": "media",
+        "etiquetas": [
+            "oración"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Al desplegar la carta asiria ante Dios, ¿cómo explica Ezequías que otros pueblos sí hayan perdido a sus dioses en el fuego?",
+        "opciones": [
+            "Sus sacerdotes habían huido con el tesoro",
+            "Eran obras humanas de madera y piedra",
+            "Eran imágenes traídas de tierras lejanas",
+            "Sus reyes habían abandonado sus capitales"
+        ],
+        "correcta": 1,
+        "referencia": "2 Reyes 19:14-19",
+        "complementarias": [],
+        "justificacion": "El rey admite las conquistas de Asiria, pero distingue los objetos fabricados del Dios que hizo los cielos y la tierra.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-050",
+        "tema": 1300,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "asilo",
+            "homicidio"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Al comparar la orden de Salomón sobre Joab con la ley del altar, ¿qué aspecto de las muertes de Abner y Amasa resulta decisivo?",
+        "opciones": [
+            "Faltaba el pago a los parientes de ambos",
+            "Hubo sangre de guerra en tiempo de paz",
+            "Ambos murieron lejos de sus ciudades",
+            "Ambos mandaban tropas de reinos vecinos"
+        ],
+        "correcta": 1,
+        "referencia": "1 Reyes 2:5-6",
+        "complementarias": [
+            "1 Reyes 2:28-34",
+            "Éxodo 21:13-14"
+        ],
+        "justificacion": "La ley distingue el accidente del homicidio premeditado. David describe a Joab matando en paz como si estuviera en guerra.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-051",
+        "tema": 1301,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "gratitud",
+            "lealtad"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Cómo se prolonga en las instrucciones finales de David la gratitud que expresó a Barzilai cuando este prefirió no acompañarlo a la corte?",
+        "opciones": [
+            "Salomón debe acoger en su mesa a los hijos del benefactor",
+            "Salomón debe nombrar a Quimam gobernador de todo Galaad",
+            "El rey debe perdonar a sus hijos por haber seguido a Absalón",
+            "Los descendientes del anciano recibirán un puesto sacerdotal"
+        ],
+        "correcta": 0,
+        "referencia": "1 Reyes 2:7",
+        "complementarias": [
+            "2 Samuel 17:27-29",
+            "2 Samuel 19:33-39"
+        ],
+        "justificacion": "Barzilai había llevado provisiones a David en la crisis. La mesa del nuevo rey dará continuidad al reconocimiento de ese apoyo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-052",
+        "tema": 1302,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "justicia",
+            "relato"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué convierte el fallo de Salomón entre las dos mujeres en una demostración narrativa de lo que pidió en Gabaón?",
+        "opciones": [
+            "Comprueba el parentesco por el relato de los vecinos",
+            "Resuelve el pleito por el orden de llegada al tribunal",
+            "Distingue a la madre por su reacción ante el peligro",
+            "Descubre a la madre al reconstruir la hora de la muerte"
+        ],
+        "correcta": 2,
+        "referencia": "1 Reyes 3:9-12",
+        "complementarias": [
+            "1 Reyes 3:23-28"
+        ],
+        "justificacion": "La compasión de una mujer aporta el indicio que faltaba entre testimonios opuestos. El pueblo reconoce sabiduría para juzgar.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-053",
+        "tema": 1303,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "templo",
+            "teología bíblica"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Salomón afirma haber edificado la casa prometida a David y admite que ni los cielos contienen a Dios. ¿Cómo une ambas ideas al orar?",
+        "opciones": [
+            "La nube ocupa la casa y Dios deja de habitar en el cielo",
+            "El altar permite al rey decidir qué oraciones llegan al cielo",
+            "El arca sustituye a la casa cuando el pueblo sale a la guerra",
+            "El nombre está en la casa y Dios escucha desde el cielo"
+        ],
+        "correcta": 3,
+        "referencia": "1 Reyes 8:17-21",
+        "complementarias": [
+            "1 Reyes 8:27-30"
+        ],
+        "justificacion": "Salomón pide que los ojos de Dios atiendan a la casa que lleva su nombre y que oiga desde su morada celestial.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-054",
+        "tema": 1304,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "exilio",
+            "oración"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué detalle de la práctica de Daniel en Babilonia corresponde a la petición específica de Salomón por los cautivos arrepentidos?",
+        "opciones": [
+            "La orientación de la oración hacia Jerusalén",
+            "La presencia de testigos durante el ruego",
+            "El número diario de veces que se arrodilla",
+            "La apertura de ventanas en una sala alta"
+        ],
+        "correcta": 0,
+        "referencia": "1 Reyes 8:46-50",
+        "complementarias": [
+            "Daniel 6:10"
+        ],
+        "justificacion": "Salomón prevé que los desterrados oren hacia su tierra, ciudad y templo. Daniel dirige sus ventanas hacia Jerusalén.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-055",
+        "tema": 1305,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "pacto",
+            "fidelidad"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué aspecto de la vejez de Salomón explica la sentencia real a la luz de la advertencia que recibió después de dedicar la casa?",
+        "opciones": [
+            "El retraso en las obras de las ciudades",
+            "El giro de su corazón hacia otros dioses",
+            "El aumento del tributo pedido por sus vecinos",
+            "La pérdida de autoridad sobre sus oficiales"
+        ],
+        "correcta": 1,
+        "referencia": "1 Reyes 9:4-9",
+        "complementarias": [
+            "1 Reyes 11:4-11"
+        ],
+        "justificacion": "La advertencia vincula el culto a otros dioses con el juicio. El narrador contrasta el corazón dividido del rey con el de David.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-056",
+        "tema": 1306,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "trabajo",
+            "administración"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué distinción permite leer que Salomón reclutó israelitas para el Líbano y que no hizo de ellos esclavos como a otros pueblos?",
+        "opciones": [
+            "El reclutamiento israelita comenzó tras la muerte de Salomón",
+            "Los obreros del Líbano eran todos servidores del rey de Tiro",
+            "Una leva por turnos difiere de la servidumbre permanente",
+            "Los habitantes de Canaán quedaron exentos de las obras del rey"
+        ],
+        "correcta": 2,
+        "referencia": "1 Reyes 9:15-23",
+        "complementarias": [
+            "1 Reyes 5:13-14"
+        ],
+        "justificacion": "Un contingente alternaba un mes fuera y dos en casa. Reyes distingue el trabajo impuesto a los pueblos que quedaron en la tierra.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-057",
+        "tema": 1307,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "dinastía",
+            "temor"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué tensión hay entre la oferta de Ahías a Jeroboam y la razón que este da para crear centros de culto en el norte?",
+        "opciones": [
+            "Impide el comercio que Ahías le mandó abrir con Jerusalén",
+            "Devuelve a Judá las ciudades que debía conservar para siempre",
+            "Busca por cálculo político la estabilidad ligada a obedecer",
+            "Entrega a los levitas el poder que debía ejercer su hijo"
+        ],
+        "correcta": 2,
+        "referencia": "1 Reyes 11:35-39",
+        "complementarias": [
+            "1 Reyes 12:26-30"
+        ],
+        "justificacion": "Ahías condicionó una casa firme a la obediencia. Jeroboam teme perder el reino si sus súbditos van a Jerusalén.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-058",
+        "tema": 1308,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "causalidad",
+            "reino"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Cómo relaciona el narrador la negativa de Roboam a aliviar la carga con el encuentro anterior entre Jeroboam y Ahías?",
+        "opciones": [
+            "La petición popular sustituye el oráculo de Silo",
+            "La decisión del rey da curso al anuncio de Ahías",
+            "El consejo de los ancianos anula el signo del manto",
+            "La respuesta del rey aplaza la ruptura prevista"
+        ],
+        "correcta": 1,
+        "referencia": "1 Reyes 12:13-16",
+        "complementarias": [
+            "1 Reyes 11:29-31"
+        ],
+        "justificacion": "El autor muestra el consejo que Roboam escogió y atribuye el giro de los hechos al cumplimiento de la palabra profética.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-059",
+        "tema": 1309,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "obediencia",
+            "profecía"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Por qué resulta decisivo que el hombre de Dios ya hubiera rechazado la invitación real antes de aceptar la de otro profeta?",
+        "opciones": [
+            "Indica que había recibido permiso para comer fuera del altar",
+            "Establece que la prohibición afectaba solo a la mesa real",
+            "Prueba que su anfitrión conocía un camino para evitar la pena",
+            "Demuestra que conocía y sabía expresar la orden recibida"
+        ],
+        "correcta": 3,
+        "referencia": "1 Reyes 13:7-10",
+        "complementarias": [
+            "1 Reyes 13:18-24"
+        ],
+        "justificacion": "Ante el rey menciona la prohibición de comer y beber allí. Su decisión posterior contradice la instrucción que ya había explicado.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-060",
+        "tema": 1310,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "juicio",
+            "sepultura"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "En el juicio sobre la casa de Jeroboam, ¿en qué consiste la excepción concedida al hijo en quien se halló algo bueno?",
+        "opciones": [
+            "Muere pero recibe sepultura y duelo público",
+            "Muere fuera de la ciudad sin ser reconocido",
+            "Sobrevive y gobierna una tribu en Jerusalén",
+            "Queda al cuidado de Ahías en lugar del rey"
+        ],
+        "correcta": 0,
+        "referencia": "1 Reyes 14:10-13",
+        "complementarias": [
+            "1 Reyes 14:1",
+            "1 Reyes 14:17-18"
+        ],
+        "justificacion": "La excepción para Abías atañe al destino de su cuerpo y al duelo de Israel. La llegada de su madre marca su muerte.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-061",
+        "tema": 1311,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Asa",
+            "evaluación"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué combinación permite comprender el elogio de Asa en Reyes junto con el reproche de Hanani en Crónicas?",
+        "opciones": [
+            "Consultó al vidente pero rechazó reparar las ciudades",
+            "Conservó a Maaca en su cargo pero expulsó a los sirios",
+            "Combatió la idolatría pero descansó en el rey sirio",
+            "Derribó cada lugar alto pero reconstruyó el altar de Baal"
+        ],
+        "correcta": 2,
+        "referencia": "1 Reyes 15:11-15",
+        "complementarias": [
+            "2 Crónicas 16:7-10"
+        ],
+        "justificacion": "Reyes destaca la reforma aun con lugares altos pendientes. Hanani critica que Asa se apoyara en Siria en la crisis con Baasa.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-062",
+        "tema": 1312,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "territorio",
+            "teología"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué error de los consejeros de Ben-adad explica que el hombre de Dios presente una segunda victoria de Acab como revelación divina?",
+        "opciones": [
+            "Atribuyen el poder de Dios a un tipo de terreno",
+            "Creen que el Dios de Israel depende del número de carros",
+            "Suponen que Acab derrotó a su rey con ayuda de Egipto",
+            "Confunden al profeta con el comandante de la caballería"
+        ],
+        "correcta": 0,
+        "referencia": "1 Reyes 20:22-28",
+        "complementarias": [],
+        "justificacion": "Los sirios creen que el Dios de Israel solo domina los montes. El anuncio responde a su plan de combatir en la llanura.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-063",
+        "tema": 1313,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "paralelos",
+            "profetas"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Además de orar por un niño muerto, ¿qué gesto vincula a Elías en Sarepta con Eliseo en Sunem y los distingue de Giezi?",
+        "opciones": [
+            "Ambos piden aceite a la madre",
+            "Ambos tocan al niño con un báculo",
+            "Ambos se tienden sobre el niño",
+            "Ambos llevan al niño junto al río"
+        ],
+        "correcta": 2,
+        "referencia": "1 Reyes 17:17-24",
+        "complementarias": [
+            "2 Reyes 4:29-37"
+        ],
+        "justificacion": "Elías se extiende tres veces sobre el niño. Eliseo acerca su cuerpo al del hijo de la sunamita tras fracasar el uso del báculo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-064",
+        "tema": 1314,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "acusación",
+            "culto"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Acab acusa a Elías de perturbar a Israel. ¿Qué respuesta del pueblo al final del Carmelo respalda el diagnóstico alternativo del profeta?",
+        "opciones": [
+            "Reconoce al Señor como Dios frente a Baal",
+            "Solicita un sucesor para el gobierno de Acab",
+            "Promete sostener a los profetas perseguidos",
+            "Pide al rey que repare los daños de la sequía"
+        ],
+        "correcta": 0,
+        "referencia": "1 Reyes 18:17-21",
+        "complementarias": [
+            "1 Reyes 18:36-39"
+        ],
+        "justificacion": "Elías atribuye el problema al abandono del Señor por los baales. La confesión final rompe el silencio ante esa elección.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-065",
+        "tema": 1315,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "contraste",
+            "oración"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué contraste de lenguaje y resultado construye el narrador entre las invocaciones de los profetas de Baal y la de Elías en el Carmelo?",
+        "opciones": [
+            "A la oración secreta de Baal sigue el largo duelo de Elías",
+            "Al silencio reiterado sigue una petición breve con respuesta",
+            "A la retirada del pueblo sigue la oración conjunta de los rivales",
+            "A dos respuestas de fuego sigue el silencio de la asamblea"
+        ],
+        "correcta": 1,
+        "referencia": "1 Reyes 18:25-29",
+        "complementarias": [
+            "1 Reyes 18:36-38"
+        ],
+        "justificacion": "La narración insiste en la ausencia de voz pese a los gritos y heridas. Elías pide que el pueblo conozca a Dios y cae fuego.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-066",
+        "tema": 1316,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "remanente",
+            "Elías"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué dos datos obligan a distinguir la sensación de soledad de Elías de la situación efectiva de los fieles a Dios?",
+        "opciones": [
+            "Eliseo ya profetizaba y Jehú había eliminado a Baal",
+            "Hazael reunió un ejército y los profetas volvieron de Siria",
+            "Abdías ocultó profetas y Dios reserva a siete mil",
+            "Acab protegió sacerdotes y Jezabel perdonó a Abdías"
+        ],
+        "correcta": 2,
+        "referencia": "1 Reyes 19:10-18",
+        "complementarias": [
+            "1 Reyes 18:3-4"
+        ],
+        "justificacion": "Elías se describe como único sobreviviente. El narrador recuerda el rescate de cien y Dios señala a quienes no adoraron a Baal.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-067",
+        "tema": 1317,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Horeb",
+            "diálogo"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué efecto tiene que Elías repita su queja tras el viento, el terremoto, el fuego y el sonido apacible en Horeb?",
+        "opciones": [
+            "Su primera declaración de celo se transforma en renuncia al oficio",
+            "Su descripción de la crisis permanece igual después de la experiencia",
+            "Su temor inicial desaparece al saber que Acab ha muerto",
+            "Su segunda respuesta reconoce por fin el trabajo de Abdías"
+        ],
+        "correcta": 1,
+        "referencia": "1 Reyes 19:8-14",
+        "complementarias": [],
+        "justificacion": "La misma pregunta enmarca dos respuestas casi idénticas sobre el pacto abandonado, los profetas muertos y el peligro de Elías.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-068",
+        "tema": 1318,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "parábola",
+            "acusación"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué estrategia comparte el profeta vendado ante Acab con Natán al presentarse ante David tras la muerte de Urías?",
+        "opciones": [
+            "Consigue que el rey dicte un fallo aplicable a sí mismo",
+            "Presenta dos testigos antes de revelar al acusado",
+            "Pide que el rey distinga una visión de un sueño",
+            "Exige al rey una promesa de inmunidad para el culpable"
+        ],
+        "correcta": 0,
+        "referencia": "1 Reyes 20:35-43",
+        "complementarias": [
+            "2 Samuel 12:1-7"
+        ],
+        "justificacion": "Acab juzga el caso de un custodio y David el de un rico. Cada relato convierte al juez en destinatario de la acusación.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-069",
+        "tema": 1319,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "testigos",
+            "justicia"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Cómo explota Jezabel la norma sobre el número de testigos al preparar la muerte de Nabot?",
+        "opciones": [
+            "Convoca a dos parientes para defender al acusado",
+            "Llama a un solo juez y le pide un voto doble",
+            "Reúne dos acusadores pero fabrica el testimonio",
+            "Excluye a los ancianos y acepta una denuncia privada"
+        ],
+        "correcta": 2,
+        "referencia": "1 Reyes 21:8-13",
+        "complementarias": [
+            "Deuteronomio 19:15-19"
+        ],
+        "justificacion": "El requisito de dos voces no legitima el engaño. La misma ley exige investigar al testigo que acusa en falso.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-070",
+        "tema": 1320,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "consejo celestial",
+            "profecía"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Cómo cuestiona la visión de Micaías la seguridad con que Sedequías hijo de Quenaana interpreta sus cuernos de hierro ante Acab?",
+        "opciones": [
+            "Identifica al propio Acab como autor del mensaje de los profetas",
+            "Presenta la unanimidad profética como medio de engaño",
+            "Interpreta los cuernos como señal de dos reyes vencedores",
+            "Afirma que el consejo celestial decidió salvar al monarca"
+        ],
+        "correcta": 1,
+        "referencia": "1 Reyes 22:19-24",
+        "complementarias": [
+            "1 Reyes 22:11"
+        ],
+        "justificacion": "Sedequías anuncia victoria. Micaías describe un espíritu de mentira en boca de los profetas como vía para atraer a Acab a Ramot.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-071",
+        "tema": 1321,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Reyes",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "profecía",
+            "verificación"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué condición impuesta por Acab al encarcelar a Micaías convierte el profeta en criterio público para evaluar su palabra?",
+        "opciones": [
+            "El regreso del rey en paz",
+            "El rescate del profeta por Josafat",
+            "La captura del comandante enemigo",
+            "La ocupación de la ciudad de Samaria"
+        ],
+        "correcta": 0,
+        "referencia": "1 Reyes 22:26-28",
+        "complementarias": [
+            "1 Reyes 22:36-38"
+        ],
+        "justificacion": "Acab fija su regreso en paz como término del encierro. Micaías afirma que tal regreso desmentiría su palabra. El rey muere.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-072",
+        "tema": 1322,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Reyes",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "consulta",
+            "profeta"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué ironía se produce entre la pregunta que Ocozías envía a Ecrón y la respuesta que acaba recibiendo en persona?",
+        "opciones": [
+            "El rey de Judá sustituye al oráculo de los filisteos",
+            "El dios al que consultó exige que viaje a Samaria",
+            "Los enviados de Ecrón confirman que sanará pronto",
+            "El Dios al que no consultó responde por Elías"
+        ],
+        "correcta": 3,
+        "referencia": "2 Reyes 1:2-6",
+        "complementarias": [
+            "2 Reyes 1:16-17"
+        ],
+        "justificacion": "Elías detiene a los mensajeros y luego repite ante el rey el juicio por buscar respuesta fuera de Israel.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-073",
+        "tema": 1323,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Reyes",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "herencia",
+            "sucesión"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué lectura de la doble porción pedida por Eliseo recibe apoyo de la norma sobre el primogénito y de la reacción de los profetas?",
+        "opciones": [
+            "Solicita gobernar sobre dos escuelas rivales",
+            "Reclama dos propiedades agrícolas de su maestro",
+            "Pide vivir el doble de años que su predecesor",
+            "Aspira a ocupar el lugar del heredero principal"
+        ],
+        "correcta": 3,
+        "referencia": "2 Reyes 2:9-15",
+        "complementarias": [
+            "Deuteronomio 21:15-17"
+        ],
+        "justificacion": "La doble parte evoca al primogénito. El reconocimiento del espíritu de Elías sobre Eliseo refuerza la lectura sucesoria.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-074",
+        "tema": 1324,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Reyes",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "signos",
+            "Eliseo"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué relación entre el problema y el gesto de Eliseo conserva el orden de los relatos de Jericó y Gilgal?",
+        "opciones": [
+            "Harina en el manantial y sal en la olla",
+            "Madera en el manantial y aceite en la olla",
+            "Sal en el manantial y harina en la olla",
+            "Aceite sobre el agua y vinagre en la olla"
+        ],
+        "correcta": 2,
+        "referencia": "2 Reyes 2:19-22",
+        "complementarias": [
+            "2 Reyes 4:38-41"
+        ],
+        "justificacion": "En Jericó Eliseo va a la fuente del agua dañina. En Gilgal interviene después de que los discípulos prueban el guiso.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-075",
+        "tema": 1325,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Reyes",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "reyes",
+            "crisis"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Ante la falta de agua en la marcha contra Moab, ¿qué contraste entre Joram y Josafat prepara la respuesta de Eliseo a los aliados?",
+        "opciones": [
+            "Joram consulta a Eliseo y Josafat insiste en regresar a Jerusalén",
+            "Joram reclama una señal y Josafat atribuye la sequía a los sirios",
+            "Joram da por segura la derrota y Josafat busca orientación profética",
+            "Joram propone cambiar de camino y Josafat exige castigar a Edom"
+        ],
+        "correcta": 2,
+        "referencia": "2 Reyes 3:4-12",
+        "complementarias": [
+            "2 Reyes 3:13-15"
+        ],
+        "justificacion": "El rey de Israel ve una entrega en manos de Moab. El de Judá busca consultar al Señor y recibe la consideración de Eliseo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-076",
+        "tema": 1326,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Reyes",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "conocimiento",
+            "profecía"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué limitación reconoce Eliseo cuando la mujer que le preparó un aposento se aferra a sus pies en el Carmelo?",
+        "opciones": [
+            "Desconoce quién le ofreció hospedaje en Sunem",
+            "Dios no le ha revelado la causa de su dolor",
+            "Ignora si ella pertenece al pueblo de Israel",
+            "No recuerda qué le prometió acerca de su hijo"
+        ],
+        "correcta": 1,
+        "referencia": "2 Reyes 4:8-17",
+        "complementarias": [
+            "2 Reyes 4:25-28"
+        ],
+        "justificacion": "Eliseo reconoce la angustia, pero admite ignorar su causa. La mujer lo remite a la antigua promesa de un hijo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-077",
+        "tema": 1327,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Reyes",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "realeza",
+            "profecía"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué diferencia entre la reacción del rey israelita y la de Eliseo ante la petición de sanar a Naamán orienta el desenlace?",
+        "opciones": [
+            "El rey reclama el mérito y Eliseo lo atribuye al poder de Siria",
+            "El rey propone pagar al sirio y Eliseo exige primero su tributo",
+            "El rey envía al sirio al río y Eliseo propone consultar al templo",
+            "El rey sospecha una provocación y Eliseo ve ocasión de testimonio"
+        ],
+        "correcta": 3,
+        "referencia": "2 Reyes 5:7-10",
+        "complementarias": [
+            "2 Reyes 5:14-15"
+        ],
+        "justificacion": "Eliseo quiere que se sepa que hay profeta en Israel. La confesión final de Naamán va más lejos y reconoce al Dios de Israel.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-078",
+        "tema": 1328,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Reyes",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Giezi",
+            "engaño"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Cómo altera Giezi el sentido de la negativa de Eliseo a cobrar por la curación del sirio cuando alcanza su carro?",
+        "opciones": [
+            "Dice que los ancianos necesitan reunir un rescate por Eliseo",
+            "Inventa un encargo de su maestro para dos recién llegados",
+            "Presenta una deuda de la muchacha que servía a la esposa",
+            "Afirma que el rey ha exigido el pago de un impuesto militar"
+        ],
+        "correcta": 1,
+        "referencia": "2 Reyes 5:15-16",
+        "complementarias": [
+            "2 Reyes 5:20-27"
+        ],
+        "justificacion": "Usa el nombre de Eliseo para pedir plata y vestidos por supuestos visitantes. Después intenta ocultar lo obtenido.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-079",
+        "tema": 1329,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Reyes",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "visión",
+            "ironía"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "En Dotán y camino de Samaria, ¿qué secuencia muestra que las oraciones de Eliseo afectan de modo distinto al criado y a los sirios?",
+        "opciones": [
+            "El criado pierde la vista y los sirios reconocen al profeta",
+            "El criado ve una derrota y los sirios descubren una salida",
+            "El criado ve protección y los sirios pierden orientación",
+            "El criado guía al profeta y los sirios siguen al ejército"
+        ],
+        "correcta": 2,
+        "referencia": "2 Reyes 6:13-20",
+        "complementarias": [],
+        "justificacion": "Al joven se le abren los ojos. Los que venían a capturar a Eliseo lo siguen hasta Samaria antes de poder reconocer el lugar.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-080",
+        "tema": 1330,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Reyes",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "conflicto",
+            "lectura narrativa"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Por qué el banquete de Eliseo para los sirios capturados no permite afirmar que terminaron todas las guerras con Siria?",
+        "opciones": [
+            "Siria respeta Samaria pero el rey de Judá invade después Dotán",
+            "Los prisioneros se quedan pero sus hijos toman luego el mando",
+            "Cesan las incursiones pero Ben-adad reúne luego su ejército",
+            "Cae Damasco pero el sucesor de Eliseo reconstruye sus defensas"
+        ],
+        "correcta": 2,
+        "referencia": "2 Reyes 6:21-23",
+        "complementarias": [
+            "2 Reyes 6:24-25"
+        ],
+        "justificacion": "El texto distingue las bandas que dejaron de incursionar del ejército que Ben-adad movilizó para sitiar Samaria.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-081",
+        "tema": 1331,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Reyes",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "ética",
+            "asedio"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué cambio de razonamiento explica que los cuatro leprosos dejen de esconder bienes y avisen a la ciudad?",
+        "opciones": [
+            "Pasan de desconfiar del ejército a tratar de negociar una tregua",
+            "Pasan de calcular cómo sobrevivir a reconocer el deber de informar",
+            "Pasan de esperar refuerzos a obedecer una orden de los centinelas",
+            "Pasan de buscar comida a temer que el rey descubra su enfermedad"
+        ],
+        "correcta": 1,
+        "referencia": "2 Reyes 7:3-9",
+        "complementarias": [],
+        "justificacion": "Primero sopesan las formas en que podrían morir. Tras comer y ocultar bienes, juzgan que callar la buena noticia está mal.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-082",
+        "tema": 1332,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Reyes",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Hazael",
+            "fronteras"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué cambio político permite a Hazael convertirse en la amenaza para Israel que explica el llanto de Eliseo?",
+        "opciones": [
+            "Pasa de enviado de Ben-adad a rey de Siria",
+            "Pasa de general de Jehú a soberano de Moab",
+            "Pasa de príncipe de Edom a gobernante de Tiro",
+            "Pasa de aliado de Judá a regente de Samaria"
+        ],
+        "correcta": 0,
+        "referencia": "2 Reyes 8:11-15",
+        "complementarias": [
+            "2 Reyes 10:32-33"
+        ],
+        "justificacion": "El visitante llega a reinar en Damasco. Después se narran sus ataques contra las tierras israelitas al este del Jordán.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-083",
+        "tema": 1333,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Reyes",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Nabot",
+            "justicia"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué recuerda Jehú a Bidcar para justificar que arroje el cuerpo de Joram precisamente en la parcela de Nabot?",
+        "opciones": [
+            "Ambos escoltaron a Nabot a la entrada del tribunal",
+            "Ambos presenciaron la venta del terreno a los ancianos",
+            "Ambos firmaron la carta que condenaba a los acusadores",
+            "Ambos oyeron la sentencia cuando iban detrás de Acab"
+        ],
+        "correcta": 3,
+        "referencia": "2 Reyes 9:21-26",
+        "complementarias": [
+            "1 Reyes 21:15-19"
+        ],
+        "justificacion": "Jehú apela a una carga profética oída junto a Bidcar. La parcela vincula la caída del hijo con la violencia de la casa real.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-084",
+        "tema": 1334,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Reyes",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Jehú",
+            "evaluación"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué juicio matiza la invitación de Jehú a Jonadab a contemplar su celo por el Señor?",
+        "opciones": [
+            "Acaba con Baal pero mantiene los becerros de Jeroboam",
+            "Obedece a Jeroboam pero devuelve el templo a los levitas",
+            "Destruye ambos cultos pero abandona la ciudad de Jerusalén",
+            "Derriba los becerros pero conserva a los ministros de Baal"
+        ],
+        "correcta": 0,
+        "referencia": "2 Reyes 10:15-16",
+        "complementarias": [
+            "2 Reyes 10:28-31"
+        ],
+        "justificacion": "El relato reconoce lo hecho contra la casa de Acab y señala la falta de una obediencia de todo corazón.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-085",
+        "tema": 1335,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Reyes",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Atalía",
+            "pacto"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué contraste se establece entre la acusación de Atalía al ver al niño coronado y el acto público que dirige Joiada después?",
+        "opciones": [
+            "Ella denuncia traición y él formaliza la lealtad del pueblo a Dios",
+            "Ella proclama al niño y él entrega la corona a los guardias",
+            "Ella pide un pacto y él la restaura como tutora del monarca",
+            "Ella renuncia al culto de Baal y él protege a sus sacerdotes"
+        ],
+        "correcta": 0,
+        "referencia": "2 Reyes 11:13-18",
+        "complementarias": [
+            "2 Crónicas 23:16-17"
+        ],
+        "justificacion": "Atalía rasga sus vestidos y grita que hay conspiración. Joiada celebra un pacto y el pueblo derriba el templo de Baal.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-086",
+        "tema": 1336,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Crónicas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "memoria",
+            "Joás"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué da especial gravedad a la ejecución de Zacarías por orden de Joás después de la muerte de Joiada?",
+        "opciones": [
+            "Zacarías es el legítimo heredero de Ocozías",
+            "Joás mata al hijo de quien lo había favorecido",
+            "Zacarías había rescatado a Joás de Atalía",
+            "Joiada había ordenado que Zacarías reinara"
+        ],
+        "correcta": 1,
+        "referencia": "2 Crónicas 24:2",
+        "complementarias": [
+            "2 Crónicas 24:15-22"
+        ],
+        "justificacion": "El cronista destaca el olvido de la bondad de Joiada. Su hijo muere en el patio tras denunciar el abandono de Dios.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-087",
+        "tema": 1337,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Reyes",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "dinastías",
+            "recuperación"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué cadena de padres e hijos explica que las ciudades perdidas por Joacaz se recuperen en tiempos de Joás de Israel?",
+        "opciones": [
+            "Hazael las toma y Joás las recobra de Ben-adad",
+            "Ben-adad las toma y Joacaz las recobra de Hazael",
+            "Jehú las cede y Hazael las devuelve a su hijo",
+            "Joás las cede y Jeroboam las rescata de Joacaz"
+        ],
+        "correcta": 0,
+        "referencia": "2 Reyes 13:3-7",
+        "complementarias": [
+            "2 Reyes 13:22-25"
+        ],
+        "justificacion": "Joás sucede a Joacaz en Israel. En Siria, Ben-adad sucede a Hazael y pierde en tres derrotas lo conquistado por su padre.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-088",
+        "tema": 1338,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Reyes",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Amasías",
+            "culto"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué paradoja destaca el profeta ante Amasías cuando este adopta el culto de los edomitas tras derrotarlos?",
+        "opciones": [
+            "Destruye a los ídolos que le habían concedido su victoria",
+            "Consulta a los sacerdotes que había expulsado antes de la guerra",
+            "Busca a dioses incapaces de librar a sus propios adoradores",
+            "Pide ayuda a los vencidos para liberar a los cautivos de Israel"
+        ],
+        "correcta": 2,
+        "referencia": "2 Reyes 14:1-4",
+        "complementarias": [
+            "2 Crónicas 25:14-16"
+        ],
+        "justificacion": "La escena precisa los límites de su fidelidad. El profeta pregunta por qué buscar dioses que no salvaron a Edom de Amasías.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-089",
+        "tema": 1339,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Reyes",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "fábula",
+            "orgullo"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "En la respuesta de Joás de Israel a Amasías, ¿qué lectura del cardo que pide la hija del cedro confirma la derrota de Judá?",
+        "opciones": [
+            "La petición matrimonial de Judá ofendió al rey de Edom",
+            "La victoria sobre Edom llevó a Amasías a sobrestimarse",
+            "El éxito sobre Siria hizo que Joás buscara una alianza",
+            "La negativa de Israel a combatir provocó una guerra civil"
+        ],
+        "correcta": 1,
+        "referencia": "2 Reyes 14:8-14",
+        "complementarias": [],
+        "justificacion": "Joás relaciona la arrogancia de Amasías con su triunfo anterior. El muro roto de Jerusalén concreta el peligro anunciado.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-090",
+        "tema": 1340,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Reyes",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "identidad",
+            "profecía"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué contraste se obtiene al reconocer al hijo de Amitai tanto en la expansión de Israel bajo Jeroboam II como en el envío a Nínive?",
+        "opciones": [
+            "Anuncia restauración para Israel y huye de la misión extranjera",
+            "Restaura los límites de Judá y dirige una campaña contra Asiria",
+            "Denuncia al rey israelita y acepta ir de inmediato a Nínive",
+            "Profetiza el fin de Israel y se refugia entre los ninivitas"
+        ],
+        "correcta": 0,
+        "referencia": "2 Reyes 14:23-27",
+        "complementarias": [
+            "Jonás 1:1-3"
+        ],
+        "justificacion": "Reyes identifica al profeta de Gat-hefer como Jonás hijo de Amitai. El libro de Jonás comienza con su fuga hacia Tarsis.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-091",
+        "tema": 1341,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Reyes",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Asiria",
+            "política"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué contraste distingue la intervención asiria en tiempos de Manahem de la sufrida bajo Peka?",
+        "opciones": [
+            "Uno conquista Samaria y el otro entrega Jerusalén a los sirios",
+            "Uno paga para afianzarse y el otro pierde territorio y población",
+            "Uno deporta asirios y el otro abandona el trono por voluntad propia",
+            "Uno pacta con Egipto y el otro recupera Galilea por tributo"
+        ],
+        "correcta": 1,
+        "referencia": "2 Reyes 15:19-20",
+        "complementarias": [
+            "2 Reyes 15:29-30"
+        ],
+        "justificacion": "Manahem recauda plata para obtener apoyo de Pul. En días de Peka, Tiglat-pileser ocupa ciudades y deporta habitantes.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-092",
+        "tema": 1342,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Reyes",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Acaz",
+            "confianza"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué decisión de Acaz permite precisar dónde buscó seguridad frente a Rezín y Peka a pesar del llamado de Isaías a mantener la calma?",
+        "opciones": [
+            "Se ofrece como rehén al gobernante de Damasco",
+            "Se declara siervo e hijo del rey asirio",
+            "Entrega la sucesión al hijo de Tabeel",
+            "Pone bajo mando de Peka a su ejército"
+        ],
+        "correcta": 1,
+        "referencia": "2 Reyes 16:5-11",
+        "complementarias": [
+            "Isaías 7:1-9"
+        ],
+        "justificacion": "Isaías pide confianza ante la coalición. Acaz se subordina a Tiglat-pileser y envía plata y oro para obtener su intervención.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-093",
+        "tema": 1343,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Reyes",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "culto",
+            "autoridad"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Al volver Acaz de Damasco, ¿cómo se reparten la iniciativa y la ejecución en el cambio de altar del templo?",
+        "opciones": [
+            "Urías rechaza la orden y Acaz recurre al rey asirio",
+            "Urías diseña el altar y Acaz lo manda a Siria",
+            "Acaz retira el modelo y Urías conserva el uso anterior",
+            "Acaz envía el diseño y Urías lo reproduce"
+        ],
+        "correcta": 3,
+        "referencia": "2 Reyes 16:10-16",
+        "complementarias": [],
+        "justificacion": "El sacerdote construye según lo enviado por el monarca. Acaz asigna después al nuevo altar los sacrificios regulares.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-094",
+        "tema": 1344,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Reyes",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Oseas",
+            "causalidad"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué dos planos de explicación de la caída de Samaria aparecen al pasar de la historia de Oseas a la reflexión del narrador?",
+        "opciones": [
+            "Ruptura del tributo e infidelidad prolongada al pacto",
+            "Fracaso del comercio y falta de sucesión sacerdotal",
+            "Pacto militar con Judá y abandono del idioma ancestral",
+            "Rebelión de los deportados y silencio de los profetas"
+        ],
+        "correcta": 0,
+        "referencia": "2 Reyes 17:3-6",
+        "complementarias": [
+            "2 Reyes 17:7-13"
+        ],
+        "justificacion": "La maniobra del rey con Egipto precede al sitio. Luego el relato amplía la mirada a generaciones que desoyeron a los profetas.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-095",
+        "tema": 1345,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Reyes",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "deportación",
+            "sacerdocio"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué supuesto del informe sobre los leones explica que el rey de Asiria haga volver a un sacerdote de los deportados de Samaria?",
+        "opciones": [
+            "Los deportados han dejado indefensas las murallas del norte",
+            "Los colonos ignoran cómo servir al Dios de aquella tierra",
+            "Los colonos solo aceptarán órdenes de un funcionario israelita",
+            "Los antiguos sacerdotes se han llevado a los animales sagrados"
+        ],
+        "correcta": 1,
+        "referencia": "2 Reyes 17:24-28",
+        "complementarias": [],
+        "justificacion": "El informe interpreta las muertes como consecuencia de ignorar el culto local. El rey responde enviando a alguien que lo enseñe.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-096",
+        "tema": 1346,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Reyes",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "retórica",
+            "Asiria"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Cómo intenta el portavoz asirio que los habitantes de Jerusalén acepten el traslado a otra tierra antes de enumerar conquistas?",
+        "opciones": [
+            "Promete una vida agrícola semejante a la que dejarán",
+            "Ofrece mantener intacta cada familia en su propia ciudad",
+            "Anuncia que la deportación durará una sola temporada",
+            "Promete que Ezequías conservará el trono en el exilio"
+        ],
+        "correcta": 0,
+        "referencia": "2 Reyes 18:31-35",
+        "complementarias": [
+            "2 Reyes 19:10-13"
+        ],
+        "justificacion": "Primero evoca la vid, la higuera y el agua propia. Después pinta el destino con imágenes de grano, viñas, aceite y miel.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-097",
+        "tema": 1347,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Reyes",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Ezequías",
+            "Asiria"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué objetos y acciones distinguen dos respuestas de Ezequías a la presión de Senaquerib en la narración de Reyes?",
+        "opciones": [
+            "Entrega metales al asirio y luego extiende la carta ante Dios",
+            "Rompe la carta del rey y luego paga con armas de los levitas",
+            "Entrega los escudos a Isaías y luego pide asilo en Laquis",
+            "Envía la carta a Egipto y luego deposita el oro en el templo"
+        ],
+        "correcta": 0,
+        "referencia": "2 Reyes 18:13-16",
+        "complementarias": [
+            "2 Reyes 19:14-19"
+        ],
+        "justificacion": "Primero intenta satisfacer la exigencia económica. Ante otra amenaza, lleva el escrito a la casa del Señor y ora.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-098",
+        "tema": 1348,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Reyes",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "tesoros",
+            "exilio"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué relación construye Isaías entre lo mostrado por Ezequías a los enviados babilonios y el futuro de la casa real?",
+        "opciones": [
+            "Egipto tomará los tesoros pero respetará a sus hijos",
+            "Los mensajeros serán servidores de sus herederos",
+            "Babilonia pagará tributo a sus descendientes",
+            "Bienes y descendientes acabarán en Babilonia"
+        ],
+        "correcta": 3,
+        "referencia": "2 Reyes 20:12-19",
+        "complementarias": [
+            "Isaías 39:1-8"
+        ],
+        "justificacion": "El rey afirma haberlo mostrado todo. El anuncio responde que nada quedará y que algunos de sus hijos servirán en otra corte.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-099",
+        "tema": 1349,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Crónicas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "orgullo",
+            "prueba"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué aspecto interior une la respuesta de Ezequías a su curación con la lectura que Crónicas hace de la visita de los embajadores?",
+        "opciones": [
+            "El temor al contagio que lo lleva a aislarse",
+            "El orgullo del corazón que queda a prueba",
+            "La envidia de los tesoros de los caldeos",
+            "La duda sobre el origen de su enfermedad"
+        ],
+        "correcta": 1,
+        "referencia": "2 Crónicas 32:24-26",
+        "complementarias": [
+            "2 Crónicas 32:31"
+        ],
+        "justificacion": "Crónicas menciona su altivez y humillación. En el asunto de los enviados, Dios lo deja para probar lo que hay en su corazón.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-100",
+        "tema": 1350,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Reyes",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Manasés",
+            "perspectiva"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué aporta Crónicas al retrato de Manasés sin negar la violencia y la idolatría que Reyes asocia con su gobierno?",
+        "opciones": [
+            "Resistencia a los asirios y muerte durante el sitio",
+            "Destierro definitivo del rey y conversión de su hijo",
+            "Reconstrucción del templo después del regreso persa",
+            "Humillación en el cautiverio y reformas al regresar"
+        ],
+        "correcta": 3,
+        "referencia": "2 Reyes 21:10-16",
+        "complementarias": [
+            "2 Crónicas 33:10-17"
+        ],
+        "justificacion": "Crónicas narra su súplica y retorno a Jerusalén. La reforma no borra el dato de que el pueblo seguía usando lugares altos.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-101",
+        "tema": 1351,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Crónicas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Amón",
+            "comparación"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué diferencia destaca el cronista entre Amón y el padre cuyas imágenes y prácticas religiosas imita?",
+        "opciones": [
+            "Amón no se humilla como llegó a hacerlo Manasés",
+            "Amón entrega el reino a su hijo antes del exilio",
+            "Amón destruye las imágenes que había adorado su padre",
+            "Amón escucha a los profetas que su padre rechazó"
+        ],
+        "correcta": 0,
+        "referencia": "2 Crónicas 33:21-25",
+        "complementarias": [
+            "2 Crónicas 33:12-13"
+        ],
+        "justificacion": "La comparación se centra en la reacción al pecado. Manasés se humilló en su angustia y Amón aumentó su culpa.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-102",
+        "tema": 1352,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Reyes",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Josías",
+            "juicio"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Josías muere en Meguido. ¿Qué parte concreta de la palabra de Hulda permite distinguir su destino del desastre anunciado a Jerusalén?",
+        "opciones": [
+            "Morirá de anciano rodeado de sus hijos",
+            "No verá el mal que vendrá sobre el lugar",
+            "Vencerá al faraón antes de volver a Judá",
+            "Entregará un reino libre de toda amenaza"
+        ],
+        "correcta": 1,
+        "referencia": "2 Reyes 22:15-20",
+        "complementarias": [
+            "2 Reyes 23:26-30"
+        ],
+        "justificacion": "Hulda precisa que sus ojos no verán la calamidad de la ciudad. Reyes también conserva la muerte violenta del monarca.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-103",
+        "tema": 1353,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Crónicas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Josías",
+            "servicio"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Durante la Pascua de Josías, ¿cómo se concreta la orden de servir al pueblo sin que cantores y porteros abandonen sus puestos?",
+        "opciones": [
+            "Sus hermanos levitas preparan también la porción de ellos",
+            "Los jefes de familia los reemplazan junto a cada puerta",
+            "Los sacerdotes ocupan sus puestos al terminar los sacrificios",
+            "El rey los exime de la Pascua mientras sirven en el templo"
+        ],
+        "correcta": 0,
+        "referencia": "2 Crónicas 35:1-6",
+        "complementarias": [
+            "2 Crónicas 35:10-15"
+        ],
+        "justificacion": "La división del trabajo permite que cantores y porteros sigan en su servicio mientras otros levitas hacen los preparativos.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-104",
+        "tema": 1354,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Reyes",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "sucesión",
+            "imperios"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué correspondencia respeta quién cambió el nombre de cada rey de Judá al intervenir en su sucesión?",
+        "opciones": [
+            "Necao a Joacaz y Nabucodonosor a Joaquín",
+            "Necao a Joaquín y Nabucodonosor a Joacaz",
+            "Necao a Matanías y Nabucodonosor a Eliacim",
+            "Necao a Eliacim y Nabucodonosor a Matanías"
+        ],
+        "correcta": 3,
+        "referencia": "2 Reyes 23:31-36",
+        "complementarias": [
+            "2 Reyes 24:15-18"
+        ],
+        "justificacion": "El faraón impone el nombre Joacim a Eliacim. Más tarde el rey babilonio llama Sedequías a Matanías.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-105",
+        "tema": 1355,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Reyes",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "exilio",
+            "reyes"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué diferencia separa la salida de Joaquín de Jerusalén de la de su tío Sedequías al final de sus respectivos reinados?",
+        "opciones": [
+            "Ambos huyen de noche pero solo el segundo logra cruzar el Jordán",
+            "Ambos se entregan pero solo el primero es llevado a Babilonia",
+            "Joaquín escapa solo y Sedequías se presenta con toda su casa",
+            "Joaquín se entrega y Sedequías intenta escapar de noche"
+        ],
+        "correcta": 3,
+        "referencia": "2 Reyes 24:10-17",
+        "complementarias": [
+            "2 Reyes 25:4-7"
+        ],
+        "justificacion": "Joaquín sale al rey invasor con la corte. Sedequías escapa de noche por la puerta entre los muros y es capturado cerca de Jericó.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-106",
+        "tema": 1356,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Reyes",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Gedalías",
+            "advertencia"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué antecedente de Jeremías da a la muerte de Gedalías en Mizpa un carácter trágico que el resumen de Reyes no desarrolla?",
+        "opciones": [
+            "Había rechazado el aviso de Johanán sobre Ismael",
+            "Había prohibido a Johanán que volviera a Judá",
+            "Había pedido que Ismael arrestara a los capitanes",
+            "Había prometido entregar Mizpa al rey de Amón"
+        ],
+        "correcta": 0,
+        "referencia": "2 Reyes 25:22-26",
+        "complementarias": [
+            "Jeremías 40:13-16",
+            "Jeremías 41:1-3"
+        ],
+        "justificacion": "Johanán le advierte e incluso se ofrece a matar a Ismael. Gedalías juzga falsa la acusación antes de recibir a su asesino.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-107",
+        "tema": 1357,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Reyes",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "epílogo",
+            "exilio"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué cambia para Joaquín al final de Reyes y qué permanece de la situación creada al rendirse ante Babilonia?",
+        "opciones": [
+            "Recupera dignidad en la corte pero sigue en el exilio",
+            "Deja la prisión y regresa a Judá como gobernador",
+            "Vuelve al palacio de David sin recuperar su corona",
+            "Recobra su reino pero debe tributo a los babilonios"
+        ],
+        "correcta": 0,
+        "referencia": "2 Reyes 25:27-30",
+        "complementarias": [
+            "2 Reyes 24:12-15"
+        ],
+        "justificacion": "Evil-merodac le da asiento de honor y sustento diario. El libro concluye sin narrar un regreso de Joaquín a Jerusalén.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-108",
+        "tema": 1358,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Crónicas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "linaje",
+            "Judá"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Por qué rama de la familia de Judá llega la genealogía a David según la coincidencia de Rut y Crónicas?",
+        "opciones": [
+            "Por Fares, Hezrón y Ram",
+            "Por Zera, Etán y Hemán",
+            "Por Hezrón, Jerameel y Caleb",
+            "Por Sela, Er y Onán"
+        ],
+        "correcta": 0,
+        "referencia": "1 Crónicas 2:3-6",
+        "complementarias": [
+            "1 Crónicas 2:9-15",
+            "Rut 4:18-22"
+        ],
+        "justificacion": "Crónicas distingue varias ramas de Judá. La lista final de Rut permite seguir desde Fares la línea de Ram hasta Isaí y David.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-109",
+        "tema": 1359,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Crónicas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Saúl",
+            "consulta"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Samuel dice que Saúl consultó y no obtuvo respuesta. ¿Qué acción destaca Crónicas al evaluar que el rey no buscó al Señor?",
+        "opciones": [
+            "Ordenó a sus hijos que reemplazaran al sacerdote",
+            "Pidió a los filisteos que interpretaran sueños",
+            "Dejó de combatir para esperar al profeta",
+            "Recurrió a una médium para consultar"
+        ],
+        "correcta": 3,
+        "referencia": "1 Crónicas 10:13-14",
+        "complementarias": [
+            "1 Samuel 28:5-8"
+        ],
+        "justificacion": "Samuel cuenta la consulta fallida y la visita de noche. El cronista evalúa su infidelidad destacando a quién acudió después.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-110",
+        "tema": 1360,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Crónicas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Joab",
+            "Jerusalén"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué vínculo entre el mando de Joab y la toma de Jerusalén hace explícito Crónicas al desarrollar el relato de Samuel?",
+        "opciones": [
+            "Recibió la jefatura por excavar el canal de agua",
+            "Reemplazó a Abner al fracasar el primer asalto",
+            "Negoció la rendición a cambio del mando militar",
+            "Fue el primero en subir tras la oferta de David"
+        ],
+        "correcta": 3,
+        "referencia": "1 Crónicas 11:4-9",
+        "complementarias": [
+            "2 Samuel 5:6-9"
+        ],
+        "justificacion": "Crónicas registra la promesa de hacer jefe al primero que atacara a los jebuseos y atribuye la iniciativa a Joab.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-111",
+        "tema": 1361,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Crónicas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "discernimiento",
+            "tribus"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Al presentar a quienes apoyan a David en Hebrón, ¿qué distingue a los jefes de Isacar de los combatientes de Zabulón?",
+        "opciones": [
+            "Custodian los utensilios del santuario durante la marcha",
+            "Disciernen los tiempos y lo que Israel debe hacer",
+            "Poseen armas variadas y saben mantener la formación",
+            "Separan a los cantores de los porteros del campamento"
+        ],
+        "correcta": 1,
+        "referencia": "1 Crónicas 12:23",
+        "complementarias": [
+            "1 Crónicas 12:32-33",
+            "1 Crónicas 12:38"
+        ],
+        "justificacion": "El cronista atribuye juicio práctico a los de Isacar. A los de Zabulón los caracteriza por su equipo y firmeza militar.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-112",
+        "tema": 1362,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Crónicas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "arca",
+            "responsabilidad"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Tras la muerte de Uza, ¿qué cambia en la explicación y en la práctica de David cuando vuelve a trasladar el arca?",
+        "opciones": [
+            "Culpa a los bueyes y refuerza el carro que lleva el arca",
+            "Señala la culpa de Uza y confía el arca a sus hermanos",
+            "Considera peligroso el camino y traslada el arca de noche",
+            "Reconoce una falta colectiva y encarga el transporte a levitas"
+        ],
+        "correcta": 3,
+        "referencia": "1 Crónicas 13:7-12",
+        "complementarias": [
+            "1 Crónicas 15:11-15"
+        ],
+        "justificacion": "David habla de no haber consultado según la norma. Los levitas se consagran y llevan el arca sobre los hombros.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-113",
+        "tema": 1363,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Crónicas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "liturgia",
+            "memoria"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué función recibe Asaf cuando David instala el arca y se entona el llamado a recordar las maravillas que también inicia el Salmo 105?",
+        "opciones": [
+            "Dirigir con sus hermanos la acción de gracias",
+            "Transportar a escondidas el arca hasta Gabaón",
+            "Dictar al rey las condiciones del pacto patriarcal",
+            "Entregar a los levitas la genealogía de Abraham"
+        ],
+        "correcta": 0,
+        "referencia": "1 Crónicas 16:7-15",
+        "complementarias": [
+            "Salmos 105:1-8"
+        ],
+        "justificacion": "David confía la celebración a Asaf y sus hermanos. El salmo también invita a contar y recordar las obras de Dios.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-114",
+        "tema": 1364,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Crónicas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "templo",
+            "dinastía"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "En las palabras de David a Salomón, ¿qué explicación personal se añade al anuncio de Natán de que un descendiente edificará la casa?",
+        "opciones": [
+            "David perdió los planos y el hijo recibirá otros",
+            "David derramó sangre y el hijo tendrá descanso",
+            "David carecía de recursos y el hijo cobrará tributo",
+            "David fue desterrado y el hijo nacerá en el exilio"
+        ],
+        "correcta": 1,
+        "referencia": "1 Crónicas 17:3-14",
+        "complementarias": [
+            "1 Crónicas 22:7-10"
+        ],
+        "justificacion": "David contrasta sus muchas guerras con la paz del reinado de Salomón y vincula esa diferencia con la obra del templo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-115",
+        "tema": 1365,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Crónicas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "censo",
+            "comparación"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué cambia y qué se conserva en los comienzos de los relatos del censo de David en Samuel y Crónicas?",
+        "opciones": [
+            "Cambia el rey que ordena y permanece el mismo profeta",
+            "Cambia el jefe que cuenta y permanece el motivo declarado",
+            "Cambia quién incita y permanece la objeción de Joab",
+            "Cambia el pueblo contado y permanece la orden de Joab"
+        ],
+        "correcta": 2,
+        "referencia": "1 Crónicas 21:1-4",
+        "complementarias": [
+            "2 Samuel 24:1-4"
+        ],
+        "justificacion": "Samuel abre con la ira del Señor y Crónicas nombra a Satanás. En ambos, David impone su decisión pese a la protesta de Joab.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-116",
+        "tema": 1366,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Crónicas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "David",
+            "responsabilidad"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué cambio de énfasis se percibe entre la respuesta de David a Gad al elegir el juicio y su ruego al ver al ángel sobre Jerusalén?",
+        "opciones": [
+            "Primero pide caer en manos humanas y luego defiende al ejército",
+            "Primero acusa a Joab y después exige el castigo de los ancianos",
+            "Primero apela a la misericordia y después pide cargar él con la culpa",
+            "Primero acepta el hambre y después exige librar a su propia casa"
+        ],
+        "correcta": 2,
+        "referencia": "1 Crónicas 21:7-13",
+        "complementarias": [
+            "1 Crónicas 21:16-17"
+        ],
+        "justificacion": "David confía en la compasión de Dios. Ante el ángel señala su responsabilidad y pregunta qué han hecho las ovejas.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-117",
+        "tema": 1367,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Crónicas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "sacerdocio",
+            "linajes"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué hecho familiar explica que David organice los turnos con Sadoc y Ahimelec en torno a dos ramas si Aarón tuvo cuatro hijos?",
+        "opciones": [
+            "Sadoc y Ahimelec eran los únicos hijos varones que tuvo Aarón",
+            "Nadab y Abiú murieron sin hijos y quedaron Eleazar e Itamar",
+            "Nadab y Abiú heredaron juntos el mando y excluyeron a Itamar",
+            "Eleazar e Itamar renunciaron al servicio en favor de sus hermanos"
+        ],
+        "correcta": 1,
+        "referencia": "1 Crónicas 24:1-6",
+        "complementarias": [
+            "Levítico 10:1-2"
+        ],
+        "justificacion": "Levítico narra la muerte de dos hijos. Crónicas precisa que no dejaron descendencia y distingue las familias de los otros dos.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-118",
+        "tema": 1368,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Crónicas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "encargo",
+            "Salomón"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué combinación de responsabilidades deja David a Salomón al confiarle los planos del templo ante los dirigentes?",
+        "opciones": [
+            "Conservar los planos en secreto y esperar una nueva señal",
+            "Delegar el culto a los príncipes y elegir otro lugar",
+            "Iniciar la construcción y dejar el culto a su sucesor",
+            "Buscar a Dios de corazón y llevar la obra a término"
+        ],
+        "correcta": 3,
+        "referencia": "1 Crónicas 28:9-12",
+        "complementarias": [
+            "1 Crónicas 28:19-21"
+        ],
+        "justificacion": "David une el conocimiento de Dios y la disposición interior con el valor de ejecutar el proyecto junto a los servidores.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-119",
+        "tema": 1369,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "1 Crónicas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "ofrendas",
+            "oración"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Cómo puede David celebrar la generosidad voluntaria del pueblo y a la vez preguntar quiénes son ellos para poder dar tanto?",
+        "opciones": [
+            "Entregan libremente bienes recibidos antes de Dios",
+            "Cumplen una cuota impuesta por los jefes de cada tribu",
+            "Ofrecen al templo el tributo que pertenecía a otros reyes",
+            "Reponen con intereses lo tomado del santuario anterior"
+        ],
+        "correcta": 0,
+        "referencia": "1 Crónicas 29:9-17",
+        "complementarias": [],
+        "justificacion": "La oración reconoce que todo procede de Dios y también que él examina la rectitud con que las personas ofrecen.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-120",
+        "tema": 1370,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Crónicas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Gabaón",
+            "Jerusalén"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué distribución hecha bajo David explica que Salomón sacrifique en Gabaón aunque el arca esté en Jerusalén?",
+        "opciones": [
+            "Sadoc guarda el arca y Asaf lleva el altar a Jerusalén",
+            "Asaf custodia en Gabaón el arca y la tienda con Sadoc",
+            "Sadoc sustituye el altar de Gabaón por otro junto al arca",
+            "Asaf sirve ante el arca y Sadoc ante la tienda de Gabaón"
+        ],
+        "correcta": 3,
+        "referencia": "2 Crónicas 1:3-6",
+        "complementarias": [
+            "1 Crónicas 16:37-40"
+        ],
+        "justificacion": "La tienda y el altar de bronce siguen en Gabaón. Crónicas ya había distinguido ese servicio del que se hacía ante el arca.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-121",
+        "tema": 1371,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Crónicas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Roboam",
+            "humillación"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Cómo se explica que Roboam evite la destrucción total en tiempos de Sisac y aun así reciba una evaluación negativa?",
+        "opciones": [
+            "Escucha al profeta pero impide que los jefes se arrepientan",
+            "Se humilla en la crisis pero no dispone el corazón a buscar a Dios",
+            "Recupera los tesoros pero se niega a reconocer la invasión",
+            "Fortifica sus ciudades pero deja sin defensa a los sacerdotes"
+        ],
+        "correcta": 1,
+        "referencia": "2 Crónicas 12:1-8",
+        "complementarias": [
+            "2 Crónicas 12:12-14"
+        ],
+        "justificacion": "La humillación cambia el alcance inmediato del castigo. El balance del reinado considera la orientación de su corazón.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-122",
+        "tema": 1372,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Crónicas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Josafat",
+            "administración"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué relación hay entre la misión docente promovida por Josafat y su posterior encargo a los jueces de Judá?",
+        "opciones": [
+            "Enseñar el tributo y recaudarlo sin retrasos",
+            "Censar a los levitas y limitar su servicio a la corte",
+            "Formar soldados y juzgar solo disputas militares",
+            "Difundir la Ley y aplicarla sin parcialidad"
+        ],
+        "correcta": 3,
+        "referencia": "2 Crónicas 17:7-10",
+        "complementarias": [
+            "2 Crónicas 19:4-10"
+        ],
+        "justificacion": "Primero envía maestros con el libro de la Ley. Después recuerda a los jueces que responden ante Dios y deben rechazar sobornos.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-123",
+        "tema": 1373,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Crónicas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "alianza",
+            "Josafat"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Por qué el rescate de Josafat cuando clama en la batalla no implica que el cronista apruebe su alianza con Acab?",
+        "opciones": [
+            "Hanani exige que devuelva los caballos de Ramot",
+            "Jehú lo reprende por ayudar al impío al volver a casa",
+            "El sacerdote le impide entrar de nuevo en Jerusalén",
+            "Micaías lo destituye por abandonar a Acab en combate"
+        ],
+        "correcta": 1,
+        "referencia": "2 Crónicas 18:28-32",
+        "complementarias": [
+            "2 Crónicas 19:1-3"
+        ],
+        "justificacion": "El Señor lo auxilia durante el peligro. Después el vidente Jehú censura la alianza, aunque reconoce también su búsqueda de Dios.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-124",
+        "tema": 1374,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Crónicas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "oración",
+            "Jahaziel"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Cómo se distribuyen las voces en la crisis de Judá antes de que los cantores marchen al frente del ejército?",
+        "opciones": [
+            "Jahaziel confiesa la derrota y Josafat pide otra señal",
+            "Jahaziel pide ayuda a Siria y Josafat rechaza la propuesta",
+            "Josafat confiesa impotencia y Jahaziel anuncia quién combatirá",
+            "Josafat anuncia la retirada y Jahaziel convoca a los jinetes"
+        ],
+        "correcta": 2,
+        "referencia": "2 Crónicas 20:12-19",
+        "complementarias": [
+            "2 Crónicas 20:20-23"
+        ],
+        "justificacion": "El rey concluye su oración mirando a Dios. Sobre Jahaziel viene el Espíritu y este comunica que la batalla pertenece a Dios.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-125",
+        "tema": 1375,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Crónicas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Amasías",
+            "mercenarios"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué costo de obedecer al hombre de Dios se hace visible después de que Amasías se preocupa por la plata pagada a Israel?",
+        "opciones": [
+            "Los edomitas ocupan Jerusalén durante la retirada",
+            "El profeta cobra otra vez la suma entregada al ejército",
+            "Las tribus del norte exigen duplicar la cantidad pactada",
+            "Los soldados despedidos saquean ciudades de Judá"
+        ],
+        "correcta": 3,
+        "referencia": "2 Crónicas 25:5-10",
+        "complementarias": [
+            "2 Crónicas 25:13"
+        ],
+        "justificacion": "El rey pregunta por los cien talentos. El relato muestra además el enojo y las incursiones de las tropas que hizo volver.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-126",
+        "tema": 1376,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Crónicas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Uzías",
+            "Jotam"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué precisión sobre Jotam cobra sentido al leer que hizo lo recto como su padre Uzías, pero no entró en el templo?",
+        "opciones": [
+            "Trasladó el altar del incienso al patio del palacio real",
+            "Dejó a su padre el oficio de quemar incienso por el pueblo",
+            "Negó a los sacerdotes el derecho de corregir a un monarca",
+            "Evitó invadir la función sacerdotal que su padre se arrogó"
+        ],
+        "correcta": 3,
+        "referencia": "2 Crónicas 26:15-21",
+        "complementarias": [
+            "2 Crónicas 27:1-2"
+        ],
+        "justificacion": "Uzías quiso quemar incienso pese a la oposición sacerdotal. La salvedad sobre Jotam se entiende a la luz de ese episodio.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-127",
+        "tema": 1377,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Crónicas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "profecía",
+            "solidaridad"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Cómo responden los jefes de Efraín al argumento de Obed de que la victoria sobre Judá no los libra de culpa ante Dios?",
+        "opciones": [
+            "Impiden la esclavización y atienden a los cautivos",
+            "Trasladan a los cautivos a Samaria para repartirlos",
+            "Permiten retener a los adultos y liberan a los niños",
+            "Exigen a Judá una ofrenda antes de devolver el botín"
+        ],
+        "correcta": 0,
+        "referencia": "2 Crónicas 28:8-15",
+        "complementarias": [],
+        "justificacion": "El profeta denuncia la crueldad entre hermanos. Los jefes impiden la esclavitud y los cautivos reciben ropa, comida y ayuda.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-128",
+        "tema": 1378,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Crónicas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Ezequías",
+            "Pascua"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué une las cartas de Ezequías a las tribus del norte y su oración por quienes comen la Pascua sin la purificación requerida?",
+        "opciones": [
+            "Convoca solo a los sacerdotes y pide que sustituyan al pueblo",
+            "Suprime la fiesta en Jerusalén para celebrarla en cada tribu",
+            "Busca reunir a quienes vuelven a Dios e intercede por ellos",
+            "Exige pureza antes del viaje y expulsa a los que no la logran"
+        ],
+        "correcta": 2,
+        "referencia": "2 Crónicas 30:1-12",
+        "complementarias": [
+            "2 Crónicas 30:18-20"
+        ],
+        "justificacion": "La invitación abarca al remanente de Israel. El rey ruega por los que disponen el corazón para buscar a Dios pese a su impureza.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-129",
+        "tema": 1379,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "2 Crónicas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Josías",
+            "lectura"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué cambio de papel asume Josías entre el informe del escriba Safán y la renovación del pacto delante de los habitantes de Jerusalén?",
+        "opciones": [
+            "De mensajero enviado a Hulda a testigo del juramento de Safán",
+            "De lector ante los ancianos a sacerdote que acepta su ofrenda",
+            "De descubridor del rollo a escriba que hace una segunda copia",
+            "De oyente que rasga sus vestidos a lector que asume un compromiso"
+        ],
+        "correcta": 3,
+        "referencia": "2 Crónicas 34:14-21",
+        "complementarias": [
+            "2 Crónicas 34:29-33"
+        ],
+        "justificacion": "Safán lee al rey y este pide consultar a Dios. Luego Josías reúne al pueblo, lee el libro y se compromete a seguir al Señor.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-130",
+        "tema": 1380,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Esdras",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Ciro",
+            "iniciativa"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué paralelismo de iniciativa divina vincula al monarca persa con los jefes de familia, sacerdotes y levitas al abrirse Esdras?",
+        "opciones": [
+            "Dios manda al rey a viajar y a los levitas a ocupar su corte",
+            "Dios mueve al rey a proclamar y a los repatriados a subir",
+            "Dios ordena a ambos grupos permanecer junto al tesoro persa",
+            "Dios inspira a los jefes a redactar la ley que Ciro debe copiar"
+        ],
+        "correcta": 1,
+        "referencia": "Esdras 1:1-6",
+        "complementarias": [],
+        "justificacion": "El relato atribuye a Dios tanto el despertar del espíritu de Ciro como el de quienes se levantan para reconstruir la casa.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-131",
+        "tema": 1381,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Esdras",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Sesbasar",
+            "testimonio"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué misión de Sesbasar relaciona el inventario del primer capítulo con la versión que los ancianos dan a los funcionarios persas?",
+        "opciones": [
+            "Recibe las cartas y detiene las obras de la ciudad",
+            "Redacta el edicto y lo archiva en la fortaleza",
+            "Funde los objetos y emplea la plata en salarios",
+            "Recibe los utensilios y los lleva a Jerusalén"
+        ],
+        "correcta": 3,
+        "referencia": "Esdras 1:7-11",
+        "complementarias": [
+            "Esdras 5:13-16"
+        ],
+        "justificacion": "El inventario lo presenta recibiendo los objetos. Los ancianos añaden su cargo de gobernador y su papel en los cimientos.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-132",
+        "tema": 1382,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Hageo",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "prioridades",
+            "profeta"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué revela la respuesta de Zorobabel y Josué al argumento de Hageo sobre las casas habitadas y la casa de Dios en ruinas?",
+        "opciones": [
+            "Envían al profeta a recaudar el tributo para sus residencias",
+            "Demoran las obras hasta conseguir un nuevo gobernador persa",
+            "Reordenan sus prioridades al escuchar y encabezar el trabajo",
+            "Esperan que mejore la cosecha para decidir si deben construir"
+        ],
+        "correcta": 2,
+        "referencia": "Hageo 1:2-9",
+        "complementarias": [
+            "Hageo 1:12-15"
+        ],
+        "justificacion": "Hageo discute la excusa de que aún no es tiempo. Gobernador, sacerdote y pueblo escuchan y se ponen a trabajar.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-133",
+        "tema": 1383,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Esdras",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "comunidad",
+            "pertenencia"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué matiz aporta la Pascua de Esdras 6 a la negativa de los dirigentes a que sus adversarios colaboren en la obra del templo?",
+        "opciones": [
+            "La fiesta excluye también a los sacerdotes nacidos fuera de Jerusalén",
+            "Participan quienes dejan la impureza para buscar a Dios",
+            "Se prohíbe la entrada a quienes nacieron lejos de Judá",
+            "Los adversarios reciben la dirección de la fiesta por mandato del rey"
+        ],
+        "correcta": 1,
+        "referencia": "Esdras 4:1-5",
+        "complementarias": [
+            "Esdras 6:19-22"
+        ],
+        "justificacion": "Los dirigentes rechazan la oferta de construir. La Pascua incluye a quienes dejan la impureza para buscar al Señor.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-134",
+        "tema": 1384,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Esdras",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "archivo",
+            "memoria"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué distingue el papel de Darío del de Ciro al comparar la búsqueda en los archivos con la fecha de conclusión del segundo templo?",
+        "opciones": [
+            "Ciro y Darío participan juntos en la ceremonia final de dedicación",
+            "Darío emite el permiso original y Ciro verifica la fecha de cierre",
+            "Darío busca el antecedente de Ciro y la obra termina en su reinado",
+            "Ciro recupera el expediente de Darío y lo entrega a los constructores"
+        ],
+        "correcta": 2,
+        "referencia": "Esdras 6:1-5",
+        "complementarias": [
+            "Esdras 6:13-15"
+        ],
+        "justificacion": "El documento hallado en Acmeta recoge la orden de Ciro. La obra se completa en el año sexto de Darío.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-135",
+        "tema": 1385,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Esdras",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Esdras",
+            "enseñanza"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué parte del mandato de Artajerjes da proyección pública al propósito personal de Esdras de estudiar, practicar y enseñar la Ley?",
+        "opciones": [
+            "Registrar familias y repartir las tierras de Judá",
+            "Reclutar guardianes y organizar el viaje de regreso",
+            "Nombrar jueces e instruir a quienes la desconocen",
+            "Dirigir cantores y fijar los turnos del templo"
+        ],
+        "correcta": 2,
+        "referencia": "Esdras 7:6-10",
+        "complementarias": [
+            "Esdras 7:25-26"
+        ],
+        "justificacion": "La carta reconoce la sabiduría de Esdras y le encomienda formar a quienes no conocen la ley además de establecer jueces.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-136",
+        "tema": 1386,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Esdras",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "viaje",
+            "levitas"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué problema detecta Esdras junto al río Ahava antes de confiar el tesoro a un grupo que incluye a Serebías y Hasabías?",
+        "opciones": [
+            "Faltan utensilios en el inventario del tesoro",
+            "Faltan cartas del rey para pasar el río",
+            "Faltan jefes sacerdotales en Jerusalén",
+            "Faltan levitas entre los viajeros reunidos"
+        ],
+        "correcta": 3,
+        "referencia": "Esdras 8:15-20",
+        "complementarias": [
+            "Esdras 8:24-30"
+        ],
+        "justificacion": "Esdras encuentra sacerdotes pero ningún levita en la revisión inicial. La gestión en Casifia incorpora a los dos colaboradores.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-137",
+        "tema": 1387,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Esdras",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "confesión",
+            "comunidad"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Cómo distingue el relato la participación de Esdras en la culpa colectiva de la iniciativa que asume Secanías?",
+        "opciones": [
+            "Secanías impone el castigo y Esdras apela al gobernador",
+            "Esdras identifica a cada infractor y Secanías niega la culpa",
+            "Secanías dirige la oración y Esdras denuncia al rey persa",
+            "Esdras confiesa en plural y Secanías propone un pacto"
+        ],
+        "correcta": 3,
+        "referencia": "Esdras 9:1-7",
+        "complementarias": [
+            "Esdras 10:1-4"
+        ],
+        "justificacion": "Esdras habla de nuestras culpas tras recibir el informe. Secanías reconoce la infidelidad y propone actuar bajo su dirección.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-138",
+        "tema": 1388,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Nehemías",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "oración",
+            "corte"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué petición al final de la oración de Nehemías se concreta cuando Artajerjes le pregunta qué desea pese al miedo del copero?",
+        "opciones": [
+            "Hallar compasión ante el hombre a quien sirve",
+            "Recibir de Hanani noticias sobre los deportados",
+            "Ser reconocido como sacerdote en el templo",
+            "Ver terminar el asedio de Jerusalén esa noche"
+        ],
+        "correcta": 0,
+        "referencia": "Nehemías 1:5-11",
+        "complementarias": [
+            "Nehemías 2:1-5"
+        ],
+        "justificacion": "La mención final de su oficio identifica al hombre ante quien necesita favor. Nehemías vuelve a orar antes de pedir permiso.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-139",
+        "tema": 1389,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Nehemías",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "liderazgo",
+            "discreción"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué distingue la inspección nocturna de Nehemías de la presentación que después hace a los dirigentes de Jerusalén?",
+        "opciones": [
+            "Primero delega el examen a los nobles y luego refuta su diagnóstico",
+            "Primero moviliza a los gremios y luego anuncia el motivo del viaje",
+            "Primero exhibe las cartas del rey y luego solicita una inspección",
+            "Primero verifica los daños en reserva y luego propone una obra común"
+        ],
+        "correcta": 3,
+        "referencia": "Nehemías 2:11-18",
+        "complementarias": [],
+        "justificacion": "Ni los oficiales conocían aún su plan. Tras examinar los muros, habla de la aflicción común y del apoyo recibido.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-140",
+        "tema": 1390,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Nehemías",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Tecoa",
+            "trabajo"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué contraste resulta de leer juntas las dos menciones de los tecoítas en la distribución de las obras del muro?",
+        "opciones": [
+            "Sus familias reparan viviendas pero todos rehúsan trabajar en el muro",
+            "Sus nobles se abstienen pero los tecoítas reparan otro tramo",
+            "Sus sacerdotes pagan obreros pero su gobernador retiene los fondos",
+            "Sus nobles abren dos puertas mientras el pueblo abandona el muro"
+        ],
+        "correcta": 1,
+        "referencia": "Nehemías 3:5",
+        "complementarias": [
+            "Nehemías 3:27"
+        ],
+        "justificacion": "El reparo al comportamiento de los notables no se extiende al resto de Tecoa, al que se atribuye una segunda sección.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-141",
+        "tema": 1391,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Nehemías",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "gobierno",
+            "ejemplo"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué criterio une la crítica de Nehemías a los gobernadores anteriores con su decisión de sostener a numerosos comensales en su mesa?",
+        "opciones": [
+            "Evitar que su cargo agrave la carga del pueblo",
+            "Guardar las provisiones para los futuros gobernadores",
+            "Impedir el comercio de alimentos con extranjeros",
+            "Reservar los recursos públicos para adquirir más tierras"
+        ],
+        "correcta": 0,
+        "referencia": "Nehemías 5:14-19",
+        "complementarias": [],
+        "justificacion": "Por temor de Dios evita las exacciones de otros gobernantes. Atiende su mesa sin exigir la asignación por el peso del servicio.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-142",
+        "tema": 1392,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Nehemías",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Sanbalat",
+            "estrategia"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué alteración introduce Sanbalat en la quinta invitación a Nehemías frente a las cuatro anteriores y qué sigue pidiendo?",
+        "opciones": [
+            "Entrega una orden firmada por el rey y exige entrar en el templo",
+            "Envía un sacerdote con dinero y pide aplazar la lectura de la Ley",
+            "Adjunta rumores de rebelión y mantiene la petición de reunirse",
+            "Ofrece ayudar con las puertas y mantiene su exigencia de tributo"
+        ],
+        "correcta": 2,
+        "referencia": "Nehemías 6:1-9",
+        "complementarias": [],
+        "justificacion": "La carta abierta añade una acusación de aspiraciones reales. El llamado a deliberar juntos retoma las invitaciones previas.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-143",
+        "tema": 1393,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Nehemías",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Semaías",
+            "discernimiento"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué diferencia hay entre la razón que da Semaías para cerrar las puertas del templo y la que Nehemías atribuye a su conducta?",
+        "opciones": [
+            "Alega peligro de muerte pero actuaba a sueldo de sus rivales",
+            "Alega impureza ritual pero quería proteger los diezmos",
+            "Alega falta de guardias pero buscaba entrar en el sacerdocio",
+            "Alega una orden persa pero quería coronar al gobernador"
+        ],
+        "correcta": 0,
+        "referencia": "Nehemías 6:10-14",
+        "complementarias": [],
+        "justificacion": "Semaías dice que vendrán a matar a Nehemías. El gobernador discierne que Tobías y Sanbalat habían pagado por ese mensaje.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-144",
+        "tema": 1394,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Nehemías",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Tobías",
+            "alianzas"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué ayuda a explicar que Tobías conserve influencia en Jerusalén pese a su oposición a Nehemías durante la obra?",
+        "opciones": [
+            "Un decreto que le otorga el sumo sacerdocio en Judá",
+            "Una victoria militar y la posesión de la puerta del valle",
+            "Un cargo como portero y la jefatura de los cantores",
+            "Vínculos familiares con nobles y cercanía a Eliasib"
+        ],
+        "correcta": 3,
+        "referencia": "Nehemías 6:17-19",
+        "complementarias": [
+            "Nehemías 13:4-9"
+        ],
+        "justificacion": "Los matrimonios conectan a Tobías con familias locales. Más tarde Eliasib le prepara una cámara en los patios del templo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-145",
+        "tema": 1395,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Nehemías",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "comprensión",
+            "fiesta"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Cómo se complementan las intervenciones de los levitas antes y después de que el pueblo llore al oír la Ley?",
+        "opciones": [
+            "Abrevian la lectura y convocan un ayuno de siete días",
+            "Aclaran la lectura y orientan a la alegría solidaria",
+            "Leen el pacto y prohíben comer hasta terminar la confesión",
+            "Interpretan los nombres y ordenan separar a los extranjeros"
+        ],
+        "correcta": 1,
+        "referencia": "Nehemías 8:7-12",
+        "complementarias": [],
+        "justificacion": "Los levitas ayudan a comprender y luego calman al pueblo por ser día santo. La celebración incluye enviar porciones a otros.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-146",
+        "tema": 1396,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Nehemías",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "administración",
+            "pacto"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué ruptura del compromiso sobre la casa de Dios corrige Nehemías cuando reúne a los levitas que habían vuelto a sus campos?",
+        "opciones": [
+            "Se habían negado a recibir el grano de las ciudades",
+            "Habían cobrado el diezmo dos veces en las aldeas",
+            "Habían comprado tierras con el tesoro del templo",
+            "Se había interrumpido la entrega de sus porciones"
+        ],
+        "correcta": 3,
+        "referencia": "Nehemías 13:10-14",
+        "complementarias": [
+            "Nehemías 10:37-39"
+        ],
+        "justificacion": "El pacto preveía provisiones en las cámaras. Nehemías restablece los aportes y nombra responsables para distribuirlos.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-147",
+        "tema": 1397,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Ester",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "memoria",
+            "providencia"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué diferencia entre registrar y premiar una acción hace decisiva para Mardoqueo la noche de insomnio del rey?",
+        "opciones": [
+            "Se escribió su denuncia pero seguía sin recibir honor",
+            "Los guardias lo premiaron antes de investigar la denuncia",
+            "Cobró su recompensa pero se omitió su nombre del libro",
+            "Ester ocultó su informe hasta que el rey pidió leerlo"
+        ],
+        "correcta": 0,
+        "referencia": "Ester 2:21-23",
+        "complementarias": [
+            "Ester 6:1-3"
+        ],
+        "justificacion": "El aviso que salvó al rey quedó en las crónicas. Solo al releerlas se descubre que el servicio de Mardoqueo no fue reconocido.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-148",
+        "tema": 1398,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Ester",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Ester",
+            "identidad"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué inversión en la relación entre Ester y Mardoqueo se aprecia desde su ingreso al palacio hasta la amenaza contra su pueblo?",
+        "opciones": [
+            "Ella proclama su origen y luego le exige ocultarlo a los funcionarios",
+            "Él le prohíbe hablar con el rey y ella ordena destituir al consejero",
+            "Ella guarda silencio a su orden y luego le encarga reunir a los judíos",
+            "Él pide un ayuno al comienzo y ella lo reemplaza por un banquete"
+        ],
+        "correcta": 2,
+        "referencia": "Ester 2:10",
+        "complementarias": [
+            "Ester 2:20",
+            "Ester 4:12-16"
+        ],
+        "justificacion": "Al principio Ester sigue la indicación de callar su origen. En la crisis asume el riesgo y organiza el ayuno por medio de él.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-149",
+        "tema": 1399,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Ester",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "retórica",
+            "Ester"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Cómo responde la petición de Ester a la forma en que Amán había presentado al rey su proyecto contra un pueblo disperso?",
+        "opciones": [
+            "Desvía el conflicto hacia una disputa entre dos guardias",
+            "Acepta la acusación y solicita una excepción privada",
+            "Oculta su origen y pide revisar los tributos provinciales",
+            "Vincula la vida de ese pueblo con la suya propia"
+        ],
+        "correcta": 3,
+        "referencia": "Ester 3:5-9",
+        "complementarias": [
+            "Ester 7:3-6"
+        ],
+        "justificacion": "Amán describe un colectivo sin nombrarlo. Ester pide su vida y la de su pueblo antes de identificar al adversario.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-019-150",
+        "tema": 1400,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Ester",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "decretos",
+            "autoridad"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Cómo usa Mardoqueo la autoridad que antes tenía Amán ante la imposibilidad de revocar un escrito sellado con el anillo real?",
+        "opciones": [
+            "Ordena borrar del registro todas las copias del primero",
+            "Cambia la fecha del edicto original sin emitir otro escrito",
+            "Pide que los gobernadores suspendan la ley por acuerdo local",
+            "Redacta otro decreto que autoriza la defensa de los judíos"
+        ],
+        "correcta": 3,
+        "referencia": "Ester 3:10-12",
+        "complementarias": [
+            "Ester 8:7-12"
+        ],
+        "justificacion": "El rey permite escribir y sellar de nuevo en su nombre. El nuevo decreto permite a los amenazados reunirse y defenderse.",
+        "revision": "pendiente",
+        "active": false
+    }
+]

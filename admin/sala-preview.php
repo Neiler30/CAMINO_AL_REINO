@@ -21,7 +21,7 @@ try{
     foreach(['activar_poderes','bonus_velocidad','sistema_vidas'] as $key)$raw[$key]=isset($_POST[$key]);
     if(!empty($_POST['question_id'])){
         $chosen=rs_rows($doc)[$_POST['question_id']]??null;
-        rs_require($chosen&&!empty($chosen['active']),'La pregunta cambió o está en pausa. Actualiza el banco.');
+        rs_require($chosen!==null,'La pregunta cambió. Actualiza el banco.');
         $raw['num_rondas']=$raw['num_preguntas']=1;
         $raw['tematica']=$chosen['testamento'];
         $raw['tipo_preguntas']=$chosen['tipo'];
@@ -73,6 +73,6 @@ body.rs-preview{--top:0px;--bottom:0px;margin:0;background:#123959}
 </div>
 <script type="application/json" id="rs-simulation"><?=json_encode($demo,JSON_HEX_TAG|JSON_HEX_AMP|JSON_THROW_ON_ERROR)?></script>
 <script src="js/room-stage.js?v=2"></script>
-<script src="js/room-presentation.js?v=10"></script>
+<script src="js/room-presentation.js?v=11"></script>
 <script src="admin/js/sala-preview.js?v=2"></script>
 </body></html>

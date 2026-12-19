@@ -4,21 +4,21 @@ const base=document.currentScript.dataset.base||'',art=base+'imgs/mobile/vault/'
 const tiers=['common','uncommon','rare','epic','legendary'],colors=['#adeb4b','#59ccff','#ffbd29','#e885ff','#56fff6'];
 let ctx;
 function unlock(){
- try{ctx??=new (window.AudioContext||window.webkitAudioContext)();ctx.resume().catch(()=>{})}catch{}
+ try{ctx??=window.audio?.context()||new (window.AudioContext||window.webkitAudioContext)();ctx.resume().catch(()=>{})}catch{}
 }
 document.addEventListener('pointerdown',unlock,{once:true});
 function sound(event,files={},tone=0){
  window.dispatchEvent(new CustomEvent('realm:audio',{detail:{name:'treasure.'+event}}));
  if(localStorage.getItem('soundEnabled')==='false'||document.hidden)return;
- const vol=Math.min(1,Math.max(0,Number(localStorage.getItem('soundVolume')??0.65)));
+ const vol=window.audio?1:Math.min(1,Math.max(0,Number(localStorage.getItem('soundVolume')??0.65)));
  if(files[event]){
-  const a=new Audio(base+files[event]);a.volume=vol;a.play().catch(()=>{});return;
+  const a=new Audio(base+files[event]);if(window.audio)window.audio.mixMedia(a,'sound');else a.volume=vol;a.play().catch(()=>{});return;
  }
  if(!ctx||!vol||ctx.state!=='running')return;
  const notes=({hallEnter:[390,523],smithEnter:[196,294],hallAir:[],smithAir:[],pedestal:[698],materialize:[523,784],chest:[392],key:[587],insert:[188],turn:[240,280],unlock:[330,660],shake:[118],forge:[220,440],gather:[330,494],form:[554],obtain:[440,659,880],fly:[988],reveal:[659,988],benefit:[330,494,659,830],character:[440,554,659,880],update:[880]})[event]||[262,330,392,523,659,784,1047].slice(0,3+tone);
  notes.forEach((f,i)=>{
   const o=ctx.createOscillator(),g=ctx.createGain(),t=ctx.currentTime+i*.083;
-  o.frequency.value=f;o.type=f<300?'triangle':'sine';g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.11*vol,t+.012);g.gain.exponentialRampToValueAtTime(.0001,t+(f<300?.12:.44));o.connect(g).connect(ctx.destination);o.start(t);o.stop(t+.48);
+  o.frequency.value=f;o.type=f<300?'triangle':'sine';g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.11*vol,t+.012);g.gain.exponentialRampToValueAtTime(.0001,t+(f<300?.12:.44));o.connect(g).connect(window.audio?.output("sound")||ctx.destination);o.start(t);o.stop(t+.48);
  });
 }
 
@@ -88,7 +88,12 @@ function play(host,receipt,files,rewards=[],target=null,speed=1,opts={}){
  const promise=new Promise(resolve=>finish=resolve),steps=[];
  function step(t,cls,event,fn){steps.push([t,()=>{
   if(cls)scene.classList.add(cls);opts.onStep?.(cls||event);
-  if(event)sound(event,files,m);fn?.();
+  if(forge && cls==='shine')window.audio?.stopSound('forge',.45);
+  if(event && (files?.[event] || !window.audio))sound(event,files,m);
+  else if(forge && cls==='prepare')window.audio?.playSound('forge');
+  else if(cls==='shine')window.audio?.playSound('reward');
+  else if(event && !forge)sound(event,files,m);
+  fn?.();
  }])}
  function fly(img,node){
   if(!node||!img||!node.isConnected)return;
@@ -121,6 +126,11 @@ function play(host,receipt,files,rewards=[],target=null,speed=1,opts={}){
  }
  function stop(){
   if(ended)return;ended=true;observer.disconnect();cancelAnimationFrame(frame);
+  if(forge && scene.classList.contains('prepare'))window.audio?.stopSound('forge',.12);
+  if(scene.isConnected&&window.audio){
+   if(!scene.classList.contains('shine'))window.audio.playSound('reward');
+   if(['points','xp','sabiduria'].some(k=>receipt.rewards?.[k]>0))window.audio.playSound('wallet');
+  }
   scene.close?.();scene.remove();finish();
  }
  function run(now){
@@ -137,7 +147,12 @@ function play(host,receipt,files,rewards=[],target=null,speed=1,opts={}){
  promise.then(()=>document.removeEventListener('visibilitychange',sync));
  $('.wt-skip').onclick=stop;scene.oncancel=ev=>{ev.preventDefault();stop()};
  const preload=[...scene.querySelectorAll('img'),...[src(forge?'smith2':'hall2'),...rewards.map(p=>base+p.asset)].map(url=>{const img=new Image();img.src=url;return img})];
- if(reduced())stop();
+ if(reduced()){
+  if(forge && window.audio && !files?.forge){
+   window.audio.playSound('forge',{volume:.6,duration:.75});
+  }
+  stop();
+ }
  else Promise.race([Promise.allSettled(preload.map(im=>im.decode())),new Promise(r=>setTimeout(r,1800))]).then(()=>{if(!ended){place();frame=requestAnimationFrame(run)}});
  return {promise,stop,pause(){paused=!paused;sync();return paused}};
 }

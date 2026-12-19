@@ -1,0 +1,1304 @@
+[
+    {
+        "id": "sala-012-001",
+        "tema": 701,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Mateo",
+        "dificultad": "media",
+        "etiquetas": [
+            "Galilea",
+            "ministerio"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué noticia precede al traslado de Jesús a Galilea y al inicio de su predicación en Mateo?",
+        "opciones": [
+            "El regreso de los Doce",
+            "La muerte de Arquelao",
+            "La ejecución de Juan",
+            "El arresto de Juan"
+        ],
+        "correcta": 3,
+        "referencia": "Mateo 4:12-17",
+        "complementarias": [],
+        "justificacion": "La detención de Juan marca el paso del relato de las tentaciones al anuncio del reino en Galilea.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-012-002",
+        "tema": 702,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Mateo",
+        "dificultad": "media",
+        "etiquetas": [
+            "seguimiento",
+            "viajes"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "Un escriba promete seguir a Jesús adonde vaya. ¿Qué dificultad le presenta Jesús antes de cruzar el lago?",
+        "opciones": [
+            "No tener hogar fijo",
+            "Renunciar a enseñar la Ley",
+            "Sostener a toda la multitud",
+            "Viajar sin otros discípulos"
+        ],
+        "correcta": 0,
+        "referencia": "Mateo 8:18-20",
+        "complementarias": [],
+        "justificacion": "Las guaridas y los nidos contrastan con la falta de un lugar donde el Hijo del Hombre pueda descansar.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-012-003",
+        "tema": 703,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Mateo",
+        "dificultad": "media",
+        "etiquetas": [
+            "ayuno",
+            "discípulos"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Cómo explica Jesús a los discípulos de Juan que los suyos no ayunen en ese momento?",
+        "opciones": [
+            "Están de camino al templo",
+            "La cosecha ya ha terminado",
+            "El novio sigue con ellos",
+            "Los discípulos acaban de sanar"
+        ],
+        "correcta": 2,
+        "referencia": "Mateo 9:14-15",
+        "complementarias": [],
+        "justificacion": "La comparación con una boda distingue la alegría de la presencia del novio del ayuno que vendrá al perderlo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-012-004",
+        "tema": 704,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Mateo",
+        "dificultad": "media",
+        "etiquetas": [
+            "misión",
+            "multitudes"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "Al ver a la gente como ovejas sin pastor, ¿qué petición encarga Jesús a los discípulos en Mateo?",
+        "opciones": [
+            "Buscar refugio en el desierto",
+            "Pedir obreros para la cosecha",
+            "Reunir a los ancianos de cada ciudad",
+            "Solicitar pan para las aldeas"
+        ],
+        "correcta": 1,
+        "referencia": "Mateo 9:35-38",
+        "complementarias": [],
+        "justificacion": "Del desamparo de la gente pasa a la imagen de una cosecha abundante con pocos trabajadores.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-012-005",
+        "tema": 705,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Mateo",
+        "dificultad": "media",
+        "etiquetas": [
+            "hospitalidad",
+            "misión"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué debían hacer los Doce respecto al hospedaje al llegar a una población receptiva?",
+        "opciones": [
+            "Reunirse solo en la sinagoga",
+            "Acampar fuera de la población",
+            "Permanecer en la misma casa",
+            "Cambiar de familia cada día"
+        ],
+        "correcta": 2,
+        "referencia": "Mateo 10:11-14",
+        "complementarias": [],
+        "justificacion": "Se les pide averiguar quién puede recibirlos y permanecer allí durante esa visita.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-012-006",
+        "tema": 706,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Mateo",
+        "dificultad": "media",
+        "etiquetas": [
+            "Juan",
+            "prisión"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué evidencia envía Jesús al encarcelado Juan para que valore la identidad del que había de venir?",
+        "opciones": [
+            "Sanidades y buenas noticias a los pobres",
+            "Una genealogía de la casa de David",
+            "El número de aldeas visitadas",
+            "El testimonio de los sacerdotes"
+        ],
+        "correcta": 0,
+        "referencia": "Mateo 11:2-6",
+        "complementarias": [],
+        "justificacion": "Los mensajeros deben contar lo que oyen y ven, incluyendo la recuperación de la vista y la predicación.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-012-007",
+        "tema": 707,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Mateo",
+        "dificultad": "media",
+        "etiquetas": [
+            "sábado",
+            "sinagoga"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "En la discusión sobre sanar en sábado, ¿para qué plantea Jesús el caso de una oveja caída en un hoyo?",
+        "opciones": [
+            "Para reservar el rescate al dueño del animal",
+            "Para calcular el valor de un animal perdido",
+            "Para defender con mayor razón la ayuda a una persona",
+            "Para distinguir el trabajo rural del urbano"
+        ],
+        "correcta": 2,
+        "referencia": "Mateo 12:9-14",
+        "complementarias": [],
+        "justificacion": "Si se auxilia a una oveja, cuánto más a un ser humano. Jesús procede a sanar la mano del hombre.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-012-008",
+        "tema": 708,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Mateo",
+        "dificultad": "media",
+        "etiquetas": [
+            "controversia",
+            "exorcismos"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué incoherencia señala Jesús al atribuir los fariseos a Satanás la expulsión de demonios?",
+        "opciones": [
+            "Satanás dividiría su propio reino",
+            "La multitud ignoraría la ley del sábado",
+            "Los enfermos tendrían que ser sacerdotes",
+            "Los discípulos habrían actuado a escondidas"
+        ],
+        "correcta": 0,
+        "referencia": "Mateo 12:22-26",
+        "complementarias": [],
+        "justificacion": "La imagen de una casa dividida pone a prueba la explicación de los adversarios.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-012-009",
+        "tema": 709,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Mateo",
+        "dificultad": "media",
+        "etiquetas": [
+            "Nazaret",
+            "rechazo"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Por qué la gente de la tierra de Jesús se sorprende de su sabiduría y tropieza con él?",
+        "opciones": [
+            "Lo confunde con Juan resucitado",
+            "Lo oye anunciar la caída del templo",
+            "Lo ve entrar con soldados romanos",
+            "Cree saber de qué familia viene"
+        ],
+        "correcta": 3,
+        "referencia": "Mateo 13:53-58",
+        "complementarias": [],
+        "justificacion": "Los vecinos enumeran a sus familiares y se preguntan de dónde le vienen esa enseñanza y esas obras.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-012-010",
+        "tema": 710,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Mateo",
+        "dificultad": "media",
+        "etiquetas": [
+            "multitud",
+            "alimentos"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "Al caer la tarde en un lugar apartado, ¿qué alternativa da Jesús a despedir a la gente para comprar comida?",
+        "opciones": [
+            "Propone volver al día siguiente",
+            "Ordena esperar a los mercaderes",
+            "Pide cruzar a la otra orilla",
+            "Les pide que le den de comer"
+        ],
+        "correcta": 3,
+        "referencia": "Mateo 14:13-16",
+        "complementarias": [],
+        "justificacion": "La distancia y la hora motivan la propuesta de despedida. Jesús implica a sus discípulos en la solución.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-012-011",
+        "tema": 711,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Mateo",
+        "dificultad": "media",
+        "etiquetas": [
+            "Pedro",
+            "lago"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿En qué momento pasa Pedro de caminar sobre el agua a pedir auxilio?",
+        "opciones": [
+            "Cuando Jesús sube a bordo",
+            "Cuando la multitud lo llama",
+            "Al ver el viento fuerte",
+            "Al perder de vista la barca"
+        ],
+        "correcta": 2,
+        "referencia": "Mateo 14:28-31",
+        "complementarias": [],
+        "justificacion": "Mateo vincula el miedo al viento con el comienzo del hundimiento y el grito de Pedro.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-012-012",
+        "tema": 712,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Mateo",
+        "dificultad": "media",
+        "etiquetas": [
+            "tradición",
+            "familia"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué obligación familiar quedaba desatendida al declarar ofrenda lo que habría ayudado a los padres?",
+        "opciones": [
+            "Rescatar sus tierras vendidas",
+            "Registrar su descendencia",
+            "Llevarlos a la fiesta anual",
+            "Honrarlos con ayuda material"
+        ],
+        "correcta": 3,
+        "referencia": "Mateo 15:3-6",
+        "complementarias": [],
+        "justificacion": "Jesús denuncia que una declaración religiosa podía servir de excusa para negar a los padres el sustento.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-012-013",
+        "tema": 713,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Mateo",
+        "dificultad": "media",
+        "etiquetas": [
+            "pan",
+            "discípulos"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "Tras olvidar el pan, ¿qué entendieron finalmente los discípulos sobre la advertencia de la levadura?",
+        "opciones": [
+            "Aludía a la enseñanza de dos grupos",
+            "Prohibía comer con extranjeros",
+            "Exigía comprar pan sin fermentar",
+            "Se refería a las sobras de la multitud"
+        ],
+        "correcta": 0,
+        "referencia": "Mateo 16:5-12",
+        "complementarias": [],
+        "justificacion": "Recordar las dos comidas multitudinarias los ayuda a entender la advertencia sobre fariseos y saduceos.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-012-014",
+        "tema": 714,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Mateo",
+        "dificultad": "media",
+        "etiquetas": [
+            "tributo",
+            "Capernaúm"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "Si Jesús compara a los hijos con quienes están exentos del tributo, ¿por qué manda pagarlo?",
+        "opciones": [
+            "Para cumplir el decreto de un censo",
+            "Para recuperar un bien embargado",
+            "Para evitar que otros tropiecen",
+            "Para ejercer el oficio sacerdotal"
+        ],
+        "correcta": 2,
+        "referencia": "Mateo 17:24-27",
+        "complementarias": [],
+        "justificacion": "Tras distinguir a los hijos de los extraños, Jesús busca evitar una ofensa y cubre también la parte de Pedro.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-012-015",
+        "tema": 715,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Mateo",
+        "dificultad": "media",
+        "etiquetas": [
+            "divorcio",
+            "Moisés"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "En el debate sobre el divorcio, ¿a qué atribuye Jesús la concesión hecha por Moisés?",
+        "opciones": [
+            "Al cambio de autoridad política",
+            "A la dureza del corazón",
+            "Al exilio de los israelitas",
+            "A la falta de jueces locales"
+        ],
+        "correcta": 1,
+        "referencia": "Mateo 19:3-8",
+        "complementarias": [],
+        "justificacion": "Jesús distingue lo permitido ante la dureza humana del propósito que deduce del relato de la creación.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-012-016",
+        "tema": 716,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Mateo",
+        "dificultad": "media",
+        "etiquetas": [
+            "autoridad",
+            "discípulos"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "Ante la indignación de los diez por la petición de los otros dos, ¿qué modelo de autoridad propone Jesús?",
+        "opciones": [
+            "Que el mayor sirva a los demás",
+            "Que los mayores ocupen los primeros lugares",
+            "Que el reparto se decida por sorteo",
+            "Que cada familia escoja a un representante"
+        ],
+        "correcta": 0,
+        "referencia": "Mateo 20:24-28",
+        "complementarias": [],
+        "justificacion": "Jesús contrapone el dominio de los gobernantes al servicio que él mismo presta al dar su vida.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-012-017",
+        "tema": 717,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Marcos",
+        "dificultad": "media",
+        "etiquetas": [
+            "sábado",
+            "Capernaúm"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "¿Qué cambio ocurre en casa de Simón al ponerse el sol tras la visita a la sinagoga?",
+        "opciones": [
+            "Se agolpa la ciudad con sus enfermos",
+            "Entran los escribas a examinar a Jesús",
+            "Llega la familia para llevárselo",
+            "Los discípulos salen de dos en dos"
+        ],
+        "correcta": 0,
+        "referencia": "Marcos 1:32-34",
+        "complementarias": [],
+        "justificacion": "Marcos sitúa la concentración ante la puerta al anochecer del día de reposo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-012-018",
+        "tema": 718,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Marcos",
+        "dificultad": "media",
+        "etiquetas": [
+            "Leví",
+            "mesa"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Por qué menciona Jesús a los enfermos que necesitan médico durante la comida con recaudadores?",
+        "opciones": [
+            "Para pedir que atiendan primero a Leví",
+            "Para exigir la purificación de la casa",
+            "Para justificar una curación en sábado",
+            "Para explicar a quiénes ha venido a llamar"
+        ],
+        "correcta": 3,
+        "referencia": "Marcos 2:15-17",
+        "complementarias": [],
+        "justificacion": "La crítica se dirige a sus compañeros de mesa. Jesús responde que su misión alcanza a los pecadores.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-012-019",
+        "tema": 719,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Marcos",
+        "dificultad": "media",
+        "etiquetas": [
+            "lago",
+            "multitud"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué riesgo llevó a Jesús a pedir que le prepararan una pequeña barca junto al mar?",
+        "opciones": [
+            "Que una tormenta cerrara el paso",
+            "Que la multitud lo apretujara",
+            "Que los romanos cerraran el puerto",
+            "Que se perdieran las redes de pesca"
+        ],
+        "correcta": 1,
+        "referencia": "Marcos 3:7-10",
+        "complementarias": [],
+        "justificacion": "Muchos enfermos intentaban tocarlo y se precipitaban sobre él a causa de las curaciones.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-012-020",
+        "tema": 720,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Marcos",
+        "dificultad": "media",
+        "etiquetas": [
+            "familia",
+            "oyentes"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "Al saber que su familia lo busca afuera, ¿qué criterio usa Jesús para llamar familia a quienes lo rodean?",
+        "opciones": [
+            "Hacer la voluntad de Dios",
+            "Pertenecer al grupo de los Doce",
+            "Viajar con él desde el bautismo",
+            "Proceder de la misma aldea"
+        ],
+        "correcta": 0,
+        "referencia": "Marcos 3:31-35",
+        "complementarias": [],
+        "justificacion": "La escena pasa de los parientes que esperan fuera a los oyentes sentados en círculo alrededor de Jesús.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-012-021",
+        "tema": 721,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Marcos",
+        "dificultad": "media",
+        "etiquetas": [
+            "gerasenos",
+            "temor"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "Tras el informe de los cuidadores de cerdos, ¿cómo reaccionan los vecinos al ver al hombre recuperado?",
+        "opciones": [
+            "Exigen otra señal en la sinagoga",
+            "Se embarcan para seguirlo",
+            "Por temor, le piden que se vaya",
+            "Celebran y le ofrecen alojamiento"
+        ],
+        "correcta": 2,
+        "referencia": "Marcos 5:14-17",
+        "complementarias": [],
+        "justificacion": "Lo encuentran vestido y en su juicio. Al conocer lo ocurrido con los cerdos, piden la partida de Jesús.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-012-022",
+        "tema": 722,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Marcos",
+        "dificultad": "media",
+        "etiquetas": [
+            "Decápolis",
+            "testimonio"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Cómo cambia Jesús el plan del hombre liberado que quería embarcarse con él?",
+        "opciones": [
+            "Le pide guardar silencio hasta Pascua",
+            "Lo incorpora a los Doce en Galilea",
+            "Lo manda al sacerdote de Jerusalén",
+            "Lo envía a dar testimonio en casa"
+        ],
+        "correcta": 3,
+        "referencia": "Marcos 5:18-20",
+        "complementarias": [],
+        "justificacion": "El hombre quería acompañarlo en la barca y termina difundiendo por la Decápolis la misericordia recibida.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-012-023",
+        "tema": 723,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Marcos",
+        "dificultad": "media",
+        "etiquetas": [
+            "Herodes",
+            "Juan"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué explica que Herodías no pudiera matar a Juan al principio, pese al conflicto por su matrimonio?",
+        "opciones": [
+            "Herodes lo tenía por justo y lo protegía",
+            "Los discípulos lo escondían en Galilea",
+            "Pilato había ordenado su traslado",
+            "La familia de Felipe lo mantenía libre"
+        ],
+        "correcta": 0,
+        "referencia": "Marcos 6:17-20",
+        "complementarias": [],
+        "justificacion": "Herodes lo tenía preso, pero también lo temía y lo escuchaba. Esa ambivalencia frenaba a Herodías.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-012-024",
+        "tema": 724,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Marcos",
+        "dificultad": "media",
+        "etiquetas": [
+            "retiro",
+            "enseñanza"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Cómo responde Jesús cuando la gente se adelanta a pie e interrumpe el retiro de los apóstoles?",
+        "opciones": [
+            "Despide a todos hasta el sábado",
+            "Manda a los Doce buscar otro puerto",
+            "Por compasión se pone a enseñar",
+            "Entra solo en una casa para orar"
+        ],
+        "correcta": 2,
+        "referencia": "Marcos 6:33-34",
+        "complementarias": [],
+        "justificacion": "La multitud llega antes que la barca. Verla como ovejas sin pastor da lugar a una larga enseñanza.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-012-025",
+        "tema": 725,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Marcos",
+        "dificultad": "media",
+        "etiquetas": [
+            "pureza",
+            "tradición"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué práctica motiva la pregunta de los visitantes de Jerusalén acerca de cómo comen algunos discípulos?",
+        "opciones": [
+            "Tomar alimentos de una casa gentil",
+            "Omitir el lavado ritual de manos",
+            "Recoger espigas en sábado",
+            "Servir vino antes de la bendición"
+        ],
+        "correcta": 1,
+        "referencia": "Marcos 7:1-5",
+        "complementarias": [],
+        "justificacion": "Marcos explica las costumbres de lavado para situar la objeción en la tradición de los ancianos.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-012-026",
+        "tema": 726,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Marcos",
+        "dificultad": "media",
+        "etiquetas": [
+            "Tiro",
+            "petición"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué contraste abre la escena de la mujer sirofenicia en la región de Tiro?",
+        "opciones": [
+            "Jesús busca pasar inadvertido y ella oye de él",
+            "Ella pide viajar y él le ofrece quedarse",
+            "Ella busca pan y recibe una curación propia",
+            "Jesús convoca al pueblo y solo ella llega"
+        ],
+        "correcta": 0,
+        "referencia": "Marcos 7:24-30",
+        "complementarias": [],
+        "justificacion": "Aunque Jesús entra en una casa buscando discreción, la madre oye de él y acude por su hija.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-012-027",
+        "tema": 727,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Marcos",
+        "dificultad": "media",
+        "etiquetas": [
+            "Betsaida",
+            "curación"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Por qué Jesús vuelve a poner las manos sobre los ojos del hombre de Betsaida?",
+        "opciones": [
+            "El hombre sigue sin oír las preguntas",
+            "La multitud exige repetir la señal",
+            "El hombre acaba de perder la vista otra vez",
+            "Aún distingue mal a las personas"
+        ],
+        "correcta": 3,
+        "referencia": "Marcos 8:22-25",
+        "complementarias": [],
+        "justificacion": "La pregunta de Jesús permite distinguir la visión parcial de la claridad alcanzada después.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-012-028",
+        "tema": 728,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Marcos",
+        "dificultad": "media",
+        "etiquetas": [
+            "Capernaúm",
+            "servicio"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué discusión del camino explica el silencio de los discípulos al entrar en casa en Capernaúm?",
+        "opciones": [
+            "Quién había olvidado el pan",
+            "Quién había de ir a Jerusalén",
+            "Quién debía pagar el impuesto",
+            "Quién era el más importante"
+        ],
+        "correcta": 3,
+        "referencia": "Marcos 9:33-37",
+        "complementarias": [],
+        "justificacion": "Jesús responde a esa rivalidad hablando de servir a todos y recibiendo a un niño en medio de ellos.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-012-029",
+        "tema": 729,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Marcos",
+        "dificultad": "media",
+        "etiquetas": [
+            "Juan",
+            "seguimiento"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Por qué intentó Juan impedir que un hombre expulsara demonios en nombre de Jesús?",
+        "opciones": [
+            "Porque actuaba dentro del templo",
+            "Porque no seguía al grupo de discípulos",
+            "Porque invocaba también a otros maestros",
+            "Porque pedía dinero a las familias"
+        ],
+        "correcta": 1,
+        "referencia": "Marcos 9:38-40",
+        "complementarias": [],
+        "justificacion": "El reparo de Juan era la pertenencia al grupo. Jesús le dice que deje actuar al hombre.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-012-030",
+        "tema": 730,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Marcos",
+        "dificultad": "media",
+        "etiquetas": [
+            "Jerusalén",
+            "viaje"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "En la subida a Jerusalén, ¿qué comunica Jesús en privado a los Doce mientras los demás sienten temor?",
+        "opciones": [
+            "La ruta de regreso por Samaria",
+            "Su entrega, muerte y resurrección",
+            "El reparto de puestos en el reino",
+            "La fecha en que caerá la ciudad"
+        ],
+        "correcta": 1,
+        "referencia": "Marcos 10:32-34",
+        "complementarias": [],
+        "justificacion": "Jesús va delante y aparta a los Doce para describir condena, entrega a gentiles, muerte y resurrección.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-012-031",
+        "tema": 731,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "media",
+        "etiquetas": [
+            "pesca",
+            "cooperación"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué circunstancia obliga a los pescadores de la primera barca a hacer señas a sus compañeros?",
+        "opciones": [
+            "Han perdido de vista la orilla",
+            "La gente quiere escuchar desde el lago",
+            "Se ha levantado una tormenta repentina",
+            "Las redes ceden bajo el peso de la pesca"
+        ],
+        "correcta": 3,
+        "referencia": "Lucas 5:4-7",
+        "complementarias": [],
+        "justificacion": "Tras una noche sin pesca, la captura exige ayuda y acaba poniendo a ambas barcas al límite.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-012-032",
+        "tema": 732,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "media",
+        "etiquetas": [
+            "sábado",
+            "controversia"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué buscaban los escribas y fariseos al vigilar a Jesús junto al hombre de la mano derecha atrofiada?",
+        "opciones": [
+            "Una ocasión para solicitar otra curación",
+            "El testimonio de un sacerdote sobre el mal",
+            "Un motivo para acusarlo",
+            "Pruebas para presentarlo como profeta"
+        ],
+        "correcta": 2,
+        "referencia": "Lucas 6:6-11",
+        "complementarias": [],
+        "justificacion": "Jesús conoce la intención de sus observadores y plantea públicamente si es lícito hacer el bien ese día.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-012-033",
+        "tema": 733,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "media",
+        "etiquetas": [
+            "centurión",
+            "ancianos"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué razones alegan los ancianos judíos para apoyar la petición del centurión de Capernaúm?",
+        "opciones": [
+            "Su linaje sacerdotal y su vida de oración",
+            "Su amor al pueblo y la sinagoga que construyó",
+            "Su ciudadanía y su rango militar",
+            "Sus ayunos y sus peregrinaciones anuales"
+        ],
+        "correcta": 1,
+        "referencia": "Lucas 7:2-6",
+        "complementarias": [],
+        "justificacion": "Los ancianos destacan el bien que ha hecho a la comunidad cuando piden ayuda para su siervo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-012-034",
+        "tema": 734,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "media",
+        "etiquetas": [
+            "Naín",
+            "compasión"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué datos sobre la madre dan especial peso al gesto de Jesús de devolverle vivo al joven en Naín?",
+        "opciones": [
+            "Acababa de vender toda su herencia",
+            "Era forastera y viajaba sola",
+            "Era viuda y él era hijo único",
+            "Estaba enferma y no podía caminar"
+        ],
+        "correcta": 2,
+        "referencia": "Lucas 7:11-16",
+        "complementarias": [],
+        "justificacion": "Lucas presenta una doble pérdida familiar antes de describir la compasión de Jesús hacia ella.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-012-035",
+        "tema": 735,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "media",
+        "etiquetas": [
+            "Simón",
+            "hospitalidad"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "En la casa del fariseo Simón, ¿qué comparación concreta hace Jesús al defender a la mujer?",
+        "opciones": [
+            "Sus deudas frente a las de los recaudadores",
+            "Sus ofrendas frente al diezmo de los discípulos",
+            "Su acogida y las omisiones del anfitrión",
+            "Su ayuno frente al banquete de los invitados"
+        ],
+        "correcta": 2,
+        "referencia": "Lucas 7:39-47",
+        "complementarias": [],
+        "justificacion": "El agua, el beso y el aceite que Simón no ofreció contrastan con las muestras de amor de la mujer.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-012-036",
+        "tema": 736,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "media",
+        "etiquetas": [
+            "Jairo",
+            "fe"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué noticia provoca la exhortación de Jesús a que Jairo no tema y siga creyendo?",
+        "opciones": [
+            "Que los médicos han abandonado la ciudad",
+            "Que una mujer ha tocado el manto de Jesús",
+            "Que la multitud ha cerrado el acceso a la casa",
+            "Que su hija ya ha muerto"
+        ],
+        "correcta": 3,
+        "referencia": "Lucas 8:49-55",
+        "complementarias": [],
+        "justificacion": "El mensajero considera inútil continuar. Jesús prosigue hasta la casa y levanta a la niña.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-012-037",
+        "tema": 737,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "media",
+        "etiquetas": [
+            "Samaria",
+            "viaje"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué motivo da Lucas para que una aldea samaritana no recibiera a Jesús y a sus enviados?",
+        "opciones": [
+            "Los enviados habían pedido un tributo",
+            "Se dirigía a Jerusalén",
+            "El grupo iba acompañado de soldados",
+            "Los viajeros no llevaban provisiones"
+        ],
+        "correcta": 1,
+        "referencia": "Lucas 9:51-56",
+        "complementarias": [],
+        "justificacion": "La orientación del viaje explica el rechazo. Jesús reprende a los que proponen destruir la aldea.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-012-038",
+        "tema": 738,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "media",
+        "etiquetas": [
+            "prójimo",
+            "Samaritano"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "¿Cómo cambia Jesús la pregunta del intérprete de la Ley al terminar el relato del herido?",
+        "opciones": [
+            "Pregunta quién provocó el asalto",
+            "Pregunta quién actuó como prójimo",
+            "Pregunta de qué pueblo era el herido",
+            "Pregunta cuánto debía pagar la víctima"
+        ],
+        "correcta": 1,
+        "referencia": "Lucas 10:29-37",
+        "complementarias": [],
+        "justificacion": "El interlocutor buscaba delimitar a quién amar. Termina identificando al que practicó misericordia.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-012-039",
+        "tema": 739,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "media",
+        "etiquetas": [
+            "mesa",
+            "pureza"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué sorpresa del fariseo que invita a Jesús a comer da pie a la comparación entre el interior y el exterior de una copa?",
+        "opciones": [
+            "Jesús sirve primero a los pobres",
+            "Jesús omite el lavado previo",
+            "Jesús pide la copa de otro invitado",
+            "Jesús acepta vino en día de ayuno"
+        ],
+        "correcta": 1,
+        "referencia": "Lucas 11:37-41",
+        "complementarias": [],
+        "justificacion": "El asombro por el lavado da paso a una crítica de la limpieza exterior que encubre codicia y maldad.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-012-040",
+        "tema": 740,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "media",
+        "etiquetas": [
+            "herencia",
+            "multitud"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué petición de alguien de la multitud lleva a Jesús a advertir contra la avaricia?",
+        "opciones": [
+            "Que cobre a un deudor de la sinagoga",
+            "Que reduzca el tributo del pueblo",
+            "Que fije el salario de los jornaleros",
+            "Que medie en una herencia"
+        ],
+        "correcta": 3,
+        "referencia": "Lucas 12:13-15",
+        "complementarias": [],
+        "justificacion": "Jesús rehúsa actuar como juez entre hermanos y cuestiona que la vida dependa de las posesiones.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-012-041",
+        "tema": 741,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "media",
+        "etiquetas": [
+            "Siloé",
+            "Galilea"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "Al mencionar la torre de Siloé y la matanza de galileos, ¿qué conclusión rechaza Jesús?",
+        "opciones": [
+            "Que sus oyentes necesitaran arrepentirse",
+            "Que Pilato interviniera en la muerte de galileos",
+            "Que las víctimas fueran más culpables",
+            "Que la torre hubiera caído en Jerusalén"
+        ],
+        "correcta": 2,
+        "referencia": "Lucas 13:1-5",
+        "complementarias": [],
+        "justificacion": "Jesús evita clasificar a las víctimas por su culpa y dirige el llamado al arrepentimiento a quienes escuchan.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-012-042",
+        "tema": 742,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "media",
+        "etiquetas": [
+            "sábado",
+            "liberación"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué costumbre cotidiana invoca Jesús ante el jefe de la sinagoga tras enderezar a la mujer encorvada?",
+        "opciones": [
+            "Rescatar una oveja de un pozo",
+            "Ofrecer dos corderos en el templo",
+            "Recoger espigas para comer",
+            "Soltar al animal para darle agua"
+        ],
+        "correcta": 3,
+        "referencia": "Lucas 13:14-16",
+        "complementarias": [],
+        "justificacion": "Frente a la protesta por el sábado, Jesús compara desatar al ganado con liberar a una hija de Abraham.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-012-043",
+        "tema": 743,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "media",
+        "etiquetas": [
+            "banquete",
+            "honor"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué observa Jesús en la comida en casa de un dirigente fariseo antes de hablar de los invitados a una boda?",
+        "opciones": [
+            "Cómo escogen los lugares de honor",
+            "Cómo reparten las sobras entre los niños",
+            "Cómo se lavan al entrar",
+            "Cómo calculan el precio de los alimentos"
+        ],
+        "correcta": 0,
+        "referencia": "Lucas 14:7-11",
+        "complementarias": [],
+        "justificacion": "La competencia por los primeros puestos motiva el consejo de dejar que el anfitrión conceda el honor.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-012-044",
+        "tema": 744,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "media",
+        "etiquetas": [
+            "mesa",
+            "hermano mayor"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "¿Qué queja al inicio de Lucas 15 anticipa el enojo del hijo mayor ante la fiesta de bienvenida?",
+        "opciones": [
+            "Jesús comparte mesa con pecadores",
+            "Jesús permite cosechar en sábado",
+            "Los discípulos no respetan el ayuno",
+            "Los invitados buscan los mejores puestos"
+        ],
+        "correcta": 0,
+        "referencia": "Lucas 15:1-3",
+        "complementarias": [
+            "Lucas 15:25-32"
+        ],
+        "justificacion": "Los críticos de la mesa de Jesús y el hermano que rehúsa entrar cuestionan la acogida ofrecida a otros.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-012-045",
+        "tema": 745,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "media",
+        "etiquetas": [
+            "gratitud",
+            "Samaria"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué destaca Jesús al preguntar por los nueve que faltan después de la limpieza de los diez?",
+        "opciones": [
+            "Solo uno había pedido ayuda desde lejos",
+            "Solo los nueve quedaron sanos en el camino",
+            "Solo los nueve llegaron ante los sacerdotes",
+            "Solo un extranjero volvió a dar gloria a Dios"
+        ],
+        "correcta": 3,
+        "referencia": "Lucas 17:14-19",
+        "complementarias": [],
+        "justificacion": "Lucas identifica como samaritano al que regresa agradecido y distingue su reacción de la de los demás.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-012-046",
+        "tema": 746,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Juan",
+        "dificultad": "media",
+        "etiquetas": [
+            "Caná",
+            "boda"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué diferencia hay entre lo que saben los sirvientes y el encargado del banquete en Caná?",
+        "opciones": [
+            "Ellos saben quién compró el vino inicial",
+            "Ellos saben de dónde viene el vino",
+            "Él conoce el milagro antes de probar el vino",
+            "Él ha visto llenar las tinajas y ellos no"
+        ],
+        "correcta": 1,
+        "referencia": "Juan 2:7-10",
+        "complementarias": [],
+        "justificacion": "Los que sacaron el agua saben de dónde viene la bebida. El encargado atribuye la calidad al novio.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-012-047",
+        "tema": 747,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Juan",
+        "dificultad": "media",
+        "etiquetas": [
+            "Sicar",
+            "testimonio"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Cómo explican los samaritanos a la mujer el cambio en el fundamento de su fe tras dos días con Jesús?",
+        "opciones": [
+            "Recibieron la aprobación de los sacerdotes",
+            "Ahora lo han escuchado por sí mismos",
+            "Consultaron a los discípulos sobre sus milagros",
+            "Presenciaron una segunda multiplicación de pan"
+        ],
+        "correcta": 1,
+        "referencia": "Juan 4:39-42",
+        "complementarias": [],
+        "justificacion": "El relato de la mujer inicia el acercamiento. Después muchos creen por la palabra de Jesús mismo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-012-048",
+        "tema": 748,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Juan",
+        "dificultad": "media",
+        "etiquetas": [
+            "Betesda",
+            "sábado"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Por qué el hombre curado en Betesda no pudo identificar de inmediato a quien le mandó cargar su camilla?",
+        "opciones": [
+            "Las autoridades le prohibieron hablar",
+            "Había sido curado mientras dormía",
+            "Jesús se había apartado entre la gente",
+            "Los discípulos ocultaron el nombre de Jesús"
+        ],
+        "correcta": 2,
+        "referencia": "Juan 5:9-13",
+        "complementarias": [],
+        "justificacion": "La curación en sábado provoca preguntas sobre la camilla, pero Jesús ya se había retirado.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-012-049",
+        "tema": 749,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Juan",
+        "dificultad": "media",
+        "etiquetas": [
+            "sinagoga",
+            "testigos"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Por qué los padres del hombre que nació ciego remiten a su hijo la pregunta sobre cómo llegó a ver?",
+        "opciones": [
+            "Temían la expulsión de la sinagoga",
+            "Dudaban que fuera realmente su hijo",
+            "Ya habían sido expulsados de la ciudad",
+            "No sabían si había nacido ciego"
+        ],
+        "correcta": 0,
+        "referencia": "Juan 9:18-23",
+        "complementarias": [],
+        "justificacion": "Confirman su identidad y su ceguera de nacimiento, pero temen las consecuencias de reconocer a Jesús como Mesías.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-012-050",
+        "tema": 750,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Juan",
+        "dificultad": "media",
+        "etiquetas": [
+            "Lázaro",
+            "consejo"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "Tras la resurrección de Lázaro, ¿qué riesgo político discute el consejo ante la creciente fe en Jesús?",
+        "opciones": [
+            "Un traslado de la capital a Cesarea",
+            "La pérdida del comercio con Galilea",
+            "La intervención de Roma contra su lugar y nación",
+            "Una alianza entre Herodes y los samaritanos"
+        ],
+        "correcta": 2,
+        "referencia": "Juan 11:45-48",
+        "complementarias": [],
+        "justificacion": "Los dirigentes vinculan el aumento de seguidores con una posible respuesta romana contra la comunidad.",
+        "revision": "pendiente",
+        "active": false
+    }
+]

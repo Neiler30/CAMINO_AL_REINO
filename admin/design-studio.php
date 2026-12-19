@@ -58,7 +58,7 @@ $assets=[];$root=realpath(__DIR__.'/../imgs/mobile');foreach(new RecursiveIterat
                     elseif ($delivery) {
                         try {
                             $receipt = $conn->prepare('SELECT recipients, (SELECT COUNT(*) FROM game_release_seen WHERE release_id=?) AS seen FROM game_release_log WHERE release_id=?');
-                            $receipt->execute([$publication['id'], $publication['id']]);
+                            $receipt->execute([$publication['modal_id'] ?? $publication['id'], $publication['id']]);
                             if ($row = $receipt->get_result()->fetch_assoc()) {
                                 $status = (int)$row['recipients'].' notificaciones enviadas · '.(int)$row['seen'].' avisos cerrados.';
                             }
@@ -531,6 +531,7 @@ $assets=[];$root=realpath(__DIR__.'/../imgs/mobile');foreach(new RecursiveIterat
                             <?php endforeach; ?>
                             <p>La corona distingue al anfitrión. La placa dorada identifica a quien juega. En cooperativo, el escudo y el nombre del clan acompañan al grupo.</p>
                         </article>
+                        <article><h3>Banco de Sala</h3><p>Progreso editorial, matriz por dificultad, cobertura por libro y revisión por tandas.</p><a href="sala#banco">Ver el banco</a></article>
                         <article><h3>Marcador de Sala</h3><p>Cuenta atrás de cinco segundos, categoría, dificultad y reloj compartido. Tras cada ronda se muestra la explicación bíblica y los puntos vuelan al marcador. La cinta y la corona destacan al ganador sobre la clasificación.</p></article>
                     </div>
                     <div class="studio-patterns">
@@ -551,8 +552,9 @@ $assets=[];$root=realpath(__DIR__.'/../imgs/mobile');foreach(new RecursiveIterat
     </script>
     <script src="js/admin-shell.js?v=2" defer></script>
     <script src="../js/discipline.js?v=2" data-base="../"></script>
-    <script src="../js/game-dialog.js?v=3"></script>
-    <script src="../js/characters/reveal.js?v=2"></script>
+    <script src="../js/game-dialog.js?v=4"></script>
+    <script src="../js/audio.js?v=16" data-effects-only></script>
+<script src="../js/characters/reveal.js?v=3"></script>
     <script type="module" src="js/design-studio.js?v=4"></script>
 </body>
 

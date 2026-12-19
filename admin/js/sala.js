@@ -81,9 +81,9 @@ function refreshConfig(){
   f.objetivo_aciertos.disabled=f.mode.value!=='cooperativo';
   f.objetivo_aciertos.max=f.num_preguntas.value;
   if(+f.objetivo_aciertos.value>+f.num_preguntas.value)f.objetivo_aciertos.value=f.num_preguntas.value;
-  let n=0;
-  for(const b in books)for(const k in types)if(['completa',b].includes(f.tematica.value)&&['mixto',k].includes(f.tipo_preguntas.value))n+=state.counts[b][k];
-  $('availability').textContent=(f.question_id.value?'Pregunta seleccionada':fmt(n)+' preguntas')+' · 5 s de inicio · 10 s de explicación';
+  const n=state.capacity[f.tematica.value]?.[f.tipo_preguntas.value]?.[f.dificultad.value]||0;
+  f.num_preguntas.setCustomValidity(!f.question_id.value&&+f.num_preguntas.value>n?'Hay '+n+' escenas disponibles. Reduce las rondas o amplía los filtros.':'');
+  $('availability').textContent=(f.question_id.value?'Pregunta seleccionada':fmt(n)+' escenas disponibles')+' · 5 s de inicio · 10 s de explicación';
 }
 function preview(play=false){
   if(!test.reportValidity())return;
@@ -110,7 +110,7 @@ window.addEventListener('message',event=>{
   }
 });
 f.mode.onchange=configure;
-test.onchange=e=>{
+test.oninput=test.onchange=e=>{
   if(['tematica','tipo_preguntas','dificultad','num_preguntas'].includes(e.target.name))clearChoice();
   if(e.target===f.max_jugadores&&+f.players.value>+f.max_jugadores.value)f.players.value=f.max_jugadores.value;
   refreshConfig();
@@ -143,6 +143,78 @@ rules.onsubmit=async e=>{
     Object.assign(state,out,{rules:policy});summary();renderRules();configure();toast('Reglas guardadas para Sala.');
   }catch(err){toast(err.message);}finally{busy=false;}
 };
+const percent=(n,total)=>(100*n/total).toLocaleString('es-CO',{maximumFractionDigits:2})+' %';
+function filterBank(values){
+  filters.reset();
+  for(const [key,v] of Object.entries(values))filters.elements[key].value=v;
+  list();
+  filters.scrollIntoView({block:'center'});
+}
+async function progress(){
+  try{
+    const d=await api('?view=progress');
+    const total=(label,count,status='')=>'<button data-status="'+status+'"><b>'+fmt(count)+'</b>'+label+'</button>';
+    $('progress').innerHTML='<div class="rs-line"><strong class="rs-percent">'+percent(d.credited,d.target)+'</strong><b>'+fmt(d.credited)+' / '+fmt(d.target)+' · Faltan '+fmt(d.remaining)+'</b></div>'+
+      '<progress aria-label="Producción" value="'+d.credited+'" max="'+d.target+'"></progress>'+
+      '<div class="rs-total">'+total('Existentes',d.total)+total('Válidas',d.valid,'valid')+total('Publicadas',d.published,'active')+total('Por revisar',d.pending,'pending')+total('Revisadas',d.reviewed,'reviewed')+total('Con errores',d.errors,'errors')+total('Duplicadas',d.duplicates,'duplicates')+total('Revisar criterio',d.warnings,'warnings')+'</div>'+
+      '<p>'+fmt(d.valid)+' válidas técnicamente. Cada combinación aporta hasta su meta. Revisa las alertas de similitud y dificultad antes de aprobar.</p>';
+    $('progress').querySelectorAll('button').forEach(b=>b.onclick=()=>filterBank({status:b.dataset.status}));
+    $('batches').replaceChildren();
+    for(const [batch,x] of Object.entries(d.batches)){
+      if(!Array.from(filters.elements.tanda.options).some(o=>o.value===batch))filters.elements.tanda.add(new Option(batch,batch));
+      if(!batch.startsWith('SALA-'))continue;
+      const row=document.createElement('div');
+      row.className='rs-line';
+      row.innerHTML='<span><b>'+escape(batch)+' · '+x.reviewed+' de '+x.total+' revisadas</b><small>'+x.live+' publicadas · '+x.errors+' errores · '+x.warnings+' alertas</small></span><button>Consultar</button>';
+      row.querySelector('button').onclick=()=>filterBank({tanda:batch});
+      if(!x.released){
+        const btn=document.createElement('button');
+        btn.className='rs-primary';btn.textContent='Publicar tanda';
+        btn.disabled=x.errors>0||!x.expected||x.total!==x.expected||x.reviewed!==x.total;
+        btn.onclick=async()=>{
+          if(busy||!confirm('¿Publicar las '+x.total+' preguntas de '+batch+' para nuevas partidas?'))return;
+          busy=true;
+          try{
+            Object.assign(state,await api('',{action:'publish',tanda:batch}));
+            summary();refreshConfig();list();await progress();toast('Tanda publicada.');
+          }catch(err){toast(err.message);}finally{busy=false;}
+        };
+        row.append(btn);
+      }
+      $('batches').append(row);
+    }
+    $('matrix').replaceChildren();
+    for(const [type,title] of Object.entries(types))for(const [side,book] of Object.entries(books)){
+      const block=document.createElement('div');
+      const sum=Object.values(d.cells).filter(c=>c.type===type&&c.side===side).reduce((n,c)=>n+c.count,0);
+      block.innerHTML='<b>'+title+' · '+(side==='antiguo'?'AT':'NT')+' · '+fmt(sum)+'</b>';
+      const grid=document.createElement('div');grid.className='rs-cell';
+      for(const [grade,label] of Object.entries(grades)){
+        const x=d.cells[[type,side,grade].join('-')],btn=document.createElement('button');
+        btn.innerHTML=label+'<b>'+x.count+' / '+x.target+'</b><progress max="'+x.target+'" value="'+x.count+'"></progress><small>'+percent(x.count,x.target)+'</small><small>Faltan '+Math.max(0,x.target-x.count)+'</small>';
+        btn.title=book+' · '+x.published+' publicadas';
+        btn.onclick=()=>filterBank({tipo:type,testamento:side,dificultad:grade,status:'valid'});
+        grid.append(btn);
+      }
+      block.append(grid);$('matrix').append(block);
+    }
+    $('distribution').replaceChildren();
+    for(const [name,choices] of Object.entries({testamento:books,tipo:types,dificultad:grades,libro:d.books})){
+      const group=document.createElement('div');group.className='rs-breakdown';
+      for(const [value,title] of Object.entries(choices)){
+        const btn=document.createElement('button'),isBook=name==='libro';
+        btn.innerHTML=escape(isBook?value:title)+'<b>'+fmt(isBook?title:d.groups[value]||0)+'</b>';
+        btn.onclick=()=>filterBank({[name]:value,status:'valid'});group.append(btn);
+      }
+      $('distribution').append(group);
+    }
+    return d;
+  }catch(err){$('progress').textContent=err.message;}
+}
+$('validate').onclick=async()=>{
+  const d=await progress();list(page);
+  if(d)toast('Validación técnica · '+fmt(d.valid)+' válidas · '+d.errors+' con errores · '+d.warnings+' alertas');
+};
 async function list(p=1){
   const id=++queryId;
   const params=new URLSearchParams(new FormData(filters));params.set('page',p);
@@ -153,9 +225,8 @@ async function list(p=1){
     $('results').textContent=fmt(data.total)+' preguntas · '+Object.entries(grades).map(([k,v])=>v+' '+(data.grades[k]||0)).join(' · ');
     $('list').replaceChildren(...data.rows.map(row=>{
       const b=document.createElement('button');b.className='rs-item';
-      b.innerHTML=art(row.tipo)+'<span><small>'+types[row.tipo]+' · '+books[row.testamento]+' · '+grades[row.dificultad]+'</small><strong>'+escape(row.pregunta)+'</strong><small>'+escape(row.referencia)+' · Tema '+row.tema+'</small></span><b class="rs-tag">'+(!row.active?'En pausa':row.edited?'Personalizada':'Editar')+' ›</b>';
+      b.innerHTML=art(row.tipo)+'<span><small>'+types[row.tipo]+' · '+books[row.testamento]+' · '+grades[row.dificultad]+'</small><strong>'+escape(row.pregunta)+'</strong><small>'+escape(row.referencia)+' · '+escape(row.id)+' · '+escape(row.revision)+(row.issues.length?' · Revisar':'')+'</small></span><b class="rs-tag">'+(!row.active?'Sin publicar':'Publicada')+' ›</b>';
       b.onclick=()=>openQuestion(row);
-      if(!row.active)return b;
       const group=document.createElement('div'),tryButton=document.createElement('button');
       group.className='rs-try';
       tryButton.textContent='Probar';
@@ -172,7 +243,7 @@ async function list(p=1){
 filters.onsubmit=e=>e.preventDefault();
 filters.oninput=()=>{clearTimeout(delay);delay=setTimeout(()=>list(),200);};
 $('reset').onclick=()=>{filters.reset();list();};
-$('stats').onclick=e=>{const key=e.target.closest('[data-type]')?.dataset.type;if(key){filters.elements.tipo.value=key;list();}};
+$('stats').onclick=e=>{const key=e.target.closest('[data-type]')?.dataset.type;if(key)filterBank({tipo:key,status:'active'});};
 for(const [button,step] of [['prev',-1],['next',1]])$(button).onclick=()=>{list(page+step);filters.scrollIntoView({block:'center'});};
 function openQuestion(row){
   form.reset();editing=row?.id||'';$('error').textContent='';
@@ -183,7 +254,24 @@ function openQuestion(row){
     for(const name of ['referencia','pregunta','justificacion'])q[name].value=row[name];
     row.opciones.forEach((value,i)=>q.option[i].value=value);q.active.checked=row.active;
   }
-  $('restore').hidden=!row?.edited;
+  $('record').textContent=row?[row.id,row.tanda,...row.issues].join(' · '):'La publicación requiere revisión académica.';
+  q.disciplina.value=row?.disciplina||'';
+  q.etiquetas.value=row?.etiquetas.join(', ')||'';
+  q.complementarias.value=row?.complementarias.join(', ')||'';
+  q.reviewed.checked=row?.revision==='revisada';
+  const draft=row?.id.startsWith('sala-')&&!row.published_at;
+  let legacy=row?.tanda==='Base'&&!q.reviewed.checked&&!row.needs_review;
+  const policy=()=>{
+    q.active.disabled=draft||(!legacy&&!q.reviewed.checked);
+    if(q.active.disabled)q.active.checked=false;
+    $('policy').textContent=draft?'Esta pregunta se publica con el resto de su tanda.':q.active.disabled?'Se guardará sin publicar hasta completar la revisión.':'';
+  };
+  form.oninput=e=>{
+    if(![q.reviewed,q.active].includes(e.target)){q.reviewed.checked=false;legacy=false;}
+    policy();
+  };
+  policy();
+  $('restore').hidden=!row?.edited||!!row?.published_at;
   $('restore').textContent=row?.extra?'Eliminar pregunta':'Restaurar original';
   editor.showModal();editor.scrollTop=0;
 }
@@ -193,12 +281,14 @@ async function save(action){
   if(busy)return;
   const data=new FormData(form),question=Object.fromEntries(data);
   const opts=data.getAll('option');opts.unshift(...opts.splice(+data.get('correct'),1));
+  question.reviewed=data.has('reviewed');
+  for(const key of ['etiquetas','complementarias'])question[key]=question[key].split(',').map(s=>s.trim()).filter(Boolean);
   question.opciones=opts;question.active=data.has('active');
   busy=true;
   try{
     Object.assign(state,await api('',{action,id:editing,question}));
     if(editing===f.question_id.value)clearChoice();
-    editor.close();summary();refreshConfig();list(editing?page:1);toast('Banco actualizado. Las partidas en curso conservan sus preguntas.');
+    editor.close();summary();refreshConfig();progress();list(editing?page:1);toast('Banco actualizado. Las partidas en curso conservan sus preguntas.');
   }catch(err){$('error').textContent=err.message;}finally{busy=false;}
 }
 form.onsubmit=e=>{e.preventDefault();save('edit');};
@@ -216,7 +306,7 @@ function show(tab){
   const tabs=[...document.querySelectorAll('[data-tab]')];
   if(!tabs.some(b=>b.dataset.tab===tab))tab='prueba';
   tabs.forEach(b=>{const on=b.dataset.tab===tab;b.setAttribute('aria-pressed',String(on));document.getElementById(b.dataset.tab).hidden=!on;});
-  if(tab==='banco')list();
+  if(tab==='banco'){progress();list();}
   if(tab==='salas')live();
   if(tab==='prueba'){
     preview(!!f.question_id.value);

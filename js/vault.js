@@ -55,7 +55,8 @@ async function mount(host,initial){
   window.dispatchEvent(new CustomEvent('realm:audio',{detail:{name:'treasure.'+event}}));
   if(files[event]){
    ambience=new Audio(files[event]);ambience.loop=true;
-   ambience.volume=Math.min(1,Math.max(0,Number(localStorage.soundVolume??.65)))*.26;
+   if(window.audio)window.audio.mixMedia(ambience,'sound',.26);
+   else ambience.volume=Math.min(1,Math.max(0,Number(localStorage.soundVolume??.65)))*.26;
    if(localStorage.soundEnabled!=='false'&&!document.hidden)ambience.play().catch(()=>{});
   }
  }

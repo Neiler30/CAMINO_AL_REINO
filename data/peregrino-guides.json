@@ -174,7 +174,7 @@
           "id": "nivel_vidas",
           "target": "#lives-container",
           "name": "Vidas",
-          "text": "¡Antes de comenzar, mira estos corazones! Representan tus tres vidas. Cada respuesta incorrecta te hará perder una. Si pierdes las tres, finalizará el intento. En cada nuevo nivel comenzarás con todas tus vidas."
+          "text": "Estos corazones te acompañan de un nivel al siguiente. Si los pierdes todos, termina el intento. Tócalos para ver la recarga gratuita o recuperar vidas con Sabiduría."
         },
         {
           "id": "nivel_progreso",
@@ -264,7 +264,7 @@
           "id": "derrota_primera",
           "target": ".victory-actions",
           "name": "Primera derrota",
-          "text": "¡Ánimo! Un intento difícil también enseña. Repasa las explicaciones y vuelve a intentarlo con todas tus vidas."
+          "text": "¡Ánimo! Un intento difícil también enseña. Repasa las explicaciones y vuelve a intentarlo cuando tengas un corazón."
         }
       ]
     },

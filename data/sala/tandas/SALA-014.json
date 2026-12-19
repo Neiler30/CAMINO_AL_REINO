@@ -1,0 +1,1330 @@
+[
+    {
+        "id": "sala-014-001",
+        "tema": 801,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "media",
+        "etiquetas": [
+            "Marcos",
+            "viajes"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué antecedente pesó en la negativa de Pablo a llevar a Marcos a visitar de nuevo a los hermanos?",
+        "opciones": [
+            "Había dejado la expedición en Panfilia",
+            "Había cuestionado la carta de Jerusalén",
+            "Había impedido la predicación en Chipre",
+            "Había discutido con Pedro en Antioquía"
+        ],
+        "correcta": 0,
+        "referencia": "Hechos 15:36-40",
+        "complementarias": [
+            "Hechos 13:13"
+        ],
+        "justificacion": "El regreso de Marcos desde Perge explica el desacuerdo. Bernabé viaja con Marcos y Pablo escoge a Silas.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-014-002",
+        "tema": 802,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "media",
+        "etiquetas": [
+            "Timoteo",
+            "Listra"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué circunstancia local explica que Pablo circuncidara a Timoteo antes de llevarlo de viaje?",
+        "opciones": [
+            "Los magistrados de Listra lo exigían para salir de la ciudad",
+            "El consejo había exigido circuncidar a todos los gentiles",
+            "Su padre había pedido que fuera admitido en el sacerdocio",
+            "Los judíos de la zona conocían el origen griego de su padre"
+        ],
+        "correcta": 3,
+        "referencia": "Hechos 16:1-4",
+        "complementarias": [],
+        "justificacion": "Lucas menciona a su madre judía y el origen paterno conocido en la región al explicar la decisión.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-014-003",
+        "tema": 803,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "media",
+        "etiquetas": [
+            "Troas",
+            "Macedonia"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "Tras los impedimentos para predicar en Asia y entrar en Bitinia, ¿qué orientó al grupo hacia Macedonia?",
+        "opciones": [
+            "Entendieron la visión como un envío misionero",
+            "Siguieron a unos comerciantes que iban a Corinto",
+            "Recibieron una carta de las iglesias de Filipos",
+            "Los expulsaron las autoridades de Troas"
+        ],
+        "correcta": 0,
+        "referencia": "Hechos 16:6-10",
+        "complementarias": [],
+        "justificacion": "Pablo ve a un macedonio que pide ayuda. El grupo deduce que Dios los llama a llevar allí el evangelio.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-014-004",
+        "tema": 804,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "media",
+        "etiquetas": [
+            "Filipos",
+            "esclavitud"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué pérdida explica que los dueños de la esclava llevaran a Pablo y Silas ante los magistrados de Filipos?",
+        "opciones": [
+            "Las tasas por la venta de púrpura",
+            "El alquiler de un local de enseñanza",
+            "Las ganancias por la adivinación",
+            "El precio de unas imágenes de plata"
+        ],
+        "correcta": 2,
+        "referencia": "Hechos 16:16-21",
+        "complementarias": [],
+        "justificacion": "La salida del espíritu acaba con su negocio, aunque ante las autoridades alegan problemas de orden y costumbres.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-014-005",
+        "tema": 805,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "media",
+        "etiquetas": [
+            "ciudadanía",
+            "Filipos"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Por qué se niega Pablo a abandonar discretamente la cárcel de Filipos cuando autorizan su salida?",
+        "opciones": [
+            "Quería que el carcelero compareciera ante un tribunal",
+            "Esperaba la llegada del gobernador desde Cesarea",
+            "Habían azotado públicamente a ciudadanos romanos sin juicio",
+            "Exigía que la multitud pagara una indemnización"
+        ],
+        "correcta": 2,
+        "referencia": "Hechos 16:35-39",
+        "complementarias": [],
+        "justificacion": "Pablo reclama que los magistrados vengan en persona. La noticia de la ciudadanía romana los atemoriza.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-014-006",
+        "tema": 806,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "media",
+        "etiquetas": [
+            "Tesalónica",
+            "Jasón"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Por qué acaban Jasón y otros hermanos ante las autoridades en lugar de Pablo y Silas?",
+        "opciones": [
+            "Los misioneros ya han comparecido ante César",
+            "Los misioneros se niegan a salir de la sinagoga",
+            "Jasón se ofrece como juez del conflicto",
+            "No encuentran a Pablo y Silas"
+        ],
+        "correcta": 3,
+        "referencia": "Hechos 17:5-9",
+        "complementarias": [],
+        "justificacion": "Al no hallar a los viajeros en la casa, los acusadores arrastran al anfitrión y a otros ante los gobernantes.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-014-007",
+        "tema": 807,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "media",
+        "etiquetas": [
+            "Berea",
+            "viaje"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué explica la salida precipitada de Pablo de Berea mientras Silas y Timoteo permanecen allí?",
+        "opciones": [
+            "Los hermanos de Judea solicitan ayuda urgente",
+            "Un decreto obliga a los judíos a dejar la provincia",
+            "Llegan opositores de Tesalónica y agitan al pueblo",
+            "Un grupo de Atenas pide que asista al Areópago"
+        ],
+        "correcta": 2,
+        "referencia": "Hechos 17:13-15",
+        "complementarias": [],
+        "justificacion": "El conflicto llega de otra ciudad. Los hermanos conducen a Pablo hasta Atenas y sus colaboradores quedan atrás.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-014-008",
+        "tema": 808,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "media",
+        "etiquetas": [
+            "Atenas",
+            "Areópago"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué asunto del discurso en Atenas provoca burlas en unos y el deseo de oír más en otros?",
+        "opciones": [
+            "La presencia de muchos altares",
+            "La cita de poetas conocidos",
+            "El origen común de las naciones",
+            "La resurrección de los muertos"
+        ],
+        "correcta": 3,
+        "referencia": "Hechos 17:30-34",
+        "complementarias": [],
+        "justificacion": "Lucas sitúa la división de reacciones al oír hablar de resurrección y menciona también a quienes creen.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-014-009",
+        "tema": 809,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "media",
+        "etiquetas": [
+            "Corinto",
+            "sinagoga"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué muestra la ubicación de la casa de Justo acerca del cambio de lugar de predicación en Corinto?",
+        "opciones": [
+            "Pablo se quedó junto a la sinagoga",
+            "Los discípulos volvieron a reunirse en Atenas",
+            "Pablo se trasladó al puerto de Cencrea",
+            "La comunidad salió de la provincia de Acaya"
+        ],
+        "correcta": 0,
+        "referencia": "Hechos 18:5-8",
+        "complementarias": [],
+        "justificacion": "Tras la oposición, Pablo pasa a la casa contigua. El propio jefe de la sinagoga cree con su familia.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-014-010",
+        "tema": 810,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "media",
+        "etiquetas": [
+            "Galión",
+            "Acaya"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Por qué Galión se niega a juzgar la acusación contra Pablo en Corinto?",
+        "opciones": [
+            "Declara que el acusado es ciudadano de otra provincia",
+            "Espera que el sumo sacerdote dicte sentencia",
+            "Cree que Pablo ya ha apelado al emperador",
+            "La ve como un debate interno sobre la ley judía"
+        ],
+        "correcta": 3,
+        "referencia": "Hechos 18:12-16",
+        "complementarias": [],
+        "justificacion": "Galión distingue entre un delito que atendería y las cuestiones de nombres y ley que remite a los acusadores.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-014-011",
+        "tema": 811,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "media",
+        "etiquetas": [
+            "Éfeso",
+            "bautismo"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué antecedente de los discípulos de Éfeso lleva a Pablo a explicarles a quién señalaba Juan?",
+        "opciones": [
+            "Solo conocían el bautismo de Juan",
+            "Procedían de la casa de Cornelio",
+            "Habían sido bautizados en nombre de Pablo",
+            "Habían viajado con Jesús desde Galilea"
+        ],
+        "correcta": 0,
+        "referencia": "Hechos 19:1-6",
+        "complementarias": [],
+        "justificacion": "La pregunta por el Espíritu lleva a indagar su bautismo. Pablo explica que Juan dirigía la fe hacia Jesús.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-014-012",
+        "tema": 812,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "media",
+        "etiquetas": [
+            "Éfeso",
+            "asamblea"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué vía propuso el secretario de la ciudad a Demetrio para evitar que la reunión acabara en acusación de sedición?",
+        "opciones": [
+            "Acudir a los tribunales y procónsules",
+            "Entregar a los viajeros a los sacerdotes de Artemisa",
+            "Enviar a los artesanos al consejo de Jerusalén",
+            "Resolver la causa por aclamación en el teatro"
+        ],
+        "correcta": 0,
+        "referencia": "Hechos 19:35-41",
+        "complementarias": [],
+        "justificacion": "El funcionario recuerda los cauces legales y el peligro de no poder justificar aquel tumulto.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-014-013",
+        "tema": 813,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "media",
+        "etiquetas": [
+            "Grecia",
+            "Macedonia"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué hizo cambiar a Pablo su plan de embarcarse directamente hacia Siria al terminar su estancia en Grecia?",
+        "opciones": [
+            "Un naufragio que lo obligó a invernar en Malta",
+            "La llegada de una colecta que debía entregar en Roma",
+            "Una visión que lo hizo regresar a Jerusalén por tierra",
+            "Una conspiración que lo llevó a volver por Macedonia"
+        ],
+        "correcta": 3,
+        "referencia": "Hechos 20:2-4",
+        "complementarias": [],
+        "justificacion": "La amenaza aparece al disponerse a navegar y explica el cambio del itinerario de regreso.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-014-014",
+        "tema": 814,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "media",
+        "etiquetas": [
+            "Mileto",
+            "Pentecostés"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Por qué Pablo prefirió pasar de largo frente a Éfeso y convocar a sus ancianos en Mileto?",
+        "opciones": [
+            "Había decidido pasar el invierno en Creta",
+            "Debía comparecer ante Galión en Corinto",
+            "Quería llegar a Jerusalén para Pentecostés",
+            "Lo esperaba en Troas el grupo de Bernabé"
+        ],
+        "correcta": 2,
+        "referencia": "Hechos 20:16-17",
+        "complementarias": [],
+        "justificacion": "Pablo procura evitar una demora en Asia sin perder la ocasión de despedirse de los responsables de Éfeso.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-014-015",
+        "tema": 815,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "media",
+        "etiquetas": [
+            "Jerusalén",
+            "purificación"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué se esperaba demostrar al participar Pablo en la purificación de cuatro hombres y pagar sus gastos?",
+        "opciones": [
+            "Que Pablo había adquirido el derecho al sacerdocio",
+            "Que los gentiles tenían que cumplir los mismos votos",
+            "Que él seguía observando la Ley",
+            "Que las iglesias ya no necesitaban ayuda económica"
+        ],
+        "correcta": 2,
+        "referencia": "Hechos 21:20-26",
+        "complementarias": [],
+        "justificacion": "Los ancianos buscan responder de forma visible a lo que se decía de su enseñanza a los judíos del extranjero.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-014-016",
+        "tema": 816,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "media",
+        "etiquetas": [
+            "Trófimo",
+            "templo"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿En qué se basaba la acusación de que Pablo había introducido a un gentil en el templo?",
+        "opciones": [
+            "Trófimo había reconocido su entrada públicamente",
+            "Los cuatro hombres del voto lo declararon",
+            "Habían visto a Trófimo con él en la ciudad",
+            "Los sacerdotes lo sorprendieron junto al altar"
+        ],
+        "correcta": 2,
+        "referencia": "Hechos 21:27-30",
+        "complementarias": [],
+        "justificacion": "Lucas separa lo observado en la ciudad de lo supuesto sobre el ingreso de Trófimo en el recinto.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-014-017",
+        "tema": 817,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "media",
+        "etiquetas": [
+            "gentiles",
+            "ciudadanía"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué parte de la defensa de Pablo desencadena los gritos que llevan al tribuno a ordenar un interrogatorio con azotes?",
+        "opciones": [
+            "Su encuentro con Ananías",
+            "Su envío a los gentiles lejanos",
+            "Su participación en la muerte de Esteban",
+            "Su formación con Gamaliel"
+        ],
+        "correcta": 1,
+        "referencia": "Hechos 22:21-25",
+        "complementarias": [],
+        "justificacion": "La multitud escucha hasta la mención del envío a los gentiles. La ciudadanía detendrá después los azotes.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-014-018",
+        "tema": 818,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "media",
+        "etiquetas": [
+            "consejo",
+            "resurrección"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Por qué hablar de la esperanza de la resurrección dividió al consejo que examinaba a Pablo?",
+        "opciones": [
+            "Solo los saduceos admitían la resurrección",
+            "Fariseos y saduceos discrepaban sobre ella",
+            "Unos aceptaban a Pablo como sumo sacerdote",
+            "Los dos grupos negaban la vida después de morir"
+        ],
+        "correcta": 1,
+        "referencia": "Hechos 23:6-10",
+        "complementarias": [],
+        "justificacion": "Los fariseos admiten lo que los saduceos niegan. Algunos escribas pasan a defender a Pablo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-014-019",
+        "tema": 819,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "media",
+        "etiquetas": [
+            "Félix",
+            "custodia"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué motivos atribuye Hechos a Félix para llamar a Pablo con frecuencia y luego dejarlo preso al salir del cargo?",
+        "opciones": [
+            "Buscaba testigos y esperaba una orden de Roma",
+            "Temía a los guardias y quería proteger a Drusila",
+            "Investigaba el templo y esperaba el fin de la fiesta",
+            "Esperaba dinero y quería congraciarse con los judíos"
+        ],
+        "correcta": 3,
+        "referencia": "Hechos 24:24-27",
+        "complementarias": [],
+        "justificacion": "Lucas distingue la expectativa de un pago y el cálculo político de Félix al ser relevado por Festo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-014-020",
+        "tema": 820,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "media",
+        "etiquetas": [
+            "Festo",
+            "Agripa"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué dificultad administrativa espera resolver Festo al presentar a Pablo ante Agripa antes del viaje a Roma?",
+        "opciones": [
+            "Ignora si Pablo ha pedido ser oído por César",
+            "Carece de permiso para escuchar al acusado",
+            "No encuentra barco para trasladar al preso",
+            "Carece de una acusación precisa"
+        ],
+        "correcta": 3,
+        "referencia": "Hechos 25:24-27",
+        "complementarias": [],
+        "justificacion": "La apelación exige el envío del preso, pero Festo juzga absurdo remitirlo sin especificar acusaciones.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-014-021",
+        "tema": 821,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "media",
+        "etiquetas": [
+            "Creta",
+            "navegación"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Por qué la mayoría optó por zarpar de Buenos Puertos pese a la advertencia de Pablo?",
+        "opciones": [
+            "El barco ya había perdido parte de sus anclas",
+            "Era mal puerto para invernar",
+            "La tripulación esperaba cargar trigo en Jerusalén",
+            "Un destacamento romano necesitaba relevo en Malta"
+        ],
+        "correcta": 1,
+        "referencia": "Hechos 27:9-12",
+        "complementarias": [],
+        "justificacion": "El centurión escucha al piloto y al dueño de la nave. La mayoría propone alcanzar Fenice para invernar.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-014-022",
+        "tema": 822,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "media",
+        "etiquetas": [
+            "naufragio",
+            "marineros"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "Al acercarse a tierra de noche, ¿por qué los soldados cortan las amarras del bote auxiliar?",
+        "opciones": [
+            "El piloto quiere usar el bote para sondear la profundidad",
+            "El bote se ha llenado de trigo y amenaza con hundir la nave",
+            "La fuga de los marineros pondría en peligro a todos",
+            "Los presos han capturado el bote para escapar del centurión"
+        ],
+        "correcta": 2,
+        "referencia": "Hechos 27:27-32",
+        "complementarias": [],
+        "justificacion": "Con el pretexto de echar anclas por la proa, los marineros bajan el bote. Pablo advierte del riesgo de perderlos.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-014-023",
+        "tema": 823,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "media",
+        "etiquetas": [
+            "Malta",
+            "habitantes"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué cambio de juicio provoca entre los habitantes de Malta que Pablo sobreviva a la mordedura?",
+        "opciones": [
+            "Pasan de creerlo médico a considerarlo sacerdote",
+            "Pasan de suponerlo homicida a tomarlo por un dios",
+            "Pasan de tratarlo como rey a verlo como prisionero",
+            "Pasan de llamarlo profeta a acusarlo de magia"
+        ],
+        "correcta": 1,
+        "referencia": "Hechos 28:3-6",
+        "complementarias": [],
+        "justificacion": "Esperan verlo morir como castigo por un crimen. La ausencia de daño invierte su interpretación.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-014-024",
+        "tema": 824,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "media",
+        "etiquetas": [
+            "Roma",
+            "apelación"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué aclara Pablo ante los dirigentes judíos de Roma acerca de su apelación al César?",
+        "opciones": [
+            "Se defendía sin pretender acusar a su nación",
+            "Buscaba condenar al sumo sacerdote de Jerusalén",
+            "Pretendía obtener la ciudadanía romana",
+            "Había recibido una denuncia escrita desde Judea"
+        ],
+        "correcta": 0,
+        "referencia": "Hechos 28:17-22",
+        "complementarias": [],
+        "justificacion": "Explica que la oposición a su libertad lo llevó a apelar y niega tener una causa contra su pueblo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-014-025",
+        "tema": 825,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "media",
+        "etiquetas": [
+            "Roma",
+            "enseñanza"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué respuesta obtiene Pablo en Roma al exponer desde la Ley y los Profetas lo referente a Jesús?",
+        "opciones": [
+            "Todos solicitan de inmediato el bautismo",
+            "La reunión termina antes de que pueda hablar",
+            "Unos se convencen y otros rehúsan creer",
+            "Los oyentes deciden enviarlo a Jerusalén"
+        ],
+        "correcta": 2,
+        "referencia": "Hechos 28:23-28",
+        "complementarias": [],
+        "justificacion": "La exposición dura hasta la tarde. El desacuerdo da paso a la cita de Isaías y al anuncio sobre los gentiles.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-014-026",
+        "tema": 826,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Romanos",
+        "dificultad": "media",
+        "etiquetas": [
+            "viajes",
+            "España"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué lugar ocupaba Roma en el proyecto misionero que Pablo explica al final de Romanos?",
+        "opciones": [
+            "La primera escala antes de fundar la iglesia de Corinto",
+            "El destino de la colecta reunida en Macedonia y Acaya",
+            "El puerto elegido para embarcarse de regreso a Tarso",
+            "Una visita de camino a España después de servir en Jerusalén"
+        ],
+        "correcta": 3,
+        "referencia": "Romanos 15:22-28",
+        "complementarias": [],
+        "justificacion": "Pablo distingue el servicio inmediato en Jerusalén del viaje occidental que espera realizar con ayuda de Roma.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-014-027",
+        "tema": 827,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "1 Corintios",
+        "dificultad": "media",
+        "etiquetas": [
+            "Corinto",
+            "carta"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué malentendido sobre una carta anterior corrige Pablo al hablar de con quiénes evitar la convivencia?",
+        "opciones": [
+            "Que impedía comer en casas de familiares no creyentes",
+            "Que exigía apartarse de todos los inmorales del mundo",
+            "Que ordenaba acudir a tribunales fuera de la iglesia",
+            "Que prohibía recibir a creyentes de otras ciudades"
+        ],
+        "correcta": 1,
+        "referencia": "1 Corintios 5:9-13",
+        "complementarias": [],
+        "justificacion": "El caso tratado es el de quien se presenta como hermano y persiste en esa conducta. Pablo distingue dentro y fuera.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-014-028",
+        "tema": 828,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "1 Corintios",
+        "dificultad": "media",
+        "etiquetas": [
+            "Corinto",
+            "cena"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué ocurría en las reuniones de Corinto para que Pablo denunciara la humillación de quienes nada tenían?",
+        "opciones": [
+            "Los invitados rechazaban sentarse con los ancianos",
+            "Se enviaba toda la comida a la iglesia de Jerusalén",
+            "Se cobraba una entrada para participar de la cena",
+            "Unos comían antes y otros pasaban hambre"
+        ],
+        "correcta": 3,
+        "referencia": "1 Corintios 11:20-22",
+        "complementarias": [],
+        "justificacion": "El contraste entre hambre y embriaguez revela la desigualdad de una reunión que debía ser la cena del Señor.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-014-029",
+        "tema": 829,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "1 Corintios",
+        "dificultad": "media",
+        "etiquetas": [
+            "colecta",
+            "Jerusalén"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué ventaja práctica señala Pablo al pedir que cada cual aparte semanalmente algo según sus ingresos?",
+        "opciones": [
+            "Fijar la misma cuota para todas las familias",
+            "Sostener el viaje de Apolos a Éfeso",
+            "Evitar improvisar la colecta a su llegada",
+            "Impedir que la iglesia eligiera a sus enviados"
+        ],
+        "correcta": 2,
+        "referencia": "1 Corintios 16:1-4",
+        "complementarias": [],
+        "justificacion": "La preparación regular permite tener lista la ayuda para Jerusalén cuando Pablo llegue a Corinto.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-014-030",
+        "tema": 830,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "2 Corintios",
+        "dificultad": "media",
+        "etiquetas": [
+            "Macedonia",
+            "Tito"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué alivió a Pablo en Macedonia además del hecho mismo de volver a ver a Tito?",
+        "opciones": [
+            "La decisión de Roma de ponerlo en libertad",
+            "La noticia de una colecta enviada desde España",
+            "El afecto que le tenían los corintios",
+            "El permiso para enseñar en la sinagoga de Éfeso"
+        ],
+        "correcta": 2,
+        "referencia": "2 Corintios 7:5-7",
+        "complementarias": [],
+        "justificacion": "Tito comparte el consuelo recibido de los corintios y cuenta su anhelo, su pesar y su interés por Pablo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-014-031",
+        "tema": 831,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "2 Corintios",
+        "dificultad": "media",
+        "etiquetas": [
+            "ofrenda",
+            "transparencia"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Por qué viaja con los encargados de la generosa ofrenda un hermano elegido por las iglesias?",
+        "opciones": [
+            "Para decidir quién podía entrar en el templo",
+            "Para evitar reproches sobre la gestión del dinero",
+            "Para determinar cuánto debía dar cada familia",
+            "Para imponer la colecta en las iglesias de Galacia"
+        ],
+        "correcta": 1,
+        "referencia": "2 Corintios 8:18-21",
+        "complementarias": [],
+        "justificacion": "La participación de un delegado de las iglesias responde al interés por actuar honradamente ante Dios y la gente.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-014-032",
+        "tema": 832,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Gálatas",
+        "dificultad": "media",
+        "etiquetas": [
+            "Arabia",
+            "Jerusalén"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué trayecto describe Pablo entre su llamamiento y la primera visita posterior a Pedro en Jerusalén?",
+        "opciones": [
+            "Viajó por Chipre y volvió a Jerusalén",
+            "Pasó por Macedonia y descendió a Corinto",
+            "Fue a Tarso y se estableció en Antioquía",
+            "Fue a Arabia y regresó a Damasco"
+        ],
+        "correcta": 3,
+        "referencia": "Gálatas 1:15-19",
+        "complementarias": [],
+        "justificacion": "Pablo subraya que no acudió enseguida a los apóstoles. Sitúa su visita a Pedro después de tres años.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-014-033",
+        "tema": 833,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Filipenses",
+        "dificultad": "media",
+        "etiquetas": [
+            "prisión",
+            "evangelio"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué efecto inesperado atribuye Pablo a su encarcelamiento sobre la conducta de otros creyentes?",
+        "opciones": [
+            "Aplazaron sus viajes hasta que fuera libre",
+            "Dejaron de predicar para reunir su rescate",
+            "Cobraron valor para anunciar la palabra",
+            "Se reunieron en secreto por miedo al pretorio"
+        ],
+        "correcta": 2,
+        "referencia": "Filipenses 1:12-14",
+        "complementarias": [],
+        "justificacion": "Sus cadenas se conocen por su relación con Cristo y animan a muchos hermanos a hablar con menos temor.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-014-034",
+        "tema": 834,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "1 Tesalonicenses",
+        "dificultad": "media",
+        "etiquetas": [
+            "Tesalónica",
+            "separación"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué explica Pablo a los tesalonicenses para que su ausencia no se interprete como falta de interés?",
+        "opciones": [
+            "Intentó regresar varias veces y encontró impedimentos",
+            "Decidió esperar a que terminaran las persecuciones",
+            "Había prometido no volver a visitar iglesias fundadas",
+            "Prefirió enviar una carta antes de conocerlos"
+        ],
+        "correcta": 0,
+        "referencia": "1 Tesalonicenses 2:17-20",
+        "complementarias": [],
+        "justificacion": "Pablo distingue la separación física del vínculo afectivo y atribuye a Satanás el impedimento de sus planes.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-014-035",
+        "tema": 835,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "2 Tesalonicenses",
+        "dificultad": "media",
+        "etiquetas": [
+            "trabajo",
+            "ejemplo"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Por qué recalca Pablo que trabajó de noche y de día durante su estancia en Tesalónica?",
+        "opciones": [
+            "Había perdido el derecho a recibir sustento",
+            "Quería ofrecer un ejemplo sin ser una carga",
+            "Reunía fondos para comprar un lugar de reunión",
+            "Necesitaba pagar una multa a las autoridades"
+        ],
+        "correcta": 1,
+        "referencia": "2 Tesalonicenses 3:7-10",
+        "complementarias": [],
+        "justificacion": "Pablo aclara que tenía derecho al sustento y explica su decisión de trabajar como modelo para la comunidad.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-014-036",
+        "tema": 836,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "2 Timoteo",
+        "dificultad": "media",
+        "etiquetas": [
+            "defensa",
+            "abandono"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué contraste recuerda Pablo al hablar de su primera defensa y de la oportunidad de anunciar el mensaje?",
+        "opciones": [
+            "Los gentiles lo apoyaron y sus acusadores huyeron",
+            "Los testigos lo defendieron y el juez lo condenó",
+            "Los demás lo abandonaron y el Señor lo fortaleció",
+            "Los soldados lo liberaron y sus amigos lo ocultaron"
+        ],
+        "correcta": 2,
+        "referencia": "2 Timoteo 4:16-18",
+        "complementarias": [],
+        "justificacion": "Pablo pide que el abandono no se les tenga en cuenta y atribuye al Señor las fuerzas para proclamar.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-014-037",
+        "tema": 837,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Filemón",
+        "dificultad": "media",
+        "etiquetas": [
+            "Onésimo",
+            "consentimiento"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Por qué devuelve Pablo a Onésimo aunque hubiera querido conservar su ayuda durante la prisión?",
+        "opciones": [
+            "Busca el consentimiento libre de Filemón",
+            "Necesita enviar dinero a la iglesia de Colosas",
+            "Ha recibido una orden escrita del gobernador",
+            "Ha decidido rechazar toda ayuda personal"
+        ],
+        "correcta": 0,
+        "referencia": "Filemón 1:12-16",
+        "complementarias": [],
+        "justificacion": "Pablo pide consentimiento para que el favor sea voluntario e invita a recibir a Onésimo como hermano amado.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-014-038",
+        "tema": 838,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Apocalipsis",
+        "dificultad": "media",
+        "etiquetas": [
+            "Pérgamo",
+            "Antipas"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué prueba concreta da relieve al elogio de la fidelidad de la comunidad de Pérgamo?",
+        "opciones": [
+            "La muerte de Antipas entre ellos",
+            "El abandono de su ciudad tras una hambruna",
+            "El encarcelamiento de todos sus ancianos",
+            "El exilio de toda la iglesia a Patmos"
+        ],
+        "correcta": 0,
+        "referencia": "Apocalipsis 2:12-13",
+        "complementarias": [],
+        "justificacion": "El mensaje recuerda que mantuvieron la fe incluso cuando Antipas, testigo fiel, fue asesinado allí.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-014-039",
+        "tema": 839,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Teófilo",
+            "fuentes"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "Al comparar los dos prólogos dirigidos a Teófilo, ¿cómo se articula el paso del primer relato al segundo?",
+        "opciones": [
+            "Hechos vuelve al nacimiento para corregir el primer relato",
+            "Lucas describe solo lo que Teófilo presenció personalmente",
+            "Hechos retoma el cierre del ministerio narrado en el primero",
+            "El segundo escrito comienza con la conversión de Pablo"
+        ],
+        "correcta": 2,
+        "referencia": "Lucas 1:1-4",
+        "complementarias": [
+            "Hechos 1:1-3"
+        ],
+        "justificacion": "Lucas explica su investigación. Hechos recuerda el primer libro hasta la ascensión y vuelve a los días previos.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-014-040",
+        "tema": 840,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Abías",
+            "sacerdocio"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Cómo se relacionan la pertenencia de Zacarías al grupo de Abías y el sorteo que lo llevó a ofrecer incienso?",
+        "opciones": [
+            "El turno identifica su división y la suerte asigna ese servicio",
+            "La suerte lo hace descendiente de Abías e inicia su sacerdocio",
+            "El sorteo de Crónicas lo designa personalmente para el incienso",
+            "El turno lo convierte en sumo sacerdote para la fiesta anual"
+        ],
+        "correcta": 0,
+        "referencia": "Lucas 1:5-9",
+        "complementarias": [
+            "1 Crónicas 24:1-10"
+        ],
+        "justificacion": "Crónicas enumera divisiones sacerdotales. Lucas distingue el turno de su grupo del encargo particular de Zacarías.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-014-041",
+        "tema": 841,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "nombre",
+            "Zacarías"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "En la circuncisión de Juan, ¿por qué el acuerdo de sus padres desconcierta a los vecinos y confirma el anuncio previo?",
+        "opciones": [
+            "Isabel acepta el nombre paterno al leer la tablilla de Zacarías",
+            "Los parientes eligen el nombre que el ángel había dado a María",
+            "Ambos rescatan el nombre de un antepasado de la casa de Leví",
+            "Ratifican un nombre dado por Gabriel y ajeno a la tradición familiar"
+        ],
+        "correcta": 3,
+        "referencia": "Lucas 1:59-66",
+        "complementarias": [
+            "Lucas 1:13"
+        ],
+        "justificacion": "Los presentes proponen Zacarías. La madre insiste en Juan y el padre lo confirma por escrito según el anuncio.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-014-042",
+        "tema": 842,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Mateo",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "genealogía",
+            "exilio"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "¿Qué función cumple la deportación de Jeconías al comparar la genealogía de Mateo con el relato de Reyes?",
+        "opciones": [
+            "Identifica a Jeconías como el primer rey de la restauración",
+            "Divide la secuencia real del tramo que conduce al Mesías",
+            "Señala el retorno de los descendientes de David desde Babilonia",
+            "Inicia la línea de reyes que culmina en David"
+        ],
+        "correcta": 1,
+        "referencia": "Mateo 1:11-17",
+        "complementarias": [
+            "2 Reyes 24:10-16"
+        ],
+        "justificacion": "Reyes narra la salida del rey cautivo. Mateo usa la deportación como frontera entre dos series de generaciones.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-014-043",
+        "tema": 843,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Mateo",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Egipto",
+            "Israel"
+        ],
+        "disciplina": "Intertextualidad",
+        "pregunta": "Al narrar la estancia de Jesús en Egipto, ¿qué episodio colectivo evoca Mateo mediante la cita de Oseas?",
+        "opciones": [
+            "El regreso de los deportados bajo el decreto de Ciro",
+            "La búsqueda de refugio de los judíos tras caer Jerusalén",
+            "La huida de Jacob ante la amenaza de Esaú",
+            "La llamada de Israel como hijo desde Egipto"
+        ],
+        "correcta": 3,
+        "referencia": "Mateo 2:13-15",
+        "complementarias": [
+            "Oseas 11:1-2"
+        ],
+        "justificacion": "Oseas recuerda la infancia de Israel. Mateo conecta esa memoria nacional con la trayectoria del niño Jesús.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-014-044",
+        "tema": 844,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Mateo",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Nazaret",
+            "Judea"
+        ],
+        "disciplina": "Lectura comparada",
+        "pregunta": "¿Qué explicación de la relación entre Nazaret y Belén respeta los distintos puntos de partida de Mateo y Lucas?",
+        "opciones": [
+            "Lucas parte de Nazaret y Mateo señala el peligro en Judea",
+            "Ambos hacen del censo la causa inmediata del traslado a Galilea",
+            "Lucas atribuye el viaje a Arquelao y Mateo al censo de Augusto",
+            "Ambos sitúan el primer viaje a Belén tras la muerte de Herodes"
+        ],
+        "correcta": 0,
+        "referencia": "Mateo 2:19-23",
+        "complementarias": [
+            "Lucas 2:1-5"
+        ],
+        "justificacion": "Lucas narra el viaje por el censo desde Nazaret. En Mateo, el temor a Arquelao orienta el regreso desde Egipto.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-014-045",
+        "tema": 845,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "primogénito",
+            "purificación"
+        ],
+        "disciplina": "Intertextualidad",
+        "pregunta": "¿Qué combinación de prácticas de la Ley menciona Lucas al explicar la visita al templo tras el nacimiento de Jesús?",
+        "opciones": [
+            "Circuncisión en el templo y ofrenda por un voto nazareo",
+            "Presentación de primicias y expiación del sumo sacerdote",
+            "Rescate de un levita y sacrificio anual de la Pascua",
+            "Consagración del primogénito y ofrenda por la purificación"
+        ],
+        "correcta": 3,
+        "referencia": "Lucas 2:22-24",
+        "complementarias": [
+            "Éxodo 13:11-15",
+            "Levítico 12:6-8"
+        ],
+        "justificacion": "Éxodo trata la pertenencia del primogénito al Señor. Levítico explica las aves ofrecidas por la purificación.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-014-046",
+        "tema": 846,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Juan",
+            "profetas"
+        ],
+        "disciplina": "Lectura comparada",
+        "pregunta": "¿Qué paralelo hay entre la presentación histórica de Juan en Lucas y la apertura del libro de Jeremías?",
+        "opciones": [
+            "Localizan el primer mensaje en la corte de un gobernante extranjero",
+            "Fechan la llegada de la palabra divina mediante autoridades de época",
+            "Hacen depender la vocación del nombramiento del rey en ejercicio",
+            "Datan la misión desde el primer sacrificio del profeta en el templo"
+        ],
+        "correcta": 1,
+        "referencia": "Lucas 3:1-3",
+        "complementarias": [
+            "Jeremías 1:1-3"
+        ],
+        "justificacion": "Ambos ubican el llamado en tiempos de gobernantes concretos. En Lucas la palabra llega a Juan en el desierto.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-014-047",
+        "tema": 847,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Mateo",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "bautismo",
+            "arrepentimiento"
+        ],
+        "disciplina": "Lectura comparada",
+        "pregunta": "¿Cómo ilustran las respuestas de Juan a soldados y recaudadores en Lucas la exigencia de fruto que aparece en Mateo?",
+        "opciones": [
+            "Con límites concretos al abuso del oficio y la fuerza",
+            "Con pruebas genealógicas para ser reconocidos como hijos de Abraham",
+            "Con una ofrenda que reemplaza el deber de reparar la injusticia",
+            "Con la renuncia de ambos grupos a cualquier cargo público"
+        ],
+        "correcta": 0,
+        "referencia": "Mateo 3:7-10",
+        "complementarias": [
+            "Lucas 3:10-14"
+        ],
+        "justificacion": "Mateo cuestiona apelar a Abraham sin fruto. Lucas concreta el cambio en cobros justos y rechazo de la extorsión.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-014-048",
+        "tema": 848,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Juan",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Espíritu",
+            "bautismo"
+        ],
+        "disciplina": "Lectura comparada",
+        "pregunta": "¿Qué función específica tiene para el Bautista en Juan la señal del Espíritu que también narra Marcos?",
+        "opciones": [
+            "Determinar dónde debía iniciar su bautismo de agua",
+            "Identificar al que bautizaría con el Espíritu Santo",
+            "Reconocer a quien lo sustituiría durante su prisión",
+            "Anunciar la fecha del inicio de la misión de los Doce"
+        ],
+        "correcta": 1,
+        "referencia": "Juan 1:29-34",
+        "complementarias": [
+            "Marcos 1:9-11"
+        ],
+        "justificacion": "En Juan, el que lo envió le dio un criterio de identificación. Marcos narra el descenso al salir Jesús del agua.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-014-049",
+        "tema": 849,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Juan",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "cronología",
+            "bautismo"
+        ],
+        "disciplina": "Lectura comparada",
+        "pregunta": "¿Qué reconstrucción del inicio de la actividad de Jesús permite la precisión sobre la cárcel en Juan frente a Marcos?",
+        "opciones": [
+            "Juan fue detenido antes de que Jesús reuniera discípulos en Judea",
+            "Hubo actividad en Judea antes de la predicación galilea de Marcos",
+            "Marcos sitúa el anuncio galileo antes de la actividad del Bautista",
+            "Toda la actividad bautismal comenzó después del arresto de Juan"
+        ],
+        "correcta": 1,
+        "referencia": "Juan 3:22-24",
+        "complementarias": [
+            "Marcos 1:14-15",
+            "Juan 4:1-3"
+        ],
+        "justificacion": "Juan describe bautismos de los discípulos antes del arresto. Marcos sitúa después el anuncio en Galilea.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-014-050",
+        "tema": 850,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Mateo",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Galilea",
+            "Isaías"
+        ],
+        "disciplina": "Intertextualidad",
+        "pregunta": "¿Por qué la mención de Zabulón y Neftalí da significado al traslado de Jesús a Capernaúm en el relato de Mateo?",
+        "opciones": [
+            "Presenta el viaje como regreso de los deportados desde Babilonia",
+            "Vincula una región antes afligida con la aparición de luz",
+            "Identifica el litoral galileo como sede del sacerdocio de Aarón",
+            "Sitúa la nueva residencia de Jesús en la heredad de Judá"
+        ],
+        "correcta": 1,
+        "referencia": "Mateo 4:12-16",
+        "complementarias": [
+            "Isaías 9:1-2"
+        ],
+        "justificacion": "Mateo relaciona la ubicación junto al mar con la esperanza de luz para el territorio mencionado por Isaías.",
+        "revision": "pendiente",
+        "active": false
+    }
+]

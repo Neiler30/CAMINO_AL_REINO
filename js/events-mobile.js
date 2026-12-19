@@ -43,6 +43,10 @@
       const response=await fetch('../php/api/event_claim.php',{method:'POST',body:new URLSearchParams({...claim.dataset})});
       const data=await response.json();
       if(!response.ok)throw new Error(data.error);
+      if(!data.already){
+        window.audio?.playSound('reward');
+        if(data.wallet_changed)window.audio?.playSound('wallet');
+      }
       claim.textContent='Premio recibido';
       status.textContent=data.summary;
       document.querySelector('#event-prize-title').textContent=data.already?'Ya recibiste este premio':'¡Tesoro conseguido!';

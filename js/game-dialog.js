@@ -27,7 +27,9 @@
       cancel.onclick=()=>dialog.close();accept.onclick=()=>{result=true;dialog.close();};
       dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close();});
       dialog.addEventListener('close',()=>{dialog.remove();if(previous?.isConnected)previous.focus({preventScroll:true});resolve(result);},{once:true});
-      dialog.showModal();(options.notice?accept:cancel).focus();
+      dialog.showModal();
+      if(options.discipline || options.warning) window.audio?.tap('warning');
+      (options.notice?accept:cancel).focus();
     });
   }
   function enqueue(options){const next=queue.then(()=>open(options));queue=next.catch(()=>{});return next;}

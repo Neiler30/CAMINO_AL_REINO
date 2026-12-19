@@ -590,18 +590,9 @@ function claimButton(queue){
   },()=>reveal(queue.map(a=>byId(a.id))));
  },'rewards','action gold wide');
 }
-let audio;
 function sparkle(){
  detail.classList.remove('won');void detail.offsetWidth;detail.classList.add('won');
- try{
-  if(localStorage.getItem('soundEnabled')==='false'||!window.AudioContext)return;
-  audio??=new AudioContext();audio.resume().catch(()=>{});
-  [523,659,784,1047].forEach((f,i)=>{
-   const osc=audio.createOscillator(),gain=audio.createGain(),t=audio.currentTime+i*.08;
-   osc.frequency.value=f;gain.gain.setValueAtTime(.035,t);gain.gain.exponentialRampToValueAtTime(.0001,t+.36);
-   osc.connect(gain).connect(audio.destination);osc.start(t);osc.stop(t+.38);
-  });
- }catch{}
+ window.audio?.playSound('reward');
 }
 function reveal(list){
  const champion=list.flatMap(a=>a.rewards).filter(r=>r.type==='character').map(r=>cast(r.value)).find(c=>c?.owned);
@@ -609,6 +600,7 @@ function reveal(list){
  const box=sheet(list.length>1?list.length+' premios':a.name,'¡Conquista guardada!',champion?img(champion.assets.still):art(a),badge(champion?.rarity||a.rarity));
  if(champion){detail.firstChild.classList.add('character-hero');CompanionFX.reveal(detail.firstChild,champion);box.append(btn('Ver a '+champion.name,()=>characterDetail(champion),'characters','action gold wide'));}
  else sparkle();
+ if(list.some(a=>a.rewards.some(r=>['points','wisdom','xp'].includes(r.type))))window.audio?.playSound('wallet');
  for(const x of list)box.append(wrap('reward-line',art(x),wrap('info',el('strong','',x.name),note(prizeText(x)))));
  box.append(button('Continuar',()=>dialog.close(),'action wide'));
 }

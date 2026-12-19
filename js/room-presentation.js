@@ -9,7 +9,7 @@
   function renderRules(config){
     const mode=config.mode||config.modo||'puntuacion';
     const clan=state.room.clan;
-    const key=JSON.stringify([mode,config.tematica,config.tipo_preguntas,config.num_rondas,config.num_preguntas,config.dificultad,
+    const key=JSON.stringify([mode,config.ranking,config.tematica,config.tipo_preguntas,config.num_rondas,config.num_preguntas,config.dificultad,
       config.tiempo_por_pregunta,config.sistema_vidas,config.num_vidas,config.vida_inicial,config.bonus_velocidad,
       config.activar_poderes,config.objetivo_aciertos,clan]);
     if(key===lastRules)return;
@@ -30,7 +30,12 @@
       img.src='imgs/mobile/'+src+'-v1.'+(src==='sala/clock'?'svg':'webp');img.alt='';
       dt.textContent=label;dd.append(img,document.createTextNode(value));item.append(dt,dd);return item;
     }));
-    const extras=[];
+    const rank=config.ranking;
+    const extras=[rank?.on?'Ranking activo · +'+rank.rate+' por acierto al terminar · Tope diario '+rank.cap+' · Mínimo '+rank.min+' jugadores':'Ranking desactivado · Solo marcador de sala'];
+    if(rank?.on&&window.document.getElementById('roomPolicy')){
+      const {balance}=JSON.parse(byId('roomPolicy').textContent);
+      if(balance && balance.earned+rank.rate>rank.cap)extras.push('Alcanzaste tu límite diario. Puedes seguir jugando.');
+    }
     if(mode==='cooperativo')extras.push('Meta de clan · '+config.objetivo_aciertos+(Number(config.objetivo_aciertos)===1?' acierto':' aciertos'));
     if(mode==='eliminacion'||config.sistema_vidas){
       const lives=mode==='duelo'?config.vida_inicial:config.num_vidas;
@@ -83,13 +88,26 @@
   function describeBank(){
     const form=document.getElementById('configForm'),out=document.getElementById('roomBankSize');
     if(!form||!out)return;
-    const {counts,rules}=JSON.parse(document.getElementById('roomPolicy').textContent);
-    const books=form.tematica.value==='completa'?rules.books:[form.tematica.value];
-    const types=form.tipo_preguntas.value==='mixto'?rules.types:[form.tipo_preguntas.value];
-    let total=0;
-    for(const b of books)for(const t of types)total+=counts[b]?.[t]||0;
-    out.textContent=total.toLocaleString('es-CO')+' preguntas disponibles · 10 puntos por acierto'+(form.bonus_velocidad.checked?' y 5 extra en la primera mitad del tiempo.':'.');
+    const {counts}=JSON.parse(document.getElementById('roomPolicy').textContent);
+    const book=form.tematica.value,type=form.tipo_preguntas.value,grade=form.dificultad.value;
+    const rounds=form.elements.num_rondas||form.elements.num_preguntas;
+    const capacity=(b,t)=>counts[b]?.[t]?.[grade]??0;
+    const total=capacity(book,type);
+    const needed=Number(rounds?.value||1);
+    const options=[];
+    if(total<needed){
+      if(total)options.push('reduce a '+total+' rondas');
+      if(capacity('completa',type)>=needed)options.push('elige Toda la Biblia');
+      else if(capacity(book,'mixto')>=needed)options.push('elige Mixto');
+      else if(capacity('completa','mixto')>=needed)options.push('combina Toda la Biblia y Mixto');
+      else if(!total&&capacity('completa','mixto'))options.push('elige Toda la Biblia y Mixto con hasta '+capacity('completa','mixto')+' rondas');
+      if(!options.length)options.push('cambia la dificultad');
+    }
+    const error=options.length?'Hay '+total+' rondas disponibles. Para continuar, '+options.join(' o ')+'.':'';
+    rounds?.setCustomValidity(error);
+    out.textContent=error||total.toLocaleString('es-CO')+' escenas disponibles · 10 puntos por acierto'+(form.bonus_velocidad.checked?' y 5 extra en la primera mitad del tiempo.':'.');
   }
+  document.getElementById('configForm')?.addEventListener('input',describeBank);
   document.getElementById('configForm')?.addEventListener('change',describeBank);
   describeBank();
   window.RoomPresentation={

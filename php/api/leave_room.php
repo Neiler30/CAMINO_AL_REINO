@@ -1,4 +1,5 @@
 <?php
+require_once __DIR__.'/../includes/room_balance.php';
 if (!session_id()) {
     session_start();
 }
@@ -24,7 +25,8 @@ if ($room_code === '' || strlen($room_code) !== 6) {
     exit;
 }
 
-$stmt = $conn->prepare('SELECT id, host_id, status, config FROM game_sessions WHERE room_code = ? LIMIT 1');
+$conn->begin_transaction();
+$stmt = $conn->prepare('SELECT id, host_id, status, config FROM game_sessions WHERE room_code = ? LIMIT 1 FOR UPDATE');
 $stmt->bind_param('s', $room_code);
 $stmt->execute();
 $result = $stmt->get_result();
@@ -46,6 +48,7 @@ $max_jugadores = max(1, (int)($config['max_jugadores'] ?? 4));
 $stmt->close();
 
 if ($host_id === $user_id) {
+    rb_abandon($conn,$session_id);
     // Si sale el host, cerrar sala completa siempre.
     $stmt = $conn->prepare('DELETE FROM game_session_players WHERE session_id = ?');
     $stmt->bind_param('i', $session_id);
@@ -61,6 +64,7 @@ if ($host_id === $user_id) {
         unset($_SESSION['room_id']);
     }
 
+    $conn->commit();
     echo json_encode(['success' => true, 'message' => 'Sala cerrada por el host']);
     exit;
 }
@@ -75,6 +79,7 @@ if (!$is_member) {
     exit;
 }
 
+rb_abandon($conn,$session_id);
 $stmt = $conn->prepare('DELETE FROM game_session_players WHERE session_id = ? AND user_id = ?');
 $stmt->bind_param('ii', $session_id, $user_id);
 $stmt->execute();
@@ -108,5 +113,6 @@ if (isset($_SESSION['room_id']) && (int)$_SESSION['room_id'] === $session_id) {
     unset($_SESSION['room_id']);
 }
 
+$conn->commit();
 echo json_encode(['success' => true, 'message' => 'Saliste de la sala']);
 ?>

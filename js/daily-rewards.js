@@ -101,7 +101,9 @@
       const end=target.getBoundingClientRect(),image=new Image();image.src=src;image.className='daily-flying-token';image.alt='';image.style.left=`${rect.left}px`;image.style.top=`${rect.top}px`;document.body.append(image);
       const dx=end.left+end.width/2-rect.left-17,dy=end.top+end.height/2-rect.top-17;
       const animation=image.animate([{transform:'translate(0,0) scale(1)',opacity:1},{transform:`translate(${dx*.4}px,${dy*.45-30}px) scale(1.2)`,opacity:1},{transform:`translate(${dx}px,${dy}px) scale(.55)`,opacity:.3}],{duration:650,delay:index*90,easing:'cubic-bezier(.25,.65,.35,1)',fill:'both'});
-      animation.finished.then(()=>{image.remove();target.closest('.wallet-resource').animate([{transform:'scale(1)'},{transform:'scale(1.1)'},{transform:'scale(1)'}],{duration:320});}).catch(()=>image.remove());
+      animation.finished.then(()=>{
+        if(index===0)window.audio?.playSound('wallet');
+        image.remove();target.closest('.wallet-resource').animate([{transform:'scale(1)'},{transform:'scale(1.1)'},{transform:'scale(1)'}],{duration:320});}).catch(()=>image.remove());
     });flights=[];
   }
   function close(){rememberFlights();dialog.close();}
@@ -121,6 +123,10 @@
       const response=await fetch('php/api/claim_daily_reward.php',{method:'POST',headers:{'Content-Type':'application/json'},body:'{}',signal:AbortSignal.timeout(15000)});
       const result=await response.json();if(!response.ok||!result.success)throw new Error(result.message||'No se pudo completar la entrega.');
       receipt=result;preview=0;setState(result.state);
+      if(!result.already_claimed){
+        window.audio?.playSound('reward');
+        if(reduced.matches||!dialog.open)window.audio?.playSound('wallet');
+      }
       if(dialog.open){render();if(!result.already_claimed&&!reduced.matches){dialog.classList.add('is-opening');setTimeout(()=>dialog.classList.remove('is-opening'),650);}}
       else GameDialog.toast(result.already_claimed?'Tu regalo ya estaba guardado.':'¡Regalo recogido! Ya está en tu cuenta.');
       try{localStorage.setItem('camino.daily.refresh',JSON.stringify({userId:player.id,at:Date.now()}));}catch{}

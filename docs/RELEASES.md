@@ -2,13 +2,6 @@
 
 La [Guía del Reino](../app/pages/documentation.php) se abre en `documentacion`. Contiene el manual, la campaña jugable, el historial de versiones y la vista previa del mismo aviso que se muestra en Inicio. Se puede consultar sin iniciar sesión. Las cuentas, las cifras de destinatarios y las herramientas de administración quedan fuera de esta página.
 
-## Cambios locales pendientes de publicación
-
-- [Sala de espera](SALA.md#sala-de-espera) · 18/12/2026. Nueva presentación de los jugadores y las reglas, invitaciones filtradas, fichas de participantes y controles adaptados a la altura disponible. El contador y el marcador cooperativo identifican al clan. La vista previa administrativa comparte la presentación del juego.
-- [Centro de Sala](SALA.md#centro-de-sala) · Simulador privado para administración, edición del banco, reglas por modalidad y consulta de ocupación. Duelo y Rápida son 1 vs 1. Desafío entre amigos y Eliminación admiten grupos con marcador individual. Cooperativo valida el clan activo. La sala de espera, el contador y el marcador de grupo muestran hasta diez participantes. La tabla `room_studio` se inicializa al abrir el panel.
-
-- [Sala](SALA.md) · 400 preguntas adicionales con cita y explicación. Cada categoría incorpora 50 del Antiguo Testamento y 50 del Nuevo. El selector cuenta 1.200 en total. La explicación permanece 10 segundos tras cerrar la ronda y la cuenta atrás inicial sigue en 5. No modifica el catálogo de campaña.
-
 ## Punto de partida
 
 - **1.0.0 · R001 · #1** reúne todo el desarrollo anterior al lanzamiento y los ajustes iniciales de instalación y espacio móvil. Es la primera versión jugable. No reconstruimos fechas ni versiones intermedias que no se publicaron.
@@ -71,7 +64,7 @@ php tools/prepare-release.php --type=minor --guide --areas=docs,notifications,ad
 
 - Sin `--save` se imprime una propuesta. El comando no publica, no sube archivos ni envía mensajes. Con XAMPP se puede usar `C:\xampp\php\php.exe` en lugar de `php`.
 - `content` conserva la versión de la aplicación. Cuando hay nuevos niveles, el título y el texto se proponen automáticamente, con un mensaje especial si algún libro alcanza sus 30 niveles. Si solo hay correcciones editoriales, aporta título, resumen y cambios.
-- `patch`, `minor` y `major` actualizan la aplicación. Indica las áreas afectadas con `--areas`. La ampliación de campaña incrementa además la revisión editorial. Si también se revisaron preguntas sin cambiar los totales, añade `--editorial`. Puedes repetir `--change` para enumerar mejoras.
+- `patch`, `minor` y `major` actualizan la aplicación. Indica las áreas afectadas con `--areas`. La ampliación de campaña incrementa además la revisión editorial. Si también se revisaron preguntas sin cambiar los totales, añade `--editorial`. Para una tanda exclusiva de Sala, incluye `rooms` en las áreas. Si además se revisaron preguntas de campaña sin cambiar los totales, incluye también `campaign`. Puedes repetir `--change` para enumerar mejoras.
 - `--database` crea y elimina una base desechable en 127.0.0.1. Usa las variables opcionales `CAR_TEST_USER` y `CAR_TEST_PASSWORD`. Las pruebas simulan jugadores sin copiar filas del juego.
 - En un reintento de subida, reutiliza exactamente la misma publicación y su ID. Si hay un fallo de red después de activar el historial, comprueba primero el registro administrativo. Un aviso entregado permanece en la campana. Una rectificación posterior lleva otro ID.
 
@@ -164,3 +157,63 @@ El modal se revisó en escritorio y en 320, 390 y 430 px. El duelo de dos jugado
 Ilustración `imgs/mobile/dispatch-sala-v1.webp`. Fuente PNG del mismo nombre. Prompt de ImageGen
 
 Original wide panoramic 2.4:1 update banner for Camino al Reino, a polished youth mobile Bible quiz game. Two friendly youthful ancient biblical pilgrims with warm olive skin, facing each other in friendly competition, smiling: curly dark brown haired young man in sapphire blue mantle on left and girl with long chestnut hair and red shawl over cream tunic on right. They lean towards a big open golden edged Bible at bottom center, a single bright gold star floating over its pages centered between them. Behind, sunny ancient stone courtyard, distant olive hills, Mediterranean turquoise sky, blue and red pennants. Cheerful stylized 2.5D casual cartoon game art, big expressive eyes, chunky proportions, painterly highlights, honey amber and royal blue. Keep faces and star within the central horizontal band for a wide crop. No text, no letters, no numbers, no UI, no watermark, no realism.
+
+## 1.3.0 · Salas de grupo y clanes · R003 · Publicación #8
+
+18/12/2026 · [¡Reúne a tu equipo!](https://caminoalreino.gt.tc/documentacion#publicacion-8). La revisión editorial R003 incorpora el banco ampliado de Sala. La campaña conserva la revisión R002 con seis libros completos, 180 niveles, 1.800 preguntas y 20 desafíos. La PWA usa la caché v87.
+
+- [Sala de espera](SALA.md#sala-de-espera) · 18/12/2026. Nueva presentación de los jugadores y las reglas, invitaciones filtradas, fichas de participantes y controles adaptados a la altura disponible. El contador y el marcador cooperativo identifican al clan. La vista previa administrativa comparte la presentación del juego.
+- [Centro de Sala](SALA.md#centro-de-sala) · Simulador privado para administración, edición del banco, reglas por modalidad y consulta de ocupación. Duelo y Rápida son 1 vs 1. Desafío entre amigos y Eliminación admiten grupos con marcador individual. Cooperativo valida el clan activo. La sala de espera, el contador y el marcador de grupo muestran hasta diez participantes. La tabla `room_studio` se inicializa al abrir el panel.
+- [Sala](SALA.md) · 400 preguntas adicionales con cita y explicación. Cada categoría incorpora 50 del Antiguo Testamento y 50 del Nuevo. El selector cuenta 1.200 en total. La explicación permanece 10 segundos tras cerrar la ronda y la cuenta atrás inicial sigue en 5. No modifica el catálogo de campaña.
+
+Se verificaron los paquetes de la publicación anterior antes de desplegar los 42 archivos de la actualización. El historial se activó por separado después de comprobar el formulario de creación de Sala, la guía, la portada y el simulador administrativo. El respaldo local conserva las 26 rutas sustituidas, incluido el historial anterior. No incluye la base de datos. La configuración y las ediciones de Sala viven en `room_studio`, que se conserva al actualizar los archivos.
+
+**Comprobaciones.** Las pruebas locales cubrieron las 1.200 preguntas, 75 combinaciones de filtros y tamaños, las reglas por modalidad, las rutas y los envíos en una base de prueba. Se revisó el aviso en 320, 390, 430 y 1.280 px. En producción se confirmó el banco de 1.200 preguntas con cinco modalidades abiertas y se probó un cooperativo de diez participantes en el simulador privado. Se revisaron la espera, la cuenta atrás, el marcador y la explicación. No se generaron puntos de prueba en cuentas reales.
+
+**Aviso.** Inicio y la campana enlazan a la publicación #8. El [panel de avisos](https://caminoalreino.gt.tc/admin/modales#publicaciones) registró cinco envíos y un cierre de prueba de la cuenta administradora. Volver a Inicio no duplicó los envíos. Vigencia inicial hasta el 22/12/2026 a las 12:24 de Bogotá. Información, Descarga, Ajustes y la Guía mostraron la versión 1.3.0.
+
+**Ilustración.** [Fuente PNG](../imgs/mobile/dispatch-sala-grupos-v1.png) y [WebP móvil](../imgs/mobile/dispatch-sala-grupos-v1.webp) de 1.100 × 458 px. Prompt de ImageGen
+
+> Original promotional artwork for Camino al Reino, wide panoramic 2.4:1 banner. Bright biblical cartoon mobile game adventure. Four joyful ancient travelers gathered shoulder to shoulder around a wide unfurled golden parchment with a blue wax seal in a sunny ancient courtyard, sharing a discovery. Left to right a smiling curly brown-haired young man in a sapphire mantle, a cheerful olive-skinned young woman in a coral headscarf, a friendly white-bearded elderly man in a cream turban, and an exuberant young dark-skinned man with curly black hair in teal. Large expressive eyes, charming rounded faces. A royal blue pennant with a simple golden olive branch hangs at each edge. Tiny faraway sandstone hill village and blue sky, olive trees. Chunky sculpted shapes and polished hand painted cel shading, glowing rim light, golden highlights and deep colored shadows. Busts only. All four faces in one horizontal row centered around the middle of the picture, fully visible even after a wide 2.4:1 central crop. Keep edges simple. No lettering, no text, no UI, no watermark, no photorealism.
+
+## Trabajo local · 18 de diciembre de 2026 · Banco de Sala
+
+Seguimiento de 4.800 preguntas, revisión por tandas y selección estricta por dificultad. [Registro y controles editoriales](SALA.md#registro-de-producción). La tanda SALA-001 añade 50 borradores. Se conserva la versión pública 1.3.0 y el banco de Sala R003. No hubo despliegue, aviso ni cambio en campaña.
+
+**Segunda tanda local SALA-002.** Se añaden 48 preguntas fáciles y dos medias de Historia bíblica del Antiguo Testamento. El total local alcanza 1.300 preguntas técnicamente válidas. Ambas tandas siguen pendientes de revisión. Las pruebas simulan la publicación de cada una en memoria y comprueban que la segunda conserva las preguntas de la primera. Sin cambios en producción.
+
+**Tandas locales SALA-003 a SALA-005.** Se suman 138 preguntas medias y 12 difíciles de Historia del Antiguo Testamento. La matriz alcanza 1.450 de 4.800. El [registro de Sala](SALA.md#registro-de-producción) detalla cada tanda y las siguientes. La herramienta local de importación valida las cuotas y la capacidad de las partidas antes de incorporar un archivo. Para partidas que excederían el tamaño de la columna TEXT se añade una representación compacta v2 compatible con la lectura del formato anterior. El cambio queda en local, sin migración ni publicación.
+
+**18 de diciembre de 2026 · Banco de Sala en local.** SALA-012 a SALA-016 agregan 250 borradores de Historia bíblica del Nuevo Testamento (138 medios y 112 difíciles). El catálogo llega a 2.000 de 4.800. Desde SALA-017 se preparan y revisan 150 preguntas por tanda, con cierre de 100 y compatibilidad con las 16 anteriores. [Flujo editorial](SALA.md#preparación-de-nuevas-tandas). Se mantiene la versión pública 1.3.0 y el banco R003.
+
+**18 de diciembre de 2026 · Audio de juego en local.** Se integran las diez pistas de `sonidos/sounds/` en Aventura, Sala y las entregas de premios. La música de preguntas se detiene al terminar y los efectos de victoria siguen las estrellas de la partida. Incluye las vistas de prueba de victoria y tesoros. [Catálogo y criterios de reproducción](GAME_UI_KIT.md#audio-de-juego). Sin cambios de versión pública, avisos ni modificaciones de progreso.
+
+**18 de diciembre de 2026 · Mezclador persistente en local.** Se mantiene el reproductor del juego entre pantallas PHP y se integran la navegación del historial, las transiciones de música y las preferencias de volumen. La señal de entrada acompaña la aparición del libro. El worker local v88 distingue la navegación exterior de las pantallas internas. [Arquitectura y verificación](AUDIO.md). Sin cambio de versión pública, despliegue ni avisos.
+
+**18 de diciembre de 2026 · Interfaz sonora en local.** Se incorporan cinco efectos para navegación, controles secundarios, bloqueos, notificaciones y advertencias de salida. Se regulan desde la mezcla avanzada. Se evita repetir el mismo aviso al navegar entre pantallas. [Uso y pruebas](AUDIO.md#sonidos-de-interfaz). Sin despliegue ni aviso público.
+
+## 1.4.0 · Música, efectos y banco de Sala · R004 · Publicación #9
+
+18/12/2026 · [¡El Reino suena a aventura!](https://caminoalreino.gt.tc/documentacion#publicacion-9). La campaña conserva R002, seis libros, 180 niveles, 1.800 preguntas y 20 desafíos. El banco de Sala pasa de 1.200 a 2.150 con la aprobación expresa del titular para SALA-001 a SALA-017. [Registro editorial](SALA.md#registro-de-producción).
+
+El [mezclador](AUDIO.md) permite ajustar música, efectos, botones, premios y voces. El fondo continúa al navegar. El libro, las ayudas, los resultados, la forja, el HUD y las notificaciones usan señales específicas. La caché PWA pasa a v88. El paquete conserva las grabaciones de producción y las ediciones administrativas.
+
+[Fuente PNG](../imgs/mobile/dispatch-musica-v1.png) y [WebP de 1.100 × 619](../imgs/mobile/dispatch-musica-v1.webp). Prompt de ImageGen
+
+> Create a polished original horizontal 16:9 game update banner, full bleed landscape, no lettering anywhere. Camino al Reino biblical cartoon mobile quiz adventure. Golden twilight on a hillside terrace in ancient Judea, a charming curly brown haired young male pilgrim in a cream plain tunic and blue scarf playing a handheld wooden lyre on the left, and a happy female pilgrim in a simple warm ochre hood on the right looking down at an open radiant blue and gold illuminated book with blank pages. Tiny luminous golden musical notes curl out of its pages linking the figures, rich deep azure and turquoise sky, palm trees, little sandstone town behind, warm gold rim light, dimensional rounded 3D stylized children's game art, expressive happy faces, clean silhouettes, friendly and inviting, large subjects in central 70 percent to allow cropping in a thin banner. No text, no numbers, no logo, no icons or UI.
+
+Verificación en InfinityFree el 18/12/2026. El Centro de Sala registró 2.150 activas y válidas, 950 con revisión documentada, cero errores y cero duplicados. Siguen 182 alertas de criterio del catálogo base. El servidor registró seis notificaciones y un cierre al probar el modal. El enlace de la campana abrió la publicación 9. El fondo respondió con HTTP 206 y el efecto de navegación con HTTP 200. El servidor recibió los 15 MP3 de sonidos, el fondo y 82 archivos de la aplicación antes de activar el historial. Respaldo local de las 58 rutas sustituidas reconstruido a partir de paquetes previos, sin datos de jugadores.
+
+**18/12/2026 · Ajuste de la PWA 1.4.0.** Se corrige el recorte del HUD inferior al limitar el marco persistente al área visible del teléfono. Inicio sigue fijo y se mantiene el desplazamiento interior en las secciones que lo requieren. Cambio menor sin aviso adicional ni nueva revisión editorial.
+
+## 1.4.0 · Personajes en Sala · R005 · Publicación 10
+
+19/12/2026. El titular aprobó SALA-018 a SALA-023. Se incorporan 850 preguntas para llegar a 3.000 en Sala con 1.500 por testamento. Historia y Personajes cuentan con 1.200 cada una. Se mantienen los 180 niveles, 1.800 preguntas y 20 desafíos de la campaña. [Registro de Sala](SALA.md). La guía y el aviso resumen las novedades.
+
+La simulación del catálogo registró 3.000 preguntas válidas, cero duplicados y 182 alertas anteriores de dificultad. Se comprobaron 195 partidas y 30 rechazos de capacidad. La partida de prueba con las 100 entradas más largas ocupó 61.472 bytes. El aviso se comprobó en 320, 390, 430 y 1.366 px.
+
+Arte de ImageGen en [PNG](../imgs/mobile/dispatch-sala-personajes-v1.png) y [WebP](../imgs/mobile/dispatch-sala-personajes-v1.webp). Descripción de generación original
+
+> Wide landscape banner, polished animated cartoon mobile game illustration for Camino al Reino, an exciting biblical quiz. In the center a luminous open ancient book. Three distinct joyful waist-up biblical figures leaning towards us in a friendly lineup, ancient Israelite shepherd boy David on left with curly brown hair, a smiling Esther with rich purple veil and detailed gold crown in center, aged apostle Paul with trimmed gray beard and a rolled parchment on right. Behind them warm sandstone Jerusalem on a hill, bright clear blue sky, gold motes and soft shafts of sunlight. Big expressive warm eyes, dimensional hand-painted shading, vivid turquoise gold and purple. All faces in the central horizontal band so the image can be cropped to 3:1. No lettering, text, logos or UI.
+
+R005 actualiza el modal 9 de Inicio mediante `modal_id`. La publicación 10 conserva su propia entrada en la guía y un único envío a la campana. El modal conserva los cierres históricos y su identificador de gestión. Su vigencia se renueva por al menos cuatro días al despachar el aviso. Verificado en base aislada con reintentos, sin crear una segunda ventana.

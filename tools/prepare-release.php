@@ -24,7 +24,8 @@ function prepare_publication(array $previous, array $campaign, array $args): arr
     if ($gained > 0) $details[] = number_format($gained,0,',','.').' preguntas nuevas con su explicación.';
     $challenges = $campaign['challenges'];
     $questions = $campaign['questions'];
-    $editorial = $type === 'content' || $changed || $challenges !== $previous['challenges'] || isset($args['editorial']);
+    $campaignChanged = $changed || $gained !== 0 || $challenges !== $previous['challenges'];
+    $editorial = $type === 'content' || $campaignChanged || isset($args['editorial']);
     [$major,$minor,$patch] = array_map('intval', explode('.', $previous['version']));
     $version = match ($type) {
         'major' => ($major + 1).'.0.0',
@@ -36,7 +37,8 @@ function prepare_publication(array $previous, array $campaign, array $args): arr
     $revision = $previous['revision'] + (int)$editorial;
     $date = (new DateTimeImmutable('now',new DateTimeZone('America/Bogota')))->format('Y-m-d');
     $components = array_filter(explode(',', $args['areas'] ?? ''));
-    if ($editorial) $components[] = 'campaign';
+    // Una tanda exclusiva de Sala conserva la última revisión de los libros.
+    if ($campaignChanged || ($editorial && !in_array('rooms', $components, true))) $components[] = 'campaign';
     $components = array_values(array_unique($components));
     if (!$components || array_diff($components,array_keys(CAR_COMPONENTS))) {
         throw new InvalidArgumentException('Indica --areas con las secciones modificadas, separadas por comas.');

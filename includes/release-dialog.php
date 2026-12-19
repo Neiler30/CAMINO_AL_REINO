@@ -13,7 +13,7 @@ $dispatchEscape = static fn(string $value) => htmlspecialchars($value, ENT_QUOTE
 <?php endforeach; endif ?>
 <?php foreach ($dispatches as $id => $news):
     $openGuide = ($news['destination'] ?? '') === 'guide';
-    $fragment = $openGuide ? '#guia' : '#publicacion-'.$id;
+    $fragment = $openGuide ? '#guia' : '#publicacion-'.(int)$news['id'];
     $detail = $preview ? (isset($dispatchBase) ? $dispatchBase.'documentacion' : '') : 'documentacion?desde=juego'; ?>
 <dialog class="dispatch" id="aviso-<?= $id ?>" aria-labelledby="aviso-titulo-<?= $id ?>"
     <?= $preview ? '' : 'data-pending="'.$id.'" data-token="'.$dispatchEscape($dispatchCsrf).'"' ?>>

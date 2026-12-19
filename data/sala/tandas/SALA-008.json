@@ -1,0 +1,1487 @@
+[
+    {
+        "id": "sala-008-001",
+        "tema": 501,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Génesis",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Caín",
+            "Lamec",
+            "represalia"
+        ],
+        "disciplina": "Análisis del discurso",
+        "pregunta": "¿Qué cambia al pasar de las palabras que protegen a Caín al canto que Lamec dirige a sus esposas?",
+        "opciones": [
+            "Una sentencia contra Caín se convierte en indulto para sus hijos",
+            "El narrador amplía la protección de Caín mediante un segundo decreto",
+            "Lamec pide al juez reducir la pena por la muerte de un joven",
+            "Una garantía divina se vuelve argumento de un hombre sobre su venganza"
+        ],
+        "correcta": 3,
+        "referencia": "Génesis 4:13-16",
+        "complementarias": [
+            "Génesis 4:23-24"
+        ],
+        "justificacion": "Dios pone una señal para evitar que maten a Caín. Es Lamec quien multiplica la represalia al hablar de su propia violencia.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-008-002",
+        "tema": 502,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Génesis",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Noé",
+            "agricultura",
+            "diluvio"
+        ],
+        "disciplina": "Intertextualidad",
+        "pregunta": "Al relacionar el nombre de Noé con la tierra maldecida, ¿qué alcance del alivio esperado por su padre respalda el final del diluvio?",
+        "opciones": [
+            "Se asegura la continuidad de siembra y cosecha pese al mal humano",
+            "Se limita la promesa de estaciones regulares a los campos de Noé",
+            "Se restaura la cosecha sin trabajo que disfrutaba la primera pareja",
+            "Se anuncia que la tendencia al mal desapareció con el diluvio"
+        ],
+        "correcta": 0,
+        "referencia": "Génesis 5:28-29",
+        "complementarias": [
+            "Génesis 3:17-19",
+            "Génesis 8:20-22"
+        ],
+        "justificacion": "Lamec espera alivio en el trabajo. Tras el sacrificio de Noé se garantiza el ciclo agrícola sin declarar abolida la fatiga.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-008-003",
+        "tema": 503,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Génesis",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Babel",
+            "Abram",
+            "nombre"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "¿Qué inversión narrativa se aprecia al pasar del proyecto urbano de Babel al llamamiento de Abram?",
+        "opciones": [
+            "Ambos grupos deben concentrar a sus familias para recibir un nombre",
+            "Los constructores salen para ganar fama y Abram debe fundar una ciudad",
+            "Quienes buscan hacerse un nombre se asientan y quien lo recibe sale",
+            "Abram obtiene renombre al reconstruir la ciudad que otros dejaron"
+        ],
+        "correcta": 2,
+        "referencia": "Génesis 11:1-9",
+        "complementarias": [
+            "Génesis 12:1-3"
+        ],
+        "justificacion": "Babel busca renombre y evitar la dispersión. A Abram se le promete un gran nombre al pedirle que abandone su tierra.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-008-004",
+        "tema": 504,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Génesis",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Betel",
+            "Hai",
+            "itinerario"
+        ],
+        "disciplina": "Geografía bíblica",
+        "pregunta": "¿Qué detalle permite delimitar la estancia de Abram en Egipto como un desvío dentro de un itinerario de ida y regreso?",
+        "opciones": [
+            "Reaparecen el campamento entre Betel y Hai y la invocación en el altar",
+            "Se repite la compra de un campo junto a Siquem en ambas etapas",
+            "El mismo pozo de Beerseba marca tanto la partida como el retorno",
+            "Las dos etapas terminan con la construcción de un altar en Hebrón"
+        ],
+        "correcta": 0,
+        "referencia": "Génesis 13:1-4",
+        "complementarias": [
+            "Génesis 12:6-10"
+        ],
+        "justificacion": "Antes del hambre, Abram había acampado al este de Betel. El regreso recupera el lugar, el altar y el acto de invocar a Dios.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-008-005",
+        "tema": 505,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Génesis",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Sodoma",
+            "aliados",
+            "botín"
+        ],
+        "disciplina": "Historia económica",
+        "pregunta": "¿Por qué la respuesta de Abram al rey de Sodoma no permite concluir que prohibió a toda la coalición beneficiarse del rescate?",
+        "opciones": [
+            "Devuelve las personas y reparte por igual las tierras de los vencidos",
+            "Distingue su renuncia personal de los gastos y la parte de sus aliados",
+            "Reserva a Lot el derecho de fijar la recompensa de los otros jefes",
+            "Cede los bienes al sacerdote para que este pague a todos los soldados"
+        ],
+        "correcta": 1,
+        "referencia": "Génesis 14:13-16",
+        "complementarias": [
+            "Génesis 14:18-24"
+        ],
+        "justificacion": "Abram evita que el rey se atribuya su riqueza. Aun así reconoce lo consumido por los jóvenes y la parte de sus aliados.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-008-006",
+        "tema": 506,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Génesis",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "herencia",
+            "Ismael",
+            "pacto"
+        ],
+        "disciplina": "Desarrollo narrativo",
+        "pregunta": "¿Qué cuestión sobre el heredero queda abierta al excluir al mayordomo de Abram y se precisa al cambiar el nombre de Sarai?",
+        "opciones": [
+            "Qué hijo de Abram continuaría el pacto y de qué madre nacería",
+            "Si Abraham llegaría a tener algún hijo antes de su propia muerte",
+            "Si el heredero sería un descendiente de Abram o un servidor adoptado",
+            "Qué hijo de Ismael recibiría autoridad sobre la tienda de Sara"
+        ],
+        "correcta": 0,
+        "referencia": "Génesis 15:2-5",
+        "complementarias": [
+            "Génesis 17:15-21",
+            "Génesis 25:12-16"
+        ],
+        "justificacion": "Primero se promete un descendiente propio. Después se precisa que será Isaac, hijo de Sara, y se bendice también a Ismael.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-008-007",
+        "tema": 507,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Génesis",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Sodoma",
+            "justicia",
+            "intercesión"
+        ],
+        "disciplina": "Teología narrativa",
+        "pregunta": "¿Cómo enlaza el relato la tarea de Abraham de enseñar justicia con su intervención ante el juicio de las ciudades?",
+        "opciones": [
+            "Pregunta si el juez de la tierra distinguirá al justo del culpable",
+            "Pide que el parentesco de Lot determine la suerte de ambas ciudades",
+            "Como maestro de su casa, exige juzgar él mismo a los vecinos de Lot",
+            "Solo solicita sacar a su familia antes de que caiga la ciudad"
+        ],
+        "correcta": 0,
+        "referencia": "Génesis 18:16-25",
+        "complementarias": [
+            "Génesis 18:32-33",
+            "Génesis 19:27-29"
+        ],
+        "justificacion": "Tras mencionar la justicia que debe enseñar, el relato muestra a Abraham preguntando si el juez tratará del mismo modo a todos.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-008-008",
+        "tema": 508,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Génesis",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Beerseba",
+            "pactos",
+            "pozos"
+        ],
+        "disciplina": "Comparación de relatos",
+        "pregunta": "¿Qué diferencia impide fundir en un solo episodio los pactos de Abraham e Isaac con Abimelec en Beerseba?",
+        "opciones": [
+            "Abraham comunica el hallazgo de agua e Isaac entrega siete corderas",
+            "Abimelec actúa en ambos como vendedor del terreno que rodea el pozo",
+            "Isaac paga con corderas por un pozo que antes había comprado Abraham",
+            "Abraham prueba que cavó el pozo e Isaac recibe noticia del agua"
+        ],
+        "correcta": 3,
+        "referencia": "Génesis 21:22-32",
+        "complementarias": [
+            "Génesis 26:26-33"
+        ],
+        "justificacion": "Las corderas prueban quién cavó el pozo de Abraham. En el relato de Isaac, los siervos anuncian el hallazgo el día del pacto.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-008-009",
+        "tema": 509,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Génesis",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Rebeca",
+            "descendencia",
+            "puertas"
+        ],
+        "disciplina": "Intertextualidad",
+        "pregunta": "¿Qué eco de la promesa tras la prueba de Abraham sitúa la despedida de Rebeca dentro de la historia de su linaje futuro?",
+        "opciones": [
+            "La multiplicación de la descendencia y el dominio de la puerta enemiga",
+            "El servicio al hermano menor y el abandono de los pastos de Canaán",
+            "La posesión de una cueva y el derecho a sepultar allí a sus parientes",
+            "La reunión de los pueblos y la futura autoridad del cetro de Judá"
+        ],
+        "correcta": 0,
+        "referencia": "Génesis 24:55-60",
+        "complementarias": [
+            "Génesis 22:15-18"
+        ],
+        "justificacion": "La familia bendice a Rebeca en términos ya ligados a Abraham. Descendencia numerosa y victoria aparecen unidas en ambos textos.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-008-010",
+        "tema": 510,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Génesis",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "sepultura",
+            "hermanos",
+            "sucesión"
+        ],
+        "disciplina": "Historia familiar",
+        "pregunta": "¿Qué límite ponen los entierros de Abraham e Isaac a la idea de que quienes sepultan juntos al padre reciben iguales derechos sucesorios?",
+        "opciones": [
+            "La elección del heredero excluye del entierro a Ismael y Esaú",
+            "La presencia de los hermanos anula el reparto anunciado por sus padres",
+            "En ambos entierros colaboran hermanos de distinta posición hereditaria",
+            "Solo en el entierro de Isaac se reúnen hijos con bendiciones distintas"
+        ],
+        "correcta": 2,
+        "referencia": "Génesis 25:5-10",
+        "complementarias": [
+            "Génesis 35:27-29",
+            "Génesis 28:3-4"
+        ],
+        "justificacion": "Isaac e Ismael sepultan a Abraham. Esaú y Jacob sepultan a Isaac. El deber filial compartido no decide quién recibe la promesa.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-008-011",
+        "tema": 511,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Génesis",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Jacob",
+            "bendición",
+            "promesa"
+        ],
+        "disciplina": "Comparación de discursos",
+        "pregunta": "¿Qué aporta a la sucesión de Jacob la bendición que Isaac le da conociendo su identidad antes del viaje a Padán-aram?",
+        "opciones": [
+            "Vincula expresamente a su descendencia con la tierra dada a Abraham",
+            "Repite solo el deseo de abundancia de trigo y vino ya expresado",
+            "Pospone la herencia hasta que Esaú apruebe el matrimonio de Jacob",
+            "Anula el dominio sobre sus hermanos y lo devuelve formalmente a Esaú"
+        ],
+        "correcta": 0,
+        "referencia": "Génesis 27:27-29",
+        "complementarias": [
+            "Génesis 28:1-5",
+            "Génesis 17:7-8"
+        ],
+        "justificacion": "La primera escena habla de fertilidad y dominio. Al enviarlo, Isaac invoca la bendición de Abraham y la herencia territorial.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-008-012",
+        "tema": 512,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Génesis",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Labán",
+            "salario",
+            "familia"
+        ],
+        "disciplina": "Historia social",
+        "pregunta": "¿Qué dos perspectivas sobre el trabajo de Jacob explican que Raquel y Lea acepten dejar la casa de Labán?",
+        "opciones": [
+            "Ellas creen conservar tierras y Jacob propone volver a trabajarlas",
+            "Ellas reprochan el destino de su precio y Jacob los cambios de salario",
+            "Ellas reclaman un salario de pastoras y Jacob exige una dote",
+            "Ellas exigen cobrar el ganado y Jacob acusa a sus esposas de retenerlo"
+        ],
+        "correcta": 1,
+        "referencia": "Génesis 31:4-16",
+        "complementarias": [
+            "Génesis 31:38-42",
+            "Génesis 29:15-20"
+        ],
+        "justificacion": "Las hijas se consideran tratadas como extrañas. Jacob recuerda los años de servicio y unas condiciones de pago cambiantes.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-008-013",
+        "tema": 513,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Génesis",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Jacob",
+            "Esaú",
+            "dádiva"
+        ],
+        "disciplina": "Estrategia narrativa",
+        "pregunta": "¿Cómo se relacionan la división del campamento de Jacob y el envío escalonado de animales ante la llegada de Esaú?",
+        "opciones": [
+            "Ambas medidas buscan que Esaú persiga al ganado y pierda el rastro",
+            "La primera busca aislar a Esaú y la segunda armar a sus hombres",
+            "Una medida calcula el tributo legal y la otra distribuye la herencia",
+            "Una medida preserva una vía de escape y la otra busca ganar favor"
+        ],
+        "correcta": 3,
+        "referencia": "Génesis 32:6-12",
+        "complementarias": [
+            "Génesis 32:13-21",
+            "Génesis 33:8-11"
+        ],
+        "justificacion": "Jacob quiere salvar un grupo si el otro es atacado. Al separar los rebaños enviados intenta aplacar a su hermano antes de verlo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-008-014",
+        "tema": 514,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Génesis",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Siquem",
+            "Simeón",
+            "Leví"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "¿Qué cambia en el juicio de Jacob sobre Simeón y Leví entre la crisis de Siquem y sus últimas palabras a los hijos?",
+        "opciones": [
+            "De censurar la alianza matrimonial pasa a pedir rescate por la ciudad",
+            "De reprochar la dispersión pasa a confiarles la defensa del territorio",
+            "Del temor por su familia pasa a justificar la violencia por Dina",
+            "Del temor a represalias pasa a condenar su ira y anunciar dispersión"
+        ],
+        "correcta": 3,
+        "referencia": "Génesis 34:25-31",
+        "complementarias": [
+            "Génesis 49:5-7"
+        ],
+        "justificacion": "En Siquem teme una coalición contra su casa. Al final censura la violencia de los hermanos y proyecta su efecto sobre las tribus.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-008-015",
+        "tema": 515,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Génesis",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Siquem",
+            "culto",
+            "memoria"
+        ],
+        "disciplina": "Geografía y memoria",
+        "pregunta": "¿Cuál es la conexión más precisa entre la partida de Jacob hacia Betel y la renovación del pacto bajo Josué en Siquem?",
+        "opciones": [
+            "Se pide apartar dioses ajenos y difiere lo que queda bajo el árbol",
+            "Ambos alzan una piedra para señalar dónde ocultaron los dioses",
+            "Josué manda recuperar los objetos que la familia dejó en Siquem",
+            "Los dos jefes entierran las imágenes como testigos del pacto"
+        ],
+        "correcta": 0,
+        "referencia": "Génesis 35:1-5",
+        "complementarias": [
+            "Josué 24:1",
+            "Josué 24:14-27"
+        ],
+        "justificacion": "Jacob esconde objetos de culto. Josué pide apartar dioses ajenos y levanta una piedra testigo. El lugar enlaza acciones distintas.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-008-016",
+        "tema": 516,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Génesis",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Judá",
+            "Tamar",
+            "objetos"
+        ],
+        "disciplina": "Ironía narrativa",
+        "pregunta": "¿Qué inversión se produce al pedir Tamar que se identifique al dueño de unos objetos después del engaño a Jacob con la túnica de José?",
+        "opciones": [
+            "En ambos episodios el dueño de los objetos declara haber sido robado",
+            "En ambos casos una acusación falsa sustituye al testigo presencial",
+            "Un recurso usado para inducir a error al padre ahora revela la verdad",
+            "La misma prenda que engañó al padre permite identificar al responsable"
+        ],
+        "correcta": 2,
+        "referencia": "Génesis 37:29-35",
+        "complementarias": [
+            "Génesis 38:17-26"
+        ],
+        "justificacion": "Jacob reconoce una túnica y deduce una muerte. Judá reconoce lo que dejó en garantía y admite su responsabilidad.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-008-017",
+        "tema": 517,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Génesis",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Benjamín",
+            "garantía",
+            "Judá"
+        ],
+        "disciplina": "Desarrollo narrativo",
+        "pregunta": "¿Qué diferencia entre las garantías ofrecidas por Rubén y Judá prepara la intervención final de Judá ante el gobernador?",
+        "opciones": [
+            "Rubén ofrece dejar a Simeón preso y Judá renuncia a su herencia",
+            "Rubén arriesga a sus hijos y Judá asume en persona la responsabilidad",
+            "Rubén promete su libertad y Judá ofrece la vida de dos de sus hijos",
+            "Ambos ofrecen su propia vida, pero solo Judá promete devolver la plata"
+        ],
+        "correcta": 1,
+        "referencia": "Génesis 42:35-38",
+        "complementarias": [
+            "Génesis 43:8-14",
+            "Génesis 44:30-34"
+        ],
+        "justificacion": "Rubén menciona la muerte de dos hijos suyos. Judá se declara responsable ante su padre y acaba ofreciendo su propia libertad.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-008-018",
+        "tema": 518,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Génesis",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "copa",
+            "sentencia",
+            "hermanos"
+        ],
+        "disciplina": "Historia del derecho",
+        "pregunta": "¿Cómo modifica el mayordomo la sanción que proponen los hermanos por la copa y qué parte mantiene luego José frente a Judá?",
+        "opciones": [
+            "Conserva la pena de muerte para uno y deja libres a los acompañantes",
+            "Acepta la servidumbre general y José la limita a quienes llevan plata",
+            "Absuelve al portador y hace responsables a los mayores del grupo",
+            "Reduce la pena a servidumbre y la restringe al portador de la copa"
+        ],
+        "correcta": 3,
+        "referencia": "Génesis 44:6-17",
+        "complementarias": [],
+        "justificacion": "Los hermanos ofrecen muerte para uno y esclavitud para todos. El mayordomo limita ambas cosas y José rechaza el castigo colectivo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-008-019",
+        "tema": 519,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Génesis",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Egipto",
+            "quinto",
+            "propiedad"
+        ],
+        "disciplina": "Historia económica",
+        "pregunta": "¿Por qué reservar un quinto antes del hambre y cobrar un quinto tras comprar los campos son medidas económicas distintas?",
+        "opciones": [
+            "Uno financia la siembra inicial y el otro compra tierras sacerdotales",
+            "Uno crea reservas y el otro fija la renta de tierras del faraón",
+            "El primero grava a sacerdotes y el segundo a sus arrendatarios",
+            "Ambos se recaudan solo en años de abundancia para llenar los depósitos"
+        ],
+        "correcta": 1,
+        "referencia": "Génesis 41:33-36",
+        "complementarias": [
+            "Génesis 47:20-26"
+        ],
+        "justificacion": "La previsión inicial mira a siete años de hambre. Después de comprar tierras para el faraón, José establece una norma duradera.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-008-020",
+        "tema": 520,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Josué",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Macpela",
+            "Siquem",
+            "propiedad"
+        ],
+        "disciplina": "Geografía bíblica",
+        "pregunta": "¿Qué diferencia entre las sepulturas de Jacob y José se aclara al reconstruir las compras de terreno de sus antepasados?",
+        "opciones": [
+            "José yace en el lote comprado a Efrón y Jacob en el comprado a Hamor",
+            "Jacob reposa en el campo de Abraham y José en el que compró Jacob",
+            "Ambos campos proceden del reparto de Josué entre los hijos de José",
+            "Ambos yacen en Macpela porque pertenecía al linaje desde Abraham"
+        ],
+        "correcta": 1,
+        "referencia": "Josué 24:32",
+        "complementarias": [
+            "Génesis 33:18-20",
+            "Génesis 49:29-32",
+            "Génesis 50:12-13"
+        ],
+        "justificacion": "Jacob fue sepultado en Macpela, comprada a Efrón. El entierro de José se vincula al campo adquirido por Jacob cerca de Siquem.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-008-021",
+        "tema": 521,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Éxodo",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Nilo",
+            "decreto",
+            "corte"
+        ],
+        "disciplina": "Ironía narrativa",
+        "pregunta": "¿Qué doble inversión del decreto del faraón se aprecia al seguir el recorrido de Moisés desde la ribera hasta la corte?",
+        "opciones": [
+            "La corte oculta su origen y el niño se cría lejos del palacio",
+            "El faraón levanta su orden al saber que una hebrea criará al niño",
+            "La princesa cree que es egipcio y premia a la partera por entregarlo",
+            "El río se vuelve lugar de rescate y la casa real paga a su madre"
+        ],
+        "correcta": 3,
+        "referencia": "Éxodo 1:22",
+        "complementarias": [
+            "Éxodo 2:3-10"
+        ],
+        "justificacion": "La hija del faraón reconoce al hebreo en el río destinado a su muerte. Termina ofreciendo salario a la madre para que lo críe.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-008-022",
+        "tema": 522,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Éxodo",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Horeb",
+            "señales",
+            "misión"
+        ],
+        "disciplina": "Cronología narrativa",
+        "pregunta": "¿Qué distingue la señal del culto prometido en el monte de las demostraciones que recibe ante la posible incredulidad del pueblo?",
+        "opciones": [
+            "Todas se reservan para el primer encuentro de Moisés con el faraón",
+            "Las señales ante el pueblo solo pueden realizarse al llegar al monte",
+            "El culto en el monte presupone la salida y las otras señales no",
+            "La vara confirma la misión al regresar y el culto la avala en Egipto"
+        ],
+        "correcta": 2,
+        "referencia": "Éxodo 3:10-12",
+        "complementarias": [
+            "Éxodo 4:1-9",
+            "Éxodo 4:29-31",
+            "Éxodo 19:1-3"
+        ],
+        "justificacion": "La señal del monte presupone un pueblo libre. La vara y la mano responden a la duda sobre cómo creerán a Moisés en Egipto.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-008-023",
+        "tema": 523,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Éxodo",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "primogénitos",
+            "servicio",
+            "memoria"
+        ],
+        "disciplina": "Intertextualidad",
+        "pregunta": "¿Qué relación establece el mensaje previo al regreso de Moisés entre la identidad de Israel y la última plaga?",
+        "opciones": [
+            "Se anuncia que solo los primogénitos de Israel podrán salir a servir",
+            "La plaga decide por primera vez qué pueblo será llamado hijo de Dios",
+            "La pérdida del primogénito hace de Egipto hijo adoptivo de Israel",
+            "Negarse a soltar al hijo primogénito de Dios expone al del faraón"
+        ],
+        "correcta": 3,
+        "referencia": "Éxodo 4:21-23",
+        "complementarias": [
+            "Éxodo 12:29-32",
+            "Éxodo 13:14-15"
+        ],
+        "justificacion": "Antes de la confrontación Israel ya es llamado primogénito. La amenaza al hijo del rey responde a su negativa a dejarlo ir.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-008-024",
+        "tema": 524,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Éxodo",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Moisés",
+            "recepción",
+            "faraón"
+        ],
+        "disciplina": "Análisis del discurso",
+        "pregunta": "¿Qué distingue la explicación del narrador sobre la falta de escucha de Israel del argumento de Moisés sobre su próxima audiencia?",
+        "opciones": [
+            "El narrador acusa a los ancianos y Moisés a la impaciencia del faraón",
+            "Ambos aluden a un decreto que impide escuchar a los extranjeros",
+            "El narrador culpa a Aarón y Moisés a la falta de señales en Egipto",
+            "El narrador destaca la opresión y Moisés su dificultad para hablar"
+        ],
+        "correcta": 3,
+        "referencia": "Éxodo 6:6-12",
+        "complementarias": [
+            "Éxodo 6:28-30",
+            "Éxodo 7:1-2"
+        ],
+        "justificacion": "El pueblo está abatido por el trabajo. Moisés toma su reacción como precedente y vuelve a plantear su limitación al hablar.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-008-025",
+        "tema": 525,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Éxodo",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "magos",
+            "plagas",
+            "poder"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "¿Qué recorrido del poder de los magos egipcios se observa al comparar el agua ensangrentada, los piojos y las úlceras?",
+        "opciones": [
+            "Primero revierten una plaga y luego logran protegerse solo a sí mismos",
+            "Imitan los tres fenómenos pero no logran convencer al faraón",
+            "Pasan de imitar una señal a fallar y luego a sufrir la plaga",
+            "Fracasan en el río, reproducen los piojos y explican las úlceras"
+        ],
+        "correcta": 2,
+        "referencia": "Éxodo 7:20-23",
+        "complementarias": [
+            "Éxodo 8:16-19",
+            "Éxodo 9:8-12"
+        ],
+        "justificacion": "Repiten la señal del agua, reconocen un límite con los piojos y las lesiones les impiden permanecer ante Moisés.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-008-026",
+        "tema": 526,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Éxodo",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "salida",
+            "bienes",
+            "egipcios"
+        ],
+        "disciplina": "Secuencia narrativa",
+        "pregunta": "Al seguir el anuncio de la salida hasta la última noche en Egipto, ¿cómo se combinan la presión por salir y la obtención de bienes?",
+        "opciones": [
+            "Solo al volver de la persecución los egipcios entregan sus riquezas",
+            "La demora del faraón da tiempo para vender las casas a sus vecinos",
+            "Los egipcios urgen la partida y atienden las peticiones de Israel",
+            "Los capataces fijan antes de las plagas un salario en ropa y metales"
+        ],
+        "correcta": 2,
+        "referencia": "Éxodo 3:19-22",
+        "complementarias": [
+            "Éxodo 11:1-3",
+            "Éxodo 12:33-36"
+        ],
+        "justificacion": "Ya en la zarza se anticipa una salida con bienes. La prisa de los egipcios coincide con su disposición a dar lo pedido.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-008-027",
+        "tema": 527,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Éxodo",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "mar",
+            "persecución",
+            "discurso"
+        ],
+        "disciplina": "Análisis del discurso",
+        "pregunta": "¿Qué recorrido sigue la afirmación de Moisés de que Dios combatirá por Israel al pasar del diálogo en la orilla al canto de victoria?",
+        "opciones": [
+            "La pronuncian primero los egipcios y Moisés la repite al desembarcar",
+            "El pueblo la rechaza tras cruzar y el canto se la atribuye a Moisés",
+            "La orden de avanzar la desmiente y el canto exalta al ejército hebreo",
+            "Los perseguidores la reconocen en plena crisis y el canto la celebra"
+        ],
+        "correcta": 3,
+        "referencia": "Éxodo 14:10-15",
+        "complementarias": [
+            "Éxodo 14:23-25",
+            "Éxodo 15:1-4"
+        ],
+        "justificacion": "Moisés lo anuncia antes del cruce. Los egipcios lo reconocen al fallar sus carros. El canto recuerda quién los venció.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-008-028",
+        "tema": 528,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Éxodo",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "maná",
+            "Gilgal",
+            "sustento"
+        ],
+        "disciplina": "Cronología bíblica",
+        "pregunta": "¿Por qué la llegada a la frontera en el resumen de Éxodo no basta para fechar con precisión el último día del maná?",
+        "opciones": [
+            "Josué relaciona su cese con el consumo de productos de Canaán",
+            "Josué indica que acabó el día de la muerte de Moisés en Moab",
+            "Josué prolonga el suministro hasta el reparto de la tierra en Silo",
+            "El resumen cuenta desde la salida y Josué desde la toma de Jericó"
+        ],
+        "correcta": 0,
+        "referencia": "Éxodo 16:32-36",
+        "complementarias": [
+            "Josué 5:10-12",
+            "Deuteronomio 8:2-3"
+        ],
+        "justificacion": "Éxodo abarca cuarenta años en una frase. Josué sitúa el cambio de alimento junto a la Pascua en Gilgal, después del cruce.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-008-029",
+        "tema": 529,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Éxodo",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Meriba",
+            "Refidim",
+            "Cades"
+        ],
+        "disciplina": "Comparación de relatos",
+        "pregunta": "¿Qué evita interpretar el golpe a la roca en Cades como simple repetición fiel de lo sucedido en Refidim?",
+        "opciones": [
+            "En Cades se prohibió a Moisés llevar consigo la vara al lugar",
+            "En Horeb se ordenó golpear y en Cades se mandó hablar ante el pueblo",
+            "En Refidim la orden se dirigió a Aarón y en Cades solo a los ancianos",
+            "La orden de hablar regía en Horeb y la de golpear en Cades"
+        ],
+        "correcta": 1,
+        "referencia": "Éxodo 17:1-7",
+        "complementarias": [
+            "Números 20:1-13"
+        ],
+        "justificacion": "Ambos episodios recuerdan una disputa por agua. Llevar la vara en Cades no sustituía la instrucción de hablar a la roca.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-008-030",
+        "tema": 530,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Éxodo",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Sinaí",
+            "ancianos",
+            "acceso"
+        ],
+        "disciplina": "Geografía del culto",
+        "pregunta": "¿Cómo encaja la comida de los ancianos en el monte con las restricciones de acceso dadas antes en el Sinaí?",
+        "opciones": [
+            "Los sacerdotes sustituyen a Moisés en la cumbre mientras él come abajo",
+            "Un grupo recibe permiso para subir y solo Moisés debe acercarse más",
+            "Comen al pie del monte para mantener a todos a igual distancia",
+            "El permiso a los ancianos abre el ascenso al conjunto del campamento"
+        ],
+        "correcta": 1,
+        "referencia": "Éxodo 19:20-24",
+        "complementarias": [
+            "Éxodo 24:1-2",
+            "Éxodo 24:9-14"
+        ],
+        "justificacion": "La convocatoria distingue a quienes suben de quien se acercará. La escena de la comida conserva esa diferencia de acceso.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-008-031",
+        "tema": 531,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Éxodo",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "censo",
+            "plata",
+            "ofrendas"
+        ],
+        "disciplina": "Historia económica",
+        "pregunta": "¿Por qué resulta insuficiente describir toda la plata del santuario como fruto de donaciones de cuantía libre?",
+        "opciones": [
+            "La plata solo podía ofrecerla quien no hubiera aportado otros metales",
+            "El peso de la plata dependía del ingreso de cada familia contada",
+            "Las cuentas registran también una cuota uniforme ligada al censo",
+            "Toda la recaudación procedía de un impuesto exigido a los egipcios"
+        ],
+        "correcta": 2,
+        "referencia": "Éxodo 30:11-16",
+        "complementarias": [
+            "Éxodo 35:20-24",
+            "Éxodo 38:25-28"
+        ],
+        "justificacion": "Junto a la iniciativa de los donantes aparece el medio siclo por censado. La contabilidad lo relaciona con piezas del santuario.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-008-032",
+        "tema": 532,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Éxodo",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Aarón",
+            "becerro",
+            "responsabilidad"
+        ],
+        "disciplina": "Crítica narrativa",
+        "pregunta": "¿Qué omisión pesa más en la defensa de Aarón si se compara su respuesta a Moisés con la descripción inicial del becerro?",
+        "opciones": [
+            "Al mencionar la ausencia de Moisés niega que el pueblo se inquietara",
+            "Al describir la petición de oro omite que la multitud exigió dioses",
+            "Al pasar del fuego al resultado omite su intervención en el modelado",
+            "Al hablar del fuego niega que los israelitas le entregaran sus joyas"
+        ],
+        "correcta": 2,
+        "referencia": "Éxodo 32:1-6",
+        "complementarias": [
+            "Éxodo 32:21-24",
+            "Éxodo 24:13-14"
+        ],
+        "justificacion": "El narrador muestra a Aarón dando forma al objeto con un buril. Su versión hace que el becerro simplemente salga del fuego.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-008-033",
+        "tema": 533,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Éxodo",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "tienda",
+            "campamento",
+            "presencia"
+        ],
+        "disciplina": "Geografía bíblica",
+        "pregunta": "¿Qué diferencia espacial conviene preservar entre la tienda tras la crisis del becerro y la disposición de las tribus en Números?",
+        "opciones": [
+            "Ambas quedan fuera, pero solo en Números salen a buscarlas los jefes",
+            "La primera está al centro y la segunda marcha tras la última tribu",
+            "Una queda lejos del campamento y la otra organiza su centro",
+            "Ambas se sitúan al centro y cambia únicamente la orientación de Judá"
+        ],
+        "correcta": 2,
+        "referencia": "Éxodo 33:7-11",
+        "complementarias": [
+            "Números 2:1-2",
+            "Números 2:17"
+        ],
+        "justificacion": "En Éxodo, consultar exige salir del campamento. En Números las tribus rodean la tienda y esta marcha en medio de ellas.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-008-034",
+        "tema": 534,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Éxodo",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "tabernáculo",
+            "nube",
+            "comunicación"
+        ],
+        "disciplina": "Lectura contextual",
+        "pregunta": "¿Qué precaución exige reconstruir el acceso de Moisés a la tienda al pasar del final de Éxodo a la apertura de Levítico?",
+        "opciones": [
+            "El primer llamado sitúa expresamente a Moisés junto al propiciatorio",
+            "Levítico afirma que Moisés desarmó la tienda para escuchar la voz",
+            "Hablar desde la tienda no indica por sí solo que Moisés ya entró",
+            "La nube impide que Dios vuelva a hablar hasta la partida del Sinaí"
+        ],
+        "correcta": 2,
+        "referencia": "Éxodo 40:33-38",
+        "complementarias": [
+            "Levítico 1:1-3",
+            "Números 7:89"
+        ],
+        "justificacion": "Éxodo describe un impedimento y Levítico localiza la voz. Números sí menciona expresamente la entrada de Moisés para escuchar.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-008-035",
+        "tema": 535,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Levítico",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Aarón",
+            "duelo",
+            "sacrificio"
+        ],
+        "disciplina": "Historia del culto",
+        "pregunta": "¿Cómo se distinguen el razonamiento inicial de Moisés y la respuesta de Aarón sobre el macho cabrío quemado el día de la tragedia?",
+        "opciones": [
+            "Aarón explica que la ofrenda se quemó por orden de sus hijos mayores",
+            "Ambos dicen que la sangre entró al santuario y discrepan del horario",
+            "Moisés apela al duelo y Aarón afirma haber llevado la sangre dentro",
+            "Moisés considera el destino de la sangre y Aarón lo vivido ese día"
+        ],
+        "correcta": 3,
+        "referencia": "Levítico 10:16-20",
+        "complementarias": [
+            "Levítico 6:25-30",
+            "Levítico 10:1-3"
+        ],
+        "justificacion": "Moisés objeta que la sangre no entró al santuario. Aarón pregunta si comer tras la tragedia habría agradado a Dios.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-008-036",
+        "tema": 536,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Levítico",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "custodia",
+            "sentencia",
+            "comunidad"
+        ],
+        "disciplina": "Historia del derecho",
+        "pregunta": "¿Qué proceso comparten la causa por blasfemia y el caso del recolector de leña antes de que intervenga la congregación en la pena?",
+        "opciones": [
+            "Un pariente ofrece un rescate que la asamblea decide rechazar",
+            "Se consulta a la tribu paterna para determinar el lugar del juicio",
+            "Se mantiene al acusado en custodia hasta precisar cómo proceder",
+            "Los testigos fijan la pena antes de presentar al acusado a Moisés"
+        ],
+        "correcta": 2,
+        "referencia": "Levítico 24:10-16",
+        "complementarias": [
+            "Levítico 24:22-23",
+            "Números 15:32-36"
+        ],
+        "justificacion": "Ambos relatos separan la detención de la ejecución. La comunidad espera una instrucción divina para actuar en el caso concreto.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-008-037",
+        "tema": 537,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Levítico",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "jubileo",
+            "tierra",
+            "rescate"
+        ],
+        "disciplina": "Historia económica",
+        "pregunta": "Dos parcelas equivalentes se ceden a distinta distancia del jubileo. ¿Por qué la fecha altera tanto el precio como el cálculo del rescate?",
+        "opciones": [
+            "La tierra adquiere más valor cuanto menos tiempo puede usarse",
+            "Se valora la cercanía de la parcela al santuario cada séptimo año",
+            "El derecho de rescate empieza solo al terminar el ciclo del jubileo",
+            "Se valoran las cosechas y se descuentan los años transcurridos"
+        ],
+        "correcta": 3,
+        "referencia": "Levítico 25:13-17",
+        "complementarias": [
+            "Levítico 25:23-28"
+        ],
+        "justificacion": "El precio depende de los rendimientos que quedan. Para recuperar la tierra se cuentan los años desde la venta y se paga el resto.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-008-038",
+        "tema": 538,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Levítico",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "ciudades levíticas",
+            "casas",
+            "redención"
+        ],
+        "disciplina": "Historia del derecho",
+        "pregunta": "¿Qué excepción obliga a matizar la regla de que una casa en ciudad amurallada queda en manos del comprador al pasar un año?",
+        "opciones": [
+            "Los levitas retienen el derecho de rescate en sus ciudades",
+            "El comprador pierde la propiedad si la tribu vende también sus campos",
+            "Las casas junto a la puerta pasan cada jubileo al juez de la ciudad",
+            "La excepción abarca toda ciudad que disponga de pastos para el ganado"
+        ],
+        "correcta": 0,
+        "referencia": "Levítico 25:29-34",
+        "complementarias": [
+            "Josué 21:1-3"
+        ],
+        "justificacion": "Las casas levíticas son parte de la posesión de los levitas en Israel. La ley les reconoce un derecho permanente de rescate.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-008-039",
+        "tema": 539,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Levítico",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "destierro",
+            "tierra",
+            "reposo"
+        ],
+        "disciplina": "Intertextualidad",
+        "pregunta": "Al narrar el exilio, ¿cómo reúne el final de Crónicas la advertencia de Levítico con la profecía de Jeremías?",
+        "opciones": [
+            "El dominio babilónico coincide con el descanso de la tierra desolada",
+            "Convierte el retorno bajo Ciro en el inicio de la desolación de Judá",
+            "Atribuye a Levítico la cifra de años y a Jeremías la norma de descanso",
+            "Suma el reposo de la tierra a los setenta años como segundo exilio"
+        ],
+        "correcta": 0,
+        "referencia": "Levítico 26:32-35",
+        "complementarias": [
+            "2 Crónicas 36:17-23",
+            "Jeremías 25:11-12"
+        ],
+        "justificacion": "Levítico prevé descanso durante el destierro. Crónicas asocia esa imagen con los setenta años anunciados por Jeremías.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-008-040",
+        "tema": 540,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Números",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "levitas",
+            "rescate",
+            "primogénitos"
+        ],
+        "disciplina": "Historia institucional",
+        "pregunta": "¿Qué explica que, tras contar a los levitas y a los primogénitos, se cobre un rescate por solo 273 personas?",
+        "opciones": [
+            "Son los primogénitos levitas asignados a la guardia de la tienda",
+            "Son los nacidos antes de la salida que ya habían sido redimidos",
+            "Son los levitas sin familia que no pueden servir en el santuario",
+            "Son los primogénitos que exceden al grupo tomado en su lugar"
+        ],
+        "correcta": 3,
+        "referencia": "Números 3:11-13",
+        "complementarias": [
+            "Números 3:39-51",
+            "Éxodo 13:11-15"
+        ],
+        "justificacion": "La consagración de los primogénitos remite a Egipto. Los levitas los sustituyen y solo la diferencia requiere pago.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-008-041",
+        "tema": 541,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Números",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "coatitas",
+            "transporte",
+            "marcha"
+        ],
+        "disciplina": "Organización del campamento",
+        "pregunta": "¿Por qué la ausencia de carros para los coatitas encaja con el orden en que viajaban las familias de Leví?",
+        "opciones": [
+            "Otros adelantaban la estructura y ellos llevaban a hombros los objetos",
+            "Los coatitas llegaban primero para desmontar la tienda del nuevo lugar",
+            "Sus carros partían con Judá para proteger el arca antes de cubrirla",
+            "Los sacerdotes llevaban todo y los coatitas vigilaban la retaguardia"
+        ],
+        "correcta": 0,
+        "referencia": "Números 7:3-9",
+        "complementarias": [
+            "Números 4:5-15",
+            "Números 10:17-21"
+        ],
+        "justificacion": "Gersón y Merari recibieron carros y salían antes. Así la tienda podía estar lista al llegar los coatitas con su carga sagrada.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-008-042",
+        "tema": 542,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Números",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Eldad",
+            "Medad",
+            "autoridad"
+        ],
+        "disciplina": "Comparación de relatos",
+        "pregunta": "¿Cómo se relaciona el deseo de Moisés de que todo el pueblo profetice con la respuesta divina a María y Aarón sobre su autoridad?",
+        "opciones": [
+            "Moisés cede su autoridad a quienes quedaron en el campamento",
+            "Compartir el don profético es compatible con la singularidad de Moisés",
+            "La respuesta limita la profecía a quienes sean parientes de Aarón",
+            "Se retira el don de los ancianos por competir con Moisés"
+        ],
+        "correcta": 1,
+        "referencia": "Números 11:26-30",
+        "complementarias": [
+            "Números 12:1-8",
+            "Deuteronomio 34:10"
+        ],
+        "justificacion": "Moisés rechaza los celos de Josué. Luego Dios distingue la comunicación con Moisés de los sueños y visiones de otros profetas.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-008-043",
+        "tema": 543,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Números",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "intercesión",
+            "naciones",
+            "promesa"
+        ],
+        "disciplina": "Análisis del discurso",
+        "pregunta": "¿Qué diferencia hay entre las dos interpretaciones extranjeras que Moisés teme si Israel perece tras el becerro o tras el informe de los espías?",
+        "opciones": [
+            "En Sinaí teme que se alegue mala intención y en Cades incapacidad",
+            "En ambos casos teme que Egipto atribuya el desastre al poder de Canaán",
+            "En ambos casos teme que las naciones acusen de traición a los espías",
+            "En Sinaí teme que se alegue impotencia y en Cades una emboscada divina"
+        ],
+        "correcta": 0,
+        "referencia": "Números 14:11-20",
+        "complementarias": [
+            "Éxodo 32:9-14",
+            "Números 13:27"
+        ],
+        "justificacion": "En Éxodo los egipcios podrían alegar que el fin era matarlos. En Números se diría que Dios no pudo llevarlos a la tierra.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-008-044",
+        "tema": 544,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Números",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Datán",
+            "Abiram",
+            "Egipto"
+        ],
+        "disciplina": "Retórica política",
+        "pregunta": "¿Qué inversión de la geografía de la promesa sostiene la acusación de Datán y Abiram contra Moisés?",
+        "opciones": [
+            "Llaman tierra de abundancia al desierto donde acampa la comunidad",
+            "Aplican a la tierra abandonada la imagen de abundancia del destino",
+            "Describen Canaán como el lugar donde fueron esclavos de los egipcios",
+            "Identifican los cultivos de Escol con las parcelas que ya recibieron"
+        ],
+        "correcta": 1,
+        "referencia": "Números 16:12-14",
+        "complementarias": [
+            "Éxodo 3:7-10",
+            "Números 13:27-29"
+        ],
+        "justificacion": "La tierra de leche y miel era el destino del éxodo. Los rebeldes usan esa imagen para Egipto y denuncian que siguen sin campos.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-008-045",
+        "tema": 545,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Números",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Coré",
+            "descendientes",
+            "genealogía"
+        ],
+        "disciplina": "Genealogía histórica",
+        "pregunta": "¿Qué dato del segundo censo evita concluir que la presencia posterior de porteros del linaje de Coré contradice el relato de la rebelión?",
+        "opciones": [
+            "Se identifica a los porteros con los jefes que ofrecieron incienso",
+            "Se explica que otro clan tomó el nombre de Coré después del juicio",
+            "Se informa que los porteros fueron adoptados por los hijos de Datán",
+            "Se distingue el destino de Coré del de sus hijos supervivientes"
+        ],
+        "correcta": 3,
+        "referencia": "Números 26:9-11",
+        "complementarias": [
+            "Números 16:27-35",
+            "1 Crónicas 9:17-19"
+        ],
+        "justificacion": "La nota del censo indica que los hijos de Coré no murieron. Crónicas identifica descendientes suyos al servicio de las puertas.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-008-046",
+        "tema": 546,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Números",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Peor",
+            "Balaam",
+            "retrospectiva"
+        ],
+        "disciplina": "Estructura narrativa",
+        "pregunta": "¿Qué aspecto de la crisis de Peor aparece en el reproche posterior de Moisés y no en la escena inicial de los sacrificios?",
+        "opciones": [
+            "La actuación de Finees ante un israelita y una mujer madianita",
+            "La atribución a Balaam de un consejo que favoreció la infidelidad",
+            "La invitación a participar en las comidas de los dioses locales",
+            "La existencia de una plaga que afectó a la comunidad de Israel"
+        ],
+        "correcta": 1,
+        "referencia": "Números 25:1-9",
+        "complementarias": [
+            "Números 31:14-16",
+            "Números 24:10-13"
+        ],
+        "justificacion": "La primera escena narra las invitaciones y el culto. Solo al dirigirse a los oficiales señala Moisés el consejo de Balaam.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-008-047",
+        "tema": 547,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Deuteronomio",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "exploradores",
+            "iniciativa",
+            "mandato"
+        ],
+        "disciplina": "Comparación de relatos",
+        "pregunta": "¿Qué diferencia de perspectiva conviene mantener al explicar de quién partió el envío de los exploradores desde el desierto?",
+        "opciones": [
+            "Números presenta la iniciativa de Caleb y Moisés la atribuye a Josué",
+            "Moisés recuerda la propuesta popular y Números la orden divina",
+            "Ambos relatos presentan una salida espontánea sin autorización previa",
+            "Moisés recuerda su rechazo de la propuesta que los jefes impusieron"
+        ],
+        "correcta": 1,
+        "referencia": "Deuteronomio 1:19-25",
+        "complementarias": [
+            "Números 13:1-4",
+            "Números 13:17-21"
+        ],
+        "justificacion": "Deuteronomio recuerda la petición de rutas y ciudades y la aprobación de Moisés. Números abre la misión con instrucciones divinas.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-008-048",
+        "tema": 548,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Deuteronomio",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "conquista",
+            "justicia",
+            "Horeb"
+        ],
+        "disciplina": "Teología de la historia",
+        "pregunta": "¿Por qué Moisés recuerda la rebelión de Horeb justo al discutir cómo debería interpretar Israel su futura victoria en Canaán?",
+        "opciones": [
+            "La rebelión anuló la antigua promesa y obligó a negociar otra frontera",
+            "La conquista se presenta como recompensa por obedecer durante el éxodo",
+            "Su historia impide interpretar la victoria como mérito propio",
+            "El episodio demuestra que Israel ya había reparado toda falta en Horeb"
+        ],
+        "correcta": 2,
+        "referencia": "Deuteronomio 9:1-8",
+        "complementarias": [
+            "Deuteronomio 9:13-16",
+            "Génesis 15:13-16"
+        ],
+        "justificacion": "Moisés menciona el juicio de las naciones y el juramento a los padres. La rebelión contradice el orgullo de la nueva generación.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-008-049",
+        "tema": 549,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Deuteronomio",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Amalec",
+            "retaguardia",
+            "memoria"
+        ],
+        "disciplina": "Memoria histórica",
+        "pregunta": "¿Qué rasgo del ataque de Amalec cobra especial relieve en la exhortación de Moisés y apenas aparece en el relato de la batalla de Refidim?",
+        "opciones": [
+            "El apoyo que necesitaron las manos de Moisés durante el combate",
+            "La construcción de un altar después de vencer al ejército enemigo",
+            "La vulnerabilidad de los rezagados atacados durante la marcha",
+            "La elección de Josué para dirigir a los hombres que salieron a luchar"
+        ],
+        "correcta": 2,
+        "referencia": "Deuteronomio 25:17-19",
+        "complementarias": [
+            "Éxodo 17:8-16"
+        ],
+        "justificacion": "Éxodo sigue la batalla y lo que ocurre en la cima. Moisés recuerda a los más débiles de la retaguardia en plena fatiga.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-008-050",
+        "tema": 550,
+        "tipo": "historia",
+        "testamento": "antiguo",
+        "libro": "Josué",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Ebal",
+            "Jordán",
+            "piedras"
+        ],
+        "disciplina": "Cultura material",
+        "pregunta": "¿Qué distingue las piedras vinculadas a la Ley en Ebal de las que Josué hizo sacar del Jordán al cruzarlo?",
+        "opciones": [
+            "En Ebal se fijan fronteras y en las del río se escriben maldiciones",
+            "En Ebal se graba la Ley y las del río evocan cómo lo cruzaron",
+            "Las del río forman el altar de Ebal según la instrucción dada a Moisés",
+            "Las de ambos lugares registran por escrito el reparto entre las tribus"
+        ],
+        "correcta": 1,
+        "referencia": "Josué 8:30-35",
+        "complementarias": [
+            "Deuteronomio 27:1-8",
+            "Josué 4:4-9"
+        ],
+        "justificacion": "El memorial del Jordán invita a contar cómo se cortaron las aguas. En Ebal, Josué cumple la orden de escribir la Ley en piedras.",
+        "revision": "pendiente",
+        "active": false
+    }
+]

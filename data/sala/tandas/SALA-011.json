@@ -1,0 +1,1366 @@
+[
+    {
+        "id": "sala-011-001",
+        "tema": 651,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Mateo",
+        "dificultad": "facil",
+        "etiquetas": [
+            "Judas",
+            "sacerdotes",
+            "traición"
+        ],
+        "disciplina": "Historia de la pasión",
+        "pregunta": "¿Qué acordaron darle a Judas Iscariote los jefes de los sacerdotes a cambio de entregarles a Jesús?",
+        "opciones": [
+            "Cien monedas de cobre",
+            "Cinco talentos de oro",
+            "Dos denarios",
+            "Treinta piezas de plata"
+        ],
+        "correcta": 3,
+        "referencia": "Mateo 26:14-16",
+        "complementarias": [],
+        "justificacion": "Tras acordar el pago en plata, Judas comenzó a buscar una oportunidad para entregar a Jesús.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-011-002",
+        "tema": 652,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Juan",
+        "dificultad": "facil",
+        "etiquetas": [
+            "cena",
+            "Judas",
+            "salida"
+        ],
+        "disciplina": "Secuencia narrativa",
+        "pregunta": "¿Qué hizo Judas en cuanto recibió de Jesús el bocado durante la cena?",
+        "opciones": [
+            "Pidió que le lavaran las manos y la cabeza",
+            "Salió de inmediato, ya de noche",
+            "Se sentó a repartir el pan entre los demás",
+            "Preguntó quién iba a entregar a Jesús"
+        ],
+        "correcta": 1,
+        "referencia": "Juan 13:26-30",
+        "complementarias": [],
+        "justificacion": "Algunos pensaron que iba a hacer una compra o a dar algo a los pobres. Juan cuenta que Judas salió de noche.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-011-003",
+        "tema": 653,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Marcos",
+        "dificultad": "facil",
+        "etiquetas": [
+            "cena",
+            "himno",
+            "Jerusalén"
+        ],
+        "disciplina": "Geografía bíblica",
+        "pregunta": "Después de compartir el pan y la copa y cantar un himno, ¿hacia dónde salieron Jesús y sus discípulos?",
+        "opciones": [
+            "Hacia el desierto de Judea",
+            "Hacia los campos de Belén",
+            "Hacia el monte de los Olivos",
+            "Hacia el lago de Galilea"
+        ],
+        "correcta": 2,
+        "referencia": "Marcos 14:22-26",
+        "complementarias": [],
+        "justificacion": "Marcos sitúa la salida al monte de los Olivos justo después del himno que cierra la cena.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-011-004",
+        "tema": 654,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "facil",
+        "etiquetas": [
+            "oración",
+            "monte de los Olivos",
+            "discípulos"
+        ],
+        "disciplina": "Historia de la pasión",
+        "pregunta": "En el monte de los Olivos, ¿qué hizo Jesús al apartarse de sus discípulos a corta distancia, según Lucas?",
+        "opciones": [
+            "Se sentó a esperar la llegada de Judas",
+            "Se quedó dormido por la tristeza",
+            "Se arrodilló para orar",
+            "Reunió a otros seguidores para enseñarles"
+        ],
+        "correcta": 2,
+        "referencia": "Lucas 22:39-42",
+        "complementarias": [],
+        "justificacion": "Lucas describe a Jesús de rodillas mientras pide al Padre que se cumpla su voluntad en medio de la prueba.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-011-005",
+        "tema": 655,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Mateo",
+        "dificultad": "facil",
+        "etiquetas": [
+            "arresto",
+            "Judas",
+            "señal"
+        ],
+        "disciplina": "Contexto cultural",
+        "pregunta": "¿Qué señal había acordado Judas para indicar a los hombres armados a quién debían arrestar?",
+        "opciones": [
+            "Ofrecerle una copa",
+            "Alzar una lámpara delante de él",
+            "Darle un beso",
+            "Ponerle la mano en el hombro"
+        ],
+        "correcta": 2,
+        "referencia": "Mateo 26:47-50",
+        "complementarias": [],
+        "justificacion": "Judas se acercó a Jesús, lo saludó como maestro y lo besó. Ese gesto lo identificó ante el grupo que venía a prenderlo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-011-006",
+        "tema": 656,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Juan",
+        "dificultad": "facil",
+        "etiquetas": [
+            "arresto",
+            "Anás",
+            "Caifás"
+        ],
+        "disciplina": "Cronología bíblica",
+        "pregunta": "Según Juan, ¿ante quién llevaron primero a Jesús después de arrestarlo y atarlo?",
+        "opciones": [
+            "Ante Caifás",
+            "Ante Pilato",
+            "Ante Herodes",
+            "Ante Anás"
+        ],
+        "correcta": 3,
+        "referencia": "Juan 18:12-14",
+        "complementarias": [
+            "Juan 18:24"
+        ],
+        "justificacion": "La primera parada fue ante Anás, suegro de Caifás. Más adelante Juan cuenta que Anás lo envió atado a Caifás.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-011-007",
+        "tema": 657,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Mateo",
+        "dificultad": "facil",
+        "etiquetas": [
+            "dinero",
+            "campo del alfarero",
+            "extranjeros"
+        ],
+        "disciplina": "Historia social",
+        "pregunta": "¿Qué uso dieron los sacerdotes al dinero que Judas devolvió tras la condena de Jesús?",
+        "opciones": [
+            "Pagaron a los soldados que custodiaban la tumba",
+            "Compraron un terreno para sepultar a extranjeros",
+            "Lo repartieron entre los peregrinos pobres",
+            "Lo entregaron al tesoro de las ofrendas"
+        ],
+        "correcta": 1,
+        "referencia": "Mateo 27:3-8",
+        "complementarias": [],
+        "justificacion": "Los sacerdotes lo consideraron precio de sangre. Con ese dinero compraron el campo del alfarero para usarlo como cementerio.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-011-008",
+        "tema": 658,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "facil",
+        "etiquetas": [
+            "Pilato",
+            "Herodes",
+            "autoridades"
+        ],
+        "disciplina": "Historia política",
+        "pregunta": "¿Qué cambio en la relación entre Herodes y Pilato destaca Lucas el día en que ambos interrogaron a Jesús?",
+        "opciones": [
+            "Acordaron gobernar juntos Galilea",
+            "Interrumpieron todo contacto entre sus cortes",
+            "Rompieron su antigua amistad",
+            "Pasaron de ser enemigos a ser amigos"
+        ],
+        "correcta": 3,
+        "referencia": "Lucas 23:8-12",
+        "complementarias": [],
+        "justificacion": "Después de contar que Herodes devolvió a Jesús a Pilato, Lucas señala que ese mismo día terminó la enemistad entre ambos.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-011-009",
+        "tema": 659,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Marcos",
+        "dificultad": "facil",
+        "etiquetas": [
+            "soldados",
+            "corona",
+            "burla"
+        ],
+        "disciplina": "Contexto cultural",
+        "pregunta": "¿Cómo vistieron los soldados a Jesús cuando se burlaron de él saludándolo como rey?",
+        "opciones": [
+            "Con una armadura y un casco de soldado",
+            "Con una prenda de púrpura y una corona de espinas",
+            "Con un manto de lino y un cinturón de sacerdote",
+            "Con una túnica de pelo y sandalias de cuero"
+        ],
+        "correcta": 1,
+        "referencia": "Marcos 15:16-20",
+        "complementarias": [],
+        "justificacion": "Los soldados imitaron un homenaje real. Después de la burla le quitaron la púrpura y volvieron a ponerle su propia ropa.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-011-010",
+        "tema": 660,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Juan",
+        "dificultad": "facil",
+        "etiquetas": [
+            "crucifixión",
+            "túnica",
+            "soldados"
+        ],
+        "disciplina": "Cultura material",
+        "pregunta": "Según Juan, ¿cómo decidieron los soldados quién se quedaría con la túnica de Jesús que no tenía costuras?",
+        "opciones": [
+            "La sortearon entre ellos",
+            "Se la dieron al oficial de mayor rango",
+            "La cortaron en cuatro partes iguales",
+            "Dejaron que Pilato eligiera al dueño"
+        ],
+        "correcta": 0,
+        "referencia": "Juan 19:23-24",
+        "complementarias": [],
+        "justificacion": "Los soldados repartieron las demás prendas. Para conservar entera la túnica tejida de una pieza, echaron suertes.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-011-011",
+        "tema": 661,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Juan",
+        "dificultad": "facil",
+        "etiquetas": [
+            "cruz",
+            "familia",
+            "cuidado"
+        ],
+        "disciplina": "Historia familiar",
+        "pregunta": "¿Cómo respondió el discípulo amado cuando Jesús le confió a su madre desde la cruz?",
+        "opciones": [
+            "Le pidió esperar a sus hermanos en Galilea",
+            "La acompañó de inmediato a Nazaret",
+            "La recibió en su casa desde entonces",
+            "La dejó al cuidado de los sacerdotes"
+        ],
+        "correcta": 2,
+        "referencia": "Juan 19:25-27",
+        "complementarias": [],
+        "justificacion": "Jesús habló a su madre y al discípulo. Juan destaca que desde ese momento el discípulo la acogió consigo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-011-012",
+        "tema": 662,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "facil",
+        "etiquetas": [
+            "sepultura",
+            "sábado",
+            "mujeres de Galilea"
+        ],
+        "disciplina": "Calendario bíblico",
+        "pregunta": "Tras observar dónde colocaron el cuerpo de Jesús y preparar los aromas, ¿qué hicieron las mujeres durante el sábado?",
+        "opciones": [
+            "Terminaron de ungir el cuerpo en el sepulcro",
+            "Descansaron según el mandamiento",
+            "Salieron de Jerusalén rumbo a Galilea",
+            "Pidieron a Pilato que les entregara el cuerpo"
+        ],
+        "correcta": 1,
+        "referencia": "Lucas 23:50-56",
+        "complementarias": [],
+        "justificacion": "Lucas distingue la preparación de los aromas del descanso sabático. Las mujeres ya habían visto dónde colocaron el cuerpo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-011-013",
+        "tema": 663,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Mateo",
+        "dificultad": "facil",
+        "etiquetas": [
+            "guardia",
+            "informe",
+            "sacerdotes"
+        ],
+        "disciplina": "Historia de la resurrección",
+        "pregunta": "Cuando algunos guardias volvieron a la ciudad, ¿a quiénes informaron de lo ocurrido en el sepulcro?",
+        "opciones": [
+            "A la familia de José de Arimatea",
+            "A los funcionarios de la corte de Herodes",
+            "A los discípulos reunidos en la ciudad",
+            "A los jefes de los sacerdotes"
+        ],
+        "correcta": 3,
+        "referencia": "Mateo 28:11-15",
+        "complementarias": [],
+        "justificacion": "Mateo cuenta que los guardias dieron su informe a los sacerdotes. Estos se reunieron con los ancianos para decidir cómo responder.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-011-014",
+        "tema": 664,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "facil",
+        "etiquetas": [
+            "Emaús",
+            "regreso",
+            "testigos"
+        ],
+        "disciplina": "Geografía bíblica",
+        "pregunta": "Al reconocer a Jesús en Emaús, ¿qué hicieron esa misma hora los dos viajeros?",
+        "opciones": [
+            "Fueron a Betania para buscar a las hermanas de Lázaro",
+            "Esperaron hasta el amanecer para salir de la aldea",
+            "Regresaron a Jerusalén para contar lo sucedido",
+            "Siguieron su viaje hacia la región de Galilea"
+        ],
+        "correcta": 2,
+        "referencia": "Lucas 24:30-35",
+        "complementarias": [],
+        "justificacion": "Los dos desanduvieron el camino y encontraron reunidos a los once y sus compañeros. Allí contaron su experiencia.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-011-015",
+        "tema": 665,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Juan",
+        "dificultad": "facil",
+        "etiquetas": [
+            "Pedro",
+            "desayuno",
+            "conversación"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "Después del desayuno junto al lago, ¿por qué se entristeció Pedro al conversar con Jesús?",
+        "opciones": [
+            "Porque Jesús le pidió que volviera a echar la red",
+            "Porque sus compañeros se marcharon sin él",
+            "Porque Jesús le preguntó por tercera vez si lo amaba",
+            "Porque los demás no le permitieron acercarse a la orilla"
+        ],
+        "correcta": 2,
+        "referencia": "Juan 21:15-17",
+        "complementarias": [],
+        "justificacion": "Juan explica el motivo de su tristeza. Al oír la misma pregunta por tercera vez, Pedro apeló a lo que Jesús sabía de él.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-011-016",
+        "tema": 666,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "facil",
+        "etiquetas": [
+            "Jerusalén",
+            "espera",
+            "promesa"
+        ],
+        "disciplina": "Historia de la Iglesia",
+        "pregunta": "Antes de ascender, ¿qué indicó Jesús a los apóstoles que hicieran mientras esperaban la promesa del Padre?",
+        "opciones": [
+            "Regresar a sus hogares en Galilea",
+            "Ir al Jordán para buscar a los discípulos de Juan",
+            "Emprender el viaje a Samaria",
+            "Permanecer en Jerusalén"
+        ],
+        "correcta": 3,
+        "referencia": "Hechos 1:3-5",
+        "complementarias": [],
+        "justificacion": "Jesús les pidió esperar en la ciudad y relacionó esa espera con la llegada del Espíritu Santo dentro de pocos días.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-011-017",
+        "tema": 667,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "facil",
+        "etiquetas": [
+            "templo",
+            "movilidad",
+            "alabanza"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "¿Qué hizo el hombre que pedía limosna cuando pudo ponerse de pie con la ayuda de Pedro?",
+        "opciones": [
+            "Entró al templo caminando, saltando y alabando a Dios",
+            "Salió de la ciudad a buscar a sus familiares",
+            "Pidió que lo llevaran a presentar una ofrenda",
+            "Regresó directamente a su casa sin entrar al templo"
+        ],
+        "correcta": 0,
+        "referencia": "Hechos 3:6-10",
+        "complementarias": [],
+        "justificacion": "Entró con Pedro y Juan. Quienes solían verlo sentado a la puerta se asombraron al reconocerlo caminando.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-011-018",
+        "tema": 668,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "facil",
+        "etiquetas": [
+            "prisión",
+            "templo",
+            "enseñanza"
+        ],
+        "disciplina": "Historia de la Iglesia",
+        "pregunta": "Al abrirse las puertas de la prisión durante la noche, ¿qué encargo recibieron los apóstoles del ángel?",
+        "opciones": [
+            "Cruzar el Jordán antes de que amaneciera",
+            "Volver al templo y hablar al pueblo",
+            "Ocultarse en casa de uno de los discípulos",
+            "Pedir una audiencia privada con el sumo sacerdote"
+        ],
+        "correcta": 1,
+        "referencia": "Hechos 5:17-21",
+        "complementarias": [],
+        "justificacion": "Los apóstoles obedecieron al amanecer. Mientras el consejo se preparaba para interrogarlos, ellos enseñaban en el templo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-011-019",
+        "tema": 669,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "facil",
+        "etiquetas": [
+            "Jerusalén",
+            "distribución",
+            "organización"
+        ],
+        "disciplina": "Historia institucional",
+        "pregunta": "¿Qué solución propusieron los doce para atender mejor la distribución diaria de alimentos?",
+        "opciones": [
+            "Elegir a siete hombres de buena reputación y sabiduría",
+            "Encargar todas las entregas a los sacerdotes del templo",
+            "Suspender el reparto hasta que llegaran más donaciones",
+            "Dejar la enseñanza para que los doce atendieran las mesas"
+        ],
+        "correcta": 0,
+        "referencia": "Hechos 6:1-6",
+        "complementarias": [],
+        "justificacion": "La comunidad escogió a siete y los presentó a los apóstoles. Estos oraron por ellos y les impusieron las manos.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-011-020",
+        "tema": 670,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "facil",
+        "etiquetas": [
+            "Felipe",
+            "camino de Gaza",
+            "bautismo"
+        ],
+        "disciplina": "Expansión del cristianismo",
+        "pregunta": "Tras escuchar a Felipe durante el viaje, ¿qué pidió el funcionario etíope cuando llegaron a un lugar con agua?",
+        "opciones": [
+            "Enviar un mensaje a su reina",
+            "Buscar una sinagoga donde leer",
+            "Volver al templo de Jerusalén",
+            "Recibir el bautismo"
+        ],
+        "correcta": 3,
+        "referencia": "Hechos 8:34-39",
+        "complementarias": [],
+        "justificacion": "Felipe le había anunciado a Jesús a partir de la lectura. El viajero mandó detener el carro y ambos bajaron al agua.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-011-021",
+        "tema": 671,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "facil",
+        "etiquetas": [
+            "Jerusalén",
+            "Saulo",
+            "Bernabé"
+        ],
+        "disciplina": "Vida comunitaria",
+        "pregunta": "¿Por qué los discípulos de Jerusalén tenían miedo de recibir a Saulo cuando intentó unirse a ellos?",
+        "opciones": [
+            "Temían que los siguieran los guardias de Damasco",
+            "Dudaban de que realmente fuera discípulo",
+            "Habían recibido una orden de no acoger viajeros",
+            "Creían que había vuelto con órdenes de Roma"
+        ],
+        "correcta": 1,
+        "referencia": "Hechos 9:26-28",
+        "complementarias": [],
+        "justificacion": "Bernabé respondió a su temor. Contó a los apóstoles el encuentro de Saulo con Jesús y su predicación en Damasco.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-011-022",
+        "tema": 672,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "facil",
+        "etiquetas": [
+            "Cesarea",
+            "Cornelio",
+            "hospitalidad"
+        ],
+        "disciplina": "Historia social",
+        "pregunta": "¿A quiénes había reunido Cornelio en su casa para esperar la llegada de Pedro a Cesarea?",
+        "opciones": [
+            "A los comerciantes del puerto de Jope",
+            "A sus familiares y amigos cercanos",
+            "A todos los soldados de su compañía",
+            "A los jefes de las sinagogas de Cesarea"
+        ],
+        "correcta": 1,
+        "referencia": "Hechos 10:23-27",
+        "complementarias": [],
+        "justificacion": "Cornelio hizo partícipes de la visita a personas de su entorno. Pedro encontró a muchos reunidos al entrar.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-011-023",
+        "tema": 673,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "facil",
+        "etiquetas": [
+            "Antioquía de Pisidia",
+            "sinagoga",
+            "lectura"
+        ],
+        "disciplina": "Contexto cultural",
+        "pregunta": "En Antioquía de Pisidia, ¿qué invitación recibieron Pablo y sus compañeros después de la lectura de la Ley y los Profetas?",
+        "opciones": [
+            "Elegir a los nuevos encargados de la sinagoga",
+            "Dirigir unas palabras de ánimo a la congregación",
+            "Presidir el reparto de las ofrendas",
+            "Llevar los rollos a la siguiente ciudad"
+        ],
+        "correcta": 1,
+        "referencia": "Hechos 13:13-16",
+        "complementarias": [],
+        "justificacion": "Los responsables de la sinagoga ofrecieron la palabra a los visitantes. Pablo se puso de pie y comenzó su discurso.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-011-024",
+        "tema": 674,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "facil",
+        "etiquetas": [
+            "Listra",
+            "Iconio",
+            "organización"
+        ],
+        "disciplina": "Historia institucional",
+        "pregunta": "Al volver por Listra, Iconio y Antioquía, ¿qué hicieron Pablo y Bernabé para organizar cada iglesia?",
+        "opciones": [
+            "Designaron ancianos en cada comunidad",
+            "Enviaron a todos los responsables a Jerusalén",
+            "Trasladaron a los discípulos a una sola ciudad",
+            "Encargaron a los magistrados que eligieran dirigentes"
+        ],
+        "correcta": 0,
+        "referencia": "Hechos 14:21-23",
+        "complementarias": [],
+        "justificacion": "Además de animar a los discípulos, establecieron responsables locales y los encomendaron al Señor con oración y ayuno.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-011-025",
+        "tema": 675,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "facil",
+        "etiquetas": [
+            "Filipos",
+            "cárcel",
+            "carcelero"
+        ],
+        "disciplina": "Historia de las misiones",
+        "pregunta": "¿Qué le dijo Pablo al carcelero de Filipos para impedir que se hiciera daño al ver las puertas abiertas?",
+        "opciones": [
+            "Que todos los presos seguían allí",
+            "Que las puertas seguían cerradas por fuera",
+            "Que solo habían escapado dos presos",
+            "Que los magistrados ya venían de camino"
+        ],
+        "correcta": 0,
+        "referencia": "Hechos 16:25-28",
+        "complementarias": [],
+        "justificacion": "El carcelero creyó que los presos habían huido. Pablo le gritó que no se hiciera daño y le aseguró que todos estaban allí.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-011-026",
+        "tema": 676,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "facil",
+        "etiquetas": [
+            "Atenas",
+            "plaza",
+            "conversación"
+        ],
+        "disciplina": "Vida urbana",
+        "pregunta": "Además de hablar en la sinagoga, ¿dónde conversaba Pablo a diario con la gente que encontraba en Atenas?",
+        "opciones": [
+            "En el palacio del gobernador",
+            "En la plaza",
+            "En una escuela privada",
+            "A las puertas de la prisión"
+        ],
+        "correcta": 1,
+        "referencia": "Hechos 17:16-18",
+        "complementarias": [],
+        "justificacion": "La plaza era otro lugar de encuentro en Atenas. El relato menciona también las conversaciones con filósofos epicúreos y estoicos.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-011-027",
+        "tema": 677,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "facil",
+        "etiquetas": [
+            "Roma",
+            "Corinto",
+            "migración"
+        ],
+        "disciplina": "Historia política",
+        "pregunta": "¿Por qué habían salido de Roma Aquila y Priscila antes de conocer a Pablo en Corinto?",
+        "opciones": [
+            "Claudio había ordenado que los judíos salieran de Roma",
+            "La iglesia de Roma los había enviado a buscar a Pablo",
+            "Habían recibido una invitación para enseñar en Éfeso",
+            "Una tormenta los había obligado a refugiarse en Grecia"
+        ],
+        "correcta": 0,
+        "referencia": "Hechos 18:1-3",
+        "complementarias": [],
+        "justificacion": "Hechos relaciona su llegada desde Italia con una orden de Claudio. En Corinto, Pablo se quedó con ellos y compartió su oficio.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-011-028",
+        "tema": 678,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "facil",
+        "etiquetas": [
+            "Éfeso",
+            "escuela de Tirano",
+            "enseñanza"
+        ],
+        "disciplina": "Historia de las misiones",
+        "pregunta": "Al dejar la sinagoga de Éfeso por la oposición que encontró, ¿dónde continuó Pablo enseñando a diario?",
+        "opciones": [
+            "En una embarcación del puerto",
+            "En el teatro de la ciudad",
+            "En la escuela de Tirano",
+            "En la residencia del gobernador"
+        ],
+        "correcta": 2,
+        "referencia": "Hechos 19:8-10",
+        "complementarias": [],
+        "justificacion": "Pablo se apartó con los discípulos y continuó las conversaciones en una escuela. Esta etapa duró dos años.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-011-029",
+        "tema": 679,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "facil",
+        "etiquetas": [
+            "Mileto",
+            "despedida",
+            "ancianos"
+        ],
+        "disciplina": "Vida comunitaria",
+        "pregunta": "Antes de que lo acompañaran hasta el barco, ¿qué hizo Pablo con los ancianos de Éfeso al terminar su despedida?",
+        "opciones": [
+            "Volvió a leerles las cartas de Jerusalén",
+            "Echó suertes para nombrar un sucesor",
+            "Se arrodilló y oró con ellos",
+            "Organizó una nueva colecta para el viaje"
+        ],
+        "correcta": 2,
+        "referencia": "Hechos 20:36-38",
+        "complementarias": [],
+        "justificacion": "Después de la oración hubo lágrimas y abrazos. Los entristecía especialmente pensar que no volverían a verlo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-011-030",
+        "tema": 680,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "facil",
+        "etiquetas": [
+            "Jerusalén",
+            "conspiración",
+            "tribuno"
+        ],
+        "disciplina": "Historia política",
+        "pregunta": "¿Qué noticia llevó a Pablo en la fortaleza el hijo de su hermana?",
+        "opciones": [
+            "Un grupo planeaba tenderle una emboscada",
+            "Los ancianos querían financiar su viaje a Roma",
+            "Sus acusadores habían retirado todos los cargos",
+            "El gobernador había ordenado su liberación"
+        ],
+        "correcta": 0,
+        "referencia": "Hechos 23:12-22",
+        "complementarias": [],
+        "justificacion": "El joven supo del plan para matar a Pablo durante un traslado. Pablo pidió que lo llevaran a informar al tribuno.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-011-031",
+        "tema": 681,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "facil",
+        "etiquetas": [
+            "navegación",
+            "carga",
+            "tempestad"
+        ],
+        "disciplina": "Historia marítima",
+        "pregunta": "Tras recuperar fuerzas comiendo, ¿qué hicieron los viajeros para reducir el peso del barco antes de intentar llegar a tierra?",
+        "opciones": [
+            "Dejaron la carga en un puerto cercano",
+            "Echaron el grano al mar",
+            "Desmontaron el mástil principal",
+            "Enviaron a los pasajeros en el bote"
+        ],
+        "correcta": 1,
+        "referencia": "Hechos 27:33-38",
+        "complementarias": [],
+        "justificacion": "El barco seguía en peligro. Después de comer, los viajeros tiraron la carga de grano al agua para aligerar la nave.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-011-032",
+        "tema": 682,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "facil",
+        "etiquetas": [
+            "Italia",
+            "Roma",
+            "recibimiento"
+        ],
+        "disciplina": "Viajes de Pablo",
+        "pregunta": "¿Cómo reaccionó Pablo al ver a los creyentes que habían salido a recibirlo en el camino a Roma?",
+        "opciones": [
+            "Dio gracias a Dios y cobró ánimo",
+            "Se apartó del grupo para esperar al centurión",
+            "Pidió volver a la ciudad de Puteoli",
+            "Les propuso seguir juntos hacia España"
+        ],
+        "correcta": 0,
+        "referencia": "Hechos 28:13-16",
+        "complementarias": [],
+        "justificacion": "Al enterarse de su llegada, algunos hermanos fueron a encontrarlo. Pablo recibió ánimo antes de entrar en Roma bajo custodia.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-011-033",
+        "tema": 683,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Romanos",
+        "dificultad": "facil",
+        "etiquetas": [
+            "Febe",
+            "Cencreas",
+            "acogida"
+        ],
+        "disciplina": "Redes de hospitalidad",
+        "pregunta": "Al recomendar a Febe a los creyentes de Roma, ¿qué les pidió Pablo que hicieran por ella?",
+        "opciones": [
+            "Que le confiaran la colecta para Jerusalén",
+            "Que la enviaran de regreso a Cencreas ese día",
+            "Que la acompañaran a visitar las iglesias de Galacia",
+            "Que la recibieran y la ayudaran en lo que necesitara"
+        ],
+        "correcta": 3,
+        "referencia": "Romanos 16:1-2",
+        "complementarias": [],
+        "justificacion": "Pablo recuerda que Febe había ayudado a muchas personas, entre ellas a él mismo. Ahora pide a la comunidad que la apoye.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-011-034",
+        "tema": 684,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "1 Corintios",
+        "dificultad": "facil",
+        "etiquetas": [
+            "Éfeso",
+            "Pentecostés",
+            "itinerario"
+        ],
+        "disciplina": "Viajes de Pablo",
+        "pregunta": "Al contar a los corintios sus planes de viaje, ¿en qué ciudad pensaba quedarse Pablo hasta Pentecostés?",
+        "opciones": [
+            "Corinto",
+            "Jerusalén",
+            "Éfeso",
+            "Roma"
+        ],
+        "correcta": 2,
+        "referencia": "1 Corintios 16:5-9",
+        "complementarias": [],
+        "justificacion": "En Éfeso veía una gran oportunidad de trabajo a pesar de la oposición. Su visita a Corinto formaba parte del viaje posterior.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-011-035",
+        "tema": 685,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "2 Corintios",
+        "dificultad": "facil",
+        "etiquetas": [
+            "Troas",
+            "Tito",
+            "Macedonia"
+        ],
+        "disciplina": "Viajes de Pablo",
+        "pregunta": "¿Qué inquietaba a Pablo cuando llegó a Troas a predicar, aunque allí encontró una oportunidad para hacerlo?",
+        "opciones": [
+            "La comunidad le había negado alojamiento",
+            "Había extraviado la colecta de Galacia",
+            "Habían cerrado el puerto por la tormenta",
+            "No había encontrado a Tito"
+        ],
+        "correcta": 3,
+        "referencia": "2 Corintios 2:12-13",
+        "complementarias": [],
+        "justificacion": "La ausencia de Tito le quitó la tranquilidad. Pablo cuenta que se despidió de los de Troas y salió hacia Macedonia.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-011-036",
+        "tema": 686,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Efesios",
+        "dificultad": "facil",
+        "etiquetas": [
+            "Tíquico",
+            "mensajeros",
+            "comunidades"
+        ],
+        "disciplina": "Comunicación epistolar",
+        "pregunta": "Según la despedida de Efesios, ¿qué encargo llevaba Tíquico a quienes recibían la carta?",
+        "opciones": [
+            "Pedirles fondos para reparar una sinagoga",
+            "Convocarlos a una reunión de ancianos en Mileto",
+            "Informarles de la situación de Pablo y darles ánimo",
+            "Llevar a los nuevos discípulos a Jerusalén"
+        ],
+        "correcta": 2,
+        "referencia": "Efesios 6:21-22",
+        "complementarias": [],
+        "justificacion": "La carta presenta a Tíquico como un colaborador de confianza. Podía contar cómo estaban los remitentes y consolar a la comunidad.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-011-037",
+        "tema": 687,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Filipenses",
+        "dificultad": "facil",
+        "etiquetas": [
+            "Filipos",
+            "Tesalónica",
+            "ayuda"
+        ],
+        "disciplina": "Historia económica",
+        "pregunta": "¿Cómo ayudaron los filipenses a Pablo más de una vez mientras estaba en Tesalónica?",
+        "opciones": [
+            "Le enviaron lo que necesitaba para sostenerse",
+            "Le prestaron un lugar donde enseñar en el puerto",
+            "Lo hospedaron en sus casas en Filipos",
+            "Organizaron su defensa ante el gobernador"
+        ],
+        "correcta": 0,
+        "referencia": "Filipenses 4:14-18",
+        "complementarias": [],
+        "justificacion": "Pablo recuerda los envíos de ayuda a Tesalónica como ejemplo de la participación de los filipenses en sus dificultades.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-011-038",
+        "tema": 688,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Colosenses",
+        "dificultad": "facil",
+        "etiquetas": [
+            "Colosas",
+            "Laodicea",
+            "lectura pública"
+        ],
+        "disciplina": "Circulación de cartas",
+        "pregunta": "Después de escuchar su carta, ¿con qué otra comunidad debían compartirla los colosenses para que también se leyera allí?",
+        "opciones": [
+            "La de Laodicea",
+            "La de Tesalónica",
+            "La de Filipos",
+            "La de Roma"
+        ],
+        "correcta": 0,
+        "referencia": "Colosenses 4:15-16",
+        "complementarias": [],
+        "justificacion": "El intercambio iba en ambas direcciones. Los colosenses también debían leer la carta procedente de Laodicea.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-011-039",
+        "tema": 689,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "2 Tesalonicenses",
+        "dificultad": "facil",
+        "etiquetas": [
+            "saludo",
+            "escritura",
+            "cartas"
+        ],
+        "disciplina": "Cultura escrita",
+        "pregunta": "¿Qué detalle del saludo final señala Pablo como una marca que permite reconocer sus cartas?",
+        "opciones": [
+            "Incluye la firma de los ancianos locales",
+            "Está escrito de su propia mano",
+            "Lleva el sello del gobernador",
+            "Está redactado en dos lenguas"
+        ],
+        "correcta": 1,
+        "referencia": "2 Tesalonicenses 3:16-18",
+        "complementarias": [],
+        "justificacion": "Pablo llama la atención sobre su manera de escribir el saludo y explica que emplea esa señal en sus cartas.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-011-040",
+        "tema": 690,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "1 Timoteo",
+        "dificultad": "facil",
+        "etiquetas": [
+            "Éfeso",
+            "Timoteo",
+            "enseñanza"
+        ],
+        "disciplina": "Geografía bíblica",
+        "pregunta": "Cuando salió hacia Macedonia, ¿dónde pidió Pablo a Timoteo que se quedara para atender problemas de enseñanza?",
+        "opciones": [
+            "En Antioquía",
+            "En Troas",
+            "En Atenas",
+            "En Éfeso"
+        ],
+        "correcta": 3,
+        "referencia": "1 Timoteo 1:3-5",
+        "complementarias": [],
+        "justificacion": "La apertura de la carta recuerda el encargo de permanecer en Éfeso para intervenir ante quienes difundían otras enseñanzas.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-011-041",
+        "tema": 691,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "2 Timoteo",
+        "dificultad": "facil",
+        "etiquetas": [
+            "Troas",
+            "Carpo",
+            "pertenencias"
+        ],
+        "disciplina": "Vida cotidiana",
+        "pregunta": "Además de libros y pergaminos, ¿qué le pidió Pablo a Timoteo que recogiera en casa de Carpo en Troas?",
+        "opciones": [
+            "Las sandalias que usaba de viaje",
+            "Las herramientas para hacer tiendas",
+            "El abrigo que había dejado allí",
+            "La bolsa con la colecta"
+        ],
+        "correcta": 2,
+        "referencia": "2 Timoteo 4:9-13",
+        "complementarias": [],
+        "justificacion": "Entre las peticiones de la despedida aparece una prenda concreta. Pablo recuerda dónde había dejado su abrigo y con quién.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-011-042",
+        "tema": 692,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "3 Juan",
+        "dificultad": "facil",
+        "etiquetas": [
+            "Diótrefes",
+            "visitantes",
+            "hospitalidad"
+        ],
+        "disciplina": "Vida comunitaria",
+        "pregunta": "¿Cómo trataba Diótrefes a los miembros de la comunidad que querían recibir a los hermanos visitantes?",
+        "opciones": [
+            "Les encomendaba presentar a los visitantes en público",
+            "Se lo impedía y los expulsaba de la iglesia",
+            "Los enviaba a buscar alojamiento en otra ciudad",
+            "Les proporcionaba alimentos para los huéspedes"
+        ],
+        "correcta": 1,
+        "referencia": "3 Juan 1:9-10",
+        "complementarias": [],
+        "justificacion": "La carta denuncia dos conductas. Diótrefes rechazaba a los visitantes y actuaba también contra quienes deseaban acogerlos.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-011-043",
+        "tema": 693,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "media",
+        "etiquetas": [
+            "Zacarías",
+            "templo",
+            "perspectiva"
+        ],
+        "disciplina": "Perspectiva narrativa",
+        "pregunta": "¿Qué podían observar los que oraban fuera del templo para deducir que a Zacarías le había sucedido algo extraordinario?",
+        "opciones": [
+            "Tardó en salir y luego se comunicó por señas",
+            "Salió acompañado del ángel que le había dado el mensaje",
+            "Anunció el nombre del niño antes de concluir su turno",
+            "Interrumpió la ofrenda para llamar a Elisabet ante todos"
+        ],
+        "correcta": 0,
+        "referencia": "Lucas 1:8-13",
+        "complementarias": [
+            "Lucas 1:18-23"
+        ],
+        "justificacion": "El lector conoce el diálogo con el ángel. La gente solo ve la demora y que Zacarías, incapaz de hablar, intenta hacerse entender.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-011-044",
+        "tema": 694,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "media",
+        "etiquetas": [
+            "presentación",
+            "ofrenda",
+            "recursos"
+        ],
+        "disciplina": "Historia del culto",
+        "pregunta": "La familia de Jesús presentó dos aves en Jerusalén. ¿Qué circunstancia contempla la Ley para esa opción de ofrenda?",
+        "opciones": [
+            "Que la visita coincidiera con la celebración de la Pascua",
+            "Que el niño fuera el primer varón de la familia",
+            "Que la familia procediera de una localidad de Galilea",
+            "Que los recursos no alcanzaran para un cordero"
+        ],
+        "correcta": 3,
+        "referencia": "Lucas 2:22-24",
+        "complementarias": [
+            "Levítico 12:6-8"
+        ],
+        "justificacion": "Levítico permite dos aves a quien no puede costear un cordero. Esta disposición da contexto a la ofrenda que registra Lucas.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-011-045",
+        "tema": 695,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Mateo",
+        "dificultad": "media",
+        "etiquetas": [
+            "Herodes",
+            "magos",
+            "Belén"
+        ],
+        "disciplina": "Secuencia narrativa",
+        "pregunta": "¿Cómo utilizó Herodes la información que pidió en secreto a los magos sobre la aparición de la estrella?",
+        "opciones": [
+            "Calculó con ella la ruta de huida de la familia a Egipto",
+            "La usó para identificar la ciudad mencionada por el profeta",
+            "Fijó con ella el día en que los magos debían volver a palacio",
+            "La usó para establecer la edad de los niños que mandó matar"
+        ],
+        "correcta": 3,
+        "referencia": "Mateo 2:4-8",
+        "complementarias": [
+            "Mateo 2:16"
+        ],
+        "justificacion": "Los sacerdotes y escribas señalaron Belén. El tiempo averiguado por medio de los magos sirvió para fijar el límite de edad.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-011-046",
+        "tema": 696,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "media",
+        "etiquetas": [
+            "Nazaret",
+            "Elías",
+            "Eliseo"
+        ],
+        "disciplina": "Intertextualidad",
+        "pregunta": "En Nazaret, Jesús anticipa que esperarán obras como las de Capernaúm. ¿Qué une los ejemplos de Elías y Eliseo que cita?",
+        "opciones": [
+            "Los beneficiarios eran dirigentes de las tribus de Israel",
+            "Ambos profetas obraron únicamente en la aldea donde habían nacido",
+            "La ayuda alcanzó a una viuda de Sarepta y a un militar sirio",
+            "Las dos familias recibieron alimentos durante la misma hambruna"
+        ],
+        "correcta": 2,
+        "referencia": "Lucas 4:22-29",
+        "complementarias": [
+            "1 Reyes 17:8-16",
+            "2 Reyes 5:1-3",
+            "2 Reyes 5:14"
+        ],
+        "justificacion": "Jesús recuerda a la viuda de Sarepta y a Naamán. Ambos relatos muestran ayuda fuera del círculo de los compatriotas del profeta.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-011-047",
+        "tema": 697,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Marcos",
+        "dificultad": "media",
+        "etiquetas": [
+            "sanidad",
+            "difusión",
+            "itinerario"
+        ],
+        "disciplina": "Causalidad narrativa",
+        "pregunta": "¿Cómo afectó a los viajes de Jesús que el hombre sanado de lepra divulgara lo sucedido pese a la petición de guardar silencio?",
+        "opciones": [
+            "Jesús ya no podía entrar abiertamente en los pueblos",
+            "Tuvo que regresar al templo con el hombre para presentar la ofrenda",
+            "Los sacerdotes le ordenaron permanecer en la sinagoga",
+            "Los vecinos dejaron de buscarlo fuera de las ciudades"
+        ],
+        "correcta": 0,
+        "referencia": "Marcos 1:40-45",
+        "complementarias": [],
+        "justificacion": "La noticia se extendió tanto que Jesús permanecía en lugares apartados. Incluso allí seguían acudiendo personas de todas partes.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-011-048",
+        "tema": 698,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Juan",
+        "dificultad": "media",
+        "etiquetas": [
+            "Juan el Bautista",
+            "discípulos",
+            "boda"
+        ],
+        "disciplina": "Análisis del discurso",
+        "pregunta": "¿Cómo responde Juan a los discípulos que le cuentan que la gente acude a Jesús, al compararse con el amigo del novio?",
+        "opciones": [
+            "Expresa alegría por el protagonismo de aquel a quien anunció",
+            "Reclama que el novio espere hasta que él termine de bautizar",
+            "Pide a sus discípulos que regresen con los que fueron a ver a Jesús",
+            "Propone repartir por igual a los seguidores de ambos grupos"
+        ],
+        "correcta": 0,
+        "referencia": "Juan 3:22-30",
+        "complementarias": [],
+        "justificacion": "El amigo se alegra al escuchar al novio. Así explica Juan por qué el crecimiento de la misión de Jesús completa su alegría.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-011-049",
+        "tema": 699,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "media",
+        "etiquetas": [
+            "paralítico",
+            "perdón",
+            "controversia"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "¿Por qué la orden de levantarse y caminar responde a la objeción de los escribas sobre el perdón anunciado al paralítico?",
+        "opciones": [
+            "La multitud dudaba de que sus amigos hubieran traído al enfermo",
+            "Caminar hasta el templo era la condición previa para recibir perdón",
+            "Los escribas habían pedido que el hombre regresara con testigos",
+            "La curación visible respalda la autoridad de Jesús para perdonar"
+        ],
+        "correcta": 3,
+        "referencia": "Lucas 5:18-26",
+        "complementarias": [],
+        "justificacion": "Ante la objeción sobre quién puede perdonar, Jesús indica qué pretende mostrar y el hombre se levanta delante de todos.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-011-050",
+        "tema": 700,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Mateo",
+        "dificultad": "media",
+        "etiquetas": [
+            "Capernaúm",
+            "centurión",
+            "autoridad"
+        ],
+        "disciplina": "Contexto cultural",
+        "pregunta": "¿Por qué el centurión describe a Jesús cómo obedecen sus soldados cuando explica que no hace falta ir hasta su casa?",
+        "opciones": [
+            "Quiere ofrecerle soldados para que lo escolten hasta el enfermo",
+            "Confía en que una orden de Jesús basta para sanar a distancia",
+            "Explica que sus deberes militares le impiden regresar a casa",
+            "Pretende que Jesús reconozca su rango antes de atender su petición"
+        ],
+        "correcta": 1,
+        "referencia": "Mateo 8:5-10",
+        "complementarias": [
+            "Mateo 8:13"
+        ],
+        "justificacion": "El oficial no necesita acompañar a cada soldado para que obedezca. Así explica su confianza en la palabra de Jesús.",
+        "revision": "pendiente",
+        "active": false
+    }
+]

@@ -14,7 +14,7 @@ try{
  $conn->select_db($test);
  foreach($conn->query("SHOW TABLES FROM `$source`")->fetch_all() as [$name]){
   $conn->query("CREATE TABLE `$name` LIKE `$source`.`$name`");
-  if(in_array($name,['discipline_rules','books','questions','reward_definitions','achievement_categories','achievement_meta','story_settings','story_editions','campaign_cinematics','config_economia'],true)){
+  if(in_array($name,['balance_settings','discipline_rules','books','questions','reward_definitions','achievement_categories','achievement_meta','story_settings','story_editions','campaign_cinematics','config_economia'],true)){
    $conn->query("INSERT INTO `$name` SELECT * FROM `$source`.`$name`");
   }
  }

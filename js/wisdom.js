@@ -7,7 +7,7 @@
   function unlock() {
     try {
       if (localStorage.getItem('soundEnabled') === 'false') return;
-      sound ??= new AudioContext();
+      sound ??= window.audio?.context() || new AudioContext();
       if (sound.state === 'suspended') sound.resume().catch(() => {});
     } catch {}
   }
@@ -22,7 +22,7 @@
         volume.gain.setValueAtTime(0, time);
         volume.gain.linearRampToValueAtTime(.042, time + .015);
         volume.gain.exponentialRampToValueAtTime(.0001, time + .44);
-        note.connect(volume).connect(sound.destination);
+        note.connect(volume).connect(window.audio?.output("sound") || sound.destination);
         note.start(time);
         note.stop(time + .46);
       });

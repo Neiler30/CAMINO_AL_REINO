@@ -27,8 +27,9 @@ if ($kick_user_id <= 0) {
     exit;
 }
 
+$conn->begin_transaction();
 // Get session_id and check if user is host
-$stmt = $conn->prepare("SELECT gs.id, gs.host_id FROM game_sessions gs WHERE gs.room_code = ?");
+$stmt = $conn->prepare("SELECT gs.id, gs.host_id FROM game_sessions gs WHERE gs.room_code = ? AND gs.status IN ('waiting','complete') FOR UPDATE");
 $stmt->bind_param("s", $room_code);
 $stmt->execute();
 $result = $stmt->get_result();
@@ -99,6 +100,7 @@ if ($stmt->execute()) {
     $stmt->execute();
     $stmt->close();
 
+    $conn->commit();
     echo json_encode(['success' => true, 'message' => 'Jugador expulsado']);
 } else {
     echo json_encode(['success' => false, 'message' => 'Error al expulsar al jugador']);

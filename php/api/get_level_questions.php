@@ -15,11 +15,14 @@ try{
  $out=st_tx($conn,$uid,function($p,$cfg)use($conn,$uid,$level,$input){
   st_check($level<=(int)$p['level'],'Este nivel no está disponible.');
   if($block=ds_block($conn,$uid,'campaign'))return ['block'=>$block,'now'=>time()];
+  $h=bal_hearts($conn,$uid);
   $token=ds_resume($conn,$uid,$level);
   if($token){
    $run=st_attempt($conn,$uid,$token);
+   if(!$h['count']&&$run['lives']&&count($run['answers'])<$run['count'])return ['emptyHearts'=>$h];
    ach_q($conn,'UPDATE story_runs SET touched_at=NOW() WHERE attempt=?',[$token]);
   }else{
+   if(!$h['count'])return ['emptyHearts'=>$h];
    st_check(empty($input['resume']),'Este intento se cerró. Vuelve a abrir el nivel.');
    [$entry,$local]=questions_map_global_level_to_book($level);
    $b=questions_get_book_by_slug($conn,$entry['slug']);

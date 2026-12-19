@@ -1,6 +1,8 @@
 <?php
 declare(strict_types=1);
 
+require_once __DIR__.'/room_catalog.php';
+
 const ROOM_TOPICS_PER_TESTAMENT = 150;
 const ROOM_CATEGORIES = [
     'historia'=>'Historia bíblica', 'personajes'=>'Personajes',
@@ -8,6 +10,7 @@ const ROOM_CATEGORIES = [
 ];
 
 function room_settings(array $raw): array {
+    if(isset($raw['dificultad'])&&!isset(RS_TARGETS[$raw['dificultad']]))throw new DomainException('Elige una dificultad válida.');
     $settings = $raw;
     foreach ([
         'mode'=>['puntuacion','duelo','rapido','eliminacion','cooperativo'],
@@ -27,14 +30,10 @@ function room_settings(array $raw): array {
 
 function room_bank(string $testament): array {
     if (!in_array($testament,['antiguo','nuevo'],true)) throw new InvalidArgumentException('Testamento desconocido');
-    $rows = json_decode(file_get_contents(__DIR__."/../../data/sala/$testament.json"),true,512,JSON_THROW_ON_ERROR);
-    $bank = [];
-    foreach ($rows as $row) $bank[$row['tema']][$row['tipo']] = $row;
-    return $bank;
+    return rs_index(rs_catalog([],false))[$testament];
 }
 
-// Una sola perspectiva de cada escena por partida. Rotar los cuatro tipos
-// independientemente en cada testamento evita agotar un grupo antes que otro.
+// Se sortea una vez al iniciar la sesión. El servidor guarda el orden para toda la sala.
 function room_questions(array $config, ?array $studio=null): array {
     $cfg = room_settings($config);
     $limit = $cfg['mode']==='duelo' ? $cfg['num_rondas'] : $cfg['num_preguntas'];
@@ -44,36 +43,39 @@ function room_questions(array $config, ?array $studio=null): array {
         $books=array_values(array_intersect($books,$studio['rules']['books']));
         $types=array_values(array_intersect($types,$studio['rules']['types']));
         if(!$books||!$types)throw new DomainException('Esta selección está en pausa.');
-        $available=rs_banks($studio);
     }
-    shuffle($types);
-    shuffle($books);
-    $banks = $queues = $out = [];
-    foreach ($books as $book) {
-        $banks[$book] = $available[$book] ?? room_bank($book);
-        foreach ($types as $type) {
-            $queues[$book][$type] = [];
-            foreach ($banks[$book] as $id=>$topic) {
-                if(!isset($topic[$type]))continue;
-                $grade = $topic[$type]['dificultad'];
-                $weight = $cfg['dificultad']===$grade ? 3 : ($grade==='media'||$cfg['dificultad']==='media'?2:1);
-                $queues[$book][$type][$id] = (random_int(1,100000)/100000) ** (1/$weight);
+    $banks=$studio===null?rs_index(rs_catalog([],false)):rs_banks($studio);
+    rs_available($cfg,rs_capacity($banks,$studio['rules']??null));
+    $queues=$out=$bookCount=$typeCount=$pairCount=$slots=[];
+    foreach($books as $book){
+        $ids=array_keys($banks[$book]);
+        shuffle($ids);
+        foreach($ids as $id)foreach($types as $type){
+            if(($banks[$book][$id][$type]['dificultad']??null)===$cfg['dificultad']){
+                $queues[$book][$type][$id]=true;
             }
-            asort($queues[$book][$type]);
         }
     }
-    for ($i=0;$i<$limit;$i++) {
-        $book = $books[$i % count($books)];
-        $rotation=count($types)===3 ? $i : intdiv($i,count($books))+($i%count($books))*intdiv(count($types),2);
-        $type = $types[$rotation % count($types)];
-        $id = array_key_last($queues[$book][$type]);
-        if ($id===null) throw new RuntimeException('Banco de Sala incompleto');
-        foreach ($types as $t) unset($queues[$book][$t][$id]);
-        $q = $banks[$book][$id][$type];
-        $q['testamento'] = $book;
-        $q['respuesta_correcta'] = $q['opciones'][0];
+    // Priorizar los grupos menos usados, redistribuyendo solo entre los filtros elegidos.
+    for($i=0;$i<$limit;$i++){
+        $best=null;
+        foreach($queues as $b=>$groups)foreach($groups as $t=>$pool){
+            if(!$pool)continue;
+            $rank=[$bookCount[$b]??0,$typeCount[$t]??0,$pairCount[$b][$t]??0,random_int(0,99999)];
+            if($best===null||$rank<$best){$best=$rank;$book=$b;$type=$t;}
+        }
+        $id=array_key_last($queues[$book][$type]);
+        foreach($types as $t)unset($queues[$book][$t][$id]);
+        $bookCount[$book]=1+($bookCount[$book]??0);
+        $typeCount[$type]=1+($typeCount[$type]??0);
+        $pairCount[$book][$type]=1+($pairCount[$book][$type]??0);
+        $q=$banks[$book][$id][$type];
+        $q['testamento']=$book;
+        $q['respuesta_correcta']=array_shift($q['opciones']);
         shuffle($q['opciones']);
-        $out[] = $q;
+        if(!$slots){$slots=range(0,3);shuffle($slots);}
+        array_splice($q['opciones'],array_pop($slots),0,[$q['respuesta_correcta']]);
+        $out[]=$q;
     }
     return $out;
 }

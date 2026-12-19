@@ -18,7 +18,7 @@ try{sound=localStorage.getItem('soundEnabled')!=='false'&&localStorage.getItem('
 function silence(){if(voice){voice.pause();voice=null;}}
 function stop(){silence();idleTicket++;currentIdle?.destroy();currentIdle=null;}
 function media(audio){
- const play=()=>{silence();if(audio&&sound){voice=new Audio(audio);voice.play().catch(()=>{});}};
+ const play=()=>{silence();if(audio&&sound){voice=new Audio(audio);window.audio?.mixMedia(voice,'voice');voice.play().catch(()=>{});}};
  if(!audio)return null;
  const mute=button(sound?'Silenciar':'Escuchar',()=>{sound=!sound;mute.textContent=sound?'Silenciar':'Escuchar';try{localStorage.setItem('camino.voiceMuted',String(!sound));}catch{}play();},'st-link');
  play();return box('st-media',mute,button('Repetir voz',play,'st-link'));
@@ -48,6 +48,14 @@ function battle(level,opened,update){
  const bar=document.getElementById('st-bar'),lives=document.getElementById('lives-container'),answers=document.getElementById('options-container');
  let state=opened,locked=false,idx=-1;
  const cfg=opened.config;
+ document.addEventListener('hearts-sync',({detail:h})=>{
+  if(state.ended)return;
+  const reason=state.disabled.heart;
+  if(!reason||reason==='Ya tienes todas las vidas.'){
+   state.disabled.heart=h.count===h.capacity?'Ya tienes todas las vidas.':state.bag.heart?'':'Sin unidades. Descubre historias en el Camino.';
+   if(idx>=0&&!locked)render(idx);
+  }
+ });
  function render(index){
   idx=index;
   bar.replaceChildren();bar.hidden=state.ended||index!==state.index||!cfg.aids;
@@ -69,7 +77,8 @@ function battle(level,opened,update){
      if(locked)return;locked=true;const accept=e.currentTarget;accept.disabled=true;win.dlg.firstChild.disabled=true;win.body.lastChild.disabled=true;
      try{
       state=await api({action:'use',item:key,index,attempt:opened.attempt,mode:'aventura'});
-      update(state.lives);render(index);win.close();
+      window.audio?.playSound('aid');
+      window.CampaignHearts?.accept(state.hearts);update(state.lives);render(index);win.close();
       if(key==='heart'||key==='shield')pulse(lives,key==='heart'?'st-pulse':'st-guard-on');
       if(key==='hint')requestAnimationFrame(()=>bar.lastChild?.scrollIntoView({block:'nearest'}));
      }catch(error){win.dlg.firstChild.disabled=false;win.body.lastChild.disabled=false;accept.disabled=false;win.body.prepend(para(error.message));}
@@ -91,7 +100,7 @@ function battle(level,opened,update){
   locked=true;
   try{
    state=await api({action:'answer',index,answer:value,attempt:opened.attempt,mode:'aventura'});
-   update(state.lives);render(index);if(state.absorbed)pulse(lives,'st-absorbed');
+   window.CampaignHearts?.accept(state.hearts);update(state.lives);render(index);if(state.absorbed)pulse(lives,'st-absorbed');
    return {...state.review[index],absorbed:state.absorbed};
   }finally{locked=false;}
  }
@@ -232,7 +241,10 @@ function scene(item,cfg,after,preview=null,origin=null){
   again.hidden=!fragment?.audio;mute.title=fragment?.audio?mute.ariaLabel:'Sin grabación · '+mute.ariaLabel;
   if(!fragment||document.hidden||closing||held)return;
   if(!fragment.audio||!sound){schedule(readingTime());return;}
-  track=voice=new Audio(fragment.audio);track.volume=Math.min(1,Math.max(0,narrator.volume??1));
+  track=voice=new Audio(fragment.audio);
+  const level=Math.min(1,Math.max(0,narrator.volume??1));
+  if(window.audio)window.audio.mixMedia(track,'voice',level);
+  else track.volume=level;
   startVoice(track);
  }
  autoIcon();
@@ -372,7 +384,13 @@ function scene(item,cfg,after,preview=null,origin=null){
   try{
    if(item.trial&&!preview)preview=await api({action:'mapPreview',id:item.id});
    const r=preview?simulate(d):await api(d);
-   if(r.done&&!preview){changed=true;found=r.guide;}
+   if(r.done&&!preview){
+    changed=true;found=r.guide;
+    if(r.prize&&!item.done){
+     window.audio?.playSound('reward',{volume:.55});
+     if(r.prize.startsWith('wisdom:'))window.audio?.playSound('wallet');
+    }
+   }
    if(d.choice!==undefined&&!reduced())await new Promise(ok=>setTimeout(ok,140));
    if(dlg.open&&!closing)display(r);
   }catch(e){

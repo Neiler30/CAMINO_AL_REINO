@@ -1,0 +1,3972 @@
+[
+    {
+        "id": "sala-020-001",
+        "tema": 1401,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Job",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "intercesión",
+            "marco narrativo"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Cómo cambia la responsabilidad de Job como intercesor entre los banquetes de sus hijos y la visita final de sus amigos?",
+        "opciones": [
+            "Pasa de obedecer una orden expresa a excusar a sus acusadores",
+            "Pasa de temer una falta posible a orar por una falta señalada",
+            "Pasa de castigar una falta pública a investigar una sospecha",
+            "Pasa de pedir por sus bienes a interceder por su propia salud"
+        ],
+        "correcta": 1,
+        "referencia": "Job 1:4-5",
+        "complementarias": [
+            "Job 42:7-10"
+        ],
+        "justificacion": "Al principio Job piensa que sus hijos quizá pecaron. Al final Dios identifica la falta de los amigos y pide que Job ore.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-002",
+        "tema": 1402,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Job",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "acusador",
+            "prueba"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué cambio introduce el acusador cuando Job conserva su integridad después de perder sus bienes y a sus hijos?",
+        "opciones": [
+            "Propone retirar la protección que rodea a sus hijos",
+            "Atribuye su integridad al respaldo de los tres amigos",
+            "Pide que se juzgue la conducta de Job antes de las pérdidas",
+            "Traslada la prueba de las posesiones al cuerpo de Job"
+        ],
+        "correcta": 3,
+        "referencia": "Job 1:9-12",
+        "complementarias": [
+            "Job 2:3-6"
+        ],
+        "justificacion": "La primera autorización excluía tocar a Job. La segunda permite herirlo personalmente con la condición de preservar su vida.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-003",
+        "tema": 1403,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Job",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "ironía",
+            "integridad"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué hace irónica la pregunta de la esposa de Job acerca de si todavía conserva su integridad?",
+        "opciones": [
+            "Repite el diagnóstico que Job dio de su propia enfermedad",
+            "Cuestiona precisamente lo que Dios acaba de reconocer en Job",
+            "Atribuye a Job la misma acusación que él hizo contra sus hijos",
+            "Celebra una virtud que los amigos ya han demostrado falsa"
+        ],
+        "correcta": 1,
+        "referencia": "Job 2:3",
+        "complementarias": [
+            "Job 2:9-10"
+        ],
+        "justificacion": "El lector conoce el elogio de Dios. La esposa menciona esa misma perseverancia antes de aconsejar a Job que maldiga y muera.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-004",
+        "tema": 1404,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Job",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "lamento",
+            "acusación"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Por qué la maldición que abre el primer discurso poético de Job no basta para dar por cumplido el pronóstico del acusador?",
+        "opciones": [
+            "Job maldice el día en que nació",
+            "Job maldice la llegada de sus amigos",
+            "Job maldice a quienes robaron su ganado",
+            "Job maldice la tierra que cultivaba"
+        ],
+        "correcta": 0,
+        "referencia": "Job 3:1-11",
+        "complementarias": [
+            "Job 1:11",
+            "Job 2:5"
+        ],
+        "justificacion": "El acusador esperaba que Job maldijera a Dios en su cara. El lamento dirige la maldición al día de su nacimiento.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-005",
+        "tema": 1405,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Job",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Elifaz",
+            "retribución"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué dato que el lector ya conoce pone en duda la utilidad de la máxima de Elifaz sobre sembrar maldad para explicar la ruina de Job?",
+        "opciones": [
+            "Job ha confesado en privado un delito grave",
+            "El acusador ha defendido la inocencia de Job",
+            "Dios ha descrito como inmerecida su ruina",
+            "Los hijos han reconocido la causa de las desgracias"
+        ],
+        "correcta": 2,
+        "referencia": "Job 4:1-8",
+        "complementarias": [
+            "Job 2:3"
+        ],
+        "justificacion": "Elifaz apela a lo que ha observado. El diálogo previo señala que la ruina de Job no responde a una falta que la justifique.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-006",
+        "tema": 1406,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Job",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Bildad",
+            "duelo"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué diferencia separa la forma en que Bildad habla de la muerte de los hijos de Job de la cautela anterior de su padre?",
+        "opciones": [
+            "Bildad afirma que eran justos y Job ya había probado su maldad",
+            "Bildad denuncia su riqueza y Job culpa a sus siervos del desastre",
+            "Bildad reprocha los sacrificios y Job niega haber intercedido",
+            "Bildad asocia la pérdida con pecado y Job solo temía esa posibilidad"
+        ],
+        "correcta": 3,
+        "referencia": "Job 8:1-7",
+        "complementarias": [
+            "Job 1:4-5"
+        ],
+        "justificacion": "Job ofrecía sacrificios por si habían pecado. Bildad plantea su muerte en términos de una posible entrega por su culpa.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-007",
+        "tema": 1407,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Job",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Zofar",
+            "discurso"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Zofar desea que Dios hable para mostrar que Job merece aún más castigo. ¿Qué giro da el epílogo a esa pretensión?",
+        "opciones": [
+            "Dios encarga a Job presentar su propia ofrenda ante Zofar",
+            "Dios confirma la culpa oculta que los tres habían denunciado",
+            "Dios reprende al círculo de Zofar y acepta el ruego de Job",
+            "Dios entrega a Zofar la defensa de Job frente a los otros dos"
+        ],
+        "correcta": 2,
+        "referencia": "Job 11:1-7",
+        "complementarias": [
+            "Job 42:7-9"
+        ],
+        "justificacion": "Zofar figura entre los tres que deben llevar ofrendas. La respuesta divina no ratifica su cálculo de la culpa de Job.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-008",
+        "tema": 1408,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Job",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "defensa",
+            "imparcialidad"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué paradoja señala Job cuando pregunta a sus amigos si pretenden defender a Dios mostrando favoritismo?",
+        "opciones": [
+            "Invocar al juez los exime de comprobar lo que dicen de Job",
+            "Proteger al acusado exige guardar silencio ante los poderosos",
+            "Defender al juez con engaño los expone a su propia reprensión",
+            "Tomar partido por Job los convierte en jueces de sus familias"
+        ],
+        "correcta": 2,
+        "referencia": "Job 13:3-12",
+        "complementarias": [],
+        "justificacion": "Job pregunta si resistirían el examen de Dios. Hasta una parcialidad encubierta a favor de él sería censurable.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-009",
+        "tema": 1409,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Job",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "consuelo",
+            "empatía"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Al imaginar que sus amigos ocuparan su lugar, ¿qué propuesta de Job devuelve al diálogo el propósito original de aquella visita?",
+        "opciones": [
+            "Resolver la disputa recurriendo a la edad del mayor",
+            "Convencer al afligido de que admita una falta secreta",
+            "Usar las palabras para aliviar el dolor del otro",
+            "Reproducir el lamento para que el cielo responda"
+        ],
+        "correcta": 2,
+        "referencia": "Job 16:1-5",
+        "complementarias": [
+            "Job 2:11-13"
+        ],
+        "justificacion": "Los amigos vinieron a consolar. Job dice que también podría amontonar palabras, pero propone fortalecer al que sufre.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-010",
+        "tema": 1410,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Job",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Zofar",
+            "observación"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Por qué Job se detiene en la vejez, la descendencia y la tranquilidad de ciertos malvados tras el discurso de Zofar?",
+        "opciones": [
+            "Acepta que el éxito de los hijos demuestra la virtud del padre",
+            "Ofrece contraejemplos a la supuesta brevedad de su bienestar",
+            "Confirma que toda fortuna injusta desaparece antes de la vejez",
+            "Pide adoptar las prácticas de quienes aseguran su prosperidad"
+        ],
+        "correcta": 1,
+        "referencia": "Job 21:7-13",
+        "complementarias": [
+            "Job 20:1-9"
+        ],
+        "justificacion": "Zofar presenta como fugaz el gozo del impío. Job pregunta por quienes envejecen con poder y ven crecer a su familia.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-011",
+        "tema": 1411,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Job",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "justicia",
+            "acusación"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué aspecto de la defensa de Job responde con mayor precisión al cargo de Elifaz de despedir vacías a las viudas y dañar a los huérfanos?",
+        "opciones": [
+            "Su actuación como protector de quienes carecían de ayuda",
+            "Su antigua esperanza de tener una vida larga y tranquila",
+            "Su experiencia al administrar una casa de muchos servidores",
+            "Su reputación como consejero entre los ancianos de la plaza"
+        ],
+        "correcta": 0,
+        "referencia": "Job 22:1-9",
+        "complementarias": [
+            "Job 29:11-17"
+        ],
+        "justificacion": "Job recuerda que socorría al huérfano sin apoyo y alegraba a la viuda. Son los mismos grupos que Elifaz lo acusa de perjudicar.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-012",
+        "tema": 1412,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Job",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "dignidad",
+            "servicio"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué relación traza Job entre escuchar la queja de un siervo contra él y tener que comparecer él mismo ante Dios?",
+        "opciones": [
+            "El siervo debe presentar su causa por medio de otro dueño",
+            "El mismo creador formó en el vientre al amo y al siervo",
+            "El amo responde solo por quienes pertenecen a su familia",
+            "La propiedad del amo lo obliga a responder por toda deuda"
+        ],
+        "correcta": 1,
+        "referencia": "Job 31:13-15",
+        "complementarias": [],
+        "justificacion": "Job imagina a Dios pidiéndole cuentas. La procedencia común cuestiona que su posición le permita ignorar al subordinado.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-013",
+        "tema": 1413,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Job",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Eliú",
+            "autoridad"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Cómo justifica Eliú que intervenga después de haber guardado silencio por respeto a la edad de sus interlocutores?",
+        "opciones": [
+            "Los ancianos le han transferido el derecho de juzgar",
+            "Su parentesco con Job lo obliga a actuar como defensor",
+            "Una norma reserva al más joven el dictamen definitivo",
+            "La capacidad de discernir no depende solo de los años"
+        ],
+        "correcta": 3,
+        "referencia": "Job 32:1-9",
+        "complementarias": [],
+        "justificacion": "Eliú esperaba sabiduría de los años, pero atribuye el entendimiento al soplo del Omnipotente y cuestiona a los mayores.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-014",
+        "tema": 1414,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Job",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Eliú",
+            "epílogo"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué conclusión sobre Eliú respeta la diferencia entre su entrada en el debate y los destinatarios de la reprensión final?",
+        "opciones": [
+            "Sustituye a Elifaz como el encargado de recibir la reprensión",
+            "Interviene después de los tres y el fallo sobre ellos no lo nombra",
+            "Recibe una aprobación explícita cuando Dios se dirige a los otros",
+            "Interviene como uno de los tres que ofrecen sacrificios al final"
+        ],
+        "correcta": 1,
+        "referencia": "Job 32:2-5",
+        "complementarias": [
+            "Job 42:7-9"
+        ],
+        "justificacion": "Eliú aparece aparte del trío. El cierre menciona a Elifaz, Bildad y Zofar sin formular allí un veredicto sobre Eliú.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-015",
+        "tema": 1415,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Job",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "diálogo",
+            "juicio"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué cambio de posición experimenta Job, que quería discutir su causa, cuando Dios le habla desde el torbellino?",
+        "opciones": [
+            "Quien pedía testigos queda encargado de describir al acusador",
+            "Quien pedía una respuesta debe contestar preguntas sobre el mundo",
+            "Quien quería un juicio recibe una explicación de la escena celestial",
+            "Quien defendía su causa debe juzgar primero a los tres amigos"
+        ],
+        "correcta": 1,
+        "referencia": "Job 38:1-7",
+        "complementarias": [
+            "Job 40:3-8"
+        ],
+        "justificacion": "Dios le pide que responda acerca de la creación. Job reconoce la pequeñez de su respuesta y se lleva la mano a la boca.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-016",
+        "tema": 1416,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Salmos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "David",
+            "huida"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "A la luz del encabezado sobre la huida de Absalón, ¿qué réplica ofrece David a quienes afirman que Dios no lo salvará?",
+        "opciones": [
+            "Puede refugiarse en el templo porque conserva el trono en Sion",
+            "Puede desarmar a sus enemigos porque controla las puertas reales",
+            "Puede volver al palacio porque Absalón ha perdido a sus aliados",
+            "Puede dormir y despertar aun rodeado porque Dios lo sostiene"
+        ],
+        "correcta": 3,
+        "referencia": "Salmos 3:1-6",
+        "complementarias": [
+            "2 Samuel 15:13-16"
+        ],
+        "justificacion": "La amenaza es la de una rebelión familiar. El sueño del perseguido expresa seguridad mientras los adversarios siguen presentes.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-017",
+        "tema": 1417,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Salmos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "David",
+            "temor"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Sin identificar automáticamente los nombres regios de ambos textos, ¿cómo interpreta el Salmo 34 la liberación del hombre que fingió locura?",
+        "opciones": [
+            "Como cumplimiento de un pacto celebrado con el rey de Gat",
+            "Como recompensa del rey por los servicios prestados en Gat",
+            "Como respuesta de Dios al clamor de quien tenía miedo",
+            "Como resultado de una victoria militar sobre los filisteos"
+        ],
+        "correcta": 2,
+        "referencia": "Salmos 34:1-7",
+        "complementarias": [
+            "1 Samuel 21:10-15"
+        ],
+        "justificacion": "Samuel narra el temor y la conducta de David ante Aquis. El salmo recuerda el cambio de conducta y atribuye el rescate a Dios.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-018",
+        "tema": 1418,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Salmos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "confesión",
+            "Natán"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué impide leer el énfasis de David en haber pecado contra Dios como si la denuncia de Natán no incluyera víctimas humanas?",
+        "opciones": [
+            "El propio profeta identifica lo hecho a Urías y a su esposa",
+            "El profeta se limita a denunciar una falta contra el santuario",
+            "El encabezado sitúa la oración antes de que David conozca a Urías",
+            "El relato atribuye toda la responsabilidad al jefe del ejército"
+        ],
+        "correcta": 0,
+        "referencia": "Salmos 51:1-4",
+        "complementarias": [
+            "2 Samuel 12:7-10"
+        ],
+        "justificacion": "El salmo centra la confesión en Dios. Natán llama desprecio de su palabra a tomar a la mujer de Urías y hacer morir a este.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-019",
+        "tema": 1419,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Salmos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Doeg",
+            "lenguaje"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué dimensión de la conducta de Doeg ante Saúl destaca la imagen de una navaja afilada en el salmo asociado a su informe?",
+        "opciones": [
+            "La preparación del sacerdote para repartir el pan",
+            "La rapidez del mensajero que se adelanta al ejército",
+            "El poder destructor de la lengua que trama daño",
+            "La eficacia de la espada que David recibió en Nob"
+        ],
+        "correcta": 2,
+        "referencia": "Salmos 52:1-5",
+        "complementarias": [
+            "1 Samuel 22:9-13"
+        ],
+        "justificacion": "El encabezado recuerda la denuncia de Doeg. La comparación con la navaja presenta el habla engañosa como arma.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-020",
+        "tema": 1420,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Salmos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Asaf",
+            "perspectiva"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué cambia para Asaf al entrar en el santuario después de creer inútil haber mantenido limpio su corazón?",
+        "opciones": [
+            "Considera el desenlace de aquellos cuya prosperidad envidiaba",
+            "Obtiene una promesa de superar la riqueza de sus adversarios",
+            "Descubre que los ricos ya habían perdido todos sus bienes",
+            "Averigua qué transgresión había originado su propia dolencia"
+        ],
+        "correcta": 0,
+        "referencia": "Salmos 73:1-3",
+        "complementarias": [
+            "Salmos 73:13-19"
+        ],
+        "justificacion": "La comparación se basaba en el bienestar visible de los arrogantes. En el santuario considera cuán inseguro es su destino.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-021",
+        "tema": 1421,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Salmos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Asaf",
+            "memoria"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué función cumplen Moisés y Aarón en la respuesta poética de Asaf a su temor de que Dios haya olvidado ser misericordioso?",
+        "opciones": [
+            "Representan a los sacerdotes que deben repetir una ceremonia",
+            "Actúan como jueces que explican el pecado personal del salmista",
+            "Discuten cuál de ellos merece el mérito de la apertura del mar",
+            "Recuerdan la guía del rebaño por un camino de huellas invisibles"
+        ],
+        "correcta": 3,
+        "referencia": "Salmos 77:1-12",
+        "complementarias": [
+            "Salmos 77:16-20"
+        ],
+        "justificacion": "Asaf pasa de sus preguntas al recuerdo del éxodo. Dios guía al pueblo por mano de ambos aunque sus pisadas no se distingan.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-022",
+        "tema": 1422,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Salmos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "mediación",
+            "Samuel"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué rasgo permite al Salmo 99 agrupar a Samuel con Moisés y Aarón sin asignar necesariamente el mismo cargo a los tres?",
+        "opciones": [
+            "Gobernaron a las tribus desde la misma ciudad",
+            "Intervinieron en el paso del mar de Israel",
+            "Invocaron al Señor y recibieron respuesta",
+            "Fundaron juntos el servicio de la tienda"
+        ],
+        "correcta": 2,
+        "referencia": "Salmos 99:6-8",
+        "complementarias": [
+            "Éxodo 32:30-34",
+            "1 Samuel 7:8-9"
+        ],
+        "justificacion": "El salmo distingue a Moisés y Aarón entre los sacerdotes y a Samuel entre quienes invocan el nombre. Los une la respuesta.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-023",
+        "tema": 1423,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Salmos",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Moisés",
+            "Finees"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Cómo distribuye el Salmo 106 la intervención de Moisés y la de Finees en dos crisis distintas del desierto?",
+        "opciones": [
+            "Moisés defiende a Coré y Finees intercede por los espías",
+            "Moisés responde en Meriba y Finees levanta la serpiente",
+            "Moisés detiene la plaga de Peor y Finees destruye el becerro",
+            "Moisés se interpone tras el becerro y Finees actúa en Peor"
+        ],
+        "correcta": 3,
+        "referencia": "Salmos 106:19-23",
+        "complementarias": [
+            "Salmos 106:28-31"
+        ],
+        "justificacion": "El salmo asocia la brecha ante la ira con Moisés. A Finees le atribuye la acción que detuvo la mortandad en Peor.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-024",
+        "tema": 1424,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Proverbios",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Agur",
+            "sabiduría"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué riesgo distinto ve Agur en cada extremo económico al pedir solo la porción de pan que necesita?",
+        "opciones": [
+            "La pobreza puede llevarlo a negar a Dios y la abundancia a robar",
+            "La escasez lo apartaría de sus amigos y la riqueza de su familia",
+            "La abundancia puede llevarlo a negar a Dios y la falta a robar",
+            "La riqueza lo haría desconfiar del trabajo y la pobreza del ahorro"
+        ],
+        "correcta": 2,
+        "referencia": "Proverbios 30:1-4",
+        "complementarias": [
+            "Proverbios 30:7-9"
+        ],
+        "justificacion": "Agur teme olvidar a Dios cuando esté saciado y profanar su nombre si llega a hurtar por necesidad.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-025",
+        "tema": 1425,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Proverbios",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Lemuel",
+            "justicia"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué relación establece la madre de Lemuel entre advertir al rey contra la bebida y pedirle que hable por quien no tiene voz?",
+        "opciones": [
+            "El rey debe ceder a los afligidos su autoridad para dictar leyes",
+            "La bebida se reserva a los testigos que intervienen en el tribunal",
+            "La pobreza impide a los súbditos presentar sus quejas sin un pago",
+            "El juicio alterado amenaza los derechos que el rey debe proteger"
+        ],
+        "correcta": 3,
+        "referencia": "Proverbios 31:1-9",
+        "complementarias": [],
+        "justificacion": "Ella teme que el rey olvide la ley y pervierta el derecho del afligido. Por eso le encarga defender al pobre.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-026",
+        "tema": 1426,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Eclesiastés",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Predicador",
+            "voz literaria"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué perfil del Predicador puede sostenerse a partir de la presentación y el epílogo sin añadir un nombre propio al texto?",
+        "opciones": [
+            "Un sacerdote que recopila leyes rituales para el santuario",
+            "Un escriba de la corte que compone relatos de otros reyes",
+            "Una figura real que investiga y enseña sabiduría al pueblo",
+            "Un juez tribal que transmite sus sentencias a sus herederos"
+        ],
+        "correcta": 2,
+        "referencia": "Eclesiastés 1:1",
+        "complementarias": [
+            "Eclesiastés 1:12-16",
+            "Eclesiastés 12:9-10"
+        ],
+        "justificacion": "Se presenta como hijo de David y rey en Jerusalén. El epílogo describe a un maestro que examinó y ordenó proverbios.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-027",
+        "tema": 1427,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Eclesiastés",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Predicador",
+            "trabajo"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Cómo distingue el Predicador su angustia por el heredero de lo que todavía puede disfrutar del fruto de su trabajo?",
+        "opciones": [
+            "Sabe que su sucesor es necio y decide ocultarle sus ganancias",
+            "Ignora quién administrará su obra pero puede disfrutarla como don",
+            "Asegura la sabiduría del heredero al enseñarle a acumular bienes",
+            "Concluye que puede conservar el control de su obra después de morir"
+        ],
+        "correcta": 1,
+        "referencia": "Eclesiastés 2:18-23",
+        "complementarias": [
+            "Eclesiastés 2:24-26"
+        ],
+        "justificacion": "No sabe si quien recibirá su trabajo será sabio o necio. El disfrute presente queda vinculado a la mano de Dios.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-028",
+        "tema": 1428,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Eclesiastés",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "sabio pobre",
+            "memoria"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué tensión encarna el hombre pobre de la pequeña ciudad en la reflexión del Predicador sobre sabiduría y fuerza?",
+        "opciones": [
+            "Su pobreza desaparece al recibir el botín del rey derrotado",
+            "Su sabiduría salva a la ciudad pero él cae en el olvido",
+            "Su consejo es recordado aunque causa la derrota de la ciudad",
+            "Sus palabras son escuchadas solo al convertirse en gobernante"
+        ],
+        "correcta": 1,
+        "referencia": "Eclesiastés 9:13-18",
+        "complementarias": [],
+        "justificacion": "El pobre resulta más eficaz que el poder del sitiador. Que nadie lo recuerde denuncia el escaso aprecio social por su saber.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-029",
+        "tema": 1429,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Isaías",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "vocación",
+            "labios"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué secuencia explica que Isaías se ofrezca como enviado después de temer por su vida al ver al Rey?",
+        "opciones": [
+            "Oye al pueblo, purifica el altar y solicita entrar al templo",
+            "Recibe el encargo, denuncia al pueblo y luego pide una señal",
+            "Confiesa impureza, recibe purificación y responde al llamado",
+            "Se ofrece a hablar, contempla el trono y reconoce su culpa"
+        ],
+        "correcta": 2,
+        "referencia": "Isaías 6:1-8",
+        "complementarias": [],
+        "justificacion": "Isaías confiesa impureza de labios propia y de su pueblo. Al recibir perdón, responde a la voz que busca enviado.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-030",
+        "tema": 1430,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Isaías",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "misión",
+            "juicio"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Cuando Isaías pregunta hasta cuándo durará su misión entre oyentes que no entienden, ¿qué clase de respuesta recibe?",
+        "opciones": [
+            "Una explicación de por qué debe retirarse a vivir en el desierto",
+            "Una fecha de coronación que pondrá fin a la resistencia del pueblo",
+            "Una descripción de devastación que culmina en la imagen del tronco",
+            "Una promesa de comprensión inmediata si habla a los dirigentes"
+        ],
+        "correcta": 2,
+        "referencia": "Isaías 6:9-13",
+        "complementarias": [],
+        "justificacion": "La respuesta mide el plazo por ciudades vacías y campos desolados. La imagen final deja un tronco asociado a simiente santa.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-031",
+        "tema": 1431,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Isaías",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Isaías",
+            "hijos"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué función compartida atribuye Isaías a sí mismo y a sus hijos tras llevar a uno ante Acaz y anunciar el nombre de otro por escrito?",
+        "opciones": [
+            "Son señales en Israel ligadas a la palabra del Señor",
+            "Son los escribas que certifican los impuestos del reino",
+            "Son herederos del trono si fracasa la casa de David",
+            "Son embajadores que negocian con los reyes de Siria"
+        ],
+        "correcta": 0,
+        "referencia": "Isaías 7:3-9",
+        "complementarias": [
+            "Isaías 8:1-4",
+            "Isaías 8:18"
+        ],
+        "justificacion": "Un hijo acompaña la entrevista con Acaz y el crecimiento del otro mide el plazo del saqueo. Isaías los llama señales.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-032",
+        "tema": 1432,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Isaías",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Acaz",
+            "retórica"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Acaz afirma que no quiere tentar a Dios. ¿Qué detalle del diálogo explica que Isaías no reciba esa respuesta como muestra de confianza?",
+        "opciones": [
+            "El rey ya había solicitado una señal a través de su hijo",
+            "El propio Señor había invitado al rey a pedir señal",
+            "El profeta había prohibido pedir una prueba de su mensaje",
+            "El pueblo había rechazado una señal idéntica el día anterior"
+        ],
+        "correcta": 1,
+        "referencia": "Isaías 7:10-14",
+        "complementarias": [],
+        "justificacion": "La oferta procede de Dios. Tras la negativa de Acaz, Isaías interpela a la casa de David por cansar también a su Dios.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-033",
+        "tema": 1433,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Isaías",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "testigos",
+            "signo"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué distingue la función del sacerdote Urías y de Zacarías de la que tiene el hijo de Isaías en el anuncio sobre Damasco y Samaria?",
+        "opciones": [
+            "Ellos sirven de testigos y el desarrollo del niño marca el plazo",
+            "Ellos interpretan un sueño y el niño decide a qué rey consultar",
+            "Ellos sitian las ciudades y el hijo lleva el botín al monarca",
+            "Ellos ponen el nombre y el niño escribe el anuncio en una tabla"
+        ],
+        "correcta": 0,
+        "referencia": "Isaías 8:1-4",
+        "complementarias": [],
+        "justificacion": "Isaías toma testigos fieles. Antes de que el niño sepa llamar a sus padres, Asiria se llevará las riquezas.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-034",
+        "tema": 1434,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Isaías",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Asiria",
+            "agencia"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué distingue la intención del rey asirio de la función que se le asigna al llamarlo vara de la ira divina?",
+        "opciones": [
+            "Quiere defender a Jerusalén pero se le encarga su evacuación",
+            "Procura corregir a su pueblo pero solo puede castigar a Judá",
+            "Acepta ser instrumento y por ello renuncia a tomar ciudades",
+            "Busca engrandecerse y destruir sin reconocerse instrumento"
+        ],
+        "correcta": 3,
+        "referencia": "Isaías 10:5-15",
+        "complementarias": [],
+        "justificacion": "El rey atribuye sus logros a su propia fuerza. La imagen del hacha que se jacta frente a quien la maneja denuncia su orgullo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-035",
+        "tema": 1435,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Isaías",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "sátira",
+            "rey de Babilonia"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "En el canto contra el rey de Babilonia, ¿qué contraste construyen su ambición de ascender y las preguntas de quienes lo contemplan?",
+        "opciones": [
+            "Quiso salvar a sus presos y termina compartiendo su destierro",
+            "Quiso retirarse de la guerra y acaba gobernando desde un monte",
+            "Quiso elevarse sobre las estrellas y acaba expuesto como mortal",
+            "Quiso ocultar su debilidad y termina recordado como libertador"
+        ],
+        "correcta": 2,
+        "referencia": "Isaías 14:4-8",
+        "complementarias": [
+            "Isaías 14:12-17"
+        ],
+        "justificacion": "El canto se dirige al rey. Sus pretensiones de altura chocan con la caída del hombre que hacía temblar reinos.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-036",
+        "tema": 1436,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Isaías",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Isaías",
+            "acción simbólica"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué falsa seguridad de los habitantes de la costa pone en cuestión la forma en que Isaías camina durante tres años?",
+        "opciones": [
+            "Creer que Asdod permanecerá bajo el mando de un profeta",
+            "Esperar que Asiria proteja a Egipto de los ejércitos de Etiopía",
+            "Confiar en quienes también serán llevados cautivos por Asiria",
+            "Contar con que Babilonia se hará cargo del tributo egipcio"
+        ],
+        "correcta": 2,
+        "referencia": "Isaías 20:1-6",
+        "complementarias": [],
+        "justificacion": "La desnudez del profeta anticipa el trato a cautivos de Egipto y Etiopía. Quienes confiaban en ellos se preguntan cómo escapar.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-037",
+        "tema": 1437,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Isaías",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Sebna",
+            "Eliacim"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué contraste entre Sebna y Eliacim se expresa mediante la tumba que uno labra y la llave que el otro recibe?",
+        "opciones": [
+            "El primero entrega una herencia y el segundo compra un terreno",
+            "El primero busca perpetuarse y el segundo recibe autoridad delegada",
+            "El primero diseña una prisión y el segundo pone en libertad al rey",
+            "El primero administra el templo y el segundo dirige sus sacrificios"
+        ],
+        "correcta": 1,
+        "referencia": "Isaías 22:15-23",
+        "complementarias": [],
+        "justificacion": "Sebna se prepara una tumba elevada, pero perderá su puesto. La llave de la casa de David coloca la autoridad en manos de Eliacim.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-038",
+        "tema": 1438,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Isaías",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Ezequías",
+            "argumentación"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué inferencia del portavoz asirio rechaza Ezequías sin negar las derrotas que cita su adversario?",
+        "opciones": [
+            "Que los fracasos de otros dioses anticipen la derrota del Señor",
+            "Que las campañas de Asiria hayan devastado los campos conquistados",
+            "Que las imágenes de otros pueblos hayan terminado en el fuego",
+            "Que los reyes asirios hayan destruido ciudades de otras naciones"
+        ],
+        "correcta": 0,
+        "referencia": "Isaías 36:18-20",
+        "complementarias": [
+            "Isaías 37:15-20"
+        ],
+        "justificacion": "Ezequías concede los hechos militares. Su oración distingue al creador de los dioses fabricados que Asiria destruyó.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-039",
+        "tema": 1439,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Isaías",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Senaquerib",
+            "orgullo"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Cómo invierte el mensaje de Isaías la jactancia de Senaquerib de haber llegado con sus carros a lugares inaccesibles?",
+        "opciones": [
+            "El que agotó los ríos será enviado a buscar agua para Jerusalén",
+            "El que avanza por los montes recibirá como premio el dominio del mar",
+            "El que presume dominar rutas será conducido de vuelta como cautivo",
+            "El que destruyó cedros quedará a cargo de reconstruir el santuario"
+        ],
+        "correcta": 2,
+        "referencia": "Isaías 37:21-29",
+        "complementarias": [],
+        "justificacion": "Dios conoce los movimientos del rey. El garfio y el freno representan su regreso forzado por el camino de llegada.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-040",
+        "tema": 1440,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Isaías",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Ezequías",
+            "cántico"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Por qué la posibilidad de que un padre cuente a sus hijos la fidelidad divina responde al temor inicial del cántico de Ezequías?",
+        "opciones": [
+            "Deseaba que sus padres pudieran regresar del sepulcro a enseñarle",
+            "Temía dejar el gobierno a un hijo sin formación para la guerra",
+            "Creía que solo los descendientes del rey podían dirigir el canto",
+            "Temía perder la convivencia de los vivos, quienes pueden alabar"
+        ],
+        "correcta": 3,
+        "referencia": "Isaías 38:9-12",
+        "complementarias": [
+            "Isaías 38:18-20"
+        ],
+        "justificacion": "Al inicio lamenta ser arrancado de la tierra de los vivientes. Al final liga la vida recibida con la alabanza y la enseñanza.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-041",
+        "tema": 1441,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Isaías",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Ciro",
+            "elección"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué impide interpretar los títulos de pastor y ungido aplicados a Ciro como prueba de que ya conocía al Dios de Israel?",
+        "opciones": [
+            "El profeta limita ambos títulos al futuro rey nacido en Judá",
+            "El texto reserva el llamado de Ciro para después de su conversión",
+            "Ciro rechaza la orden de permitir la reconstrucción de Jerusalén",
+            "Dios dice que lo llamó por nombre aunque Ciro no lo conocía"
+        ],
+        "correcta": 3,
+        "referencia": "Isaías 44:26-28",
+        "complementarias": [
+            "Isaías 45:1-6"
+        ],
+        "justificacion": "La función de Ciro respecto de Jerusalén se presenta como iniciativa divina por amor a Jacob aun sin conocimiento previo del rey.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-042",
+        "tema": 1442,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Isaías",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "siervo",
+            "misión"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué dato debe conservar una lectura del siervo que se limite a repetir que en el poema se le llama Israel?",
+        "opciones": [
+            "También recibe el encargo de hacer volver a Jacob",
+            "También recibe la tarea de reunir los tributos de Judá",
+            "También recibe la corona que había perdido el sumo sacerdote",
+            "También recibe el mando de la guardia del rey asirio"
+        ],
+        "correcta": 0,
+        "referencia": "Isaías 49:3-6",
+        "complementarias": [],
+        "justificacion": "Al nombre Israel se añade la misión de restaurar a las tribus de Jacob y llevar luz a las naciones. El poema mantiene ambos datos.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-043",
+        "tema": 1443,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Isaías",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "siervo",
+            "discípulo"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Cómo se relacionan el oído abierto y el rostro firme del hablante cuando describe la oposición que sufre?",
+        "opciones": [
+            "Acepta la instrucción y por ello queda exento de toda humillación",
+            "Aprende de sus adversarios y se defiende negando que lo golpearan",
+            "Rehúsa escuchar la acusación y deja que otro cargue con los golpes",
+            "Escucha sin rebelarse y enfrenta la vergüenza confiado en su defensor"
+        ],
+        "correcta": 3,
+        "referencia": "Isaías 50:4-9",
+        "complementarias": [],
+        "justificacion": "La escucha diaria prepara al siervo para sostener al cansado. Cuando lo maltratan, afirma que tiene cerca a quien lo justifica.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-044",
+        "tema": 1444,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Jeremías",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Jeremías",
+            "vocación"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿En qué sentido la respuesta a la objeción de Jeremías sobre su juventud redefine la autoridad con la que hablará?",
+        "opciones": [
+            "Depende del tiempo que dedique a aprender el lenguaje de la corte",
+            "Depende de recibir primero la aprobación de los gobernantes",
+            "Depende del rango que heredará de los sacerdotes de Anatot",
+            "Depende de quien lo envía y pone las palabras en su boca"
+        ],
+        "correcta": 3,
+        "referencia": "Jeremías 1:4-10",
+        "complementarias": [],
+        "justificacion": "El encargo de ir y decir lo mandado precede al toque en la boca. La promesa de compañía responde al miedo del joven.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-045",
+        "tema": 1445,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Jeremías",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "resistencia",
+            "metáfora"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué continuidad expresa la imagen del muro de bronce al reaparecer en la respuesta de Dios a la crisis de Jeremías?",
+        "opciones": [
+            "Se promete sostenerlo frente a adversarios que seguirán combatiendo",
+            "Se promete eliminar a sus rivales antes de que vuelva a profetizar",
+            "Se promete convertir sus palabras en una defensa militar de la ciudad",
+            "Se promete aislarlo del pueblo para que deje de hablar en público"
+        ],
+        "correcta": 0,
+        "referencia": "Jeremías 1:17-19",
+        "complementarias": [
+            "Jeremías 15:19-21"
+        ],
+        "justificacion": "La metáfora se aplica al mensajero. En ambos encargos la protección divina coexiste con la oposición del pueblo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-046",
+        "tema": 1446,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Jeremías",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "templo",
+            "juicio"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué afirmación de Jeremías convierte el recuerdo de Silo en motivo para que algunos sacerdotes y profetas pidan su muerte?",
+        "opciones": [
+            "El futuro del templo depende de que se reconstruya la ciudad de Silo",
+            "Jerusalén y su templo pueden sufrir la suerte de aquel santuario",
+            "Los sacerdotes de Silo tienen derecho a gobernar en Jerusalén",
+            "La antigua arca debe volver a Silo antes de ofrecer sacrificios"
+        ],
+        "correcta": 1,
+        "referencia": "Jeremías 7:9-15",
+        "complementarias": [
+            "Jeremías 26:7-11"
+        ],
+        "justificacion": "El ejemplo de Silo desautoriza la confianza en el edificio mientras persiste la injusticia. Sus acusadores lo oyen como amenaza.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-047",
+        "tema": 1447,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Jeremías",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Anatot",
+            "oposición"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué añade el origen de Jeremías a la imagen del cordero que desconocía el plan para llevarlo al matadero?",
+        "opciones": [
+            "El profeta vuelve como juez de los desterrados de otra ciudad",
+            "La amenaza procede de hombres de su propia localidad",
+            "La amenaza procede de aliados extranjeros de los sacerdotes",
+            "El profeta se ha criado lejos de quienes quieren silenciarlo"
+        ],
+        "correcta": 1,
+        "referencia": "Jeremías 11:18-23",
+        "complementarias": [
+            "Jeremías 1:1"
+        ],
+        "justificacion": "Jeremías procede de los sacerdotes de Anatot. Son hombres de Anatot quienes amenazan con matarlo si sigue profetizando.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-048",
+        "tema": 1448,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Jeremías",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "queja",
+            "confianza"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Jeremías pregunta por qué prosperan los desleales. ¿Hacia qué desafío personal lo orienta la imagen de competir con caballos?",
+        "opciones": [
+            "Resistir pruebas mayores aun ante la traición de sus hermanos",
+            "Demostrar su inocencia superando a los soldados en una carrera",
+            "Abandonar la profecía para incorporarse a los jinetes de Judá",
+            "Aventajar a los mensajeros del rey antes de que crucen el Jordán"
+        ],
+        "correcta": 0,
+        "referencia": "Jeremías 12:1-6",
+        "complementarias": [],
+        "justificacion": "La respuesta contrapone correr con hombres y con caballos. Luego advierte al profeta que ni siquiera su familia es de fiar.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-049",
+        "tema": 1449,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Jeremías",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "intercesión",
+            "memoria"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Por qué tiene tanta fuerza que se mencionen a Moisés y Samuel al decir a Jeremías que el juicio ya no se apartará del pueblo?",
+        "opciones": [
+            "Ambos habían establecido reyes para gobernar a los exiliados",
+            "Ambos habían intercedido con éxito en crisis nacionales",
+            "Ambos habían pedido que se destruyera el santuario de Silo",
+            "Ambos habían rechazado orar por Israel después de una derrota"
+        ],
+        "correcta": 1,
+        "referencia": "Jeremías 15:1",
+        "complementarias": [
+            "Éxodo 32:11-14",
+            "1 Samuel 7:7-10"
+        ],
+        "justificacion": "Moisés suplicó tras el becerro y Samuel clamó ante los filisteos. Ni siquiera mediadores como ellos cambiarían ahora el fallo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-050",
+        "tema": 1450,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Jeremías",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "vida profética",
+            "signos"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué sentido conjunto tienen para Jeremías la prohibición de formar una familia, la de ir a un duelo y la de acudir a un banquete?",
+        "opciones": [
+            "Su ausencia anticipa la pérdida de continuidad, consuelo y alegría",
+            "Su conducta denuncia un parentesco prohibido dentro de su familia",
+            "Su retiro garantiza que podrá conservar su herencia en Anatot",
+            "Su aislamiento inaugura una regla para todos los hijos de sacerdotes"
+        ],
+        "correcta": 0,
+        "referencia": "Jeremías 16:1-9",
+        "complementarias": [],
+        "justificacion": "A cada renuncia le corresponde una pérdida colectiva. El anuncio alcanza a hijos, ritos de consuelo y celebraciones de bodas.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-051",
+        "tema": 1451,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Jeremías",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "oración",
+            "oposición"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué distinción hace Jeremías entre ser mensajero del desastre y desearlo cuando sus adversarios le exigen que se cumpla su palabra?",
+        "opciones": [
+            "Reconoce que pidió adelantar el juicio antes de recibir el mensaje",
+            "Afirma que no anheló el día funesto y apela a Dios como testigo",
+            "Reconoce que inventó la amenaza para escapar de sus acusadores",
+            "Afirma que la fecha dependía del respaldo que recibiera del pueblo"
+        ],
+        "correcta": 1,
+        "referencia": "Jeremías 17:14-18",
+        "complementarias": [],
+        "justificacion": "Quienes lo desafían piden ver el cumplimiento. Jeremías remite a Dios tanto sus palabras como su actitud hacia el día anunciado.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-052",
+        "tema": 1452,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Jeremías",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "alfarería",
+            "signos"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué diferencia hay entre la explicación que recibe Jeremías en la alfarería y la orden posterior de romper una vasija ante testigos?",
+        "opciones": [
+            "Se juzga al artesano y luego los ancianos deben reparar la vasija",
+            "Se anuncia paz incondicional y luego cambia el lugar de culto",
+            "Cabe rectificar y luego se escenifica una rotura irreparable",
+            "Se descarta la arcilla y luego el alfarero restaura lo quebrado"
+        ],
+        "correcta": 2,
+        "referencia": "Jeremías 18:3-11",
+        "complementarias": [
+            "Jeremías 19:10-13"
+        ],
+        "justificacion": "En la alfarería Dios contempla la respuesta de una nación. La vasija rota representa un quebranto que ya no se puede reparar.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-053",
+        "tema": 1453,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Jeremías",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Pasur",
+            "nombre simbólico"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué inversión experimenta Pasur entre su actuación como encargado del templo y el anuncio de Jeremías al salir del cepo?",
+        "opciones": [
+            "Quien profetiza paz deberá vigilar las puertas de Jerusalén",
+            "Quien acusa al sacerdote perderá ante él su derecho a hablar",
+            "Quien encierra al profeta será llevado cautivo con los suyos",
+            "Quien entrega al profeta al rey será enviado a rescatarlo"
+        ],
+        "correcta": 2,
+        "referencia": "Jeremías 20:1-6",
+        "complementarias": [],
+        "justificacion": "Al nombre relacionado con el terror que lo rodea sigue el anuncio de que Pasur y su casa irán al destierro babilónico.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-054",
+        "tema": 1454,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Jeremías",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "vocación",
+            "conflicto"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué tensión explica la imagen del fuego encerrado en los huesos de Jeremías cuando considera dejar de hablar en nombre de Dios?",
+        "opciones": [
+            "La gente quiere escucharlo pero el sacerdote lo obliga a callar",
+            "El mensaje le atrae burlas pero contenerlo lo agota",
+            "La amenaza lo atemoriza pero sus amigos le exigen predicar",
+            "El rey promete protegerlo pero el pueblo le ofrece dinero"
+        ],
+        "correcta": 1,
+        "referencia": "Jeremías 20:7-10",
+        "complementarias": [],
+        "justificacion": "La palabra anunciada se vuelve motivo de afrenta. Cuando decide no mencionarla, el esfuerzo de retenerla resulta insoportable.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-055",
+        "tema": 1455,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Jeremías",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Joacim",
+            "justicia"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Frente al palacio de cedro de Joacim, ¿qué conducta de su padre presenta Jeremías como señal concreta de conocer a Dios?",
+        "opciones": [
+            "Adquirir mejores maderas para reparar el santuario",
+            "Extender el territorio sin cobrar nuevos tributos",
+            "Defender la causa del pobre y del necesitado",
+            "Conservar las posesiones heredadas de sus mayores"
+        ],
+        "correcta": 2,
+        "referencia": "Jeremías 22:13-19",
+        "complementarias": [
+            "2 Reyes 23:34"
+        ],
+        "justificacion": "Jeremías denuncia el trabajo sin salario. Contrasta la ostentación del hijo con la justicia practicada por su padre.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-056",
+        "tema": 1456,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Jeremías",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "profetas",
+            "consejo"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Según la denuncia de Jeremías, ¿qué efecto esperaría Dios de unos profetas que realmente hubieran estado en su consejo?",
+        "opciones": [
+            "Que apartaran al pueblo de su mal camino al comunicar su palabra",
+            "Que reservaran la palabra recibida para los funcionarios del rey",
+            "Que confirmaran la seguridad de quienes seguían su propio corazón",
+            "Que probaran su acceso al consejo anunciando victorias inmediatas"
+        ],
+        "correcta": 0,
+        "referencia": "Jeremías 23:16-22",
+        "complementarias": [],
+        "justificacion": "Los mensajes de paz halagan a quienes desprecian a Dios. El contraste propuesto es una palabra que llame a cambiar de conducta.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-057",
+        "tema": 1457,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Jeremías",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "precedente",
+            "Miqueas"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué hace útil a los ancianos el precedente de Miqueas en la defensa de Jeremías frente a una acusación por profetizar contra la ciudad?",
+        "opciones": [
+            "Ezequías dejó de escuchar al profeta porque no era de Jerusalén",
+            "Ezequías recibió una amenaza semejante y buscó el favor de Dios",
+            "Miqueas defendió la seguridad de Sion ante los gobernantes de Judá",
+            "Miqueas fue absuelto por retirar su mensaje sobre el monte del templo"
+        ],
+        "correcta": 1,
+        "referencia": "Jeremías 26:17-19",
+        "complementarias": [
+            "Miqueas 3:9-12"
+        ],
+        "justificacion": "Los ancianos citan la ruina de Sion anunciada por Miqueas. Recuerdan que el rey temió a Dios en vez de matar al mensajero.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-058",
+        "tema": 1458,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Jeremías",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Hananías",
+            "discernimiento"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Por qué el deseo de Jeremías de que se cumpla la palabra de Hananías no equivale a reconocerlo como enviado legítimo?",
+        "opciones": [
+            "Acepta el plazo anunciado pero rechaza recuperar el templo",
+            "Espera que el sacerdote sustituya al rey en el exilio",
+            "Considera válida toda profecía pronunciada ante sacerdotes",
+            "Distingue el deseo de paz de la verificación del anuncio"
+        ],
+        "correcta": 3,
+        "referencia": "Jeremías 28:5-11",
+        "complementarias": [
+            "Jeremías 28:12-17"
+        ],
+        "justificacion": "Jeremías desea la restitución, pero recuerda cómo se reconoce al profeta de paz. Luego denuncia la falsa confianza.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-059",
+        "tema": 1459,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Jeremías",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "cartas",
+            "Semaías"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué ironía presenta el papel del sacerdote Sofonías cuando Semaías escribe desde Babilonia para que reprenda a Jeremías?",
+        "opciones": [
+            "El destinatario lee a Jeremías la carta que pretendía silenciarlo",
+            "El remitente recibe la carta sin conocer la identidad del profeta",
+            "El destinatario encierra al autor en el templo de Jerusalén",
+            "El remitente ocupa luego el cargo sacerdotal que había criticado"
+        ],
+        "correcta": 0,
+        "referencia": "Jeremías 29:24-32",
+        "complementarias": [],
+        "justificacion": "Semaías quiere castigar a Jeremías por anunciar una estancia larga. Sofonías le lee la carta y llega un mensaje contra Semaías.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-060",
+        "tema": 1460,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Jeremías",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "oración",
+            "contraste"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué efecto tiene que Dios responda a Jeremías con una pregunta semejante a la afirmación inicial de su oración tras comprar el campo?",
+        "opciones": [
+            "Revoca la compra porque el profeta no puede pagar el precio",
+            "Rechaza la idea de que sus antepasados hayan salido de Egipto",
+            "Corrige su creencia de que los caldeos han rodeado la ciudad",
+            "Aplica a su duda la confianza en el poder creador que ya confesó"
+        ],
+        "correcta": 3,
+        "referencia": "Jeremías 32:16-25",
+        "complementarias": [
+            "Jeremías 32:26-27"
+        ],
+        "justificacion": "Jeremías afirma que nada es difícil para Dios, pero le desconcierta comprar bajo asedio. Dios retoma esa misma afirmación.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-061",
+        "tema": 1461,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Jeremías",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "recabitas",
+            "obediencia"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué contraste establece Jeremías entre la influencia de Jonadab en sus descendientes y la respuesta de Judá a sus propios mensajeros?",
+        "opciones": [
+            "Los hijos corrigen a su padre mientras Judá acepta a los profetas",
+            "El rey impone la costumbre familiar y el pueblo exige obedecerla",
+            "Los recabitas reciben una ley anual y Judá una sola advertencia",
+            "Una orden familiar se conserva mientras se desoyen repetidos llamados"
+        ],
+        "correcta": 3,
+        "referencia": "Jeremías 35:12-19",
+        "complementarias": [],
+        "justificacion": "La fidelidad a la instrucción de Jonadab sirve de contraste con la resistencia del pueblo a los profetas enviados una y otra vez.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-062",
+        "tema": 1462,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Jeremías",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Baruc",
+            "transmisión"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué distingue la intervención de Miqueas hijo de Gemarías de la de Jehudí después de la lectura pública de Baruc?",
+        "opciones": [
+            "Miqueas dicta el mensaje y Jehudí lo escribe de memoria",
+            "Miqueas entrega el libro al rey y Jehudí convoca al pueblo al templo",
+            "Miqueas informa a los funcionarios y Jehudí va a buscar al lector",
+            "Miqueas oculta a los dos autores y Jehudí denuncia su escondite"
+        ],
+        "correcta": 2,
+        "referencia": "Jeremías 36:9-19",
+        "complementarias": [],
+        "justificacion": "Miqueas comunica lo oído en la cámara de su padre. Los funcionarios envían a Jehudí a traer a Baruc con el rollo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-063",
+        "tema": 1463,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Jeremías",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Joacim",
+            "Josías"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué contraste entre Joacim y Josías se concentra en el gesto relacionado con sus vestidos al escuchar una lectura de advertencia?",
+        "opciones": [
+            "Josías quema la ropa y Joacim manda conservar el escrito como testigo",
+            "Josías rasga su ropa y Joacim destruye el rollo sin rasgar la suya",
+            "Ambos rasgan sus vestidos pero solo Joacim consulta a una profetisa",
+            "Ambos destruyen el documento pero solo Josías pide una segunda copia"
+        ],
+        "correcta": 1,
+        "referencia": "Jeremías 36:20-26",
+        "complementarias": [
+            "Jeremías 36:1",
+            "2 Reyes 22:8-13",
+            "2 Reyes 22:1"
+        ],
+        "justificacion": "Josías expresa alarma y pide consultar a Dios. Jeremías destaca la falta de temor de Joacim y de quienes lo acompañaban.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-064",
+        "tema": 1464,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Jeremías",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Irías",
+            "acusación"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué contraste hay entre el arresto de Jeremías en la puerta de Benjamín y la consulta posterior de Sedequías en el palacio?",
+        "opciones": [
+            "El guardia le ofrece refugio y el rey exige su regreso a Babilonia",
+            "Irías sospecha una deserción y el rey busca una palabra de Dios",
+            "Irías espera una profecía y el rey lo acusa de abandonar al ejército",
+            "El guardia le pide consejo y el rey lo entrega al faraón de Egipto"
+        ],
+        "correcta": 1,
+        "referencia": "Jeremías 37:11-17",
+        "complementarias": [],
+        "justificacion": "Irías cree que se pasa a los caldeos. Más tarde el propio rey hace sacar al preso para consultarlo en secreto.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-065",
+        "tema": 1465,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Jeremías",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Sedequías",
+            "miedo"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué temor específico confiesa Sedequías que ayuda a explicar su resistencia a entregarse aun cuando Jeremías le promete que vivirá?",
+        "opciones": [
+            "Ser obligado a dirigir a los caldeos contra las murallas de Judá",
+            "Ser juzgado en el templo por los sacerdotes que apoyan a Jeremías",
+            "Ser enviado al faraón para responder por la retirada de sus tropas",
+            "Ser entregado a los judíos que ya desertaron y sufrir sus burlas"
+        ],
+        "correcta": 3,
+        "referencia": "Jeremías 38:14-20",
+        "complementarias": [],
+        "justificacion": "El rey teme caer en manos de sus propios compatriotas. Jeremías le asegura que no lo entregarán a ellos y lo insta a obedecer.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-066",
+        "tema": 1466,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Jeremías",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Ebed-melec",
+            "confianza"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Cómo se relaciona la promesa personal a Ebed-melec con su actuación ante el rey cuando Jeremías estaba en la cisterna?",
+        "opciones": [
+            "Quien defendió al profeta salvará la vida por confiar en Dios",
+            "Quien organizó el rescate heredará el gobierno de Jerusalén",
+            "Quien denunció el peligro negociará la rendición de la ciudad",
+            "Quien sirvió al rey quedará a salvo gracias a los funcionarios"
+        ],
+        "correcta": 0,
+        "referencia": "Jeremías 38:7-13",
+        "complementarias": [
+            "Jeremías 39:15-18"
+        ],
+        "justificacion": "Ebed-melec denunció el trato mortal dado al preso. En el oráculo, Dios vincula su rescate personal con la confianza que mostró.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-067",
+        "tema": 1467,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Jeremías",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Johanán",
+            "obediencia"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué contradicción muestra la conducta de Johanán y los jefes entre su solicitud a Jeremías y la marcha a Egipto?",
+        "opciones": [
+            "Prometen obedecer y luego niegan que la respuesta proceda de Dios",
+            "Prometen esperar diez días y parten antes de que llegue la respuesta",
+            "Juran quedarse en Judá y se marchan por orden expresa del profeta",
+            "Piden una respuesta privada y luego la proclaman a los deportados"
+        ],
+        "correcta": 0,
+        "referencia": "Jeremías 42:1-6",
+        "complementarias": [
+            "Jeremías 43:1-7"
+        ],
+        "justificacion": "Se comprometen a escuchar aunque la respuesta les desagrade. Después acusan a Baruc de manipular a Jeremías y parten.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-068",
+        "tema": 1468,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Jeremías",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Baruc",
+            "Ebed-melec"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué promesa enlaza a Baruc, cansado de su dolor, con Ebed-melec, temeroso de caer en manos de otros durante la catástrofe?",
+        "opciones": [
+            "Tener a sus familias reunidas antes de salir de Judá",
+            "Recibir un cargo de confianza en la corte de Babilonia",
+            "Conservar la vida como botín en medio del desastre",
+            "Poder escoger una parcela en las tierras de Benjamín"
+        ],
+        "correcta": 2,
+        "referencia": "Jeremías 45:1-5",
+        "complementarias": [
+            "Jeremías 39:15-18"
+        ],
+        "justificacion": "A Baruc se le pide desistir de buscar grandezas. A ambos se les promete como ganancia la propia vida en un contexto de juicio.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-069",
+        "tema": 1469,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Jeremías",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "hermanos",
+            "rollos"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué distingue el encargo de Seraías hijo de Nerías en Babilonia del que Baruc hijo de Nerías cumple en Jerusalén?",
+        "opciones": [
+            "Seraías debe quemar el libro ante el rey y Baruc enterrarlo en Anatot",
+            "Seraías debe hundir el escrito tras leerlo y Baruc leer en el templo",
+            "Seraías debe pedir el retorno de los presos y Baruc liberar a Jeremías",
+            "Seraías debe dictar el mensaje y Baruc guardarlo en una vasija"
+        ],
+        "correcta": 1,
+        "referencia": "Jeremías 51:59-64",
+        "complementarias": [
+            "Jeremías 36:4-6"
+        ],
+        "justificacion": "La piedra que arrastra el rollo al Éufrates simboliza la caída de Babilonia. Baruc suple a Jeremías en la lectura pública.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-070",
+        "tema": 1470,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Lamentaciones",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "lamento",
+            "voz poética"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué cambia en el uso de la memoria por el hablante de Lamentaciones 3 cuando pasa del abatimiento a la esperanza?",
+        "opciones": [
+            "Decide que la ausencia de dolor es la única señal de fidelidad divina",
+            "Sustituye su propio lamento por el recuerdo de victorias militares",
+            "Además de la aflicción trae a la mente la misericordia renovada",
+            "Descubre que la pérdida de la ciudad ocurrió solo en una visión"
+        ],
+        "correcta": 2,
+        "referencia": "Lamentaciones 3:17-26",
+        "complementarias": [],
+        "justificacion": "El recuerdo de amargura lo hunde. El giro llega al considerar la compasión y fidelidad de Dios y decidir esperar en él.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-071",
+        "tema": 1471,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Ezequiel",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Ezequiel",
+            "audiencia"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Por qué la comparación con pueblos de lengua extraña hace más grave la resistencia de los destinatarios de Ezequiel?",
+        "opciones": [
+            "Aceptan al profeta pero rechazan que traduzca el mensaje al arameo",
+            "Han olvidado el idioma de Judá y requieren intérpretes extranjeros",
+            "Entienden su lengua pero se resisten a escuchar a quien lo envía",
+            "Entienden el mensaje pero ignoran a qué nación va dirigido"
+        ],
+        "correcta": 2,
+        "referencia": "Ezequiel 2:3-7",
+        "complementarias": [
+            "Ezequiel 3:4-9"
+        ],
+        "justificacion": "El obstáculo descrito es la dureza de Israel. Se llega a decir que pueblos de habla difícil habrían escuchado al enviado.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-072",
+        "tema": 1472,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Ezequiel",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "atalaya",
+            "responsabilidad"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Según los dos encargos de atalaya, ¿qué separa la responsabilidad de Ezequiel de la responsabilidad de la persona advertida?",
+        "opciones": [
+            "Él responde por obtener un cambio y el oyente por oír en silencio",
+            "Él responde solo por los justos y el oyente por los malvados",
+            "Él responde por la sentencia y el oyente por transmitir el aviso",
+            "Él responde por avisar y el oyente por volverse de su camino"
+        ],
+        "correcta": 3,
+        "referencia": "Ezequiel 3:16-21",
+        "complementarias": [
+            "Ezequiel 33:7-9"
+        ],
+        "justificacion": "Si advierte y el otro persiste, el profeta queda libre de esa responsabilidad. Callar ante el peligro lo hace responsable.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-073",
+        "tema": 1473,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Ezequiel",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "pureza",
+            "signo"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué resultado obtiene Ezequiel al objetar que nunca se ha contaminado ante la orden de preparar el pan del asedio?",
+        "opciones": [
+            "Cambia el combustible pero se conserva el signo de la escasez",
+            "Se cancela el signo porque el sacerdote no puede cocinar pan",
+            "Se traslada la acción a otro hombre que comerá en su lugar",
+            "Cambia la mezcla de granos y se elimina la medida del agua"
+        ],
+        "correcta": 0,
+        "referencia": "Ezequiel 4:9-15",
+        "complementarias": [],
+        "justificacion": "Se le permite emplear estiércol de ganado en lugar del humano. No se retiran las instrucciones sobre raciones medidas.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-074",
+        "tema": 1474,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Ezequiel",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "ancianos",
+            "percepción"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué afirmación de los ancianos vistos por Ezequiel reaparece al explicarse la violencia y la injusticia de la ciudad?",
+        "opciones": [
+            "Que el templo impide toda entrada de extranjeros",
+            "Que el rey puede librar la ciudad sin ayuda",
+            "Que el Señor ha dejado la tierra y no ve",
+            "Que los desterrados volverán antes de la siega"
+        ],
+        "correcta": 2,
+        "referencia": "Ezequiel 8:9-12",
+        "complementarias": [
+            "Ezequiel 9:8-10"
+        ],
+        "justificacion": "La frase que justifica el culto a escondidas se repite al describir la culpa pública. La visión revela lo que creen oculto.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-075",
+        "tema": 1475,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Ezequiel",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Pelatías",
+            "intercesión"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué giro provoca en Ezequiel la muerte de Pelatías mientras profetiza contra los dirigentes que se creen seguros en la ciudad?",
+        "opciones": [
+            "Pasa de pedir protección a reclamar la ejecución de los cautivos",
+            "Confirma que solo los dirigentes que quedan poseen la tierra",
+            "Abandona el anuncio contra la ciudad y pide volver al sacerdocio",
+            "Pasa de denunciar su consejo a suplicar por el resto de Israel"
+        ],
+        "correcta": 3,
+        "referencia": "Ezequiel 11:1-4",
+        "complementarias": [
+            "Ezequiel 11:7-13"
+        ],
+        "justificacion": "La caída de uno de los hombres señalados lleva al profeta a postrarse y preguntar si Dios acabará con todo el remanente.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-076",
+        "tema": 1476,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Ezequiel",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "justicia",
+            "ejemplos"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué límite ilustra Ezequiel al reunir a Noé, Daniel y Job en su argumento sobre una tierra que actúa con infidelidad?",
+        "opciones": [
+            "La presencia de los tres impediría el hambre pero no la guerra",
+            "La justicia de uno de ellos bastaría para preservar la ciudad",
+            "Solo sus hijos podrían beneficiarse de las oraciones de los tres",
+            "Su justicia los libraría a ellos pero no rescataría a sus hijos"
+        ],
+        "correcta": 3,
+        "referencia": "Ezequiel 14:12-20",
+        "complementarias": [],
+        "justificacion": "El profeta aplica el ejemplo a varias calamidades. Ni siquiera estas figuras justas aseguran la liberación de sus descendientes.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-077",
+        "tema": 1477,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Ezequiel",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "generaciones",
+            "justicia"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué demuestra Ezequiel al colocar a un hijo violento entre un padre justo y un nieto que ve el mal y decide no imitarlo?",
+        "opciones": [
+            "El delito del hijo invalida la justicia anterior del padre",
+            "Cada generación responde por sus propias decisiones",
+            "El nieto hereda la condena aunque repare el daño de su padre",
+            "El nieto solo puede vivir gracias al mérito de su abuelo"
+        ],
+        "correcta": 1,
+        "referencia": "Ezequiel 18:5-18",
+        "complementarias": [],
+        "justificacion": "El nieto observa la conducta paterna y toma otro camino. El argumento distingue su destino del que corresponde al violento.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-078",
+        "tema": 1478,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Ezequiel",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "duelo",
+            "santuario"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué relación establece Ezequiel entre la pérdida de su esposa y la respuesta que se anuncia a quienes perderán el santuario?",
+        "opciones": [
+            "La recuperación de su esposa anuncia la reconstrucción inmediata",
+            "Ambas pérdidas alcanzan lo más querido y alteran el duelo habitual",
+            "Su esposa simboliza a la nación que vendrá a destruir el santuario",
+            "Su duelo público enseña los ritos que todos deberán practicar"
+        ],
+        "correcta": 1,
+        "referencia": "Ezequiel 24:15-24",
+        "complementarias": [],
+        "justificacion": "La mirada se deleita en la esposa y en el santuario. La conducta excepcional del profeta sirve de signo para los oyentes.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-079",
+        "tema": 1479,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Ezequiel",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Tiro",
+            "sabiduría"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Cómo desmonta el oráculo la pretensión divina del gobernante de Tiro que ha acumulado riqueza gracias a su inteligencia comercial?",
+        "opciones": [
+            "Lo declara incapaz de aprender el oficio de sus antepasados",
+            "Le niega que haya tenido habilidad alguna para el comercio",
+            "Lo enfrenta a su mortalidad en manos de los invasores",
+            "Le anuncia que otro dios ocupará su asiento en el mar"
+        ],
+        "correcta": 2,
+        "referencia": "Ezequiel 28:1-10",
+        "complementarias": [],
+        "justificacion": "La prosperidad alimenta su orgullo. Ante quien lo mate, la pregunta de si seguirá llamándose dios expone su condición humana.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-080",
+        "tema": 1480,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Ezequiel",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "audiencia",
+            "profeta"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué diferencia entre el entusiasmo de los oyentes y su conducta explica que Ezequiel sea comparado con un cantante de voz agradable?",
+        "opciones": [
+            "Rechazan verlo en público pero cumplen sus consejos en secreto",
+            "Disfrutan al escucharlo pero persiguen su propio provecho",
+            "Piden que interprete cantos para reemplazar las palabras de juicio",
+            "Aceptan sus advertencias pero no soportan su forma de hablar"
+        ],
+        "correcta": 1,
+        "referencia": "Ezequiel 33:30-33",
+        "complementarias": [],
+        "justificacion": "Acuden y se sientan como pueblo de Dios. La distancia entre oír y hacer deja al profeta reducido a entretenimiento.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-081",
+        "tema": 1481,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Ezequiel",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "pastores",
+            "David"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué aspecto del gobierno del pastor llamado David responde al fracaso de los dirigentes y al abuso dentro del propio rebaño?",
+        "opciones": [
+            "Un solo pastor cuidará al rebaño que Dios libra de la opresión",
+            "Las ovejas débiles serán apartadas para que el rebaño pueda crecer",
+            "Los pastores conservarán el alimento a cambio de reunir las ovejas",
+            "Varios pastores repartirán las ovejas fuertes entre los gobernantes"
+        ],
+        "correcta": 0,
+        "referencia": "Ezequiel 34:1-6",
+        "complementarias": [
+            "Ezequiel 34:20-24"
+        ],
+        "justificacion": "Los dirigentes se alimentan a sí mismos y las fuertes empujan a las débiles. Dios juzga entre ellas y designa un pastor.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-082",
+        "tema": 1482,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Daniel",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "negociación",
+            "Daniel"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Cómo toma en cuenta Daniel el riesgo que el jefe de los funcionarios había expresado al proponer una prueba al responsable inmediato?",
+        "opciones": [
+            "Entrega su porción a los guardias como garantía de su salud",
+            "Promete que ocultará al rey los alimentos que han recibido",
+            "Ofrece comparar el aspecto de los jóvenes tras un plazo breve",
+            "Solicita que el rey releve al funcionario durante la prueba"
+        ],
+        "correcta": 2,
+        "referencia": "Daniel 1:8-16",
+        "complementarias": [],
+        "justificacion": "El jefe teme por su vida si los jóvenes lucen peor. Daniel propone al encargado observar y decidir después de diez días.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-083",
+        "tema": 1483,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Daniel",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "compañeros",
+            "lealtad"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué continuidad hay entre la actuación de Daniel al conocer el decreto de muerte y su petición después de recibir honores del rey?",
+        "opciones": [
+            "Consulta a los sabios del rey y luego pide que gobiernen con él",
+            "Oculta la crisis a sus compañeros y luego les delega el gobierno",
+            "Involucra a sus compañeros en la súplica y pide cargos para ellos",
+            "Pide tiempo a Arioc y después lo propone como jefe de los caldeos"
+        ],
+        "correcta": 2,
+        "referencia": "Daniel 2:14-19",
+        "complementarias": [
+            "Daniel 2:46-49",
+            "Daniel 1:6-7"
+        ],
+        "justificacion": "Daniel cuenta el asunto a sus tres compañeros para que pidan misericordia. Tras su ascenso procura que también tengan funciones.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-084",
+        "tema": 1484,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Daniel",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Arioc",
+            "atribución"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué contraste hay entre la presentación de Daniel que hace Arioc y la explicación que el propio Daniel da de su capacidad ante el rey?",
+        "opciones": [
+            "Arioc reconoce el poder divino y Daniel exalta su propia sabiduría",
+            "Arioc presenta un intérprete caldeo y Daniel niega conocer el asunto",
+            "Arioc resalta su hallazgo y Daniel atribuye la revelación a Dios",
+            "Arioc atribuye el mérito al rey y Daniel a los estudios de la corte"
+        ],
+        "correcta": 2,
+        "referencia": "Daniel 2:24-30",
+        "complementarias": [],
+        "justificacion": "Arioc anuncia que encontró a un hombre entre los exiliados. Daniel aclara que el secreto no le fue revelado por ser más sabio.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-085",
+        "tema": 1485,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Daniel",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "fidelidad",
+            "coacción"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué función tiene la posibilidad de no ser librados en la respuesta de los tres jóvenes a la pregunta de quién podrá rescatarlos?",
+        "opciones": [
+            "Expresa que aún dudan entre servir al monarca o servir a la imagen",
+            "Indica que aceptarían la orden si el rey ampliara el plazo",
+            "Reconoce que la autoridad de la imagen depende del resultado",
+            "Separa la fidelidad a Dios de la garantía de sobrevivir al horno"
+        ],
+        "correcta": 3,
+        "referencia": "Daniel 3:13-18",
+        "complementarias": [],
+        "justificacion": "Afirman que Dios puede librarlos y añaden que, incluso en el otro desenlace, no rendirán culto a la imagen.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-086",
+        "tema": 1486,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Daniel",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "consejo",
+            "orgullo"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué oportunidad de actuar deja Daniel al rey entre la interpretación del árbol derribado y la jactancia real un año más tarde?",
+        "opciones": [
+            "Abandonar Babilonia y pedir refugio en otro territorio",
+            "Practicar justicia y mostrar misericordia a los pobres",
+            "Recompensar a los sabios que intentaron explicar el sueño",
+            "Transferir la corona a un hijo y retirarse del gobierno"
+        ],
+        "correcta": 1,
+        "referencia": "Daniel 4:19-27",
+        "complementarias": [
+            "Daniel 4:29-32"
+        ],
+        "justificacion": "Daniel no se limita a interpretar. Recomienda al rey romper con sus pecados mediante justicia y compasión antes de la caída.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-087",
+        "tema": 1487,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Daniel",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "memoria",
+            "corte"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué contraste se observa entre la recomendación de la reina sobre Daniel y la forma en que Belsasar empieza a interrogarlo?",
+        "opciones": [
+            "Ella lo propone por su linaje y él cuestiona si sabe hablar arameo",
+            "Ella lo presenta como prisionero y él recuerda haberlo nombrado juez",
+            "Ella desconoce su nombre y él afirma haber estudiado a su lado",
+            "Ella destaca su cargo anterior y él pregunta por su origen cautivo"
+        ],
+        "correcta": 3,
+        "referencia": "Daniel 5:10-17",
+        "complementarias": [],
+        "justificacion": "La reina recuerda su autoridad entre los sabios bajo Nabucodonosor. Belsasar empieza situándolo entre los deportados de Judá.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-088",
+        "tema": 1488,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Daniel",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Belsasar",
+            "regalos"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Cómo se relaciona la postura de Daniel ante los regalos de Belsasar con los honores que terminan concediéndole aquella noche?",
+        "opciones": [
+            "Interpreta sin exigirlos y el rey ordena entregarlos de todos modos",
+            "Pide que los regalos se entreguen a los sabios que le precedieron",
+            "Rechaza hablar hasta que el rey le coloque el collar de oro",
+            "Acepta el cargo a cambio de suavizar el anuncio sobre el reino"
+        ],
+        "correcta": 0,
+        "referencia": "Daniel 5:17",
+        "complementarias": [
+            "Daniel 5:25-30"
+        ],
+        "justificacion": "Daniel dice al rey que conserve los dones y anuncia la división del reino. El monarca manda honrarlo antes de morir.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-089",
+        "tema": 1489,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Daniel",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Daniel",
+            "ley"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Cómo convierten los rivales de Daniel su probada honradez administrativa en el punto de partida de una acusación religiosa?",
+        "opciones": [
+            "Descartan hallar fraude y hacen del hábito de oración una infracción",
+            "Usan una denuncia del tesoro para prohibirle regresar a Jerusalén",
+            "Demuestran una negligencia y la atribuyen a los horarios de oración",
+            "Inventan una deuda y le ofrecen cancelarla si renuncia a orar"
+        ],
+        "correcta": 0,
+        "referencia": "Daniel 6:3-10",
+        "complementarias": [],
+        "justificacion": "Como no hallan corrupción en su trabajo, buscan un conflicto entre su lealtad a Dios y el edicto que proponen al rey.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-090",
+        "tema": 1490,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Daniel",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Gabriel",
+            "visión"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué continuidad reconoce Daniel cuando Gabriel llega durante la oración en que confiesa su pecado y el de su pueblo?",
+        "opciones": [
+            "El funcionario que lo examinó en la corte viene a anunciar su ascenso",
+            "El compañero de su ayuno vuelve para traerle noticias del templo",
+            "El intérprete de una visión anterior regresa para darle entendimiento",
+            "El guardián de los cautivos llega para medir de nuevo la ciudad"
+        ],
+        "correcta": 2,
+        "referencia": "Daniel 8:15-19",
+        "complementarias": [
+            "Daniel 9:20-23"
+        ],
+        "justificacion": "En la escena junto al Ulai se ordena a Gabriel explicar la visión. Daniel lo identifica al verlo durante la oración.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-091",
+        "tema": 1491,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Daniel",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Miguel",
+            "demora"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Cómo explica el mensajero que Daniel haya sido oído desde el primer día y aun así haya pasado tres semanas de duelo?",
+        "opciones": [
+            "Fue necesario que el rey persa interpretara primero otra visión",
+            "El mensaje debía esperar el regreso de los cautivos a Jerusalén",
+            "Hubo resistencia durante veintiún días hasta la ayuda de Miguel",
+            "Su petición no se examinó hasta que dejó de comer alimentos delicados"
+        ],
+        "correcta": 2,
+        "referencia": "Daniel 10:2-3",
+        "complementarias": [
+            "Daniel 10:12-14"
+        ],
+        "justificacion": "El mensajero distingue la recepción de la oración de la demora que atribuye al príncipe de Persia y menciona el auxilio de Miguel.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-092",
+        "tema": 1492,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Oseas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Oseas",
+            "nombres"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Cómo transforma la promesa de Oseas las negativas asociadas a los nombres de dos de sus hijos?",
+        "opciones": [
+            "Los dos hijos dejan de representar al pueblo y reciben tierras",
+            "La hija recibe compasión y el pueblo vuelve a ser reconocido",
+            "Ambos nombres pasan a designar exclusivamente a los vecinos de Israel",
+            "La hija recibe el nombre del hermano y él pierde su lugar en casa"
+        ],
+        "correcta": 1,
+        "referencia": "Oseas 1:6-9",
+        "complementarias": [
+            "Oseas 2:21-23"
+        ],
+        "justificacion": "A las dos negaciones responden la misericordia y el reconocimiento recíproco entre Dios y su pueblo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-093",
+        "tema": 1493,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Oseas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Oseas",
+            "signo"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué relación establece el pasaje entre el período de espera impuesto a la mujer amada por Oseas y el futuro de los israelitas?",
+        "opciones": [
+            "La espera representa un tiempo sin rey ni sacrificio antes del retorno",
+            "La compra representa el inicio inmediato del gobierno de un nuevo rey",
+            "La convivencia anticipa una alianza entre Israel y sus vecinos",
+            "El pago fija el tributo que permitirá al pueblo conservar su santuario"
+        ],
+        "correcta": 0,
+        "referencia": "Oseas 3:1-5",
+        "complementarias": [],
+        "justificacion": "El texto enlaza los muchos días de la mujer con muchos días de privación nacional, seguidos de la búsqueda de Dios y de David.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-094",
+        "tema": 1494,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Amós",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Amós",
+            "intercesión"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué cambia y qué permanece en los ruegos de Amós al pasar de la visión de las langostas a la del fuego?",
+        "opciones": [
+            "Pide primero por el rey y después solo por los que trabajan la tierra",
+            "Pide dos veces castigo aunque propone que se retrase hasta la cosecha",
+            "Insiste en la inocencia del pueblo pero cambia el nombre de su enemigo",
+            "Pide perdón y luego el fin del juicio porque Jacob es pequeño"
+        ],
+        "correcta": 3,
+        "referencia": "Amós 7:1-6",
+        "complementarias": [],
+        "justificacion": "En ambas escenas pregunta cómo podrá levantarse Jacob por ser pequeño. Cambia el verbo de la súplica y se retira la amenaza.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-095",
+        "tema": 1495,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Amós",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Amasías",
+            "llamamiento"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué presupone Amasías al decir a Amós que vaya a ganarse el pan a Judá y cómo responde el profeta a esa lectura de su actividad?",
+        "opciones": [
+            "Lo trata como sacerdocio y Amós reclama la herencia de sus padres",
+            "Lo trata como oficio y Amós apela a un encargo recibido al pastorear",
+            "Lo trata como exilio y Amós pide permiso para volver a su rebaño",
+            "Lo trata como misión militar y Amós presenta una carta de Jeroboam"
+        ],
+        "correcta": 1,
+        "referencia": "Amós 7:10-15",
+        "complementarias": [],
+        "justificacion": "Amasías vincula la profecía con el sustento en otro lugar. Amós explica quién lo sacó de detrás del rebaño y lo envió a Israel.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-096",
+        "tema": 1496,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Jonás",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Jonás",
+            "ironía"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué tensión entre la identidad confesada por Jonás y su conducta comprenden los marineros cuando él explica su procedencia?",
+        "opciones": [
+            "Dice temer al creador del mar mientras huye de él por mar",
+            "Se declara enviado a los marineros y luego se niega a hablarles",
+            "Invoca al creador de la tierra pero asegura que el mar carece de dueño",
+            "Afirma conocer la ruta pero depende de la suerte para orientarse"
+        ],
+        "correcta": 0,
+        "referencia": "Jonás 1:8-12",
+        "complementarias": [],
+        "justificacion": "El profeta declara a quién teme y qué hizo ese Dios. Los hombres se alarman porque saben que intenta huir de su presencia.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-097",
+        "tema": 1497,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Jonás",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Jonás",
+            "misericordia"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué revela la oración de Jonás después de que Nínive se aparta de su violencia y Dios desiste del mal anunciado?",
+        "opciones": [
+            "La amenaza de los ninivitas le provoca el deseo de abandonar la ciudad",
+            "El cambio de los habitantes le confirma que debía quedarse en Tarsis",
+            "La misericordia que anticipaba explica su resistencia inicial a ir",
+            "La falta de una señal explica que nunca llegara a creer en su misión"
+        ],
+        "correcta": 2,
+        "referencia": "Jonás 3:4-10",
+        "complementarias": [
+            "Jonás 4:1-3"
+        ],
+        "justificacion": "Jonás liga expresamente su huida anterior al conocimiento de que Dios es compasivo y puede desistir de traer el mal.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-098",
+        "tema": 1498,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Miqueas",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "memoria",
+            "liderazgo"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "En el pleito de Dios con su pueblo, ¿qué cometido tiene recordar juntos a Moisés, Aarón y María antes de mencionar a Balac y Balaam?",
+        "opciones": [
+            "Nombrar a tres testigos que denunciaron a Israel ante los montes",
+            "Señalar a quienes aconsejaron a Balac contratar a un adivino",
+            "Recordar a los guías enviados al liberar a Israel de la esclavitud",
+            "Identificar a los culpables del retraso en el cruce del Jordán"
+        ],
+        "correcta": 2,
+        "referencia": "Miqueas 6:1-5",
+        "complementarias": [],
+        "justificacion": "Dios pregunta en qué fatigó al pueblo y recuerda sus actos de rescate. Los tres aparecen como enviados al frente de Israel.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-099",
+        "tema": 1499,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Habacuc",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Habacuc",
+            "justicia"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Por qué la respuesta a la queja de Habacuc por la violencia le plantea otra dificultad acerca de la justicia divina?",
+        "opciones": [
+            "El profeta elige qué nación quedará exenta de rendir cuentas",
+            "Los jueces de Judá son sustituidos por sacerdotes sin formación",
+            "La respuesta declara que nunca ha habido violencia en medio del pueblo",
+            "El invasor levantado para juzgar devora a quien es más justo que él"
+        ],
+        "correcta": 3,
+        "referencia": "Habacuc 1:2-6",
+        "complementarias": [
+            "Habacuc 1:12-17"
+        ],
+        "justificacion": "La primera queja denuncia una justicia torcida. El anuncio de los caldeos lleva a preguntar cómo tolerar la violencia del opresor.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-100",
+        "tema": 1500,
+        "tipo": "personajes",
+        "testamento": "antiguo",
+        "libro": "Zacarías",
+        "dificultad": "dificil",
+        "etiquetas": [
+            "Zorobabel",
+            "templo"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Cómo se relaciona la palabra a Zorobabel sobre el Espíritu con la insistencia del mismo oráculo en las manos del gobernador?",
+        "opciones": [
+            "La obra depende de sustituir al gobernador por el sumo sacerdote",
+            "Las manos del gobernador solo se mencionan para censurar la iniciativa",
+            "La intervención divina releva al gobernador de dirigir la construcción",
+            "El poder divino sostiene al responsable que debe culminar la obra"
+        ],
+        "correcta": 3,
+        "referencia": "Zacarías 4:6-10",
+        "complementarias": [
+            "Esdras 5:1-2"
+        ],
+        "justificacion": "Las manos que pusieron el cimiento también acabarán la casa. Esdras muestra a Zorobabel trabajando junto a Jesúa y los profetas.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-101",
+        "tema": 1501,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Mateo",
+        "dificultad": "facil",
+        "etiquetas": [
+            "genealogía"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "En la genealogía que abre Mateo, ¿qué mujer aparece junto a Booz como madre de Obed?",
+        "opciones": [
+            "María",
+            "Rut",
+            "Rahab",
+            "Tamar"
+        ],
+        "correcta": 1,
+        "referencia": "Mateo 1:3-6",
+        "complementarias": [],
+        "justificacion": "Mateo identifica a Rut como madre de Obed. De esa línea proceden Isaí y el rey David.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-102",
+        "tema": 1502,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Mateo",
+        "dificultad": "facil",
+        "etiquetas": [
+            "familia"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué gobernante de Judea hizo que José temiera instalarse allí al volver de Egipto con el niño Jesús?",
+        "opciones": [
+            "Pilato",
+            "Felipe",
+            "Agripa",
+            "Arquelao"
+        ],
+        "correcta": 3,
+        "referencia": "Mateo 2:19-23",
+        "complementarias": [],
+        "justificacion": "José supo que Arquelao reinaba en lugar de su padre Herodes. La familia se dirigió a Galilea.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-103",
+        "tema": 1503,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Mateo",
+        "dificultad": "facil",
+        "etiquetas": [
+            "discípulos"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Cuando Jesús llamó a Jacobo y Juan, ¿qué familiar se quedó en la barca que ellos dejaron?",
+        "opciones": [
+            "Su hermano Andrés",
+            "Su primo Felipe",
+            "Su tío Simón",
+            "Su padre Zebedeo"
+        ],
+        "correcta": 3,
+        "referencia": "Mateo 4:21-22",
+        "complementarias": [],
+        "justificacion": "Los dos hermanos reparaban redes con Zebedeo. Al responder a Jesús dejaron la barca y a su padre.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-104",
+        "tema": 1504,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Mateo",
+        "dificultad": "facil",
+        "etiquetas": [
+            "mesa"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿A qué grupo respondió Jesús con la imagen del médico cuando cuestionaron que comiera con recaudadores y pecadores?",
+        "opciones": [
+            "A los saduceos",
+            "A los fariseos",
+            "A los publicanos",
+            "A los discípulos de Juan"
+        ],
+        "correcta": 1,
+        "referencia": "Mateo 9:10-13",
+        "complementarias": [],
+        "justificacion": "Los fariseos preguntaron a los discípulos por esa comida. Jesús comparó su misión con atender a los enfermos.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-105",
+        "tema": 1505,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Mateo",
+        "dificultad": "facil",
+        "etiquetas": [
+            "apóstoles"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿A qué discípulo identifica la lista de los doce en Mateo como el publicano, es decir, recaudador de impuestos?",
+        "opciones": [
+            "Felipe",
+            "Mateo",
+            "Andrés",
+            "Tomás"
+        ],
+        "correcta": 1,
+        "referencia": "Mateo 10:2-4",
+        "complementarias": [],
+        "justificacion": "En la lista aparece junto a Tomás y se conserva la referencia al oficio de Mateo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-106",
+        "tema": 1506,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Mateo",
+        "dificultad": "facil",
+        "etiquetas": [
+            "familia"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué oficio atribuyen al padre de Jesús los vecinos que se sorprenden de su sabiduría en Mateo?",
+        "opciones": [
+            "Carpintero",
+            "Alfarero",
+            "Labrador",
+            "Pescador"
+        ],
+        "correcta": 0,
+        "referencia": "Mateo 13:53-56",
+        "complementarias": [],
+        "justificacion": "Los vecinos preguntan si Jesús es el hijo del carpintero y mencionan a su madre y a sus hermanos.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-107",
+        "tema": 1507,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "facil",
+        "etiquetas": [
+            "Corinto"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué jefe de la sinagoga de Corinto creyó en el Señor junto con toda su familia al escuchar el mensaje de Pablo?",
+        "opciones": [
+            "Apolos",
+            "Aquila",
+            "Crispo",
+            "Justo"
+        ],
+        "correcta": 2,
+        "referencia": "Hechos 18:7-8",
+        "complementarias": [],
+        "justificacion": "Lucas distingue a Justo, el vecino que ofreció su casa, de Crispo, jefe de la sinagoga que creyó con los suyos.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-108",
+        "tema": 1508,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Mateo",
+        "dificultad": "facil",
+        "etiquetas": [
+            "parábola"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "En la historia de los dos hijos contada por Jesús, ¿cuál de ellos cumplió lo que quería su padre en la viña?",
+        "opciones": [
+            "El que contrató a un jornalero",
+            "El que se negó y después fue",
+            "El que envió a su hermano",
+            "El que aceptó pero no fue"
+        ],
+        "correcta": 1,
+        "referencia": "Mateo 21:28-31",
+        "complementarias": [],
+        "justificacion": "Jesús contrasta lo dicho con lo hecho. El hijo que cambió de actitud terminó trabajando.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-109",
+        "tema": 1509,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Mateo",
+        "dificultad": "facil",
+        "etiquetas": [
+            "Betania"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Según Mateo, ¿quién relacionó el perfume derramado sobre su cabeza en Betania con la preparación de su sepultura?",
+        "opciones": [
+            "Simón",
+            "Pedro",
+            "Judas",
+            "Jesús"
+        ],
+        "correcta": 3,
+        "referencia": "Mateo 26:6-13",
+        "complementarias": [],
+        "justificacion": "Jesús defendió a la mujer ante la indignación de los discípulos y explicó el gesto en relación con su muerte.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-110",
+        "tema": 1510,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Mateo",
+        "dificultad": "facil",
+        "etiquetas": [
+            "juicio"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Quién envió un mensaje a Pilato porque había sufrido en sueños por causa de Jesús?",
+        "opciones": [
+            "La esposa de Herodes",
+            "La madre de Jesús",
+            "Su hermana",
+            "Su esposa"
+        ],
+        "correcta": 3,
+        "referencia": "Mateo 27:15-19",
+        "complementarias": [],
+        "justificacion": "Mientras Pilato estaba en el tribunal, su esposa le aconsejó no involucrarse en el caso de aquel justo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-111",
+        "tema": 1511,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "facil",
+        "etiquetas": [
+            "protección"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué familiar le avisó a Pablo en la fortaleza de que había una conspiración para matarlo?",
+        "opciones": [
+            "Un sobrino",
+            "Un tío",
+            "Un primo",
+            "Un hermano"
+        ],
+        "correcta": 0,
+        "referencia": "Hechos 23:12-18",
+        "complementarias": [],
+        "justificacion": "El joven era hijo de la hermana de Pablo. Tras oírlo, Pablo pidió que lo llevaran ante el jefe militar.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-112",
+        "tema": 1512,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Marcos",
+        "dificultad": "facil",
+        "etiquetas": [
+            "llamamiento"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué hijo de Alfeo estaba sentado donde se cobraban impuestos cuando Jesús lo llamó a seguirlo, según Marcos?",
+        "opciones": [
+            "Zaqueo",
+            "Leví",
+            "Bartimeo",
+            "Jairo"
+        ],
+        "correcta": 1,
+        "referencia": "Marcos 2:13-15",
+        "complementarias": [],
+        "justificacion": "Marcos llama Leví al hombre que se levanta del puesto de impuestos para seguir a Jesús.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-113",
+        "tema": 1513,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Marcos",
+        "dificultad": "facil",
+        "etiquetas": [
+            "sobrenombres"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué pareja de hermanos recibió de Jesús el sobrenombre que Marcos explica como hijos del trueno?",
+        "opciones": [
+            "Felipe y Tomás",
+            "Judas y Jacobo",
+            "Simón y Andrés",
+            "Jacobo y Juan"
+        ],
+        "correcta": 3,
+        "referencia": "Marcos 3:16-17",
+        "complementarias": [],
+        "justificacion": "Marcos aplica el nombre Boanerges a los dos hijos de Zebedeo al enumerar a los doce.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-114",
+        "tema": 1514,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Marcos",
+        "dificultad": "facil",
+        "etiquetas": [
+            "testigos"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Además de Pedro y Jacobo, ¿a qué hermano de Jacobo permitió Jesús acompañarlo al ir a casa de Jairo?",
+        "opciones": [
+            "Juan",
+            "Felipe",
+            "Andrés",
+            "Tomás"
+        ],
+        "correcta": 0,
+        "referencia": "Marcos 5:35-40",
+        "complementarias": [],
+        "justificacion": "Jesús limitó el grupo de discípulos a Pedro y los dos hermanos, Jacobo y Juan.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-115",
+        "tema": 1515,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Marcos",
+        "dificultad": "facil",
+        "etiquetas": [
+            "familia"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Por qué persona de su familia pidió ayuda la mujer sirofenicia que encontró a Jesús en una casa cerca de Tiro?",
+        "opciones": [
+            "Por su madre",
+            "Por su hija",
+            "Por su hermano",
+            "Por su esposo"
+        ],
+        "correcta": 1,
+        "referencia": "Marcos 7:24-30",
+        "complementarias": [],
+        "justificacion": "La madre pidió que saliera de su pequeña el espíritu que la atormentaba. Al volver encontró a la niña en cama, ya libre.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-116",
+        "tema": 1516,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Marcos",
+        "dificultad": "facil",
+        "etiquetas": [
+            "discípulos"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué discípulo contó a Jesús que habían intentado detener a un hombre que expulsaba demonios en su nombre porque no los seguía?",
+        "opciones": [
+            "Pedro",
+            "Juan",
+            "Felipe",
+            "Tomás"
+        ],
+        "correcta": 1,
+        "referencia": "Marcos 9:38-40",
+        "complementarias": [],
+        "justificacion": "Juan cuenta la intervención del grupo. Jesús les indica que no impidan a ese hombre continuar.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-117",
+        "tema": 1517,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "facil",
+        "etiquetas": [
+            "audiencia"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué esposa de Félix estuvo con él cuando mandó llamar a Pablo para escucharlo hablar de la fe en Jesús?",
+        "opciones": [
+            "Berenice",
+            "Lidia",
+            "Priscila",
+            "Drusila"
+        ],
+        "correcta": 3,
+        "referencia": "Hechos 24:24-26",
+        "complementarias": [],
+        "justificacion": "Lucas identifica a Drusila como judía y esposa del gobernador que escuchó a Pablo hablar también del juicio venidero.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-118",
+        "tema": 1518,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Marcos",
+        "dificultad": "facil",
+        "etiquetas": [
+            "higuera"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué discípulo recordó las palabras de Jesús y le señaló que la higuera se había secado desde las raíces?",
+        "opciones": [
+            "Mateo",
+            "Andrés",
+            "Juan",
+            "Pedro"
+        ],
+        "correcta": 3,
+        "referencia": "Marcos 11:20-22",
+        "complementarias": [],
+        "justificacion": "Al pasar por la mañana junto al árbol, Pedro llamó la atención de Jesús sobre lo sucedido.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-119",
+        "tema": 1519,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Marcos",
+        "dificultad": "facil",
+        "etiquetas": [
+            "familia"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Marcos identifica al hombre obligado a llevar la cruz de Jesús como padre de dos personas. ¿De quiénes?",
+        "opciones": [
+            "Alejandro y Rufo",
+            "José y Justo",
+            "Simón y Andrés",
+            "Jacobo y Juan"
+        ],
+        "correcta": 0,
+        "referencia": "Marcos 15:20-21",
+        "complementarias": [],
+        "justificacion": "Al presentar a Simón de Cirene, Marcos añade los nombres de sus hijos Alejandro y Rufo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-120",
+        "tema": 1520,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "facil",
+        "etiquetas": [
+            "familia"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿De qué familia sacerdotal descendía Elisabet, la esposa de Zacarías, según Lucas?",
+        "opciones": [
+            "De Benjamín",
+            "De Aarón",
+            "De David",
+            "De Judá"
+        ],
+        "correcta": 1,
+        "referencia": "Lucas 1:5-7",
+        "complementarias": [],
+        "justificacion": "Lucas distingue el turno sacerdotal de Zacarías de la ascendencia de Elisabet, a quien vincula con Aarón.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-121",
+        "tema": 1521,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "facil",
+        "etiquetas": [
+            "nombre"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Cuando los vecinos dudaron del nombre elegido para el hijo de Elisabet, ¿quién confirmó por escrito que se llamaba Juan?",
+        "opciones": [
+            "Zacarías",
+            "José",
+            "Gabriel",
+            "Simeón"
+        ],
+        "correcta": 0,
+        "referencia": "Lucas 1:57-64",
+        "complementarias": [],
+        "justificacion": "El padre pidió una tablilla y confirmó el nombre que ya había indicado Elisabet.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-122",
+        "tema": 1522,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "facil",
+        "etiquetas": [
+            "censo"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué emperador menciona Lucas al explicar el decreto que puso en camino a José desde Nazaret hasta Belén?",
+        "opciones": [
+            "Augusto",
+            "Claudio",
+            "Nerón",
+            "Tiberio"
+        ],
+        "correcta": 0,
+        "referencia": "Lucas 2:1-5",
+        "complementarias": [],
+        "justificacion": "Lucas atribuye el decreto a César Augusto. José viajó a Belén por pertenecer a la familia de David.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-123",
+        "tema": 1523,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "facil",
+        "etiquetas": [
+            "profetisa"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué actividad de Ana en el templo muestra su dedicación a Dios aun siendo ya de edad avanzada?",
+        "opciones": [
+            "Vigilar las puertas",
+            "Ayunar y orar",
+            "Dirigir el coro",
+            "Copiar la Ley"
+        ],
+        "correcta": 1,
+        "referencia": "Lucas 2:36-38",
+        "complementarias": [],
+        "justificacion": "Lucas presenta a Ana como profetisa que servía noche y día con ayunos y oraciones.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-124",
+        "tema": 1524,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "facil",
+        "etiquetas": [
+            "profetas"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Al hablar en Nazaret de una viuda extranjera de Sarepta, ¿qué profeta dijo Jesús que había sido enviado a ella?",
+        "opciones": [
+            "Isaías",
+            "Eliseo",
+            "Elías",
+            "Jonás"
+        ],
+        "correcta": 2,
+        "referencia": "Lucas 4:24-26",
+        "complementarias": [],
+        "justificacion": "Jesús recuerda el hambre en tiempos de Elías y que el profeta fue enviado a una viuda en territorio de Sidón.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-125",
+        "tema": 1525,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "facil",
+        "etiquetas": [
+            "viaje"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Cómo se llamaba el centurión que permitió a Pablo visitar a sus amigos en Sidón durante el viaje a Italia?",
+        "opciones": [
+            "Cornelio",
+            "Julio",
+            "Festo",
+            "Félix"
+        ],
+        "correcta": 1,
+        "referencia": "Hechos 27:1-3",
+        "complementarias": [],
+        "justificacion": "Julio recibió bajo su custodia a Pablo y a otros presos. En Sidón permitió que sus amigos lo atendieran.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-126",
+        "tema": 1526,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "facil",
+        "etiquetas": [
+            "Capernaúm"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿A quiénes envió primero el centurión para pedir a Jesús que salvara a su siervo enfermo, según Lucas?",
+        "opciones": [
+            "A unos ancianos judíos",
+            "A dos de sus familiares",
+            "A los amigos del siervo",
+            "A sus propios soldados"
+        ],
+        "correcta": 0,
+        "referencia": "Lucas 7:2-6",
+        "complementarias": [],
+        "justificacion": "Los ancianos hablaron del amor del centurión por el pueblo. Más tarde él envió a unos amigos.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-127",
+        "tema": 1527,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "facil",
+        "etiquetas": [
+            "seguidoras"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿A cuál de las mujeres que acompañaban a Jesús identifica Lucas como aquella de quien habían salido siete demonios?",
+        "opciones": [
+            "María Magdalena",
+            "Elisabet",
+            "Juana",
+            "Susana"
+        ],
+        "correcta": 0,
+        "referencia": "Lucas 8:1-3",
+        "complementarias": [],
+        "justificacion": "Lucas distingue a María, llamada Magdalena, antes de mencionar a Juana, Susana y otras colaboradoras.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-128",
+        "tema": 1528,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Romanos",
+        "dificultad": "facil",
+        "etiquetas": [
+            "cartas"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Al final de Romanos, ¿quién introduce su propio saludo y dice que fue él quien escribió la carta de Pablo?",
+        "opciones": [
+            "Erasto",
+            "Gayo",
+            "Timoteo",
+            "Tercio"
+        ],
+        "correcta": 3,
+        "referencia": "Romanos 16:21-23",
+        "complementarias": [],
+        "justificacion": "Tercio se identifica personalmente como quien puso por escrito la carta y envía un saludo en el Señor.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-129",
+        "tema": 1529,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "facil",
+        "etiquetas": [
+            "parábola"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "En la historia del hijo que volvió a casa, ¿quién se enojó al oír que se celebraba una fiesta y no quiso entrar?",
+        "opciones": [
+            "El padre de ambos",
+            "El hijo menor",
+            "El hijo mayor",
+            "El criado que informó"
+        ],
+        "correcta": 2,
+        "referencia": "Lucas 15:25-32",
+        "complementarias": [],
+        "justificacion": "El hermano que volvía del campo se sintió tratado injustamente. El padre salió para hablar con él.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-130",
+        "tema": 1530,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "facil",
+        "etiquetas": [
+            "parábola"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "En la historia que cuenta Jesús sobre un rico y un mendigo, ¿cómo se llama el hombre que esperaba comida junto a la puerta?",
+        "opciones": [
+            "Lázaro",
+            "Jairo",
+            "Bartimeo",
+            "Zaqueo"
+        ],
+        "correcta": 0,
+        "referencia": "Lucas 16:19-23",
+        "complementarias": [],
+        "justificacion": "El relato da nombre al pobre cubierto de llagas que esperaba alimentarse con lo que caía de la mesa.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-131",
+        "tema": 1531,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "1 Corintios",
+        "dificultad": "facil",
+        "etiquetas": [
+            "Corinto"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿De parte de quién llegaron a Pablo las noticias de que había divisiones entre los creyentes de Corinto?",
+        "opciones": [
+            "De la familia de Lidia",
+            "De los hijos de Esceva",
+            "De la gente de Cloé",
+            "De los amigos de Tito"
+        ],
+        "correcta": 2,
+        "referencia": "1 Corintios 1:10-13",
+        "complementarias": [],
+        "justificacion": "Pablo identifica a los de Cloé como su fuente al explicar por qué pide unidad a los corintios.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-132",
+        "tema": 1532,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "facil",
+        "etiquetas": [
+            "Pascua"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué dos discípulos envió Jesús a preparar la cena de Pascua según el relato de Lucas?",
+        "opciones": [
+            "Felipe y Andrés",
+            "Tomás y Simón",
+            "Pedro y Juan",
+            "Jacobo y Mateo"
+        ],
+        "correcta": 2,
+        "referencia": "Lucas 22:7-13",
+        "complementarias": [],
+        "justificacion": "Lucas nombra a Pedro y Juan como enviados y cuenta cómo encontraron el lugar siguiendo las indicaciones de Jesús.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-133",
+        "tema": 1533,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "facil",
+        "etiquetas": [
+            "juicio"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Cuando Pilato supo que Jesús era galileo, ¿a qué gobernante lo envió porque estaba en Jerusalén aquellos días?",
+        "opciones": [
+            "A Herodes",
+            "A Félix",
+            "A César Augusto",
+            "A Agripa"
+        ],
+        "correcta": 0,
+        "referencia": "Lucas 23:6-12",
+        "complementarias": [],
+        "justificacion": "Pilato reconoció que Jesús pertenecía a la jurisdicción de Herodes. Este lo interrogó y lo devolvió a Pilato.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-134",
+        "tema": 1534,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Filipenses",
+        "dificultad": "facil",
+        "etiquetas": [
+            "colaboradoras"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿A qué dos mujeres que habían trabajado con él en el evangelio pide Pablo que se pongan de acuerdo en el Señor?",
+        "opciones": [
+            "Loida y Eunice",
+            "Priscila y Febe",
+            "Evodia y Síntique",
+            "Trifena y Trifosa"
+        ],
+        "correcta": 2,
+        "referencia": "Filipenses 4:2-3",
+        "complementarias": [],
+        "justificacion": "Pablo dirige el ruego a las dos colaboradoras y pide a un compañero que las ayude.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-135",
+        "tema": 1535,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Juan",
+        "dificultad": "facil",
+        "etiquetas": [
+            "primeros discípulos"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Quién buscó a su hermano Simón para contarle que habían encontrado al Mesías y lo llevó a Jesús?",
+        "opciones": [
+            "Jacobo",
+            "Felipe",
+            "Juan",
+            "Andrés"
+        ],
+        "correcta": 3,
+        "referencia": "Juan 1:35-42",
+        "complementarias": [],
+        "justificacion": "Andrés había pasado tiempo con Jesús. Después compartió el hallazgo con Simón, a quien Jesús llamó Cefas.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-136",
+        "tema": 1536,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Juan",
+        "dificultad": "facil",
+        "etiquetas": [
+            "encuentro"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Quién preguntó si podía salir algo bueno de Nazaret antes de aceptar la invitación de Felipe a conocer a Jesús?",
+        "opciones": [
+            "Tomás",
+            "Andrés",
+            "Simón",
+            "Natanael"
+        ],
+        "correcta": 3,
+        "referencia": "Juan 1:45-49",
+        "complementarias": [],
+        "justificacion": "Natanael expresó su duda sobre Nazaret y después reconoció a Jesús como Hijo de Dios y Rey de Israel.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-137",
+        "tema": 1537,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "2 Timoteo",
+        "dificultad": "facil",
+        "etiquetas": [
+            "compañeros"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "En la parte final de la segunda carta a Timoteo, ¿quién es el único compañero que Pablo dice tener a su lado en ese momento?",
+        "opciones": [
+            "Demas",
+            "Lucas",
+            "Marcos",
+            "Tito"
+        ],
+        "correcta": 1,
+        "referencia": "2 Timoteo 4:9-12",
+        "complementarias": [],
+        "justificacion": "Pablo menciona los distintos destinos de sus compañeros y pide que le traigan a Marcos. Lucas permanece con él.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-138",
+        "tema": 1538,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "2 Timoteo",
+        "dificultad": "facil",
+        "etiquetas": [
+            "encargo"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿A quién debía recoger Timoteo y llevar consigo porque Pablo lo consideraba útil para el servicio?",
+        "opciones": [
+            "A Demas",
+            "A Crescente",
+            "A Marcos",
+            "A Tito"
+        ],
+        "correcta": 2,
+        "referencia": "2 Timoteo 4:11-13",
+        "complementarias": [],
+        "justificacion": "En la lista de encargos, Pablo pide la compañía de Marcos y destaca lo útil que le resulta para el ministerio.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-139",
+        "tema": 1539,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Juan",
+        "dificultad": "facil",
+        "etiquetas": [
+            "confesión"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "Cuando Jesús preguntó a los doce si también querían marcharse, ¿quién respondió que él tenía palabras de vida eterna?",
+        "opciones": [
+            "Simón Pedro",
+            "Felipe",
+            "Tomás",
+            "Juan"
+        ],
+        "correcta": 0,
+        "referencia": "Juan 6:66-69",
+        "complementarias": [],
+        "justificacion": "Pedro contestó después de que muchos discípulos dejaran de seguir a Jesús y expresó la confianza del grupo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-140",
+        "tema": 1540,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Juan",
+        "dificultad": "facil",
+        "etiquetas": [
+            "discípulos"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué discípulo, apodado Dídimo, animó a los demás a ir con Jesús aunque tuvieran que morir con él?",
+        "opciones": [
+            "Pedro",
+            "Andrés",
+            "Felipe",
+            "Tomás"
+        ],
+        "correcta": 3,
+        "referencia": "Juan 11:14-16",
+        "complementarias": [],
+        "justificacion": "Al anunciar Jesús que iría adonde estaba Lázaro, Tomás exhortó a los otros discípulos a acompañarlo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-141",
+        "tema": 1541,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Juan",
+        "dificultad": "facil",
+        "etiquetas": [
+            "Betania"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué hermana de Lázaro salió primero al encuentro de Jesús y confesó que él era el Cristo, el Hijo de Dios?",
+        "opciones": [
+            "Marta",
+            "Juana",
+            "María",
+            "Salomé"
+        ],
+        "correcta": 0,
+        "referencia": "Juan 11:17-27",
+        "complementarias": [],
+        "justificacion": "Marta salió mientras María permanecía en casa. La confesión sigue a las palabras de Jesús sobre la resurrección y la vida.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-142",
+        "tema": 1542,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Filemón",
+        "dificultad": "facil",
+        "etiquetas": [
+            "prisión"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿A quién llama Pablo su hijo engendrado durante el encarcelamiento cuando ruega a Filemón que lo reciba?",
+        "opciones": [
+            "Onésimo",
+            "Marcos",
+            "Epafras",
+            "Arquipo"
+        ],
+        "correcta": 0,
+        "referencia": "Filemón 1:9-13",
+        "complementarias": [],
+        "justificacion": "Pablo expresa su afecto por Onésimo con lenguaje familiar y explica que vuelve a enviarlo a Filemón.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-143",
+        "tema": 1543,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Juan",
+        "dificultad": "facil",
+        "etiquetas": [
+            "cena"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Quién hizo una señal al discípulo amado para que preguntara a Jesús de quién hablaba al anunciar la traición?",
+        "opciones": [
+            "Tomás",
+            "Felipe",
+            "Andrés",
+            "Simón Pedro"
+        ],
+        "correcta": 3,
+        "referencia": "Juan 13:23-26",
+        "complementarias": [],
+        "justificacion": "Pedro hizo la señal y el discípulo cercano a Jesús formuló la pregunta durante la cena.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-144",
+        "tema": 1544,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Juan",
+        "dificultad": "facil",
+        "etiquetas": [
+            "diálogo"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Qué discípulo dijo que no sabían adónde iba Jesús y preguntó cómo podían conocer el camino?",
+        "opciones": [
+            "Andrés",
+            "Felipe",
+            "Pedro",
+            "Tomás"
+        ],
+        "correcta": 3,
+        "referencia": "Juan 14:5-6",
+        "complementarias": [],
+        "justificacion": "La pregunta de Tomás da pie a la respuesta en la que Jesús se presenta como el camino, la verdad y la vida.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-145",
+        "tema": 1545,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Juan",
+        "dificultad": "facil",
+        "etiquetas": [
+            "diálogo"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "En la conversación de despedida, ¿qué discípulo pidió a Jesús que les mostrara al Padre?",
+        "opciones": [
+            "Pedro",
+            "Judas",
+            "Tomás",
+            "Felipe"
+        ],
+        "correcta": 3,
+        "referencia": "Juan 14:8-10",
+        "complementarias": [],
+        "justificacion": "Jesús respondió a Felipe preguntándole cómo, después de tanto tiempo juntos, aún no lo conocía.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-146",
+        "tema": 1546,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "3 Juan",
+        "dificultad": "facil",
+        "etiquetas": [
+            "hospitalidad"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿A quién dirige el anciano la tercera carta de Juan al celebrar que sigue andando en la verdad?",
+        "opciones": [
+            "A Gayo",
+            "A Tito",
+            "A Demetrio",
+            "A Diótrefes"
+        ],
+        "correcta": 0,
+        "referencia": "3 Juan 1:1-5",
+        "complementarias": [],
+        "justificacion": "El saludo nombra a Gayo. El anciano se alegra por los informes que ha recibido acerca de su conducta.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-147",
+        "tema": 1547,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "3 Juan",
+        "dificultad": "facil",
+        "etiquetas": [
+            "liderazgo"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿De quién se dice en la tercera carta de Juan que quería ocupar el primer lugar y se negaba a recibir a los hermanos?",
+        "opciones": [
+            "Diótrefes",
+            "Apolo",
+            "Demetrio",
+            "Gayo"
+        ],
+        "correcta": 0,
+        "referencia": "3 Juan 1:9-10",
+        "complementarias": [],
+        "justificacion": "El anciano denuncia que Diótrefes también impedía la hospitalidad de otros y los expulsaba de la comunidad.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-148",
+        "tema": 1548,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Juan",
+        "dificultad": "facil",
+        "etiquetas": [
+            "tumba"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿Cuál de los dos discípulos que corrieron al sepulcro entró primero aunque había llegado después?",
+        "opciones": [
+            "Andrés",
+            "Pedro",
+            "Tomás",
+            "El discípulo amado"
+        ],
+        "correcta": 1,
+        "referencia": "Juan 20:2-8",
+        "complementarias": [],
+        "justificacion": "El otro discípulo llegó antes y miró desde fuera. Pedro entró al llegar y observó los lienzos.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-149",
+        "tema": 1549,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Santiago",
+        "dificultad": "facil",
+        "etiquetas": [
+            "oración"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿A qué profeta recuerda Santiago para ilustrar el poder de la oración al contar que dejó de llover y luego volvió la lluvia?",
+        "opciones": [
+            "Elías",
+            "Isaías",
+            "Jeremías",
+            "Eliseo"
+        ],
+        "correcta": 0,
+        "referencia": "Santiago 5:16-18",
+        "complementarias": [],
+        "justificacion": "Santiago presenta a Elías como un hombre semejante a sus lectores que oró en dos ocasiones con resultados distintos.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-020-150",
+        "tema": 1550,
+        "tipo": "personajes",
+        "testamento": "nuevo",
+        "libro": "Juan",
+        "dificultad": "facil",
+        "etiquetas": [
+            "servicio"
+        ],
+        "disciplina": "Biografía bíblica",
+        "pregunta": "¿A qué discípulo encargó Jesús cuidar de sus ovejas después de preguntarle tres veces si lo amaba?",
+        "opciones": [
+            "A Felipe",
+            "A Juan",
+            "A Pedro",
+            "A Tomás"
+        ],
+        "correcta": 2,
+        "referencia": "Juan 21:15-17",
+        "complementarias": [],
+        "justificacion": "Jesús se dirige a Simón Pedro junto al lago y une cada respuesta de amor con una responsabilidad de cuidado.",
+        "revision": "pendiente",
+        "active": false
+    }
+]

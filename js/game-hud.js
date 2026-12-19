@@ -13,7 +13,33 @@
     status.textContent = kind === 'music' ? (enabled ? 'Activada' : 'Desactivada') : (enabled ? 'Activados' : 'Desactivados');
   }
 
+  function renderMixer() {
+    if (!window.audio?.getVolume) return;
+    for (const slider of document.querySelectorAll('[data-mix]')) {
+      const key = slider.dataset.mix;
+      slider.value = Math.round(audio.getVolume(key)*100);
+      slider.setAttribute('aria-valuetext', slider.value+' %');
+      slider.closest('.realm-mix-row').querySelector('output').textContent = slider.value+'%';
+    }
+    for (const mute of document.querySelectorAll('[data-mix-toggle]'))
+      mute.setAttribute('aria-pressed', String(audio.isEnabled(mute.dataset.mixToggle)));
+  }
+  document.addEventListener('input', event => {
+    const slider = event.target.closest('[data-mix]');
+    if (!slider || !window.audio) return;
+    audio.setVolume(slider.dataset.mix, slider.valueAsNumber/100);
+    renderMixer();
+  });
+  document.addEventListener('click', event => {
+    const button = event.target.closest('[data-mix-toggle]');
+    if (!button || !window.audio) return;
+    const key = button.dataset.mixToggle;
+    audio.setEnabled(key, !audio.isEnabled(key));
+    renderMixer();
+  });
+  renderMixer();
   window.openGameSettings = function () {
+    renderMixer();
     updateToggle('music', localStorage.getItem('musicEnabled') !== 'false');
     updateToggle('sound', localStorage.getItem('soundEnabled') !== 'false');
     openPanel('gameHudSettings');
@@ -201,6 +227,7 @@
       const response = await fetch(basePath + 'php/api/get_notifications.php', { cache: 'no-store' });
       const result = await response.json();
       if (!result.success) return;
+      window.audio?.observeNotifications(result.data);
       const ds=result.data?.find?.(n=>n.is_read==0&&n.type?.startsWith('discipline_'));
       if(ds&&window.GameDialog&&!document.hidden&&!document.querySelector('dialog[open]')){
         const key='car:discipline:notice';

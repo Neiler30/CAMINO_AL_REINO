@@ -63,7 +63,7 @@ $displayUserName = user_badge_render_name($userName, $isAdminUser, ['glow' => tr
     <link rel="stylesheet" href="css/social.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
-    <script src="js/audio.js?v=11"></script>
+    <script src="js/audio.js?v=16"></script>
     <style>
         /* Notificaciones Toast */
         .notification-toast {
@@ -643,6 +643,7 @@ $displayUserName = user_badge_render_name($userName, $isAdminUser, ['glow' => tr
                 if (result.success) {
                     // result.data es el array de notificaciones
                     const notifications = Array.isArray(result.data) ? result.data : [];
+                    window.audio?.observeNotifications(notifications);
                     // El contador del badge ignora los avisos de administrador (modales)
                     const unread = notifications.filter(n => n.is_read == 0 && n.type !== 'admin_alert').length;
                     const badge = document.getElementById('notifBadge');

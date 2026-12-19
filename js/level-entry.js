@@ -1,4 +1,4 @@
-// Share only a short-lived visual cue across the two adventure documents.
+// The book is mounted twice, but only its first appearance triggers the entry cue.
 (() => {
   'use strict';
   const key = 'camino:level-entry';
@@ -8,6 +8,7 @@
   let art;
   function prepare() {
     if (art || reduced.matches) return;
+    window.audio?.prepareSound('enter');
     art = document.createElement('div');
     art.className = 'lp-land';
     art.innerHTML = `
@@ -70,14 +71,19 @@
   document.addEventListener('pointerdown', warm);
   document.addEventListener('focusin', warm);
 
-  document.addEventListener('click', event => {
+  document.addEventListener('click', async event => {
     if (event.defaultPrevented || event.button !== 0 || event.metaKey ||
-        event.ctrlKey || event.shiftKey || event.altKey || reduced.matches) return;
+        event.ctrlKey || event.shiftKey || event.altKey) return;
     const link = target(event);
     if (!link || !window.HTMLDialogElement) return;
     event.preventDefault();
     if (portal) return;
+    if(window.CampaignHearts && !await CampaignHearts.canEnter())return;
+    if(portal)return;
+    if(reduced.matches){location.assign(link.href);return;}
     mount(link.level, 'lp-enter');
+    window.audio?.stopSound('victory', .1);
+    window.audio?.playSound('enter');
     timer = setTimeout(() => {
       try {
         sessionStorage.setItem(key, JSON.stringify({level:link.level, at:Date.now()}));

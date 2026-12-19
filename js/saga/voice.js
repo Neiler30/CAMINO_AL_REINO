@@ -64,10 +64,10 @@ window.CharacterVoice=(()=>{
     const mute=controls.querySelector('.voice-mute'),repeat=controls.querySelector('.voice-repeat');
     const events=new AbortController(),cache=new Map(),signal=events.signal;
     const Ctx=window.AudioContext||window.webkitAudioContext;
-    const sound=audio.isSoundEnabled;
+    const sound=audio.gainFor('voice')>0;
     const enabled=Boolean(Ctx&&settings.flags.voice&&sound&&settings.mix.voice);
     let muted=localStorage.getItem('camino.voiceMuted')==='true';
-    let ctx,music,bed,voice,source,track,item,offset=0,began=0,level=0,clock,stamp=0,timer;
+    let ctx,music,voice,source,track,item,offset=0,began=0,level=0,clock,stamp=0,timer;
     let state='',nextEvent=0,read,manual=false,background=false,disposed=false,face;
     const playing=()=>state==='playing'&&ctx?.state==='running';
     const position=()=>playing()?Math.max(0,ctx.currentTime-began):offset;
@@ -86,31 +86,30 @@ window.CharacterVoice=(()=>{
       duck(live);
     }
     function duck(talking){
-      if(!bed||!ctx)return;
-      const volume=settings.mix.music/100*(item.musicScale||1)*(talking ? .2 : 1);
-      bed.gain.setTargetAtTime(Math.min(volume,1),ctx.currentTime,talking ? .055 : .38);
+      if(!music)return;
+      const scale=settings.mix.music/100*(item?.musicScale||1);
+      audio.duck('story',Math.min(1,scale*(talking ? .2 : 1)));
     }
     function init(){
       if(!Ctx||ctx||disposed)return;
-      ctx=new Ctx();
-      voice=ctx.createGain();voice.gain.value=settings.mix.voice/100;voice.connect(ctx.destination);
-      if(audio.isMusicEnabled&&settings.mix.music&&scene.music){
-        music=audio.music.nivel_genesis.cloneNode();
-        music.src=scene.music;music.loop=true;
-        bed=ctx.createGain();bed.gain.value=0;bed.connect(ctx.destination);
-        ctx.createMediaElementSource(music).connect(bed);
+      ctx=audio.context();
+      if(!ctx)return;
+      voice=ctx.createGain();voice.gain.value=settings.mix.voice/100;voice.connect(audio.output('voice'));
+      if(scene.music){
+        const src=new URL(scene.music,document.baseURI).href;
+        music=audio.registerMusic(src,src,.35);
+        audio.playMusic(music);
       }
-      ctx.onstatechange=()=>{
+      ctx.addEventListener('statechange',()=>{
         if(disposed)return;
         if(ctx.state!=='running'&&state==='playing'){
           offset=Math.max(0,ctx.currentTime-began);stop();status('paused');
         }
-      };
+      },{signal});
     }
     function unlock(){
       if(!ctx||disposed||document.hidden)return;
       if(ctx.state!=='running')ctx.resume().catch(()=>{});
-      if(music?.paused)music.play().catch(()=>{});
     }
     function decode(clip){
       if(!cache.has(clip.src)){
@@ -210,7 +209,6 @@ window.CharacterVoice=(()=>{
       if(document.hidden){
         background=state==='playing'||state==='loading';
         if(background)pause();
-        music?.pause();
       }else{
         if(ctx?.state==='running')unlock();
         if(background){background=false;start();}
@@ -219,8 +217,9 @@ window.CharacterVoice=(()=>{
     function destroy(){
       if(disposed)return;
       disposed=true;events.abort();stop();cache.clear();
-      music?.pause();
-      if(ctx){ctx.onstatechange=null;ctx.close().catch(()=>{});}
+      audio.duck('story');
+      if(music && music!=='fondo' && audio.currentTrack===music)audio.playMusic('fondo');
+      voice?.disconnect();
       mute.onclick=play.onclick=repeat.onclick=null;
     }
     window.addEventListener('pagehide',destroy,{signal});

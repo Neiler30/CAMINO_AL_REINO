@@ -4,6 +4,20 @@
 
 [Centro de Sala](../admin/sala.php) comparte [la espera](../includes/room-lobby.php) y [el combate](../includes/room-arena.php) con el juego. El simulador usa la portada de Sala, el escudo VS y los retratos de `data/characters.json`. En grupos, las tarjetas se distribuyen en filas y el marcador destaca la posición propia o la meta de clan. Comprueba el caso de dos y el de diez participantes en el selector de 320, 390 y 430 px. [Reglas y controles](SALA.md#centro-de-sala).
 
+**Producción de Sala** usa las tarjetas de categoría, los iconos y los estilos de Centro de Sala. El medidor distingue avance técnico de publicación. Las celdas muestran cantidades, porcentajes y faltantes, con acceso directo a los filtros. Los 66 libros están en un desplegable de cobertura. Los borradores se prueban en el simulador privado. [Banco oficial](SALA.md#banco-oficial-de-sala--desarrollo-local).
+
+### Personajes en Sala · R005
+
+[David, Ester y Pablo](../imgs/mobile/dispatch-sala-personajes-v1.webp) ilustran el aviso #10 en Inicio y en la Guía. Composición horizontal, con texto fuera de la ilustración. [Fuente y descripción de generación](RELEASES.md).
+
+### Música y Sala
+
+[La lira y el libro](../imgs/mobile/dispatch-musica-v1.webp) acompañan la publicación 1.4.0. Conservar los rostros en el recorte móvil y mantener el título fuera de la imagen. [Fuente y prompt](RELEASES.md#140--música-efectos-y-banco-de-sala--r004--publicación-9).
+
+### Portada de Sala para grupos
+
+El aviso de la versión 1.3.0 usa [la ilustración de los cuatro viajeros](../imgs/mobile/dispatch-sala-grupos-v1.webp) en el modal de Inicio y la Guía. Los rostros ocupan la franja central para que se distingan en móviles pequeños. [Fuente y descripción de generación](RELEASES.md#130--salas-de-grupo-y-clanes--r003--publicación-8).
+
 ### Patio y presentación de participantes
 
 [RoomStage](../js/room-stage.js) y [sus estilos](../css/room-stage.css) componen la cinta con título curvo, el distintivo de clan y las formaciones de la espera y la cuenta atrás. Usan el jardín de personajes, el salón del ranking, la cinta de victoria y el cuerpo completo del catálogo de personajes. La corona identifica al anfitrión y la placa dorada al jugador actual. Las animaciones de entrada y de invitación respetan el movimiento reducido.
@@ -481,3 +495,26 @@ El diálogo compartido de Inicio, Avisos y la Guía del Reino usa un botón dora
 ### Indicador de campaña · 17/12/2026
 
 Resumen y Contenido emplean la cabecera compartida `cp-campaign-overview` en `admin/includes/content-card.php`. Mantener juntos el porcentaje, la barra de preguntas válidas y el libro en producción. Ilustración de novedades `imgs/mobile/dispatch-scribe-v1.webp`, con original PNG y prompt en RELEASES.md.
+
+## Audio de juego
+
+[Motor persistente, controles de volumen y API](AUDIO.md). El panel de Ajustes conserva sus dos interruptores y añade deslizadores de música y efectos. La mezcla avanzada agrupa volumen general, botones, premios y voces.
+
+Los quince MP3 de `sonidos/sounds/` los aportó el desarrollador. Las rutas conservan los nombres originales y se resuelven desde `js/audio.js`. Evitar renombrar archivos sin actualizar el catálogo y las pruebas.
+
+| Señal | Cuándo se escucha |
+| --- | --- |
+| `select`, `interaction`, `locked` | Acceso principal, toque secundario y acción bloqueada. Cada gesto usa una sola de estas señales. |
+| `notification`, `warning` | Campana y avisos nuevos, o advertencia al abandonar un nivel o sala. [Asignaciones y archivos](AUDIO.md#sonidos-de-interfaz). |
+| `enter` | Al aparecer el libro en el aviso de transición. La llegada a las preguntas no repite la señal. Se atenúa si el jugador responde enseguida. |
+| `questions` | Música en bucle durante las preguntas de Aventura y Sala. El cambio de ronda conserva la posición de reproducción. |
+| `aid` | Al confirmar el servidor que se usó una ayuda de Aventura o al activar una pista o un 50/50 en Sala. |
+| `star` | Una nota por estrella del intento, separadas por 430 ms. La última media estrella suena más breve, aguda y suave. |
+| `win`, `perfect`, `book` | Fanfarria para 2 o 2,5 estrellas, otra para 3 y música de cierre al completar el libro. Al dejar el resultado se corta la secuencia. |
+| `wallet` | Una señal para el conjunto de contadores de puntos, XP y Sabiduría. En Sala acompaña los puntos propios y en el regalo diario sigue el vuelo al marcador. |
+| `reward` | Entregas de premios, logros, personajes, regalos de encuentros, eventos, ascensos y desbloqueos. Consultar inventarios o abrir una ficha no es una entrega. |
+| `forge` | Inicio de la forja. Se desvanece al materializar la llave. Con movimiento reducido se usa un fragmento breve. Si el estudio define un archivo para un paso, tiene prioridad en la animación. |
+
+La música se reproduce como audio en streaming y los efectos se decodifican bajo demanda con Web Audio. El usuario puede silenciar cada grupo por separado. Si el navegador bloquea la música hasta que haya interacción, se reintenta con el primer toque o pulsación. Los efectos caducados se descartan. Los audios de narración conservan sus controles.
+
+Para verificar los siete resultados, la caché de estrellas y los silencios, ejecutar `node --test tests/audio.cjs`. En el laboratorio de victoria se pueden comparar las puntuaciones con el escenario de repetición y el cierre de libro sin tocar el progreso.

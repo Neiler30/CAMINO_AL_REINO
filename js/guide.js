@@ -7,7 +7,7 @@ const find=s=>s&&Array.from(document.querySelectorAll(s)).find(visible);
 const clamp=(v,a,b)=>Math.max(a,Math.min(v,b));
 const reduced=matchMedia('(prefers-reduced-motion: reduce)');
 let active=false, saving=Promise.resolve(), watching, timer;
-function soundOn(){try{return (typeof audio==='undefined'||audio.isSoundEnabled!==false)&&localStorage.getItem('soundEnabled')!=='false'&&localStorage.getItem('camino.voiceMuted')!=='true'}catch{return false}}
+function soundOn(){try{return (typeof audio==='undefined'||audio.gainFor('voice')>0)&&localStorage.getItem('soundEnabled')!=='false'&&localStorage.getItem('camino.voiceMuted')!=='true'}catch{return false}}
 function record(key,t,index,status){
  const body=JSON.stringify({cue:key,generation:t.state.generation,step:index,status});
  saving=saving.then(async()=>{
@@ -34,7 +34,7 @@ function play({key,t,cast,actor,manual=false,lab=false,silent=false,context=true
    let peak=0;for(const a of meter)peak=Math.max(peak,Math.abs(a-128));
    return face(sheet,n,peak/5);
  }
- let index=manual?0:Math.min(t.state.step,t.steps.length-1),target,stage,voice,restore=[],done=false,loop,delay,stamp,raf;
+ let index=manual?0:Math.min(t.state.step,t.steps.length-1),target,stage,voice,done=false,loop,delay,stamp,raf;
  document.body.append(root);root.showModal();
  get('header b').textContent=cast.name;
  get('img').src=asset(cast.poster);
@@ -63,12 +63,12 @@ function play({key,t,cast,actor,manual=false,lab=false,silent=false,context=true
  function stop(){
     clearInterval(loop);clearTimeout(delay);
     if(voice){voice.ontimeupdate=voice.onended=voice.onerror=voice.onplaying=null;voice.pause();voice=null}
-    for(const [m,v] of restore)m.volume=v;
-    analyser?.disconnect();analyser=null;restore=[];root.classList.remove('speaking');get('i').hidden=true;
+    window.audio?.duck('guide');
+    analyser?.disconnect();analyser=null;root.classList.remove('speaking');get('i').hidden=true;
  }
  function end(skipped){
     if(done)return;
-    done=true;stop();ctx?.close().catch(()=>{});stage?.destroy();events.abort();cancelAnimationFrame(raf);
+    done=true;stop();if(!window.audio)ctx?.close().catch(()=>{});stage?.destroy();events.abort();cancelAnimationFrame(raf);
     if(!manual)record(key,t,index,skipped?'skipped':'completed');
     root.classList.add('gt-leave');
     setTimeout(()=>{root.close();root.remove();active=false;resolve(skipped)},reduced.matches?0:175);
@@ -82,7 +82,9 @@ function play({key,t,cast,actor,manual=false,lab=false,silent=false,context=true
     const read=()=>{clearTimeout(delay);delay=setTimeout(next,reading)};
     replay.hidden=!can;
     if(can){
-      const clip=voice=new Audio(asset(s.src));clip.volume=lab?1:clamp(data?.volume??1,0,1);
+      const clip=voice=new Audio(asset(s.src));
+      const amplitude=lab?1:clamp(data?.volume??1,0,1);
+      if(!window.audio)clip.volume=amplitude;
       const fallback=()=>{
         if(clip!==voice)return;
         stop();read();
@@ -97,16 +99,17 @@ function play({key,t,cast,actor,manual=false,lab=false,silent=false,context=true
         if(voice!==clip)return;
         if(!reduced.matches&&!navigator.connection?.saveData&&window.AudioContext){
           try{
-            ctx??=new AudioContext();
+            ctx??=window.audio?.context()||new AudioContext();
             if(ctx.state==='running'){
               analyser=ctx.createAnalyser();analyser.fftSize=512;meter=new Uint8Array(512);
-              ctx.createMediaElementSource(clip).connect(analyser).connect(ctx.destination);
-              import(asset('js/saga/voice.js?v=6')).then(()=>face??=window.CharacterVoice.faceFor(actor)).catch(()=>{});
+              if(!window.audio)ctx.createMediaElementSource(clip).connect(analyser).connect(ctx.destination);
+              import(asset('js/saga/voice.js?v=7')).then(()=>face??=window.CharacterVoice.faceFor(actor)).catch(()=>{});
             }
           }catch{}
         }
         root.classList.add('speaking');
-        if(!restore.length&&typeof audio!=='undefined')for(const m of Object.values(audio.music||{}))if(!m.paused){restore.push([m,m.volume]);m.volume*=.24}
+        window.audio?.mixMedia(clip,'voice',amplitude,analyser);
+        window.audio?.duck('guide',.24);
       };
       clip.onerror=fallback;
       clip.onended=()=>{if(voice!==clip)return;stop();delay=setTimeout(next,550)};

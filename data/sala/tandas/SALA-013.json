@@ -1,0 +1,1304 @@
+[
+    {
+        "id": "sala-013-001",
+        "tema": 751,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Juan",
+        "dificultad": "media",
+        "etiquetas": [
+            "Pascua",
+            "Jerusalén"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Por qué interesaba a las autoridades saber si Jesús acudiría a la Pascua después de lo sucedido en Betania?",
+        "opciones": [
+            "Querían localizarlo para arrestarlo",
+            "Esperaban que dirigiera la purificación ritual",
+            "Deseaban negociar con los enviados de Galilea",
+            "Querían interrogarlo como testigo de Lázaro"
+        ],
+        "correcta": 0,
+        "referencia": "Juan 11:55-57",
+        "complementarias": [],
+        "justificacion": "Mientras los peregrinos especulan en el templo, los dirigentes buscan localizar a Jesús para prenderlo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-013-002",
+        "tema": 752,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Juan",
+        "dificultad": "media",
+        "etiquetas": [
+            "Betania",
+            "Lázaro"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Por qué se extendió a Lázaro el plan de los principales sacerdotes contra Jesús?",
+        "opciones": [
+            "Muchos creían en Jesús al verlo vivo",
+            "Su familia se negó a recibir peregrinos",
+            "Había reunido a los discípulos en el templo",
+            "Había denunciado a los sacerdotes ante Roma"
+        ],
+        "correcta": 0,
+        "referencia": "Juan 12:9-11",
+        "complementarias": [],
+        "justificacion": "Muchos acuden a ver al resucitado. Los sacerdotes quieren eliminar también a ese testigo de la señal.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-013-003",
+        "tema": 753,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Juan",
+        "dificultad": "media",
+        "etiquetas": [
+            "entrada",
+            "Jerusalén"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "Según Juan, ¿qué noticia movilizó a la multitud que salió a recibir a Jesús con ocasión de su entrada?",
+        "opciones": [
+            "Había alimentado a la gente en el desierto",
+            "Había llamado a Lázaro fuera del sepulcro",
+            "Había expulsado a los vendedores del templo",
+            "Había sanado a un funcionario en Caná"
+        ],
+        "correcta": 1,
+        "referencia": "Juan 12:16-18",
+        "complementarias": [],
+        "justificacion": "Quienes vieron la señal dieron testimonio y otros fueron al encuentro de Jesús al enterarse.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-013-004",
+        "tema": 754,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "media",
+        "etiquetas": [
+            "aclamación",
+            "fariseos"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué intentan frenar los fariseos cuando Jesús desciende del monte de los Olivos hacia Jerusalén?",
+        "opciones": [
+            "La protesta de los comerciantes del templo",
+            "El paso de viajeros por el camino de Jericó",
+            "Las alabanzas de los discípulos al rey que viene",
+            "La predicación de los discípulos sobre el juicio"
+        ],
+        "correcta": 2,
+        "referencia": "Lucas 19:37-40",
+        "complementarias": [],
+        "justificacion": "Los discípulos celebran las obras que han visto. Jesús responde que hasta las piedras clamarían si callaran.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-013-005",
+        "tema": 755,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Mateo",
+        "dificultad": "media",
+        "etiquetas": [
+            "templo",
+            "niños"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué escena en el templo provoca indignación entre los sacerdotes y escribas tras la entrada en Jerusalén?",
+        "opciones": [
+            "La llegada de griegos y su petición a Felipe",
+            "La lectura de Isaías y el anuncio de su cumplimiento",
+            "Las curaciones y las aclamaciones de los niños",
+            "La ofrenda de una viuda y su elogio público"
+        ],
+        "correcta": 2,
+        "referencia": "Mateo 21:14-16",
+        "complementarias": [],
+        "justificacion": "Los niños aclaman al Hijo de David mientras Jesús sana a ciegos y cojos en el recinto.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-013-006",
+        "tema": 756,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Marcos",
+        "dificultad": "media",
+        "etiquetas": [
+            "autoridad",
+            "Juan"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Por qué las autoridades evitan responder que el bautismo de Juan era de origen humano?",
+        "opciones": [
+            "Dudan de que Juan practicara bautismos",
+            "Temen al pueblo que lo considera profeta",
+            "Temen desautorizar a los enviados de Roma",
+            "Desconocen el lugar donde Juan predicaba"
+        ],
+        "correcta": 1,
+        "referencia": "Marcos 11:27-33",
+        "complementarias": [],
+        "justificacion": "La pregunta sobre Juan los enfrenta a la reacción popular si lo niegan y a su incredulidad si lo aceptan.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-013-007",
+        "tema": 757,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Marcos",
+        "dificultad": "media",
+        "etiquetas": [
+            "viña",
+            "dirigentes"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Por qué quieren arrestar a Jesús los dirigentes al terminar la parábola de los labradores?",
+        "opciones": [
+            "Se ven retratados en la parábola",
+            "Creen que reclama una viña de su propiedad",
+            "Temen que el pueblo abandone la fiesta",
+            "Suponen que llama a suspender el tributo"
+        ],
+        "correcta": 0,
+        "referencia": "Marcos 12:10-12",
+        "complementarias": [],
+        "justificacion": "Se reconocen en el relato, aunque el temor a la multitud frena la detención.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-013-008",
+        "tema": 758,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "media",
+        "etiquetas": [
+            "tributo",
+            "espías"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Para qué enviaron a personas que fingían ser justas a preguntar por el impuesto al César?",
+        "opciones": [
+            "Para averiguar qué moneda circulaba en el templo",
+            "Para fijar el impuesto que debían pagar los peregrinos",
+            "Para que mediara en un conflicto entre dos recaudadores",
+            "Para obtener palabras que permitieran entregarlo al gobernador"
+        ],
+        "correcta": 3,
+        "referencia": "Lucas 20:20-22",
+        "complementarias": [],
+        "justificacion": "Lucas aclara el propósito político de la pregunta antes de reproducir el diálogo sobre el tributo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-013-009",
+        "tema": 759,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Juan",
+        "dificultad": "media",
+        "etiquetas": [
+            "griegos",
+            "fiesta"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Cómo llegó a Jesús la petición de los griegos que habían subido a la fiesta para adorar?",
+        "opciones": [
+            "Los viajeros hablaron con Jesús en casa de Lázaro",
+            "Los sacerdotes enviaron a un intérprete del templo",
+            "Pedro la presentó durante una reunión del consejo",
+            "Felipe y Andrés le llevaron la petición"
+        ],
+        "correcta": 3,
+        "referencia": "Juan 12:20-23",
+        "complementarias": [],
+        "justificacion": "Los visitantes se dirigen primero a Felipe. El relato enlaza la petición con el anuncio de la hora de Jesús.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-013-010",
+        "tema": 760,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Marcos",
+        "dificultad": "media",
+        "etiquetas": [
+            "Pascua",
+            "arresto"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué temían los dirigentes que planeaban prender a Jesús con engaño?",
+        "opciones": [
+            "La pérdida de autoridad sobre el ejército",
+            "Un tumulto del pueblo durante la fiesta",
+            "La llegada de testigos desde Nazaret",
+            "Una disputa con el gobernador de Galilea"
+        ],
+        "correcta": 1,
+        "referencia": "Marcos 14:1-2",
+        "complementarias": [
+            "Marcos 14:10-11"
+        ],
+        "justificacion": "Los dirigentes quieren evitar un alboroto. Judas busca una oportunidad para efectuar la entrega.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-013-011",
+        "tema": 761,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "media",
+        "etiquetas": [
+            "Judas",
+            "arresto"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué condición buscó Judas para efectuar la entrega después de pactar con los jefes del templo?",
+        "opciones": [
+            "Que hubiera terminado el sábado",
+            "Que la multitud estuviera ausente",
+            "Que estuviera reunido todo el pueblo",
+            "Que Jesús se hallara fuera de Judea"
+        ],
+        "correcta": 1,
+        "referencia": "Lucas 22:3-6",
+        "complementarias": [],
+        "justificacion": "El acuerdo incluye dinero y la búsqueda de una ocasión sin la gente que rodeaba a Jesús.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-013-012",
+        "tema": 762,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Juan",
+        "dificultad": "media",
+        "etiquetas": [
+            "cena",
+            "Judas"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Por qué algunos pensaron que Judas salía a comprar lo necesario para la fiesta o a socorrer a los pobres?",
+        "opciones": [
+            "Había ofrecido vender su heredad",
+            "Había hospedado a los peregrinos",
+            "Era el dueño de la casa de la cena",
+            "Administraba la bolsa común"
+        ],
+        "correcta": 3,
+        "referencia": "Juan 13:27-30",
+        "complementarias": [],
+        "justificacion": "Su tarea habitual explica que los comensales dieran una interpretación cotidiana a la salida nocturna.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-013-013",
+        "tema": 763,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Juan",
+        "dificultad": "media",
+        "etiquetas": [
+            "huerto",
+            "arresto"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Cómo conocía Judas el lugar al otro lado del Cedrón al que condujo al grupo armado?",
+        "opciones": [
+            "Jesús se reunía a menudo allí con sus discípulos",
+            "Los guardias habían seguido a Pedro desde el templo",
+            "El huerto pertenecía a su propia familia",
+            "Un sirviente lo guio desde la sala de la cena"
+        ],
+        "correcta": 0,
+        "referencia": "Juan 18:1-3",
+        "complementarias": [],
+        "justificacion": "Juan explica que la costumbre de reunirse allí hizo el lugar reconocible para el que lo entregaba.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-013-014",
+        "tema": 764,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Marcos",
+        "dificultad": "media",
+        "etiquetas": [
+            "consejo",
+            "testigos"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué problema impedía fundar una condena en los testimonios sobre la destrucción del templo?",
+        "opciones": [
+            "Todos los testigos se encontraban en Galilea",
+            "El sumo sacerdote había abandonado la sesión",
+            "Los testimonios se contradecían",
+            "Los testigos se negaban a mencionar el templo"
+        ],
+        "correcta": 2,
+        "referencia": "Marcos 14:55-59",
+        "complementarias": [],
+        "justificacion": "Marcos subraya la falta de acuerdo incluso entre los que atribuyen a Jesús palabras sobre reconstruir el santuario.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-013-015",
+        "tema": 765,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Juan",
+        "dificultad": "media",
+        "etiquetas": [
+            "pretorio",
+            "Pascua"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Por qué sale Pilato a escuchar la acusación cuando llevan a Jesús al pretorio de madrugada?",
+        "opciones": [
+            "Los acusadores no quieren contaminarse antes de la Pascua",
+            "Los discípulos han ocupado la entrada del palacio",
+            "Los guardias no permiten el paso a ningún sacerdote",
+            "La multitud exige que comparezca primero Herodes"
+        ],
+        "correcta": 0,
+        "referencia": "Juan 18:28-29",
+        "complementarias": [],
+        "justificacion": "Juan relaciona la negativa a entrar con poder comer la Pascua. Pilato sale a preguntar por la acusación.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-013-016",
+        "tema": 766,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "media",
+        "etiquetas": [
+            "Pilato",
+            "Herodes"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué argumento usa Pilato tras la devolución de Jesús por Herodes para proponer su liberación?",
+        "opciones": [
+            "Herodes ha dispuesto que lo juzguen en Galilea",
+            "Ninguno de los dos ha hallado causa de muerte",
+            "Barrabás ha reconocido ser el único culpable",
+            "Los sacerdotes han retirado su denuncia"
+        ],
+        "correcta": 1,
+        "referencia": "Lucas 23:13-16",
+        "complementarias": [],
+        "justificacion": "Pilato suma a su propio examen el resultado de la comparecencia ante Herodes y propone castigarlo y soltarlo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-013-017",
+        "tema": 767,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Juan",
+        "dificultad": "media",
+        "etiquetas": [
+            "César",
+            "Pilato"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué presión política ejercen los acusadores cuando Pilato busca liberar a Jesús?",
+        "opciones": [
+            "Exigen la intervención del gobernador de Siria",
+            "Presentan su liberación como deslealtad al César",
+            "Anuncian que Herodes retirará sus tropas",
+            "Amenazan con dejar de pagar el tributo del templo"
+        ],
+        "correcta": 1,
+        "referencia": "Juan 19:12-16",
+        "complementarias": [],
+        "justificacion": "La acusación convierte la pretensión de realeza en oposición al César y compromete la lealtad de Pilato.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-013-018",
+        "tema": 768,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Juan",
+        "dificultad": "media",
+        "etiquetas": [
+            "preparación",
+            "crucifixión"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Por qué se pidió a Pilato acelerar la muerte de los crucificados y retirar sus cuerpos?",
+        "opciones": [
+            "Sus parientes querían llevarlos a Galilea",
+            "Había que trasladarlos para otro juicio",
+            "La ciudad estaba a punto de ser sitiada",
+            "Se acercaba un sábado solemne"
+        ],
+        "correcta": 3,
+        "referencia": "Juan 19:31-34",
+        "complementarias": [],
+        "justificacion": "En el día de preparación se procura evitar que los cuerpos permanezcan en las cruces durante el sábado.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-013-019",
+        "tema": 769,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Marcos",
+        "dificultad": "media",
+        "etiquetas": [
+            "sepultura",
+            "centurión"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué comprobación hizo Pilato antes de conceder a José de Arimatea el cuerpo de Jesús?",
+        "opciones": [
+            "Llamó a las mujeres para identificarlo",
+            "Confirmó la muerte con el centurión",
+            "Pidió a Herodes autorización por escrito",
+            "Consultó al consejo sobre el sepulcro"
+        ],
+        "correcta": 1,
+        "referencia": "Marcos 15:43-45",
+        "complementarias": [],
+        "justificacion": "A Pilato le sorprende la rapidez de la muerte. Solo entrega el cuerpo tras recibir el informe del oficial.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-013-020",
+        "tema": 770,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Juan",
+        "dificultad": "media",
+        "etiquetas": [
+            "sepultura",
+            "huerto"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué circunstancias explican la elección del sepulcro en el huerto donde fue crucificado Jesús?",
+        "opciones": [
+            "La proximidad del sepulcro y el día de preparación",
+            "La falta de aromas y la distancia a Betania",
+            "Una orden del consejo y el permiso de Herodes",
+            "La presencia de guardias y el sello de Pilato"
+        ],
+        "correcta": 0,
+        "referencia": "Juan 19:40-42",
+        "complementarias": [],
+        "justificacion": "Juan menciona una tumba nueva cercana y vincula la decisión de usarla con la preparación judía.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-013-021",
+        "tema": 771,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Lucas",
+        "dificultad": "media",
+        "etiquetas": [
+            "mujeres",
+            "memoria"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "Ante la tumba vacía, ¿qué recuerdo orienta a las mujeres antes de volver a los Once?",
+        "opciones": [
+            "La petición de preparar una sala para la Pascua",
+            "El mandato de esperar en Jerusalén la llegada del Espíritu",
+            "Lo anunciado en Galilea sobre la cruz y la resurrección",
+            "La promesa de reedificar el templo en Jerusalén"
+        ],
+        "correcta": 2,
+        "referencia": "Lucas 24:1-9",
+        "complementarias": [],
+        "justificacion": "Los mensajeros evocan lo dicho por Jesús cuando aún estaba en Galilea. Las mujeres lo recuerdan y dan aviso.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-013-022",
+        "tema": 772,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Juan",
+        "dificultad": "media",
+        "etiquetas": [
+            "María",
+            "sepulcro"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué hace que María deje de tratar a Jesús como si fuera el encargado del huerto?",
+        "opciones": [
+            "Ella ve a Pedro acercarse a la tumba",
+            "Él la llama por su nombre",
+            "Él le muestra las manos y el costado",
+            "Ella reconoce los lienzos doblados"
+        ],
+        "correcta": 1,
+        "referencia": "Juan 20:11-16",
+        "complementarias": [],
+        "justificacion": "María pregunta por el cuerpo hasta que oye su nombre y responde reconociendo al Maestro.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-013-023",
+        "tema": 773,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "media",
+        "etiquetas": [
+            "testimonio",
+            "apóstoles"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Por qué los candidatos a ocupar el lugar de Judas debían haber acompañado al grupo desde el bautismo de Juan?",
+        "opciones": [
+            "Para determinar el parentesco de Jesús",
+            "Para administrar las propiedades de los Once",
+            "Para atestiguar la resurrección con los demás",
+            "Para representar a las doce ciudades de Galilea"
+        ],
+        "correcta": 2,
+        "referencia": "Hechos 1:15-22",
+        "complementarias": [],
+        "justificacion": "Pedro vincula el recorrido compartido hasta la ascensión con la tarea de servir como testigo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-013-024",
+        "tema": 774,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "media",
+        "etiquetas": [
+            "Pentecostés",
+            "diáspora"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué resulta asombroso a los visitantes de distintos lugares al oír hablar a los galileos?",
+        "opciones": [
+            "Reconocen a familiares llegados de Galilea",
+            "Todos se ven obligados a usar una lengua común",
+            "Oyen en su idioma las obras de Dios",
+            "Oyen a los sacerdotes traducir desde el templo"
+        ],
+        "correcta": 2,
+        "referencia": "Hechos 2:5-11",
+        "complementarias": [],
+        "justificacion": "La procedencia galilea de los hablantes contrasta con la diversidad de lenguas que reconocen los oyentes.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-013-025",
+        "tema": 775,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "media",
+        "etiquetas": [
+            "Pentecostés",
+            "bautismo"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué paso visible dan quienes acogen la respuesta de Pedro a la pregunta sobre qué debían hacer?",
+        "opciones": [
+            "Nombran a otros doce testigos en Jerusalén",
+            "Vuelven a sus lugares de origen esa tarde",
+            "Se presentan ante el consejo para ser interrogados",
+            "Reciben el bautismo y se suman a la comunidad"
+        ],
+        "correcta": 3,
+        "referencia": "Hechos 2:37-41",
+        "complementarias": [],
+        "justificacion": "El llamado al arrepentimiento desemboca en el bautismo y la incorporación de unas tres mil personas.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-013-026",
+        "tema": 776,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "media",
+        "etiquetas": [
+            "templo",
+            "testigos"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué hizo que la gente del templo se congregara asombrada en el pórtico de Salomón?",
+        "opciones": [
+            "Reconoció andando al mendigo de la puerta Hermosa",
+            "Vio regresar a los apóstoles tras su arresto",
+            "Oyó hablar a visitantes en otras lenguas",
+            "Presenció el sorteo del sucesor de Judas"
+        ],
+        "correcta": 0,
+        "referencia": "Hechos 3:9-12",
+        "complementarias": [],
+        "justificacion": "La gente conocía al hombre por su lugar habitual de limosna. Ahora camina y se aferra a Pedro y Juan.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-013-027",
+        "tema": 777,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "media",
+        "etiquetas": [
+            "saduceos",
+            "arresto"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué aspecto de la predicación de Pedro y Juan molesta a los saduceos cuando intervienen en el templo?",
+        "opciones": [
+            "La denuncia del reparto de alimentos",
+            "La crítica al cobro de impuestos",
+            "La entrada de gentiles en el santuario",
+            "Predican la resurrección en Jesús"
+        ],
+        "correcta": 3,
+        "referencia": "Hechos 4:1-4",
+        "complementarias": [],
+        "justificacion": "La enseñanza pública sobre la resurrección de los muertos motiva el arresto hasta el día siguiente.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-013-028",
+        "tema": 778,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "media",
+        "etiquetas": [
+            "consejo",
+            "sanidad"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué hacía difícil refutar a Pedro y Juan a pesar de su falta de formación reconocida?",
+        "opciones": [
+            "El sanado estaba en pie a su lado",
+            "Un sacerdote había firmado su defensa",
+            "El gobernador los había declarado inocentes",
+            "Los testigos del templo habían huido"
+        ],
+        "correcta": 0,
+        "referencia": "Hechos 4:13-16",
+        "complementarias": [],
+        "justificacion": "La presencia del beneficiario y el conocimiento público del hecho limitan la respuesta del consejo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-013-029",
+        "tema": 779,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "media",
+        "etiquetas": [
+            "bienes",
+            "comunidad"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Con qué criterio se distribuía entre los creyentes el dinero procedente de las propiedades vendidas?",
+        "opciones": [
+            "Por turnos entre familias de sacerdotes",
+            "Según la antigüedad en la comunidad",
+            "Según la necesidad de cada persona",
+            "En proporción al valor aportado"
+        ],
+        "correcta": 2,
+        "referencia": "Hechos 4:32-35",
+        "complementarias": [],
+        "justificacion": "La entrega a los apóstoles tenía como finalidad atender las carencias concretas de los miembros.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-013-030",
+        "tema": 780,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "media",
+        "etiquetas": [
+            "Ananías",
+            "propiedad"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué aclara Pedro sobre el terreno de Ananías y el dinero de la venta al confrontarlo?",
+        "opciones": [
+            "Necesitaba permiso para fijar el precio",
+            "Disponía tanto del terreno como del dinero",
+            "Debía entregar la mitad al templo",
+            "Tenía que venderlo al entrar en la comunidad"
+        ],
+        "correcta": 1,
+        "referencia": "Hechos 5:3-4",
+        "complementarias": [],
+        "justificacion": "La libertad de disponer de lo suyo permite entender que Pedro denuncia el engaño en la entrega.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-013-031",
+        "tema": 781,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "media",
+        "etiquetas": [
+            "templo",
+            "guardia"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué contraste desconcierta a las autoridades cuando mandan buscar a los apóstoles presos?",
+        "opciones": [
+            "El pueblo los denuncia y los guardias los protegen",
+            "El templo está vacío y ellos siguen en prisión",
+            "Celda cerrada y presos enseñando en el templo",
+            "La guardia ha huido y las puertas están abiertas"
+        ],
+        "correcta": 2,
+        "referencia": "Hechos 5:22-26",
+        "complementarias": [],
+        "justificacion": "Los oficiales encuentran la cárcel custodiada y vacía. Otro informante localiza a los presos enseñando.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-013-032",
+        "tema": 782,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "media",
+        "etiquetas": [
+            "Gamaliel",
+            "consejo"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Por qué recuerda Gamaliel el destino de los seguidores de Teudas y de Judas el galileo?",
+        "opciones": [
+            "Para reclamar una intervención militar romana",
+            "Para exigir la captura inmediata de los discípulos",
+            "Para probar que los apóstoles venían de sus filas",
+            "Para recomendar cautela ante los apóstoles"
+        ],
+        "correcta": 3,
+        "referencia": "Hechos 5:34-39",
+        "complementarias": [],
+        "justificacion": "Los dos movimientos se dispersaron. Gamaliel advierte del riesgo de combatir una obra que podría ser de Dios.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-013-033",
+        "tema": 783,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "media",
+        "etiquetas": [
+            "distribución",
+            "servicio"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "Al organizar el reparto diario, ¿qué tareas querían preservar los Doce como dedicación propia?",
+        "opciones": [
+            "La distribución de alimentos y ropa",
+            "La oración y el servicio de la palabra",
+            "La venta de tierras y la recaudación",
+            "La vigilancia del templo y sus puertas"
+        ],
+        "correcta": 1,
+        "referencia": "Hechos 6:2-6",
+        "complementarias": [],
+        "justificacion": "Encargar el problema a siete hombres elegidos por la comunidad permite atender ambos servicios.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-013-034",
+        "tema": 784,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "media",
+        "etiquetas": [
+            "Esteban",
+            "acusaciones"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "Cuando los adversarios no pudieron rebatir a Esteban, ¿qué acusación llevaron al consejo mediante testigos falsos?",
+        "opciones": [
+            "Que hablaba contra el lugar santo y la Ley",
+            "Que se había apropiado del fondo de las viudas",
+            "Que incitaba a no pagar tributo al César",
+            "Que ofrecía dinero por el don del Espíritu"
+        ],
+        "correcta": 0,
+        "referencia": "Hechos 6:9-14",
+        "complementarias": [],
+        "justificacion": "Hechos distingue la disputa inicial de los testimonios que le atribuyen amenazas contra el templo y las costumbres.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-013-035",
+        "tema": 785,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "media",
+        "etiquetas": [
+            "Samaria",
+            "Felipe"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué acompaña al anuncio de Cristo por Felipe y atrae la atención de la población samaritana?",
+        "opciones": [
+            "La distribución de una colecta de Antioquía",
+            "Cartas que lo acreditan ante los sacerdotes",
+            "La visita del gobernador de la provincia",
+            "Curaciones y liberaciones públicas"
+        ],
+        "correcta": 3,
+        "referencia": "Hechos 8:4-8",
+        "complementarias": [],
+        "justificacion": "Los samaritanos oyen el mensaje y ven las señales. El episodio desemboca en alegría en la ciudad.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-013-036",
+        "tema": 786,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "media",
+        "etiquetas": [
+            "Samaria",
+            "Simón"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "Al observar lo que ocurre cuando Pedro y Juan imponen las manos, ¿qué intenta obtener Simón con dinero?",
+        "opciones": [
+            "Un nuevo bautismo administrado por los apóstoles",
+            "La liberación de un pariente encarcelado",
+            "La facultad de comunicar el Espíritu mediante ese gesto",
+            "El derecho de acompañarlos a Jerusalén"
+        ],
+        "correcta": 2,
+        "referencia": "Hechos 8:14-20",
+        "complementarias": [],
+        "justificacion": "Simón quiere poder hacer lo que ha visto. Pedro rechaza que el don de Dios pueda adquirirse así.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-013-037",
+        "tema": 787,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "media",
+        "etiquetas": [
+            "Gaza",
+            "lectura"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué duda del viajero etíope permite a Felipe partir del pasaje leído para anunciarle a Jesús?",
+        "opciones": [
+            "Si el profeta habla de sí mismo o de otro",
+            "Si podía adorar fuera de Jerusalén",
+            "Si el rollo pertenecía a la Ley o a los Profetas",
+            "Si la lectura debía hacerse en el templo"
+        ],
+        "correcta": 0,
+        "referencia": "Hechos 8:27-35",
+        "complementarias": [],
+        "justificacion": "La pregunta sobre la identidad del que sufre orienta la explicación de Felipe desde esa misma Escritura.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-013-038",
+        "tema": 788,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "media",
+        "etiquetas": [
+            "Damasco",
+            "Saulo"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué información explica las reservas de Ananías ante la orden de ir a ver a Saulo?",
+        "opciones": [
+            "Había oído que Saulo ya se dirigía a Tarso",
+            "Creía que Saulo trabajaba para el gobernador romano",
+            "Sabía que los discípulos lo habían expulsado",
+            "Conocía sus persecuciones y su poder para arrestar"
+        ],
+        "correcta": 3,
+        "referencia": "Hechos 9:10-16",
+        "complementarias": [],
+        "justificacion": "Ananías recuerda el daño en Jerusalén y las órdenes que Saulo llevaba a Damasco contra los creyentes.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-013-039",
+        "tema": 789,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "media",
+        "etiquetas": [
+            "Jerusalén",
+            "Bernabé"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué pruebas ofrece Bernabé a los apóstoles para superar la desconfianza que despertaba Saulo?",
+        "opciones": [
+            "Su encuentro con el Señor y su predicación en Damasco",
+            "Su ofrenda para las viudas de Jerusalén",
+            "Su parentesco con sacerdotes y escribas",
+            "Su educación en la Ley y su ciudadanía romana"
+        ],
+        "correcta": 0,
+        "referencia": "Hechos 9:26-28",
+        "complementarias": [],
+        "justificacion": "Bernabé une el relato del camino con el cambio público de conducta al anunciar el nombre de Jesús.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-013-040",
+        "tema": 790,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "media",
+        "etiquetas": [
+            "Tarso",
+            "amenazas"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Por qué los hermanos llevan a Saulo a Cesarea y lo envían a Tarso tras su estancia en Jerusalén?",
+        "opciones": [
+            "Los apóstoles le encargan recoger una ofrenda",
+            "Intentan matarlo los de habla griega",
+            "El consejo lo ha condenado al exilio",
+            "Ha recibido una petición de ayuda de su familia"
+        ],
+        "correcta": 1,
+        "referencia": "Hechos 9:29-30",
+        "complementarias": [],
+        "justificacion": "Los hermanos intervienen al enterarse del peligro surgido en las discusiones de Jerusalén.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-013-041",
+        "tema": 791,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "media",
+        "etiquetas": [
+            "Cesarea",
+            "encuentro"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué comprensión explica que Pedro aceptara entrar en casa de Cornelio a pesar de sus reparos culturales?",
+        "opciones": [
+            "Cornelio se había incorporado al sacerdocio",
+            "Cornelio había recibido ya el bautismo",
+            "Dios le enseñó a no llamar impura a ninguna persona",
+            "Los ancianos le habían dado una dispensa"
+        ],
+        "correcta": 2,
+        "referencia": "Hechos 10:25-29",
+        "complementarias": [],
+        "justificacion": "Pedro aplica a las relaciones entre personas lo aprendido y explica por qué acudió sin objetar.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-013-042",
+        "tema": 792,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "media",
+        "etiquetas": [
+            "gentiles",
+            "bautismo"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué ocurrió antes de que Pedro preguntara quién podía negar el agua del bautismo en Cesarea?",
+        "opciones": [
+            "Los gentiles recibieron el Espíritu al oír el mensaje",
+            "Pedro impuso las manos a cada visitante",
+            "Los apóstoles de Jerusalén enviaron su aprobación",
+            "La familia recibió instrucción sobre la circuncisión"
+        ],
+        "correcta": 0,
+        "referencia": "Hechos 10:44-48",
+        "complementarias": [],
+        "justificacion": "Los acompañantes oyen a los gentiles glorificar a Dios. Pedro reconoce que han recibido el mismo don.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-013-043",
+        "tema": 793,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "media",
+        "etiquetas": [
+            "Jerusalén",
+            "mesa"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué conducta concreta reprochan a Pedro los de la circuncisión cuando regresa a Jerusalén?",
+        "opciones": [
+            "Haber elegido a un romano como apóstol",
+            "Haber viajado a Jope sin acompañantes",
+            "Haber dejado a Cornelio sin bautizar",
+            "Comer en casa de incircuncisos"
+        ],
+        "correcta": 3,
+        "referencia": "Hechos 11:1-4",
+        "complementarias": [],
+        "justificacion": "El reproche apunta a la convivencia en la mesa. Pedro responde narrando los hechos desde el principio.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-013-044",
+        "tema": 794,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "media",
+        "etiquetas": [
+            "Antioquía",
+            "enseñanza"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Para qué buscó Bernabé a Saulo en Tarso tras ver el crecimiento de la comunidad de Antioquía?",
+        "opciones": [
+            "Para llevar una apelación al gobernador",
+            "Para dirigir el reparto de Jerusalén",
+            "Para enseñar juntos en Antioquía",
+            "Para resolver la sucesión de Judas"
+        ],
+        "correcta": 2,
+        "referencia": "Hechos 11:22-26",
+        "complementarias": [],
+        "justificacion": "Después de encontrarlo lo lleva a Antioquía, donde ambos enseñan a mucha gente durante un año.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-013-045",
+        "tema": 795,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "media",
+        "etiquetas": [
+            "Herodes",
+            "persecución"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué reacción a la ejecución de Jacobo influyó en la decisión de Herodes de apresar también a Pedro?",
+        "opciones": [
+            "La protesta de los soldados de la cárcel",
+            "El temor de los gobernantes de Tiro",
+            "El apoyo de los creyentes de Judea",
+            "El agrado que produjo entre los judíos"
+        ],
+        "correcta": 3,
+        "referencia": "Hechos 12:1-4",
+        "complementarias": [],
+        "justificacion": "Hechos relaciona la aprobación que percibe Herodes con su siguiente arresto durante los panes sin levadura.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-013-046",
+        "tema": 796,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "media",
+        "etiquetas": [
+            "Rode",
+            "oración"
+        ],
+        "disciplina": "Análisis narrativo",
+        "pregunta": "¿Qué ironía se produce mientras Pedro espera fuera de la casa donde están reunidos los creyentes?",
+        "opciones": [
+            "Los guardias lo reconocen y le abren la puerta",
+            "Rode lo confunde con un enviado de Herodes",
+            "Rode reconoce su voz y los reunidos no le creen",
+            "Los discípulos salen a buscarlo mientras él duerme"
+        ],
+        "correcta": 2,
+        "referencia": "Hechos 12:12-16",
+        "complementarias": [],
+        "justificacion": "La alegría de Rode deja a Pedro fuera mientras los demás discuten su anuncio y él sigue llamando.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-013-047",
+        "tema": 797,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "media",
+        "etiquetas": [
+            "Chipre",
+            "procónsul"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Qué intentaba impedir Elimas en Pafos al enfrentarse a Bernabé y Saulo?",
+        "opciones": [
+            "Que Juan Marcos volviera a Jerusalén",
+            "Que el procónsul abrazara la fe",
+            "Que los judíos leyeran la Ley",
+            "Que los viajeros embarcaran a Perge"
+        ],
+        "correcta": 1,
+        "referencia": "Hechos 13:6-12",
+        "complementarias": [],
+        "justificacion": "Sergio Paulo pide oír la palabra. Elimas procura apartarlo de la fe y recibe la reprensión de Pablo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-013-048",
+        "tema": 798,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "media",
+        "etiquetas": [
+            "Pisidia",
+            "misión"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "En Antioquía de Pisidia, ¿qué desencadena la contradicción pública contra el mensaje de Pablo el segundo sábado?",
+        "opciones": [
+            "La curación de un hombre en la plaza",
+            "Celos por la enorme asistencia",
+            "La negativa de Pablo a entrar en la sinagoga",
+            "La expulsión ordenada por el procónsul"
+        ],
+        "correcta": 1,
+        "referencia": "Hechos 13:44-48",
+        "complementarias": [],
+        "justificacion": "El tamaño de la concurrencia provoca celos. Pablo y Bernabé anuncian entonces su giro hacia los gentiles.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-013-049",
+        "tema": 799,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "media",
+        "etiquetas": [
+            "Listra",
+            "sacrificio"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Por qué Pablo y Bernabé se rasgan la ropa y se lanzan entre la gente en Listra?",
+        "opciones": [
+            "La gente quiere ofrecerles sacrificios",
+            "Los habitantes rechazan la curación de un enfermo",
+            "Los magistrados ordenan azotarlos en público",
+            "Los viajeros descubren que Marcos se ha ido"
+        ],
+        "correcta": 0,
+        "referencia": "Hechos 14:11-18",
+        "complementarias": [],
+        "justificacion": "La gente los toma por dioses. Ambos insisten en su propia humanidad y señalan al Dios vivo.",
+        "revision": "pendiente",
+        "active": false
+    },
+    {
+        "id": "sala-013-050",
+        "tema": 800,
+        "tipo": "historia",
+        "testamento": "nuevo",
+        "libro": "Hechos",
+        "dificultad": "media",
+        "etiquetas": [
+            "Antioquía",
+            "carta"
+        ],
+        "disciplina": "Contexto histórico",
+        "pregunta": "¿Cómo reforzaron Judas y Silas en Antioquía el efecto de la carta enviada desde Jerusalén?",
+        "opciones": [
+            "Formaron un grupo separado de creyentes gentiles",
+            "Nombraron representantes para visitar Roma",
+            "Exigieron una nueva votación sobre la carta",
+            "Fortalecieron al grupo con sus palabras"
+        ],
+        "correcta": 3,
+        "referencia": "Hechos 15:30-33",
+        "complementarias": [],
+        "justificacion": "La lectura trae alegría y los enviados, que eran profetas, la acompañan con abundante exhortación.",
+        "revision": "pendiente",
+        "active": false
+    }
+]

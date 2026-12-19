@@ -80,7 +80,7 @@ require dirname(__DIR__, 2).'/includes/public-page.php';
     <p>Juego <strong>v<?= CAR_VERSION ?></strong> · Contenido bíblico <strong><?= car_revision($current['revision']) ?></strong></p>
     <details class="manual-fold">
       <summary>¿Cómo se numeran los cambios?</summary>
-      <p>El último número de la versión cambia con una corrección. El del medio cambia al añadir funciones y el primero al iniciar una nueva etapa del juego. La campaña tiene su propia revisión. Por ejemplo, una tanda de preguntas puede pasar de R001 a R002 y mantener la misma versión del juego.</p>
+      <p>El último número de la versión cambia con una corrección. El del medio cambia al añadir funciones y el primero al iniciar una nueva etapa del juego. Las preguntas de Sala y de la campaña comparten una revisión editorial. En «Última versión por sección» puedes ver cuál cambió. Por ejemplo, una tanda de preguntas puede pasar de R001 a R002 y mantener la misma versión del juego.</p>
       <p>Cada publicación tiene un número de aviso propio. Una sola actualización puede reunir mejoras del juego y preguntas nuevas.</p>
     </details>
     <details class="manual-fold" id="componentes">

@@ -172,7 +172,6 @@ window.PeregrinoGuide=(()=>{
     // Let the map observer lay out the full-height view before measuring the node.
     schedule();
     if(disposed)return;
-    audio.music.fondo.pause();
     const scene={actor:item.actor,music:'sonidos/fondo.mp3'};
     voice=CharacterVoice.create({root,settings:{...settings,flags:{...settings.flags,voice:settings.guides.voice}},scene,
       onReplay:reset,

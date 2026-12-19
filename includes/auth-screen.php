@@ -75,5 +75,5 @@ foreach ($actions as $action=>$label): ?>
 </section>
 </main>
 <?php $authSettingsOnly=true; include __DIR__.'/game-settings-panel.php'; ?>
-<script src="js/audio.js"></script><script src="js/game-hud.js?v=19" defer></script><script src="js/auth-ui.js?v=8"></script>
+<script src="js/audio.js?v=16"></script><script src="js/game-hud.js?v=21" defer></script><script src="js/auth-ui.js?v=8"></script>
 </body></html>
