@@ -12,17 +12,17 @@ function rb_options(array $rules,string $mode,bool $requested):array {
 // The session is locked first, then the match, then users in ascending order.
 function rb_start(mysqli $db,int $session,array &$cfg):void {
     $rules=bal_rules($db);
-    $ranking=rb_options($rules,$cfg['mode'],!empty($cfg['ranking']['on']));
+    $prize=rb_options($rules,$cfg['mode'],!empty($cfg['roomPrize']['on']));
     $ids=array_map('intval',array_column(gp_rows($db,'SELECT user_id FROM game_session_players WHERE session_id=? ORDER BY user_id FOR UPDATE',[$session]),'user_id'));
     if(count(array_unique($ids))!==count($ids)||count($ids)<2)throw new DomainException('Se necesitan cuentas distintas.');
-    if($ranking['on']&&($cfg['ranking']!=$ranking||count($ids)<$ranking['min']))
-        throw new DomainException('Revisa los puntos de ranking y el mínimo de participantes en Ajustar.');
-    $cfg['ranking']=$ranking;
+    if($prize['on']&&($cfg['roomPrize']!=$prize||count($ids)<$prize['min']))
+        throw new DomainException('Revisa los Puntos de Sala y el mínimo de participantes en Ajustar.');
+    $cfg['roomPrize']=$prize;
     $cfg['balanceV']=1;
     $cfg['seen']=[];
     unset($cfg['void']);
     ach_q($db,'INSERT INTO room_balance(match_id,session_id,mode,ranked,roster,rules) VALUES(?,?,?,?,?,?)',
-        [$cfg['match_id'],$session,$cfg['mode'],(int)$ranking['on'],implode(',',$ids),json_encode($ranking,JSON_THROW_ON_ERROR)]);
+        [$cfg['match_id'],$session,$cfg['mode'],(int)$prize['on'],implode(',',$ids),json_encode($prize,JSON_THROW_ON_ERROR)]);
 }
 function rb_answer(mysqli $db,array $cfg,int $i,int $uid,bool $hit,int $elapsed):void {
     if(empty($cfg['balanceV']))return;
@@ -31,6 +31,20 @@ function rb_answer(mysqli $db,array $cfg,int $i,int $uid,bool $hit,int $elapsed)
 }
 function rb_abandon(mysqli $db,int $session):void {
     ach_q($db,"UPDATE room_balance SET state='abandoned' WHERE session_id=? AND state='playing'",[$session]);
+}
+function rb_wallet(mysqli $db,int $uid):int {
+    return (int)gp_rows($db,'SELECT SUM(amount) balance FROM room_prizes WHERE user_id=?',[$uid])[0]['balance'];
+}
+// The same order as the podium: survivors first, then internal score. A tie is not a win.
+function rb_winners(array $cfg,array $members,array $scores):array {
+    if($cfg['mode']==='cooperativo'){
+        return ($cfg['hits']??0)>=$cfg['objetivo_aciertos']?array_keys($members):[];
+    }
+    $eligible=array_filter($members)?:$members;
+    $pool=array_intersect_key($scores,$eligible);
+    if(!$pool)return [];
+    $first=array_keys($pool,max($pool),true);
+    return count($first)===1?$first:[];
 }
 function rb_settle(mysqli $db,int $session,array &$cfg,array $members):void {
     if(empty($cfg['balanceV']))return; // Pre-migration matches have already received their credits.
@@ -70,6 +84,11 @@ function rb_settle(mysqli $db,int $session,array &$cfg,array $members):void {
             $flag='Grupo repetido con un único anotador · '.(count($misses)?'fallos rivales':'sin respuestas rivales');
         if($flag)bal_event($db,(int)array_key_first($hits),'review',0,"$id · $flag");
     }
+    $scores=[];
+    foreach(gp_rows($db,'SELECT user_id,score FROM game_session_players WHERE session_id=? FOR UPDATE',[$session]) as $p){
+        $scores[(int)$p['user_id']]=(int)$p['score'];
+    }
+    $winners=rb_winners($cfg,$members,$scores);
     $wisdomRate=economia_get_config($db,'sabiduria_respuesta_correcta',2);
     $wisdomLimit=economia_get_config($db,'sala_tope',20);
     foreach($ids as $uid){
@@ -83,29 +102,32 @@ function rb_settle(mysqli $db,int $session,array &$cfg,array $members):void {
         $used=(int)gp_rows($db,"SELECT SUM(delta) n FROM growth_log WHERE user_id=? AND source='room' AND resource='sabiduria' AND created_at>=CURRENT_DATE FOR UPDATE",[$uid])[0]['n'];
         $total=&$cfg['totals'][$uid];
         $total??=['hits'=>0,'bonus'=>0];
-        $total['ranking']=$total['wisdom']=0;
+        $total['roomPrize']=$total['wisdom']=0;
+        if($rules['on'] && in_array($uid,$winners,true) && $earned+$rules['rate']<=$rules['cap']){
+            ach_q($db,'INSERT INTO room_prizes(match_id,user_id,amount) VALUES(?,?,?)',[$id,$uid,$rules['rate']]);
+            $earned+=$rules['rate'];
+            $total['roomPrize']=$rules['rate'];
+            bal_event($db,$uid,'victory',$rules['rate'],"Victoria en Sala · $id");
+        }
         foreach($hits[$uid]??[] as $i){
-            $points=$rules['on']&&$earned+$rules['rate']<=$rules['cap']?$rules['rate']:0;
             $wisdom=max(0,min($wisdomRate,$wisdomLimit-$used));
             $op="room-$id-$i";
             $ref="Sala $id · Ronda ".($i+1);
-            if($points)gp_change($db,$uid,'points',$points,'room',$ref,null,$op);
             if($wisdom){
                 gp_change($db,$uid,'sabiduria',$wisdom,'room',$ref,null,$op);
                 economia_log($db,$uid,'sabiduria',$wisdom,$ref);
             }
-            ach_q($db,'UPDATE room_receipts SET points=?,wisdom=? WHERE match_id=? AND round_num=? AND user_id=?',[$points,$wisdom,$id,$i,$uid]);
-            $earned+=$points;$used+=$wisdom;
-            $total['ranking']+=$points;$total['wisdom']+=$wisdom;
+            ach_q($db,'UPDATE room_receipts SET wisdom=? WHERE match_id=? AND round_num=? AND user_id=?',[$wisdom,$id,$i,$uid]);
+            $used+=$wisdom;
+            $total['wisdom']+=$wisdom;
         }
         if($rules['on']){
             $limited=$earned+$rules['rate']>$rules['cap'];
             ach_q($db,'UPDATE room_allowance SET points=?,capped=GREATEST(capped,?) WHERE day_key=? AND user_id=?',[$earned,(int)$limited,$day,$uid]);
             if($limited&&!$row['capped']&&$policy['notify'])
-                bal_notice($db,$uid,'Alcanzaste el límite diario de ranking en Sala. Sigue jugando y vuelve a sumar a medianoche de Bogotá.');
+                bal_notice($db,$uid,'Alcanzaste el límite diario de Puntos de Sala. Sigue jugando y vuelve a sumar a medianoche de Bogotá.');
         }
         $total['limited']=$limited;
-        if($total['ranking'])bal_event($db,$uid,'ranking',$total['ranking'],"Partida $id");
         unset($total);
     }
     ach_q($db,"UPDATE room_balance SET state='finished',flag=? WHERE match_id=?",[$flag,$id]);

@@ -1,5 +1,11 @@
 # Camino al Reino Game UI Kit
 
+## Balance · Corazones del Camino y Puntos de Sala
+
+[Ventana de recuperación](../js/campaign-hearts.js) y [estilos](../css/balance.css). El HUD y el mapa abren un diálogo sobre el paisaje del Reino. Corazones dorados y rojos, huecos grises, contador, barra, pergamino de Sabiduría y ofertas. El botón verde permite esperar. Para una compra múltiple, cada corazón pasa del gris al rojo en 400 ms con 440 ms entre inicios. El sonido de estrella acompaña cada aparición. La celebración termina con destellos. Con movimiento reducido se actualiza todo al instante.
+
+[Moneda de Sala](../imgs/mobile/sala/points-v1.svg) es un SVG original de 96 unidades, con estrella y libro sobre esmalte azul, borde de oro y fondo transparente. El propio archivo es la fuente. Se muestra junto al saldo, al interruptor y al resultado. La ficha se encuentra en Estudio de diseño → Componentes y estados. [Reglas y pruebas](BALANCE.md).
+
 ## Centro de Sala · Vista interactiva
 
 [Centro de Sala](../admin/sala.php) comparte [la espera](../includes/room-lobby.php) y [el combate](../includes/room-arena.php) con el juego. El simulador usa la portada de Sala, el escudo VS y los retratos de `data/characters.json`. En grupos, las tarjetas se distribuyen en filas y el marcador destaca la posición propia o la meta de clan. Comprueba el caso de dos y el de diez participantes en el selector de 320, 390 y 430 px. [Reglas y controles](SALA.md#centro-de-sala).

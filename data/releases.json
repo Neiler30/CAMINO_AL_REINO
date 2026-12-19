@@ -343,5 +343,39 @@
         },
         "questions": 1800,
         "challenges": 20
+    },
+    {
+        "id": 11,
+        "version": "1.5.0",
+        "revision": 5,
+        "type": "minor",
+        "date": "2026-12-19",
+        "title": "Corazones del Camino y Puntos de Sala",
+        "summary": "Tus vidas te acompañan entre niveles. Las victorias de Sala ahora tienen su propio premio.",
+        "image": "imgs/mobile/dispatch-sala-grupos-v1.webp",
+        "changes": [
+            "Recupera un corazón cada diez minutos, incluso sin conexión. Toca los corazones para esperar gratis o usar Sabiduría.",
+            "Gana 10 Puntos de Sala por victoria, hasta 100 diarios. Mira tu saldo al entrar en Sala. El marcador y la rapidez ya no suman al ranking global."
+        ],
+        "components": [
+            "rooms",
+            "play",
+            "journey",
+            "economy",
+            "stories",
+            "admin",
+            "docs"
+        ],
+        "books": {
+            "Génesis": 30,
+            "Éxodo": 30,
+            "Levítico": 30,
+            "Números": 30,
+            "Deuteronomio": 30,
+            "Josué": 30
+        },
+        "questions": 1800,
+        "challenges": 20,
+        "destination": "guide"
     }
 ]

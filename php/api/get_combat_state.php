@@ -241,6 +241,7 @@ if ($roomStatus==='in_game' && isset($decodedQuestions[$currentQuestionIndex])) 
         }
     }
 }
+if($roomStatus==='complete')$config['myRoomBalance']=rb_wallet($conn,$user_id);
 $conn->commit();
 
 echo json_encode([

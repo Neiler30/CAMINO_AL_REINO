@@ -66,6 +66,11 @@ function tour_payload(mysqli $db,int $uid,string $screen,bool $own,bool $canRepl
         foreach($t['steps'] as $step){
             if(!($step['active']??true))continue;
             $v=tour_source($step,$actor);
+            // Keep the published files, but do not narrate the superseded refill rule.
+            if(in_array($step['id']??'',['nivel_vidas','derrota_primera'],true)
+                &&preg_match('/comenzarás con todas tus vidas|vuelve a intentarlo con todas tus vidas/iu',$v['text'])){
+                foreach($base['steps'] as $fresh)if($fresh['id']===$step['id'])$v=['text'=>$fresh['text']];
+            }
             unset($step['voices']);
             $step['text']=$v['text'];
             if($cfg['flags']['voice']&&$cfg['guides']['voice'])$step['src']=$v['src']??null;

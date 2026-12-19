@@ -4,6 +4,9 @@
         <div class="room-welcome-copy"><span>MEJOR EN COMPAÑÍA</span><h1>Una sala.<br>Muchas historias.</h1><p>Reúne a tus amigos y descubran cuánto saben de la Biblia.</p></div>
         <img class="room-welcome-art" src="imgs/mobile/room-v2.webp" alt="Compañeros de aventura" width="230" height="230">
     </header>
+    <?php if(isset($roomWallet)): ?>
+    <div class="room-purse"><img src="imgs/mobile/sala/points-v1.svg" alt=""><div><b>Puntos de Sala</b><small>Por victorias · Fuera del ranking</small></div><strong><?=number_format($roomWallet,0,',','.')?></strong></div>
+    <?php endif; ?>
     <section class="room-create-card">
         <div class="room-section-title"><img src="imgs/mobile/icons/clan-v1.webp" width="48" height="48" alt=""><div><span>EL RETO LO ELIGES TÚ</span><h2>Reúne a tu equipo</h2></div></div>
         <p>Prepara la partida y comparte tu código.</p>

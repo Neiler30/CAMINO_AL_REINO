@@ -52,6 +52,7 @@ if ($modo === 'sala') {
     require_once dirname(__DIR__,2).'/php/includes/room_join.php';
     require_once dirname(__DIR__,2).'/php/includes/room_balance.php';
     $balance=bal_rules($conn);
+    $roomWallet=rb_wallet($conn,(int)$userId);
     $allowance=gp_rows($conn,'SELECT points FROM room_allowance WHERE day_key=? AND user_id=?',[rb_day(),$userId])[0]??[];
     $balance['earned']=(int)($allowance['points']??0);
     $studio=rs_read($conn);
@@ -798,11 +799,11 @@ $jsPlayerNames = isset($roomData['room']['players'])
 <link rel="stylesheet" href="css/kingdom-mobile.css?v=9">
 <meta name="theme-color" content="#153d53">
 <link rel="stylesheet" href="css/realm-cartoon.css?v=14">
-<?php if ($section === 'game' && $modo === 'aventura'): ?><link rel="stylesheet" href="css/adventure-mobile.css?v=1"><meta name="story-token" content="<?= identity_csrf() ?>"><link rel="stylesheet" href="css/stories.css?v=4"><script defer src="js/stories.js?v=10"></script><link rel="stylesheet" href="css/balance.css?v=1"><script defer src="js/campaign-hearts.js?v=1"></script><link rel="stylesheet" href="css/wisdom.css?v=1"><script defer src="js/wisdom.js?v=2"></script><?php endif; ?>
+<?php if ($section === 'game' && $modo === 'aventura'): ?><link rel="stylesheet" href="css/adventure-mobile.css?v=1"><meta name="story-token" content="<?= identity_csrf() ?>"><link rel="stylesheet" href="css/stories.css?v=4"><script defer src="js/stories.js?v=10"></script><script defer src="js/campaign-hearts.js?v=3"></script><link rel="stylesheet" href="css/wisdom.css?v=1"><script defer src="js/wisdom.js?v=2"></script><?php endif; ?>
 <link rel="stylesheet" href="css/room-mobile.css?v=4">
 <link rel="stylesheet" href="css/room-stage.css?v=2">
 <script src="js/room-stage.js?v=2" defer></script>
-<link rel="stylesheet" href="css/balance.css?v=1"><script src="js/room-presentation.js?v=12" defer></script>
+<link rel="stylesheet" href="css/balance.css?v=3"><script src="js/room-presentation.js?v=13" defer></script>
 <link rel="stylesheet" href="css/character-select.css?v=4"><link rel="stylesheet" href="css/victory-results.css?v=5"><script>window.victoryReady=import("./js/victory-results.js?v=9");</script>
 <?php if ($section === 'game' && $modo === 'aventura'): ?><link rel="stylesheet" href="css/level-entry.css?v=1"><?php endif; ?>
 </head>
@@ -1640,9 +1641,9 @@ $jsPlayerNames = isset($roomData['room']['players'])
                         <label><input type="checkbox" name="sistema_vidas"><img src="imgs/mobile/icons/heart-v1.webp" alt="">Vidas</label>
                     </div>
                     <label class="rank-switch">
-                        <img src="imgs/mobile/icons/ranking-v1.webp" alt="">
-                        <strong>Puntos de ranking</strong>
-                        <input type="checkbox" role="switch" name="ranking" aria-describedby="rank-description" aria-label="Puntos de ranking">
+                        <img src="imgs/mobile/sala/points-v1.svg" alt="">
+                        <strong>Puntos de Sala</strong>
+                        <input type="checkbox" role="switch" name="roomPrize" aria-describedby="rank-description" aria-label="Puntos de Sala">
                         <span id="rank-description" aria-live="polite"></span>
                     </label>
                     <p id="roomConfigFeedback" class="room-config-feedback" role="status"></p><div class="config-group room-config-actions">
@@ -1720,7 +1721,7 @@ $jsPlayerNames = isset($roomData['room']['players'])
             form.dificultad.value = cfg.dificultad || 'media';
             form.activar_poderes.checked = !!cfg.activar_poderes;
             form.bonus_velocidad.checked = !!cfg.bonus_velocidad;
-            form.ranking.checked=!!cfg.ranking?.on;
+            form.roomPrize.checked=!!cfg.roomPrize?.on;
             form.sistema_vidas.checked = !!cfg.sistema_vidas;
             document.querySelectorAll('.preset-btn').forEach(b=>{b.classList.remove('is-selected');b.setAttribute('aria-pressed','false');});
             for(const field of [form.modo,form.tematica,form.tipo_preguntas]){
@@ -1738,19 +1739,17 @@ $jsPlayerNames = isset($roomData['room']['players'])
 
         const roomPolicy=JSON.parse(document.getElementById('roomPolicy').textContent);
         const rankForm=document.getElementById('configForm');
-        const rankToggle=rankForm.ranking;
+        const rankToggle=rankForm.roomPrize;
         rankToggle.defaultChecked=roomPolicy.balance.default;
         function showRanking(){
             const b=roomPolicy.balance, mode=rankForm.modo.value;
-            const rounds=Number((rankForm.num_rondas||rankForm.num_preguntas)?.value||0);
             const max=Number(rankForm.max_jugadores?.value||2);
             rankToggle.disabled=!b.enabled||b.disabled.includes(mode)||max<b.minPlayers;
             if(rankToggle.disabled)rankToggle.checked=false;
-            const possible=Math.min(rounds,Number(rankForm.objetivo_aciertos?.value||rounds))*b.rate;
             document.getElementById('rank-description').textContent=rankToggle.disabled?
                 (max<b.minPlayers?'Requiere al menos '+b.minPlayers+' jugadores.':'No disponible en esta modalidad.'):
-                (rankToggle.checked?'Activo · +'+b.rate+' por acierto. Máximo '+possible+' por partida. Mínimo '+b.minPlayers+' jugadores.':
-                'Desactivado · Solo puntúas en la partida. Actívalo para sumar '+b.rate+' por acierto al ranking.')+
+                (rankToggle.checked?'Activo · +'+b.rate+' por victoria. Saldo independiente del ranking. Mínimo '+b.minPlayers+' jugadores.':
+                'Desactivado · Sin premio por victoria. El marcador sigue funcionando.')+
                 ' Límite diario '+b.cap+'. '+(b.earned+b.rate>b.cap?'Llegaste al límite. Puedes seguir jugando.':'Hoy llevas '+b.earned+'.');
         }
         rankForm.addEventListener('input',showRanking);
@@ -1804,7 +1803,7 @@ $jsPlayerNames = isset($roomData['room']['players'])
             const editing = isEditing && currentRoomCode;
             const feedback = document.getElementById('roomConfigFeedback');
             const formData = new FormData(this);
-            formData.set('ranking',rankToggle.checked&&!rankToggle.disabled?'1':'0');
+            formData.set('roomPrize',rankToggle.checked&&!rankToggle.disabled?'1':'0');
             if (editing) formData.append('room_code', currentRoomCode);
             button.disabled = true; button.textContent = 'Preparando…'; feedback.textContent = '';
             try {

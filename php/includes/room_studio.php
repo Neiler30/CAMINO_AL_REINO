@@ -216,7 +216,7 @@ function rs_post_config(mysqli $db,int $host,array $input,array $members=[]):arr
     foreach(['activar_poderes','bonus_velocidad','sistema_vidas'] as $key)$raw[$key]=!empty($input[$key]);
     require_once __DIR__.'/room_balance.php';
     $policy=bal_rules($db);
-    $raw['ranking']=rb_options($policy,$raw['mode'],isset($input['ranking'])?$input['ranking']==='1':$policy['default']);
+    $raw['roomPrize']=rb_options($policy,$raw['mode'],isset($input['roomPrize'])?$input['roomPrize']==='1':$policy['default']);
     $doc=rs_read($db);
     $cfg=rs_validate_config($raw,$doc['rules'],count($members));
     rs_available($cfg,rs_capacity(rs_banks($doc),$doc['rules']));

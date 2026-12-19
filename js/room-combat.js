@@ -306,8 +306,16 @@
       return row;
     }));
     byId('resultText').textContent=cfg.void?'Partida abandonada · Sin recompensas':
-      me.totals.limited?'Límite diario alcanzado · Puedes seguir jugando':cfg.ranking?.on?'Recompensas de la partida':'Ranking desactivado';
-    byId('breakdown').textContent=me.score+' pts en sala · +'+(me.totals.ranking||0)+' de ranking · +'+me.totals.wisdom+' de Sabiduría';
+      me.totals.limited?'Límite diario alcanzado · Puedes seguir jugando':me.totals.roomPrize?'¡Ganaste Puntos de Sala!':cfg.roomPrize?.on?'Resultado de la partida':'Sin premio de Sala';
+    byId('breakdown').textContent=me.score+' de marcador · +'+me.totals.wisdom+' de Sabiduría';
+    if(!demo && cfg.myRoomBalance!=null){
+      const bank=node('div','room-tally');
+      const coin=node('img','');
+      coin.src='imgs/mobile/sala/points-v1.svg';coin.alt='';
+      bank.append(coin,node('strong','','+'+(me.totals.roomPrize||0)+' Puntos de Sala'),node('span','','Total '+cfg.myRoomBalance));
+      byId('breakdown').after(bank);
+      if(me.totals.roomPrize)window.audio?.playSound('wallet');
+    }
     if(demo){
       byId('resultText').textContent='Resultado de prueba · Sin abono';
       byId('breakdown').textContent=me.score+' puntos simulados';

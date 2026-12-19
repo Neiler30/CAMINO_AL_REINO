@@ -9,7 +9,7 @@
   function renderRules(config){
     const mode=config.mode||config.modo||'puntuacion';
     const clan=state.room.clan;
-    const key=JSON.stringify([mode,config.ranking,config.tematica,config.tipo_preguntas,config.num_rondas,config.num_preguntas,config.dificultad,
+    const key=JSON.stringify([mode,config.roomPrize,config.tematica,config.tipo_preguntas,config.num_rondas,config.num_preguntas,config.dificultad,
       config.tiempo_por_pregunta,config.sistema_vidas,config.num_vidas,config.vida_inicial,config.bonus_velocidad,
       config.activar_poderes,config.objetivo_aciertos,clan]);
     if(key===lastRules)return;
@@ -30,8 +30,8 @@
       img.src='imgs/mobile/'+src+'-v1.'+(src==='sala/clock'?'svg':'webp');img.alt='';
       dt.textContent=label;dd.append(img,document.createTextNode(value));item.append(dt,dd);return item;
     }));
-    const rank=config.ranking;
-    const extras=[rank?.on?'Ranking activo · +'+rank.rate+' por acierto al terminar · Tope diario '+rank.cap+' · Mínimo '+rank.min+' jugadores':'Ranking desactivado · Solo marcador de sala'];
+    const rank=config.roomPrize;
+    const extras=[rank?.on?'Puntos de Sala · +'+rank.rate+' por victoria · Tope diario '+rank.cap+' · Mínimo '+rank.min+' jugadores':'Sin Puntos de Sala por victoria'];
     if(rank?.on&&window.document.getElementById('roomPolicy')){
       const {balance}=JSON.parse(byId('roomPolicy').textContent);
       if(balance && balance.earned+rank.rate>rank.cap)extras.push('Alcanzaste tu límite diario. Puedes seguir jugando.');
@@ -105,7 +105,7 @@
     }
     const error=options.length?'Hay '+total+' rondas disponibles. Para continuar, '+options.join(' o ')+'.':'';
     rounds?.setCustomValidity(error);
-    out.textContent=error||total.toLocaleString('es-CO')+' escenas disponibles · 10 puntos por acierto'+(form.bonus_velocidad.checked?' y 5 extra en la primera mitad del tiempo.':'.');
+    out.textContent=error||total.toLocaleString('es-CO')+' escenas · 10 de marcador por acierto'+(form.bonus_velocidad.checked?' y 5 extra en la primera mitad del tiempo.':'.');
   }
   document.getElementById('configForm')?.addEventListener('input',describeBank);
   document.getElementById('configForm')?.addEventListener('change',describeBank);

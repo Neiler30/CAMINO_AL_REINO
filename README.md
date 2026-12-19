@@ -8,7 +8,7 @@
 
 Una aventura de preguntas bíblicas para móvil. Recorre el mapa, descubre qué pistas ofrece cada pasaje y comparte el desafío con tu grupo.
 
-<p><img src="docs/readme/estado.svg" width="572" alt="Versión 1.4.0 · Jugable · PWA instalable · En desarrollo"></p>
+<p><img src="docs/readme/estado.svg" width="572" alt="Versión 1.5.0 · Jugable · PWA instalable · En desarrollo"></p>
 
 [El juego](#sobre-el-juego) · [Galería](#recorrido-visual) · [Desafío](#prueba-un-desafío) · [Campaña](#estado-de-la-campaña) · [Instalación](#instalación) · [Documentación](#documentación) · [Autoría](#autoría)
 
@@ -22,7 +22,7 @@ Una aventura de preguntas bíblicas para móvil. Recorre el mapa, descubre qué 
 
 Puedes jugar a tu ritmo, repasar en familia o abrir una sala para tu grupo de jóvenes. Una buena forma de empezar en grupo es leer juntos el pasaje, responder por separado y comparar las pistas que encontró cada persona.
 
-**La versión 1.4.0** incluye 3.000 preguntas en [Sala](docs/SALA.md) desde la revisión R005 e incorpora [música continua, efectos y controles de volumen](docs/AUDIO.md). Reta a tus amigos, compite en Eliminación o reúne a tu clan para alcanzar una meta entre todos. Las partidas de grupo admiten hasta diez participantes. Duelo y Rápida siguen siendo para dos.
+**La versión 1.5.0** añade [corazones persistentes y Puntos de Sala](docs/BALANCE.md). El juego incluye 3.000 preguntas en [Sala](docs/SALA.md) desde la revisión R005 e incorpora [música continua, efectos y controles de volumen](docs/AUDIO.md). Reta a tus amigos, compite en Eliminación o reúne a tu clan para alcanzar una meta entre todos. Las partidas de grupo admiten hasta diez participantes. Duelo y Rápida siguen siendo para dos.
 
 **El parche 1.1.4** muestra los avisos activos en cada entrada al juego con un acceso directo a su detalle. El parche 1.1.3 permite pausar y ampliar los avisos de versiones desde Administración. El parche 1.1.2 incorpora el avance automático de los tutoriales y reinicia sus explicaciones para todas las cuentas. La [versión 1.1.0](docs/RELEASES.md) incorporó la Guía del Reino y los avisos de publicación.
 
@@ -193,7 +193,7 @@ La [Guía del Reino](app/pages/documentation.php) está en `/documentacion` dent
 **DEKL4N dev**<br>
 Desarrollado por **Neyller Castro** · 2026
 
-[Versión 1.4.0](data/releases.json) · Guía y novedades del Reino
+[Versión 1.5.0](data/releases.json) · Guía y novedades del Reino
 
 [Volver al inicio](#camino-al-reino)
 

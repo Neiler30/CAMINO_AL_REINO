@@ -2,10 +2,10 @@
  const panel=document.getElementById('bal-panel'),root=document.getElementById('admin-workspace');
  const player=root.dataset.player,body=panel.querySelector('div'),msg=panel.querySelector('output');
  const esc=x=>String(x??'').replace(/[<>&"']/g,k=>'&#'+k.charCodeAt(0)+';');
- const names={ranking:'Ranking',regen:'Recarga',purchase:'Compra',aid:'Ayuda',loss:'Error',admin:'Ajuste',capacity:'Capacidad',review:'Revisar',policy:'Reglas',abandoned:'Salida'};
- const toggles={enabled:'Habilitar ranking',default:'Activado al crear sala',alert:'Detectar patrones sospechosos',shop:'Recuperar con Sabiduría',notify:'Avisos de recuperación y límite'};
- const fields={rate:'Puntos por acierto',cap:'Límite diario',minPlayers:'Mínimo de participantes',repeat:'Repeticiones por hora para revisión',capacity:'Capacidad (1–6)',minutes:'Minutos por corazón'};
- const labels={gratis:'Vidas gratuitas',compradas:'Vidas compradas',gastado:'Sabiduría consumida',alertas:'Alertas',puntos:'Puntos globales',puntuables:'Con ranking',amistosas:'Sin ranking',abandonos:'Abandonos',limite:'Al límite hoy'};
+ const names={victory:'Victoria de Sala',regen:'Recarga',purchase:'Compra',aid:'Ayuda',loss:'Error',admin:'Ajuste',capacity:'Capacidad',review:'Revisar',policy:'Reglas',abandoned:'Salida'};
+ const toggles={enabled:'Habilitar Puntos de Sala',default:'Activado al crear sala',alert:'Detectar patrones sospechosos',shop:'Recuperar con Sabiduría',notify:'Avisos de recuperación y límite'};
+ const fields={rate:'Puntos por victoria',cap:'Límite diario',minPlayers:'Mínimo de participantes',repeat:'Repeticiones por hora para revisión',capacity:'Capacidad (1–6)',minutes:'Minutos por corazón'};
+ const labels={gratis:'Vidas gratuitas',compradas:'Vidas compradas',gastado:'Sabiduría consumida',alertas:'Alertas',puntos:'Puntos de Sala',puntuables:'Con premio activo',amistosas:'Sin premio activo',abandonos:'Abandonos',limite:'Al límite hoy'};
  const number=(name,title,n,min=1)=>`<label>${title}<input name="${name}" type="number" value="${n}" min="${min}" required></label>`;
  const check=(name,title,v)=>`<label><input name="${name}" type="checkbox" ${v?'checked':''}>${esc(title)}</label>`;
  let busy=false;
@@ -20,17 +20,17 @@
   }catch(e){msg.textContent=e.message;}
   finally{busy=false;}
  }
- function render({hearts:h,rules:r,modes,stats,events,capped,flags}){
+ function render({wallet,hearts:h,rules:r,modes,stats,events,capped,flags}){
   const controls=player?`
-    <h3>${h.count} / ${h.capacity} corazones</h3>
+    <p><b>${wallet} Puntos de Sala</b> · Saldo independiente</p><h3>${h.count} / ${h.capacity} corazones</h3>
     <p>${h.next?'Próxima vida · '+new Date(h.next*1000).toLocaleString('es-CO'): 'Recarga completa'}</p>
     ${number('count','Vidas que quedarán',h.count,0)}
     <button type="button" id="bal-full">Seleccionar máximo</button>`:`
     <div class="bal-grid">${Object.entries(stats).map(([k,v])=>`<div>${labels[k]}<strong>${Number(v||0).toLocaleString('es-CO')}</strong></div>`).join('')}</div>
     <p>Al límite hoy en Bogotá (primeros 100) · ${capped.map(id=>`<a href="jugador?player=${esc(id)}">${esc(id)}</a>`).join(' · ')||'Nadie'}</p>
     <details><summary>Últimas alertas para revisión</summary>${flags.map(f=>`<p>${esc(f.created_at)} · ${esc(f.mode)} · ${esc(f.match_id)} · ${esc(f.flag)}</p>`).join('')||'Sin alertas'}</details>
-    <h3>Sala · Puntos de ranking</h3>
-    <p>Se abonan al terminar. El tope debe ser múltiplo de los puntos por acierto. La detección solo marca partidas para revisión.</p>
+    <h3>Sala · Puntos de Sala</h3>
+    <p>Se abonan al ganar. No afectan al ranking global. El tope debe ser múltiplo de los puntos por victoria. La detección solo marca partidas para revisión.</p>
     <div class="bal-grid">${Object.keys(toggles).slice(0,3).map(k=>check(k,toggles[k],r[k])).join('')}
     ${Object.keys(fields).slice(0,4).map(k=>number(k,fields[k],r[k])).join('')}</div>
     <h4>Modalidades que pueden puntuar</h4>

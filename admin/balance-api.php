@@ -29,7 +29,7 @@ function balance_update(mysqli $db,array $data,int $actor,string $reason):void {
         'minutes'=>[1,1440],'capacity'=>[1,6]] as $k=>$limits){
         $rules[$k]=balance_number($data[$k]??null,...$limits);
     }
-    st_check($rules['cap']%$rules['rate']===0,'El tope debe ser múltiplo del abono por acierto.');
+    st_check($rules['cap']%$rules['rate']===0,'El tope debe ser múltiplo del premio por victoria.');
     foreach(range(0,5) as $i){
         $rules['prices'][]=balance_number($data['prices'][$i]??null,1,100000);
         if($i)st_check($rules['prices'][$i]>=$rules['prices'][$i-1]&&$rules['prices'][$i]<=$rules['prices'][$i-1]+$rules['prices'][0],'Revisa los precios. El paquete debe costar al menos lo que cuesta el anterior y como máximo una vida más.');
@@ -50,7 +50,7 @@ try {
     if(isset($d['player'])){
         $uid=identity_internal_id($conn,$d['player']);
         st_check($uid>0&&in_array($action,['read','adjust'],true));
-        $out=['hearts'=>st_tx($conn,$uid,function()use($conn,$uid,$d,$action,$reason,$actor){
+        $out=['wallet'=>rb_wallet($conn,$uid),'hearts'=>st_tx($conn,$uid,function()use($conn,$uid,$d,$action,$reason,$actor){
             $h=bal_hearts($conn,$uid);
             if($action==='adjust'){
                 st_check($h['revision']===($d['revision']??null),'Las vidas cambiaron. Actualiza la ficha.');
@@ -67,7 +67,7 @@ try {
         $out=['rules'=>bal_rules($conn),'modes'=>array_map(fn($m)=>$m[0],ROOM_MODES)];
         $out['stats']=st_one($conn,"SELECT SUM(IF(kind='regen',amount,0)) AS gratis,
             SUM(IF(kind='purchase',amount,0)) AS compradas,SUM(cost) AS gastado,
-            SUM(kind='review') AS alertas,SUM(IF(kind='ranking',amount,0)) AS puntos FROM balance_events")
+            SUM(kind='review') AS alertas,SUM(IF(kind='victory',amount,0)) AS puntos FROM balance_events")
             +st_one($conn,"SELECT SUM(ranked) AS puntuables,SUM(1-ranked) AS amistosas,SUM(state='abandoned') AS abandonos FROM room_balance")
             +st_one($conn,'SELECT COUNT(*) AS limite FROM room_allowance WHERE day_key=? AND capped=1',[rb_day()]);
         $out['capped']=array_column(st_rows($conn,'SELECT u.player_id FROM room_allowance r JOIN users u ON u.id=r.user_id WHERE day_key=? AND r.capped=1 ORDER BY u.id LIMIT 100',[rb_day()]),'player_id');

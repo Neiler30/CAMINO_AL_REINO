@@ -28,9 +28,16 @@ CREATE TABLE IF NOT EXISTS room_balance (
 
 CREATE TABLE IF NOT EXISTS room_receipts (
  match_id CHAR(16) NOT NULL, round_num SMALLINT NOT NULL, user_id INT NOT NULL,
- hit TINYINT NOT NULL, elapsed_ms INT NOT NULL, points INT NOT NULL DEFAULT 0,
+ hit TINYINT NOT NULL, elapsed_ms INT NOT NULL,
  wisdom INT NOT NULL DEFAULT 0, PRIMARY KEY(match_id,round_num,user_id),
  KEY(user_id,match_id), FOREIGN KEY(match_id) REFERENCES room_balance(match_id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+CREATE TABLE IF NOT EXISTS room_prizes (
+ match_id CHAR(16) NOT NULL, user_id INT NOT NULL, amount INT NOT NULL,
+ created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+ PRIMARY KEY(match_id,user_id), KEY(user_id,amount),
+ FOREIGN KEY(match_id) REFERENCES room_balance(match_id)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 
 CREATE TABLE IF NOT EXISTS room_allowance (

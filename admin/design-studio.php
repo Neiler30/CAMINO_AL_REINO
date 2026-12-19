@@ -163,6 +163,13 @@ $assets=[];$root=realpath(__DIR__.'/../imgs/mobile');foreach(new RecursiveIterat
                             data-demo="<?= $label ?>"><?= $label ?></button><?php endforeach;?></div>
                     <div class="studio-specs">
                         <article>
+                            <h3>Corazones y Puntos de Sala</h3>
+                            <img src="../imgs/mobile/icons/heart-v1.webp" width="50" alt="Vida de campaña">
+                            <img src="../imgs/mobile/sala/points-v1.svg" width="50" alt="Puntos de Sala">
+                            <p>Recarga secuencial con Sabiduría y premio por victoria independiente del ranking.</p>
+                            <a href="economia">Abrir Balance</a>
+                        </article>
+                        <article>
                             <h3>Progreso del Camino</h3><label>Vista previa <input id="progress-input" type="range"
                                     min="0" max="100" value="60"></label><progress id="progress-preview" max="100"
                                 value="60"></progress><output id="progress-value">60%</output>

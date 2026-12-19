@@ -6,12 +6,20 @@
   const dlg=document.createElement('dialog');
   dlg.className='heart-sheet';
   dlg.setAttribute('aria-labelledby','heart-heading');
+  const wisdom='imgs/mobile/achievements/wisdom-v1.webp';
   dlg.innerHTML=`
-    <header><img alt="" src="${image}"><h2 id="heart-heading">Corazones del Camino</h2></header>
-    <div class="heart-strip"></div>
-    <b data-clock></b>
-    <progress aria-label="Recuperación gratuita" max="1"></progress>
-    <p class="heart-wallet"><img alt="" src="imgs/mobile/achievements/wisdom-v1.webp"><span></span></p>
+    <header><h2 id="heart-heading">Corazones del Camino</h2>
+      <button type="button" aria-label="Cerrar" data-close>×</button>
+    </header>
+    <div class="heart-view">
+      <div class="heart-strip"></div>
+      <strong class="heart-count"></strong>
+    </div>
+    <div class="heart-rest">
+      <b data-clock></b>
+      <progress aria-label="Recuperación gratuita" max="1"></progress>
+    </div>
+    <div class="heart-wallet"><img alt="" src="${wisdom}"><span></span></div>
     <section></section>
     <p role="status"></p>
     <button type="button" data-wait>Esperar gratis</button>`;
@@ -19,41 +27,78 @@
   const at=selector=>dlg.querySelector(selector);
   const area=at('section'),status=at('[role=status]');
   let h,base,pending,buying=false,confirming=false,retry=0,offline=false;
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)');
+  let fillTimers=[],shown=null;
+  function stopFill(){
+    fillTimers.forEach(clearTimeout);fillTimers=[];shown=null;
+    dlg.classList.remove('heart-paid','filling');
+  }
+  function fillPurchase(from,to){
+    if(reduce.matches||!dlg.open||to<=from)return;
+    const strip=at('.heart-strip');
+    const cards=[...strip.children].slice(from,to);
+    dlg.classList.add('filling');
+    shown=from;
+    cards.forEach((img,i)=>{
+      img.className='is-empty waiting';
+      img.style.animationDelay='';
+      fillTimers.push(setTimeout(()=>{
+        img.className='heart-reveal';
+        shown=from+i+1;
+        at('.heart-count').textContent=shown+' / '+h.capacity;
+        window.audio?.playSound('star');
+      },90+440*i));
+    });
+    fillTimers.push(setTimeout(()=>{
+      stopFill();dlg.classList.add('heart-paid');
+      status.textContent='¡Recuperaste '+cards.length+(cards.length===1?' corazón!':' corazones!');
+      tick();
+    },90+440*cards.length));
+    status.textContent='Recuperando corazones…';
+    tick();
+  }
   const row=(container,old)=>{
     container.replaceChildren();
     for(let i=0;i<h.capacity;i++){
       const heart=new Image();
       heart.src=image;heart.alt='';
       heart.classList.toggle('is-empty',i>=h.count);
-      if(old!=null && (i<old)!==(i<h.count))heart.classList.add(i<old?'heart-lost':'heart-gained');
+      if(old!=null && (i<old)!==(i<h.count)){
+        heart.style.animationDelay=Math.abs(i-Math.min(old,h.count))*95+'ms';
+        heart.classList.add(i<old?'heart-lost':'heart-gained');
+      }
       container.append(heart);
     }
   };
-  function button(text,fn,disabled=false){
+  function button(html,fn,cls,disabled=false){
     const b=document.createElement('button');
-    b.textContent=text;b.type='button';b.onclick=fn;b.disabled=disabled;area.append(b);
+    b.innerHTML=html;b.type='button';b.onclick=fn;b.disabled=disabled;b.className=cls;area.append(b);
   }
   function choices(){
     confirming=false;
     area.replaceChildren();
     if(!h)return;
     const missing=h.capacity-h.count;
-    at('[data-wait]').textContent=missing?'Esperar gratis':'Continuar';
+    dlg.classList.toggle('complete',!missing);
+    at('[data-wait]').textContent=missing?'Esperar gratis':'¡Seguir la aventura!';
     if(!missing||!h.shop)return;
     for(const n of new Set([1,missing])){
       const cost=h.prices[n-1];
-      const label=n===1?'Recuperar 1 corazón':'Recuperar todos (+'+n+')';
-      button(label+' · '+cost+' de Sabiduría',()=>{
+      const label=n===1?'Un corazón':'Recarga completa';
+      const lack=Math.max(0,cost-h.balance);
+      const saved=h.prices[0]*n-cost;
+      button(`<span class="heart-pack"><img src="${image}" alt="">+${n}</span>
+        <span>${label}<small>${lack?'Te faltan '+lack+' de Sabiduría':saved?'Ahorras '+saved+' de Sabiduría':n===missing?'Todas tus vidas':'Conservas la recarga'}</small></span>
+        <b><img src="${wisdom}" alt="Sabiduría">${cost}</b>`,()=>{
         confirming=true;
         const quote={quantity:n,cost,balance:h.balance,revision:h.revision,policy:h.policy};
-        const summary=document.createElement('p');
-        summary.textContent=`Recuperas ${n} ${n===1?'corazón':'corazones'} por ${cost} de Sabiduría. Tu saldo pasará de ${h.balance} a ${h.balance-cost}.`;
-        area.replaceChildren(summary);
-        button('Confirmar compra',()=>purchase(quote));
-        button('Cancelar',choices);
-      },h.balance<cost);
+        area.innerHTML=`<div class="heart-quote"><strong>¿Recuperar ${n} ${n===1?'corazón':'corazones'}?</strong>
+          <div><span>Saldo actual<b>${h.balance}</b></span><span>Coste<b>−${cost}</b></span><span>Te quedan<b>${h.balance-cost}</b></span></div></div>`;
+        button('Confirmar · '+cost+' de Sabiduría',()=>purchase(quote),'heart-accept');
+        button('Volver a las opciones',choices,'heart-back');
+        area.querySelector('button').focus();
+      },'heart-offer'+(n>1?' heart-bundle':''),lack>0);
     }
-    if(h.balance<h.prices[0])status.textContent='Sabiduría insuficiente. La recarga gratuita sigue en marcha.';
   }
   async function purchase(quote){
     if(buying)return;
@@ -66,11 +111,10 @@
       else{
         status.textContent='¡Recuperaste '+quote.quantity+(quote.quantity===1?' corazón!':' corazones!');
         window.audio?.playSound('wallet');
-        dlg.classList.remove('heart-paid');requestAnimationFrame(()=>dlg.classList.add('heart-paid'));
+        fillPurchase(next.count-quote.quantity,next.count);
       }
     }catch{
-      status.textContent='Verifica el saldo antes de volver a comprar.';
-      await sync();
+      await sync();status.textContent='Verifica el saldo antes de volver a comprar.';
     }finally{buying=false;choices();}
   }
   function tick(){
@@ -81,7 +125,8 @@
     const time=offline?'Sin conexión':!h.next?'Completos':secs?stamp:'Actualizando…';
     hud.querySelector('[data-heart-time]').textContent=map?h.count+'/'+h.capacity+(h.next?' · '+time:''):time;
     hud.setAttribute('aria-label',h.count+' de '+h.capacity+' corazones. '+time+'. Ver recuperación');
-    at('[data-clock]').textContent=h.count+' / '+h.capacity+' · '+(h.next?'Próximo en ':'')+time;
+    at('.heart-count').textContent=(shown??h.count)+' / '+h.capacity;
+    at('[data-clock]').textContent=shown!==null?'Recargando…':h.next?'Próximo corazón gratis · '+time:'¡Tienes todas tus vidas!';
     at('progress').value=1-Math.min(1,remaining/h.interval);
     if(h.next&&!secs&&!document.hidden&&performance.now()>retry&&!buying)sync();
   }
@@ -91,6 +136,7 @@
     const changed=!prev||prev.revision!==next.revision||prev.balance!==next.balance||prev.policy!==next.policy;
     h=next;base=performance.now();offline=false;
     if(changed){
+      stopFill();
       if(!map)row(hud.querySelector('#lives-container'),old);
       row(at('.heart-strip'),old);
       hud.classList.toggle('heart-full',h.count===h.capacity);
@@ -120,9 +166,13 @@
     }
     sync();
   }
+  at('[data-close]').onclick=()=>dlg.close();
   hud.onclick=open;
   at('[data-wait]').onclick=()=>dlg.close();
-  dlg.onclose=()=>{confirming=false;};
+  dlg.onclose=()=>{
+    confirming=false;stopFill();
+    if(h){row(at('.heart-strip'));tick();}
+  };
   window.CampaignHearts={accept,open,async canEnter(){
     const state=await sync();
     if(!state||!state.count){open();return false;}

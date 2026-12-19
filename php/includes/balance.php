@@ -6,7 +6,7 @@ require_once __DIR__.'/economia.php';
 function bal_rules(mysqli $db,bool $lock=false):array {
     $row=gp_rows($db,'SELECT revision,rules FROM balance_settings WHERE id=1'.($lock?' FOR UPDATE':''))[0];
     return ['revision'=>(int)$row['revision']]+json_decode($row['rules'],true,32,JSON_THROW_ON_ERROR)+[
-        'enabled'=>true,'default'=>false,'disabled'=>[],'rate'=>2,'cap'=>100,'minPlayers'=>2,
+        'enabled'=>true,'default'=>true,'disabled'=>[],'rate'=>10,'cap'=>100,'minPlayers'=>2,
         'repeat'=>4,'alert'=>true,'capacity'=>3,'minutes'=>10,'shop'=>true,
         'prices'=>[15,30,40,55,70,85],'notify'=>true
     ];
