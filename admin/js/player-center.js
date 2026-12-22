@@ -43,11 +43,30 @@ function modal(title,html,actions=''){
  dialog.innerHTML=`<h2 id="pc-title">${esc(title)}</h2>${html}<p id="pc-error" role="alert" style="color:#aa3529"></p><footer>${button('Cerrar',()=>dialog.close(),'pale')}${actions}</footer>`;
  if(!dialog.open)dialog.showModal();dialog.scrollTop=0
 }
+function readableChanges(rows){
+ const previous=value=>data.cast.find(c=>c.id===value)?.name||value;
+ const goal=id=>data.defs.find(d=>d.id===+id)?.name||id;
+ return rows.flatMap(([key,from,to])=>{
+  if(key.startsWith('Ajustes de prueba · reopen · ')||key==='Movimientos V2')return [];
+  const [,id]=key.split(' · ');
+  if(key.startsWith('Logros · '))return [['Logro · '+goal(id),'Recibido','Por reclamar']];
+  if(key.startsWith('Personajes · '))return [['Personaje · '+previous(id),'Adquirido','Por reclamar']];
+  if(key==='avatar')return [['Personaje equipado',previous(from),previous(to)]];
+  if(key.startsWith('Hitos · '))return [[String(from).split(' · Recibido')[0],'Recibido','Por reclamar']];
+  if(key.startsWith('Coleccionables · ')){
+   const [,kind,item]=key.split(' · ');
+   return [[(labels[kind]||kind)+' · '+(item.startsWith('reward-')?goal(item.slice(7)):item),'En colección','Retirado']];
+  }
+  if(key.startsWith('Ayudas · '))key='Ayuda · '+(data.items[id]?.name||id);
+  return [[key,from,to]];
+ });
+}
 function diff(rows){
  return `<div class="pc-changes"><div><b>Recurso</b><b>Antes</b><b>Después</b></div>${rows.map(([k,a,b])=>`<div><span>${tr(k)}</span><span>${esc(a??'—')}</span><b>${esc(b??'—')}</b></div>`).join('')}</div>`
 }
 const gpLab={gpSilver:'A un punto de Plata',gpGold:'A un punto de Oro',gpDown:'Cerca de descender',gpDebt:'A un punto de recuperarse',gpNext:'A 1 XP de la próxima meta',gpRewards:'Pase con varias metas alcanzadas',gpRich:'Sabiduría para canjear',gpPoor:'Sabiduría insuficiente',gpBag:'Bolsa llena',gpBest:'Récord superior al rango actual'};
 function describe(op){
+ if(op.type==='reopen_rewards')return 'Quitar todos los premios reclamados · '+data.u.username+' · ID '+data.u.player_id;
  if(op.type==='growth')return 'Economía · '+gpLab[op.mode];
  if(op.type==='discipline')return 'Disciplina · '+DisciplineAdmin.scenarios[op.mode];
  const t=({campaign:'Campaña',wallet:'Saldos',character:'Personajes',bag:'Ayudas',reward:'Premios',cue:'Tutorial',stats:'Racha',practice:'Ensayo de nivel',reset:'Reiniciar',guide:'Guía',story:'Encuentro',undo:'Revertir saldos',restore:'Restaurar',security:'Seguridad',profile:'Perfil',evaluate:'Recalcular'})[op.type];
@@ -58,15 +77,16 @@ function describe(op){
 function review(list,policy='only',lab=false){
  let ops=Array.isArray(list)?list:[list];
  if(!data.u.canEdit)throw Error('Ficha de solo lectura.');
- const sensitive=ops.some(o=>['security','profile','restore','undo'].includes(o.type)),add=data.u.is_test&&!sensitive&&!lab;
+ const sensitive=ops.some(o=>['security','profile','restore','undo','reopen_rewards'].includes(o.type)),add=data.u.is_test&&!sensitive&&!lab;
  if(!ops.length)throw Error('Selecciona al menos un cambio.');
  let explanation=ops.map(o=>`<p>${esc(describe(o))}</p>`).join('');
  const effects={only:'Solo lo seleccionado',metrics:'Actualizar datos derivados',evaluate:'Evaluar logros y desbloqueos',collect:'Entregar nuevos logros reclamables'};
+ if(ops[0]?.type==='reopen_rewards')explanation+=note('Se retirarán los recursos, trofeos y personajes de los premios del salón, rangos y pase. Se podrán reclamar de nuevo. Si falta saldo o una ayuda, se cancela todo. No se reinician los niveles.');
  modal('Revisar operación',explanation+(sensitive?'':select('effect','Al terminar',effects,policy)+note('El juego volverá a evaluar sus requisitos al jugar. Las entregas previas no se pagan dos veces.'))+input('why','Motivo administrativo',lab?'Escenario de pruebas':'','text','maxlength="180" placeholder="Anota el motivo"'),
  (add?button('Añadir al laboratorio',()=>{queue.push(...ops);dialog.close();toast('Añadido al laboratorio. Aún no se aplicó.');if(section==='lab')render()},'pale'):'')+button('Previsualizar',async()=>{
  const payload={ops,policy:val('effect')||'only',lab,reason:val('why')};
  const result=await api({...payload,action:'preview'});
- modal('Vista previa · '+data.u.username,`<p>${esc(payload.reason)} · ${esc(effects[payload.policy])}</p>${explanation}`+diff(result.changes)+
+ modal('Vista previa · '+data.u.username,`<p>${esc(payload.reason)} · ${esc(effects[payload.policy])}</p>${explanation}`+diff(ops[0]?.type==='reopen_rewards'?readableChanges(result.changes):result.changes)+
  note(result.changes.length?'Revisa los cambios antes de confirmar. La vista previa caduca en cinco minutos.':'No hay cambios de saldo o inventario. Puede actualizarse la evaluación.')+
  (result.critical?input('verify','Escribe el ID '+data.u.player_id+' para confirmar','','text','autocomplete="off"'):'')+
  (result.sensitive?input('adminpw','Tu contraseña de administrador','','password','autocomplete="current-password"'):''),
@@ -202,10 +222,12 @@ function goals(rewards=false){
  <small>${esc(d.category)} · ${tr(d.rarity)} · #${d.id}</small><p>${esc(d.description)}</p><b>${esc(d.condition)}</b>${bar(d.progress,100)}<p>${d.progress}% · ${esc(d.claimed||d.earned||'Sin fecha')}</p>
  <small>${esc(rewardsText(d))}</small>${d.dependencies.length?`<p>Depende de ${esc(d.dependencies.join(', '))}</p>`:''}`+
  `<footer>${d.active&&!d.pending&&!d.delivered?`<label><input type="checkbox" data-goal="${d.id}"> Elegir</label>${action('Dejar pendiente',op(d,'pending'),'pale')}`:''}
- ${d.state!=='claimed'&&d.active&&!d.pending?action(d.delivered?'Recuperar sin pagar':'Entregar',op(d,'claim')):''}
+ ${d.state!=='claimed'&&d.active&&!d.pending?action(d.delivered&&!data.flags.reopen?.['goal-'+d.id]?'Recuperar sin pagar':'Entregar',op(d,'claim')):''}
  ${data.flags.revoked?.[d.id]?action('Volver a evaluar',op(d,'auto'),'pale'):['unlocked','claimed'].includes(d.state)?button('Revocar',()=>modal('Revocar logro',note('Retira el reconocimiento y lo quita de la vitrina. Se conservan los bienes entregados. No podrá volver a cobrarse.'),action('Revisar',op(d,'revoke'),'danger')),'danger'):''}</footer>`),
  ()=>`<div class="pc-flex">${button('Dejar selección pendiente',()=>review({type:'reward',mode:'pending',ids:checkIds('goal').map(Number)}))}${button('Entregar selección',()=>review({type:'reward',mode:'claim',ids:checkIds('goal').map(Number)}),'pale')}${button('Recalcular',()=>review({type:'evaluate'},'evaluate'),'pale')}</div>`,rewards&&list.some(d=>d.filter==='Por reclamar')?'Por reclamar':'');
- if(rewards)$('pc-body').insertAdjacentHTML('afterbegin',box(`<h3>Regalo diario</h3><p>${data.daily.can_claim_today?'Disponible hoy':'Ya reclamado'} · Día ${data.daily.current_day} · ${data.daily.can_claim_bonus?'Bonus disponible':'Sin bonus pendiente'}</p>`))
+ if(rewards)$('pc-body').insertAdjacentHTML('afterbegin',box(`<div class="pc-flex">${icon('rewards')}<div><h3>Premios reclamados</h3><small>Logros · Personajes del Camino · Rangos · Pase del Reino</small></div></div>
+ <p>Devuelve los premios a «Por reclamar» y descuenta lo entregado. Conserva el progreso y las estrellas. Los eventos, cofres y regalos diarios quedan aparte.</p>
+ <footer>${action('Quitar todos los premios',{type:'reopen_rewards'},'danger',!data.u.canEdit)}</footer>`)+box(`<h3>Regalo diario</h3><p>${data.daily.can_claim_today?'Disponible hoy':'Ya reclamado'} · Día ${data.daily.current_day} · ${data.daily.can_claim_bonus?'Bonus disponible':'Sin bonus pendiente'}</p>`))
 }
 function collection(){
  const items=[];

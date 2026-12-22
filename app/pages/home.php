@@ -63,7 +63,7 @@ $displayUserName = user_badge_render_name($userName, $isAdminUser, ['glow' => tr
     <link rel="stylesheet" href="css/social.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
-    <script src="js/audio.js?v=16"></script>
+    <script src="js/audio.js?v=17"></script>
     <style>
         /* Notificaciones Toast */
         .notification-toast {
@@ -404,7 +404,7 @@ $displayUserName = user_badge_render_name($userName, $isAdminUser, ['glow' => tr
                     <a class="realm-mode realm-room" href="jugar?modo=sala" aria-label="Sala: jugar con amigos"><span class="realm-mode-landscape"></span><img src="imgs/mobile/room-v2.webp" alt="" width="480" height="480" fetchpriority="high"><span class="realm-mode-label"><strong>SALA</strong><small>Comparte el desafío</small></span></a>
                 </section>
                 <section class="kingdom-shortcuts" aria-label="Accesos rápidos">
-                    <button id="btn-eventos" type="button" onclick="showEvents()"><img class="realm-shortcut-art" src="imgs/mobile/icons/events-v1.webp" width="96" height="96" alt=""><strong>Eventos</strong><small>Nuevos desafíos</small></button>
+                    <button id="btn-eventos" data-gp-mark="events" type="button" onclick="showEvents()"><img class="realm-shortcut-art" src="imgs/mobile/icons/events-v1.webp" width="96" height="96" alt=""><strong>Eventos</strong><small>Nuevos desafíos</small></button>
                     <button id="floating-calendar" type="button" onclick="showDailyRewards()"><img class="realm-shortcut-art" src="imgs/mobile/icons/gift-v1.webp" width="96" height="96" alt=""><strong>Recompensas</strong><small>Tu regalo diario</small></button>
                     <a id="floating-clan" href="clanes"><img class="realm-shortcut-art" src="imgs/mobile/icons/clan-v1.webp" width="96" height="96" alt=""><strong>Mi clan</strong><small>Crece en equipo</small></a>
                     <button id="floating-bible" type="button" aria-haspopup="dialog" onclick="showVerse()"><img class="realm-shortcut-art" src="imgs/mobile/icons/bible-v1.webp" width="96" height="96" alt=""><strong>La Palabra</strong><small>Versículo del día</small></button>
@@ -564,6 +564,7 @@ $displayUserName = user_badge_render_name($userName, $isAdminUser, ['glow' => tr
         // Avisos del Reino. Las recompensas diarias viven en js/daily-rewards.js.
         const adminAlertQueue = [];
         let isNotifOpen = false;
+        window.homeAlertsPending=()=>isInitialLoad||adminAlertQueue.length>0;
         let isInitialLoad = true; // Flag para detectar la entrada al juego
         let currentAdminAlertEventId = null;
 
@@ -635,26 +636,11 @@ $displayUserName = user_badge_render_name($userName, $isAdminUser, ['glow' => tr
 
         let lastKnownNotificationId = 0;
 
-        async function checkUnreadNotifications() {
+        window.receiveHomeNotifications = function(result) {
             try {
-                const response = await fetch('php/api/get_notifications.php');
-                const result = await response.json();
-                
                 if (result.success) {
                     // result.data es el array de notificaciones
                     const notifications = Array.isArray(result.data) ? result.data : [];
-                    window.audio?.observeNotifications(notifications);
-                    // El contador del badge ignora los avisos de administrador (modales)
-                    const unread = notifications.filter(n => n.is_read == 0 && n.type !== 'admin_alert').length;
-                    const badge = document.getElementById('notifBadge');
-                    
-                    if (unread > 0) {
-                        badge.textContent = unread;
-                        badge.style.display = 'flex';
-                    } else {
-                        badge.style.display = 'none';
-                    }
-
                     // Detectar nuevas notificaciones en tiempo real
                     if (notifications.length > 0) {
                         // Obtener el ID mÃ¡s alto (mÃ¡s reciente)
@@ -676,8 +662,6 @@ $displayUserName = user_badge_render_name($userName, $isAdminUser, ['glow' => tr
                             newNotifs.forEach(n => {
                                 if (n.type === 'admin_alert') {
                                     if (shouldQueueAdminAlert(n, false)) adminAlertQueue.push(n);
-                                } else {
-                                    showNotification(n.message, 'info');
                                 }
                             });
                             lastKnownNotificationId = maxId;
@@ -687,15 +671,19 @@ $displayUserName = user_badge_render_name($userName, $isAdminUser, ['glow' => tr
                             showNextAdminAlert();
                         }
                     }
-                    isInitialLoad = false; // Desactivar tras el primer chequeo exitoso
                 }
             } catch (e) {
                 console.error("Error verificando notificaciones:", e);
+            } finally {
+                if (isInitialLoad) {
+                    isInitialLoad = false;
+                    window.dispatchEvent(new Event("home-alerts-checked"));
+                }
             }
         }
 
         function showNextAdminAlert() {
-            if (!adminAlertQueue.length || document.querySelector('.dispatch[open]')) return;
+            if (!adminAlertQueue.length || document.querySelector('.dispatch[open],.th-show[open]')) return;
             const n = adminAlertQueue.shift();
             
             const bodyEl = document.getElementById('adminMsgBody');
@@ -1004,13 +992,13 @@ $displayUserName = user_badge_render_name($userName, $isAdminUser, ['glow' => tr
         // Cerrar dropdown al hacer click fuera
         // Ya manejado por el onclick del overlay
 
-        // Iniciar chequeo
-        document.addEventListener('DOMContentLoaded', () => {
-            setTimeout(checkUnreadNotifications, 300); // Casi instantáneo al entrar
-            setInterval(() => { if (!document.hidden) checkUnreadNotifications(); }, 20000);
-        });
+        // El HUD compartido actualiza la campana y entrega aquí los comunicados.
 
     </script>
     <script src="js/social.js?v=2"></script>
+    <?php if(empty($isDemoMode)&&empty($_SESSION['campaign_test_user'])): ?>
+    <link rel="stylesheet" href="css/gratitude.css?v=2">
+    <script defer src="js/gratitude.js?v=2" data-token="<?=identity_csrf()?>"></script>
+    <?php endif;?>
 </body>
 </html>

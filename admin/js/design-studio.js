@@ -36,3 +36,50 @@ document.querySelectorAll('[data-ds-sample]').forEach(button=>button.addEventLis
  if(!sample)return Discipline.notice('discipline_return','Tu descanso ha terminado. Retoma el Camino cuando quieras.');
  GameDialog.confirm({title:sample.title,message:sample.message,discipline:{...sample,level:6,index:7,total:10,correct:5},confirmText:'Abandonar',cancelText:'Seguir jugando',danger:true});
 }));
+
+// El motor de ensayo no recibe cuenta ni token de jugador.
+const lab=document.querySelector('#rs-lab');
+const {tiers,ranks}=JSON.parse(document.querySelector('#rs-examples').textContent);
+const sampleArt=k=>'imgs/mobile/achievements/'+k+'-v1.webp';
+const samples={
+ character:['Personaje','characters'],rank:['Ascenso de rango','stars'],rankGift:['Premio de rango','rewards'],
+ level:['Subida de nivel','path'],trophy:['Trofeo','trophy'],medal:['Evolución de medallón','books/genesis'],
+ frame:['Marco de perfil','frame'],title:['Título','title'],badge:['Insignia','badge'],achievement:['Logro','mastery'],
+ collection:['Coleccionable','collectible'],event:['Evento','activity'],key:['Llave','rewards'],aid:['Ayuda','heart'],
+ xp:['Experiencia','stars'],points:['Puntos','points'],wisdom:['Sabiduría','wisdom'],heart:['Corazón','heart'],
+ summary:['Recompensas múltiples','rewards']
+};
+for(const [id,[name]] of Object.entries(samples))lab.elements.kind.add(new Option(name,id));
+for(const c of characters)lab.elements.cast.add(new Option(c.name,c.id,false,c.id==='abel'));
+for(const [key,t] of Object.entries(tiers))for(const field of ['visual','sound','rarity'])lab.elements[field].add(new Option(t.name,key));
+lab.onsubmit=async e=>{
+ e.preventDefault();
+ const values=Object.fromEntries(new FormData(lab)),character=characters.find(c=>c.id===values.cast);
+ const kind=values.kind,[name,key]=samples[kind],rarity=values.rarity||character.rarity;
+ const target=Math.min(2,ranks.length-1);
+ const job={kind,rarity,name,asset:sampleArt(key),visual:values.visual,sound:values.sound,volume:+values.volume/100,
+  particles:values.particles===''?undefined:+values.particles,level:+values.level||undefined,motion:values.motion,
+  duration:+values.duration*1000,grade:tiers[rarity].name,description:'Vista previa · Estudio de diseño'};
+ if(kind==='character'){
+  job.name=character.name;job.asset=character.assets.portrait;
+  if(!job.level||job.level===1)job.cast=[character.id];
+ }
+ if(kind==='rank'||kind==='rankGift'){
+  const rank=ranks[target],previous=ranks[target-1];
+  job.asset=rank.asset;job.name=rank.name;
+  job.previous=previous?.asset;job.previousName=previous?.name;
+  job.rankPrizes=[{label:rank.name,gift:rank.gift}];
+ }
+ if(kind==='level'){job.name='1 → 2';job.from=1;job.to=2}
+ if(kind==='medal'){job.name='Génesis';job.grade='Plata → Oro';job.previous=job.asset;job.fromGrade='silver';job.toGrade='gold'}
+ if(kind==='key')job.asset='imgs/mobile/vault/key'+Object.keys(tiers).indexOf(rarity)+'.webp';
+ if(kind==='aid')job.asset='imgs/mobile/stories/half-v1.webp';
+ if(kind==='frame'){job.avatar=character.assets.portrait;job.asset='imgs/mobile/vault/frame0.svg'}
+ if(kind==='title')job.player=character.name;
+ if(kind==='summary')job.items=['xp','wisdom','points'].map(k=>({name:samples[k][0],asset:sampleArt(samples[k][1])}));
+ const run=lab.querySelector('button'),out=lab.querySelector('output');
+ run.disabled=true;stage.setActive(false);CompanionFX.prepare();
+ out.textContent='Simulación · '+job.name;
+ try{await window.RewardShow.present(job,{characters:[{...character,rarity,tier:tiers[rarity]}],target:lab.querySelector('img')})}
+ finally{run.disabled=false;stage.setActive(playing)}
+};

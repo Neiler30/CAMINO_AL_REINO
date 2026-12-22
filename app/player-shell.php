@@ -18,7 +18,7 @@ body{overflow:hidden;background:#164c72;box-sizing:border-box;position:fixed;ins
     padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
 </style>
 <script>document.querySelector('base').href=document.baseURI;</script>
-<script src="js/audio.js?v=16" data-shell></script>
+<script src="js/audio.js?v=17" data-shell></script>
 </head>
 <body>
 <iframe id="player" title="Camino al Reino" allow="autoplay; fullscreen; clipboard-write; web-share"></iframe>

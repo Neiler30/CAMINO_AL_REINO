@@ -1,6 +1,7 @@
 <?php
 declare(strict_types=1);
 require_once __DIR__.'/economy_center.php';
+require_once __DIR__.'/vault_catalog.php';
 function gp_int($n,int $min=0,int $max=1000000):int{
  st_check(is_int($n)&&$n>=$min&&$n<=$max,"Se espera un entero de $min a $max.");return $n;
 }
@@ -102,7 +103,9 @@ function gp_report(mysqli $db,array $in):array{
  $offset=gp_int($in['page']??0,0,100000)*40;
  $log=st_rows($db,"SELECT l.*,u.username,u.player_id".$from." ORDER BY l.id DESC LIMIT $offset,41",$args);
  $history=st_rows($db,'SELECT id,actor,reason,policy,created_at FROM growth_versions ORDER BY id DESC LIMIT 100');
- return compact('wallet','sources','ranks','levels','avg','stats','trend','log','history','cfg')+['items'=>st_settings($db)['items'],'art'=>array_column(gp_defaults()['ranks'],'asset','name')];
+ $vault=wt_rules($db);$passLooks=[];
+ foreach(look_pass_slots($vault) as $slot=>$id)$passLooks[$slot]=array_intersect_key($vault['items'][$id],array_flip(['name','asset']));
+ return compact('passLooks','wallet','sources','ranks','levels','avg','stats','trend','log','history','cfg')+['items'=>st_settings($db)['items'],'art'=>array_column(gp_defaults()['ranks'],'asset','name')];
 }
 function gp_admin(mysqli $db,int $actor,array $in):array{
  $action=$in['action']??'';
@@ -121,6 +124,11 @@ function gp_admin(mysqli $db,int $actor,array $in):array{
   $current=st_one($db,'SELECT revision FROM growth_rules WHERE id=1 FOR UPDATE');
   st_check($current['revision']===$old['revision']&&$in['cfg']['revision']===$old['revision'],'Otra sesión publicó ajustes. Recarga el panel.');
   foreach(['products','ranks'] as $key)st_check(!array_diff(array_column($old[$key],'key'),array_column($next[$key],'key')),'Desactiva los elementos sin eliminar su historial.');
+  if(count($next['pass'])<count($old['pass'])){
+   foreach(look_pass_slots(wt_rules($db)) as $slot=>$id){
+    st_check(!isset($old['pass'][$slot])||isset($next['pass'][$slot]),'Hay una pieza vinculada a la meta '.($slot+1).'. Cambia primero su origen en el Taller de apariencia.');
+   }
+  }
   $impact=['up'=>0,'down'=>0,'xpUp'=>0,'xpDown'=>0,'test'=>0];
   foreach($users as $u){
    $p=(int)$u['points'];$xp=(int)$u['xp'];

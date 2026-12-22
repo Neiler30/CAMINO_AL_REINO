@@ -33,7 +33,7 @@ auth_require_admin($conn,'../index.php');
 <link rel="stylesheet" href="css/player-center.css?v=1">
 <link rel="stylesheet" href="css/economy-center.css?v=2">
 <script src="js/admin-shell.js?v=2" defer></script>
-<script src="js/economy-center.js?v=5" defer></script>
+<script src="js/economy-center.js?v=6" defer></script>
 <link rel="stylesheet" href="css/balance.css?v=1"><script defer src="js/balance.js?v=1"></script>
 </head><body class="admin-app" data-admin-page="economia">
 <div class="wrapper"><?php include __DIR__.'/includes/navigation.php';?><div id="content">

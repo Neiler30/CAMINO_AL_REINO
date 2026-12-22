@@ -19,7 +19,13 @@ try{
   st_check(is_array($in['ids'])&&count($in['ids'])<=60);
   exit(st_json(wt_looks($conn,array_values(array_filter($in['ids'],'identity_valid_id')))));
  }
- echo st_json(wt_action($conn,$uid,$in));
+ $view=wt_action($conn,$uid,$in);
+ if(!empty($in['wardrobe'])){
+  $view['conditions']=look_conditions($conn,$uid,wt_rules($conn),$view['owned']);
+  $view['hero']=character_asset($view['wallet']['avatar']);
+  $view['today']=date('Y-m-d H:i:s');
+ }
+ echo st_json($view);
 }catch(Throwable $e){
  if(!($e instanceof DomainException))error_log('Tesoros '.$e->getMessage());
  http_response_code(409);echo st_json(['error'=>$e instanceof DomainException?$e->getMessage():'No se pudo guardar el cambio.']);

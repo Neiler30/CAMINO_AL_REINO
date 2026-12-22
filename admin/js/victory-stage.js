@@ -1,4 +1,4 @@
-import {showResult} from '../../js/victory-results.js?v=9';
+import {showResult} from '../../js/victory-results.js?v=13';
 let last={score:3,avatar:'peregrino',scenario:'first',reducedMotion:false},toastTimer;
 function feedback(message){const e=document.querySelector('#preview-feedback');e.textContent=message;clearTimeout(toastTimer);toastTimer=setTimeout(()=>e.textContent='',3500);}
 function render(config={}){

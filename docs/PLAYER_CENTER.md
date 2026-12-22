@@ -81,3 +81,20 @@ Ejecuta `php tests/player_center.php` con permisos para crear y retirar una base
 ## Economía y progresión V2
 
 El laboratorio permite ensayar el estado previo a una meta del pase, cambios de rango, inventario, canjes y deuda. El nivel de campaña se gestiona aparte de la XP acumulada. Las cuentas de prueba quedan fuera del ranking. Consultar también [Disciplina](DISCIPLINE.md). Véase [Diseño de economía y progresión](GAME_ECONOMY_PROGRESSION.md).
+
+## Quitar todos los premios de un jugador
+
+En **Jugadores → Detalles → Recompensas**, la primera tarjeta permite devolver a «Por reclamar» las entregas del Salón activas, los compañeros reclamados por progreso, el Pase del Reino y los premios de rango. No confundir con «Revocar», que bloquea un logro individual, ni con retirar premios pendientes en Reinicios.
+
+1. Verificar nombre e ID. Pulsar **Quitar todos los premios** e indicar el motivo.
+2. Revisar en la [vista previa](media/reward-show/vista-previa.png) los saldos, ayudas, coleccionables y personaje equipado antes y después. La previsualización se revierte en la base de datos.
+3. Introducir el ID público y confirmar. El ticket es de un uso, caduca en cinco minutos y se invalida si cambian el estado de la cuenta o las reglas económicas. El historial registra operador, jugador, motivo y diferencias.
+4. Al volver a Premios, el jugador puede reclamar de nuevo. Si se retiró el compañero equipado se usa el guía inicial. El jugador puede volver a equipar su personaje y recomponer su vitrina después del cobro.
+
+La acción exige rol autorizado y sesión válida, protege la ficha de otros administradores y no admite lotes ni cobro automático. Se procesa en una transacción. Los importes se calculan con los recibos originales y se descuentan del saldo actual. Si no alcanza algún saldo, falta un recibo verificable, un premio del pase salió del catálogo o hay un intento activo de campaña, se cancela el conjunto. No se revierten compras realizadas con lo ganado.
+
+Se conservan niveles, estrellas, cuentas, fechas de desbloqueo, históricos, registros de entrega, personajes iniciales y de otros orígenes. Quedan fuera los archivos históricos e inactivos, obsequios diarios, eventos, forja, cofres y entregas específicas de encuentros. Un premio fungible se revierte por cantidad y no por unidades físicas. Revisar la vista previa si un título de rango comparte exactamente la misma clave que otra fuente sin identificador de logro.
+
+El servidor guarda una autorización de restitución por elemento en `player_admin_flags` con clase `reopen`. Cada nueva reclamación consume su autorización junto con la entrega bajo bloqueo de la cuenta. Los movimientos `revoke_claim` y `reclaim` quedan en el libro económico. Se conserva el recibo primitivo en `achievement_deliveries` y en `growth_marks` para no inflar ganancias históricas. No se necesita migración.
+
+[Informe, pruebas y entrega](REWARD_SHOW.md) · [Botón en la ficha](media/reward-show/jugador.png)

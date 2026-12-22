@@ -45,7 +45,9 @@ $conn->query("INSERT INTO user_characters(user_id,character_id,source) VALUES (1
 for($n=1;$n<=30;$n++)ach_q($conn,'INSERT INTO user_level_progress(user_id,level_id,stars,score) VALUES(1,?,?,0)',[$n,$n<=4?2.5:0]);
 $a=cast_fixture($conn);
 check_cast($a['sara']['owned']&&$a['abel']['state']==='claimable'&&!$a['abel']['owned']&&$a['eva']['progress']==10,'Progreso real');
-check_cast(character_equip($conn,1,'abel')&&!character_equip($conn,1,'abel'),'Reclamación duplicada');
+check_cast(character_equip($conn,1,'abel',true)&&cast_fixture($conn)['peregrino']['state']==='equipped','Reclamar a Abel conserva el avatar');
+try{character_equip($conn,1,'abel',true);throw new RuntimeException('Reclamación duplicada');}catch(DomainException $expected){}
+check_cast(!character_equip($conn,1,'abel',false,true)&&cast_fixture($conn)['abel']['state']==='equipped','Equipar después de reclamar');
 check_cast(cast_fixture($conn)['abel']['owned'],'No persistió');
 $conn->query("UPDATE user_level_progress SET stars=3");
 $a=cast_fixture($conn);

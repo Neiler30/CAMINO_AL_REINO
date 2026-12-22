@@ -2,11 +2,11 @@ import {ribbonTitle} from './ribbon-title.js?v=1';
 /* Reusable result presenter. It never grants rewards or changes progression. */
 const root=new URL('../',import.meta.url),url=p=>new URL(p,root).href;
 export const messages=['Un paso para aprender','¡No te rindas!','¡Sigue adelante!','¡Buen progreso!','¡Muy bien!','¡Excelente trabajo!','¡Victoria perfecta!'];
-export function star(value){const e=document.createElement('span');e.className='victory-star';e.style.setProperty('--fill',Math.max(0,Math.min(1,value))*100+'%');e.setAttribute('aria-hidden','true');const base=new Image(),fill=new Image();base.src=fill.src=url('imgs/mobile/victory/star-v1.webp');base.alt=fill.alt='';base.className='star-empty';fill.className='star-fill';e.append(base,fill);return e;}
+export function star(value){const e=document.createElement('span');e.className='victory-star';e.style.setProperty('--fill',Math.max(0,Math.min(1,value))*100+'%');e.setAttribute('aria-hidden','true');const base=new Image(),fill=new Image();base.src=fill.src=url(window.RealmLook?.stars||'imgs/mobile/victory/star-v1.webp');base.alt=fill.alt='';base.className='star-empty';fill.className='star-fill';e.append(base,fill);return e;}
 function node(tag,cls,text){const e=document.createElement(tag);e.className=cls||'';if(text!==undefined)e.textContent=text;return e;}
 let current=null;
 export function showResult(data={},context={}){
- current?.close();const dialog=document.createElement('dialog');dialog.className='victory-results';dialog.dataset.guideResult=data.passed?'victoria':'derrota';if(data.passed&&window.RealmLook?.effect==='sky')dialog.classList.add('wt-firmament');dialog.setAttribute('aria-labelledby','victory-heading');
+ current?.close();const dialog=document.createElement('dialog');dialog.className='victory-results';dialog.dataset.guideResult=data.passed?'victoria':'derrota';dialog.setAttribute('aria-labelledby','victory-heading');
  const hasHud=!!document.querySelector('.game-shared-bottom');
  function fit(){if(!hasHud)return;const top=document.querySelector('.game-shared-top').getBoundingClientRect(),bottom=document.querySelector('.game-shared-bottom').getBoundingClientRect();dialog.style.top=Math.max(0,top.bottom)+'px';dialog.style.bottom=Math.max(0,innerHeight-bottom.top)+'px';dialog.style.height=Math.max(100,bottom.top-top.bottom)+'px';dialog.style.width=bottom.width+'px';}
  if(hasHud){dialog.classList.add('with-hud');window.addEventListener('resize',fit);}
@@ -25,6 +25,7 @@ export function showResult(data={},context={}){
  const title=node('h1','',pending?'Guardando tu aventura…':error?'Tu resultado está a salvo':lost?'Tomemos un respiro':messages[score*2]||'Tu resultado');title.id='victory-heading';if(error)title.textContent='Vamos a comprobarlo';ribbonTitle(title,title.textContent);intro.append(title);page.append(intro);
  const stars=node('div','victory-stars');stars.setAttribute('role','img');stars.setAttribute('aria-label',valid?`${score.toLocaleString('es-CO')} de 3 estrellas`:'Resultado sin calificar');for(let i=0;i<3;i++){const s=star(valid?score-i:0);s.style.setProperty('--delay',`${250+i*430}ms`);stars.append(s);}page.append(stars);
  const scene=node('div','victory-scene'),character=node('div','idle-character victory-character'),poster=new Image(),canvas=document.createElement('canvas');poster.alt='Tu compañero';poster.src=url(context.poster||'imgs/mobile/characters/peregrino-still-v1.webp');canvas.hidden=true;character.append(poster,canvas);scene.append(character);
+ if(valid&&data.passed)window.RealmLook?.showEffect?.(scene,window.RealmLook.effectArt,reduced);
  const speech=node('div','victory-speech',pending?'Un momento, estamos confirmando el progreso.':error?'Reintenta el guardado. No volveremos a sumar las recompensas de esta partida.':lost?'Puedes volver a intentarlo. Cada pregunta es una oportunidad para aprender.':score===3?'¡Cada respuesta cuenta! Disfruta este nuevo paso.':score>=1.5?'Tu aventura sigue creciendo. ¡Vamos por el siguiente paso!':'Con calma y curiosidad, lo harás cada vez mejor.');scene.append(speech);page.append(scene);
  const reaction=valid&&context.avatar==='peregrino'?String(score).replace('.',''):null;
  const reactionArt=reaction!==null?{poster:url(`imgs/mobile/victory/peregrino-${reaction}-still-v1.webp`),atlas:url(`imgs/mobile/victory/peregrino-${reaction}-idle-v1.webp`),motion:{times:[1600,500,130,420,1200,500,500,750],period:4200,breath:.003,blend:35}}:{};
@@ -39,7 +40,9 @@ export function showResult(data={},context={}){
    const result = !challenge.attempted ? 'Sin responder' : challenge.correct+' de '+(challenge.total||1);
    milestones.push(['Desafío de Sabiduría · '+result,'imgs/mobile/icons/wisdom-bolt-v1.svg']);
  }
- if(valid){const caption=node('p','victory-summary',`${data.correct_answers??context.correct??0} aciertos · ${score.toLocaleString('es-CO')} / 3 estrellas`);content.append(caption);
+ if(valid){
+ window.RealmGrowth?.rewardsChanged();
+ const caption=node('p','victory-summary',`${data.correct_answers??context.correct??0} aciertos · ${score.toLocaleString('es-CO')} / 3 estrellas`);content.append(caption);
  const rewards=node('div','victory-rewards');for(const [key,label,img] of [['points_earned','Puntos','puntos-ui.webp'],['xp_earned','Experiencia','xp-ui.webp'],['sabiduria_earned','Sabiduría','sabiduria-ui.webp']]){const item=node('div','victory-reward'),icon=new Image();icon.src=url('imgs/'+img);icon.alt='';const value=node('strong','','+0');value.dataset.value=String(Number(data[key]||0));item.append(icon,value,node('span','',label));rewards.append(item);}content.append(rewards);
  content.append(node('p',data.first_completion?'victory-replay-note first-win':'victory-replay-note',data.first_completion?'Premios de esta partida':data.improved?'¡Mejoraste tu marca! · Premios de la repetición':`Premios de la repetición · Mejor marca ${Number(data.stars).toLocaleString('es-CO')} / 3 ★`));
  // Conquistas y avisos comparten una fila. Los datos proceden del resultado confirmado.
@@ -48,11 +51,11 @@ export function showResult(data={},context={}){
    const n=data.wisdom_sources?.[source];if(n)milestones.push([name+' · +'+n+' Sabiduría','imgs/sabiduria-ui.webp']);
  }
  if (data.book_completed) milestones.push(['¡Libro completado!', icon('bible')]);
- else if (data.new_level_unlocked) milestones.push(['Nivel ' + data.new_max_level + ' desbloqueado', icon('path')]);
+ else if (data.new_level_unlocked) milestones.push(['Nivel '+(data.previous_max_level??context.level??data.level??data.new_max_level-1)+' → '+data.new_max_level+' desbloqueado',icon('path')]);
  if (data.improved && !data.first_completion) milestones.push(['Récord de ' + score.toLocaleString('es-CO') + ' ★', icon('ranking')]);
  if (score === 3 && data.streak > 1) milestones.push(['Racha perfecta ×' + data.streak, icon('crown')]);
  for (const c of data.characters_available || []) milestones.push([c.name + ' · Reclamar', icon('profile'), 'perfil']);
- for (const item of data.achievements || []) milestones.push([item.name, item.asset || icon('ranking'), 'premios#rewards']);
+ for (const item of data.achievements || []) milestones.push([item.name+' · Ver logro', item.asset || icon('ranking'), 'premios#rewards']);
  }
  if (milestones.length) {
    const section=node('section','victory-achievements'), head=node('div','victory-strip-title');
@@ -68,6 +71,7 @@ export function showResult(data={},context={}){
      img.onerror=()=>{img.onerror=null;img.src=url(icon('ranking'));};
      badge.replaceChildren(img,node('span','',title));
      li.append(badge);list.append(li);
+     if(data.new_level_unlocked&&title.startsWith('Nivel '))schedule(()=>window.RewardShow?.feedback(badge,null),730);
    }
    const track=node('div','victory-track');
    track.append(list);

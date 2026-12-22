@@ -104,7 +104,7 @@ function event_player_card(array $view, bool $detail = false, bool $first = fals
             <p class="event-description"><?= event_player_escape($view['description']) ?></p>
             <?php if ($view['rewards']): ?><div class="event-prize-heading"><span><?= $view['delivery']==='info'?'Premios anunciados':($view['chests']?'Contenido total · '.$view['chests'].' '.($view['chests']===1?'cofre':'cofres').($view['rarity']?' · '.event_player_escape($view['rarity']):''):'Premios del evento') ?></span><?php if ($detail): ?><button type="button" data-event-sheet="rewards" aria-label="Información sobre las recompensas">i</button><?php endif; ?></div><?php event_player_reward_strip($view); ?><?php endif; ?>
             <?php if ($view['delivery']!=='info'): ?><p class="event-reward-note"><?=event_player_escape($view['task'])?></p><?php endif; ?>
-            <?php if (!$detail): ?><a class="event-primary" href="<?= event_player_escape($view['detail']) ?>"><span><?= $view['state'] === 'live' ? 'Explorar evento' : 'Ver lo que viene' ?></span><span aria-hidden="true">›</span></a><?php elseif ($view['delivery']==='info' && $view['rewards']): ?>
+            <?php if (!$detail): ?><a data-gp-mark="event-<?= (int)$view['id'] ?>" class="event-primary" href="<?= event_player_escape($view['detail']) ?>"><span><?= $view['state'] === 'live' ? 'Explorar evento' : 'Ver lo que viene' ?></span><span aria-hidden="true">›</span></a><?php elseif ($view['delivery']==='info' && $view['rewards']): ?>
                 <p class="event-reward-note">Evento informativo · Premios sin entrega activa</p>
             <?php endif; ?>
         </div>

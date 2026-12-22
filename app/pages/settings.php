@@ -58,7 +58,7 @@ $difficulty = 'normal';
     <link rel="stylesheet" href="css/game-ui.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="icon" href="imgs/icono.jpg" type="image/jpeg">
-    <script src="js/audio.js?v=16"></script>
+    <script src="js/audio.js?v=17"></script>
     <style>
         .settings-modal {
             position: fixed;

@@ -7,7 +7,8 @@ try{
  elseif($_SERVER['REQUEST_METHOD']==='POST'){
   if(!identity_same_origin()||!hash_equals(identity_csrf(),$_SERVER['HTTP_X_CSRF_TOKEN']??'')){http_response_code(403);throw new RuntimeException('Recarga la página para renovar tu sesión.');}
   $d=json_decode(file_get_contents('php://input'),true,32,JSON_THROW_ON_ERROR);$action=$d['action']??'';
-  if($action==='claim')$out=ach_claim($conn,$id,(int)($d['id']??0));
+  if($action==='claim')$out=ach_claim($conn,$id,(int)($d['id']??0),true);
+  elseif($action==='equip-title')$out=ach_save_showcase($conn,$id,$d,true);
   elseif($action==='showcase'){
    $out=ach_save_showcase($conn,$id,$d);
   }elseif($action==='track'){

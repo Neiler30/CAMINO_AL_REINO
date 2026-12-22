@@ -385,9 +385,10 @@ function scene(item,cfg,after,preview=null,origin=null){
    if(item.trial&&!preview)preview=await api({action:'mapPreview',id:item.id});
    const r=preview?simulate(d):await api(d);
    if(r.done&&!preview){
-    changed=true;found=r.guide;
+    changed=true;found=r.guide;window.RealmGrowth?.rewardsChanged();
     if(r.prize&&!item.done){
-     window.audio?.playSound('reward',{volume:.55});
+     if(window.RewardShow)window.RewardShow.feedback(dlg.querySelector('img'),'reward');
+     else window.audio?.playSound('reward',{volume:.55});
      if(r.prize.startsWith('wisdom:'))window.audio?.playSound('wallet');
     }
    }
@@ -522,35 +523,61 @@ function portals(host){
   const b=button(text,()=>collection(key),'st-portal');b.prepend(icon(key));actions.append(b);
  }
 }
+const diaryDate=value=>new Date(value.slice(0,10)+'T12:00:00').toLocaleDateString('es-CO',{day:'numeric',month:'short',year:'numeric'});
 async function collection(key,y=0){
+ const aids=key==='bag',label=aids?'Mis ayudas':'Historias del Camino';
  const {dlg,body}=modal('st-diary');
- body.append(title(key==='bag'?'Mis ayudas':'Historias del Camino'));
+ dlg.setAttribute('aria-label',label);
+ const intro=box('st-cover',icon(key),box('',el('small','',aids?'AVENTURA':'COLECCIÓN'),title(label)));
+ const meter=box('st-meter',para('Cargando…'));
+ dlg.insertBefore(box('st-binding',intro,meter),body);
  try{
   const {config:c,list,bag,moves}=await api({action:'journal'});
   if(!dlg.open)return;
-  if(key==='bag'){
-   body.append(para('Solo en Aventura · Hasta '+c.perLevel+' por nivel y '+c.perQuestion+' por pregunta. Confirma debajo de las respuestas.'));
+  if(aids){
+   meter.replaceChildren(el('b','',c.perLevel+' por nivel'),el('b','',c.perQuestion+' por pregunta'));
+   body.append(el('p','st-instructions','Elige y confirma una ayuda debajo de las respuestas.'));
    for(const [k,v] of Object.entries(c.items)){
     const special=v.special&&(k!=='shield'||c.protectSpecial);
     const rules=[v.normal?'Preguntas normales':'',special?'Desafíos':''].filter(Boolean).join(' y ');
-    body.append(box('st-entry',img(v.icon),box('',el('strong','',v.name+' × '+bag[k]),para(v.description),el('small','',c.aids&&v.enabled&&rules?rules:'En pausa'))));
+    const stock=Number(bag[k]||0);
+    const count=el('span','st-stock','× '+stock);
+    count.setAttribute('aria-label',stock+' disponibles');
+    body.append(box('st-supply'+(stock?'':' empty'),box('st-tile',img(v.icon)),
+     box('st-info',box('st-line',el('strong','',v.name),count),para(v.description),el('small','',c.aids&&v.enabled&&rules?rules:'En pausa'))));
    }
-   if(moves.length)body.append(title('Últimos movimientos'));
-   for(const m of moves)body.append(el('small','st-reading',m.created_at.slice(0,10)+' · '+c.items[m.item].name+' '+(m.delta>0?'+':'')+m.delta+' · '+({campaign:'Aventura',encounter:'Historia',admin:'Ajuste',pass:'Pase del Reino',rank:'Premio de rango',trade:'Tesoros de Sabiduría',vault:'Cámara de tesoros'}[m.source]||m.source)));
-  }else if(!c.stories)body.append(para('El diario está en pausa. Tus historias están guardadas.'));
+   if(moves.length){
+    const log=el('details','st-booklog');
+    log.append(el('summary','','Últimos movimientos'));
+    const sources={campaign:'Aventura',encounter:'Historia',admin:'Ajuste',pass:'Pase del Reino',rank:'Premio de rango',trade:'Tesoros de Sabiduría',vault:'Cámara de tesoros'};
+    for(const m of moves){
+     const item=c.items[m.item];
+     log.append(box('st-logline',item&&img(item.icon),box('',el('strong','',item?.name||m.item),el('small','',diaryDate(m.created_at)+' · '+(sources[m.source]||m.source))),el('b',m.delta>0?'gain':'',(m.delta>0?'+':'')+m.delta)));
+    }
+    body.append(log);
+   }
+  }else if(!c.stories)meter.replaceChildren(para('El diario está en pausa. Tus historias están guardadas.'));
   else{
-   body.append(para(list.filter(r=>r.done).length+' de '+list.length+' historias descubiertas'));
+   const done=list.filter(r=>r.done).length,bar=el('progress');
+   bar.max=list.length||1;bar.value=done;bar.setAttribute('aria-label','Historias descubiertas');
+   meter.replaceChildren(el('b','',done+' de '+list.length+' descubiertas'),bar);
+   if(!list.length)body.append(para('Pronto encontrarás nuevas historias en el Camino.'));
    for(const r of list){
-    const info=box('',el('small','',r.book+' · Nivel '+r.level),el('strong','',r.done?r.title:r.available?'Alguien te espera':'Historia por descubrir'));
-    if(r.done)info.append(para(r.actor.name+' · '+r.date.slice(0,10)),para(r.lesson),el('small','',r.refs));
-    if(r.available||r.done)info.append(button(r.done?'Recordar':r.state==='available'?'Conversar':'Retomar',()=>{
+    const locked=!r.done&&!r.available;
+    const info=box('st-info',el('small','',r.book+' · Nivel '+r.level),el('strong','',r.done?r.title:r.available?'Alguien te espera':'Historia por descubrir'));
+    const entry=box('st-chapter '+(locked?'locked':r.done?'read':'ready'),box('st-line',box('st-tile',r.done?img(r.actor.portrait):icon(r.available?'talk':'secret')),info));
+    if(r.done){
+     info.append(el('span','st-byline',r.actor.name+' · '+diaryDate(r.date)));
+     entry.append(para(r.lesson),box('st-citation',icon('journal'),el('b','',r.refs)));
+    }
+    if(!locked)entry.append(button(r.done?'Recordar':r.state==='available'?'Conversar':'Retomar',()=>{
      const pos=body.scrollTop;dlg.addEventListener('close',()=>scene({...r,fromJournal:true},c,()=>collection(key,pos)),{once:true});dlg.close();
-    }));
-    body.append(box('st-entry',r.done?img(r.actor.portrait):icon(r.available?'talk':'secret'),info));
+    },r.done?'st-btn':'st-btn gold'));
+    body.append(entry);
    }
   }
   body.scrollTop=y;
- }catch(e){body.append(para(e.message));}
+ }catch(e){meter.replaceChildren(para(e.message));}
 }
 window.Stories={openBag:()=>collection("bag"),api,csrf,battle,guide,errorNotice,scene,map,portals,marker,animate,stop};
 })();

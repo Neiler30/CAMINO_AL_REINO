@@ -54,8 +54,8 @@ $stage=isset($_GET['stage']);
 <body class="kingdom-page kingdom-play game-shared-page">
     <?php $gameHudBasePath='../';$gameHudActive='camino';include __DIR__.'/../includes/game_hud.php'; ?>
     <output id="preview-feedback" role="status"></output>
-    <script src="../js/audio.js?v=16" data-effects-only></script>
-<script type="module" src="js/victory-stage.js?v=3"></script>
+    <script src="../js/audio.js?v=17" data-effects-only></script>
+<script type="module" src="js/victory-stage.js?v=4"></script>
 </body>
 
 </html>

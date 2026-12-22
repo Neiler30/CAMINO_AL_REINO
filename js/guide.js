@@ -176,7 +176,7 @@ function run(key){
  const t=tours[key];t.auto=false;return play({key,t,actor,cast});
 }
 function check(){
- if(active||document.hidden||find('.ec-invitation.visible')||document.body.classList.contains('campaign-teaching')||find('.dispatch[open],#modalGlobalOverlay,#adminMessageOverlay'))return;
+ if(active||document.hidden||window.homeAlertsPending?.()||find('.th-show[open],.ec-invitation.visible')||document.body.classList.contains('campaign-teaching')||find('.dispatch[open],#modalGlobalOverlay,#adminMessageOverlay'))return;
  for(const [key,t] of Object.entries(tours))if(eligible(key,t)){run(key);return}
 }
 function schedule(){timer??=setTimeout(()=>{timer=null;check()},560)}
@@ -201,8 +201,10 @@ watching=new MutationObserver(changes=>{
 watching.observe(document.body,{subtree:true,childList:true,attributes:true,attributeFilter:['open','hidden','aria-hidden','data-guide-tab','data-guide-section','data-guide-ready']});
 if(screen==='camino')$('#mapWrapper')?.addEventListener('scroll',schedule,{passive:true});
 for(const alert of document.querySelectorAll('#adminMessageOverlay,#modalGlobalOverlay'))watching.observe(alert,{attributes:true,attributeFilter:['style','class']});
+window.addEventListener('home-alerts-checked',schedule,{once:true});
 schedule();
 window.CaminoGuide={
+ get pending(){return active||Object.entries(tours).some(([key,t])=>eligible(key,t))},
  async tip(g,anchor){
    const t=tours['stories_'+g.tip];
    if(!t||active)return false;

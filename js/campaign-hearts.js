@@ -144,7 +144,10 @@
       at('.heart-wallet span').textContent=h.balance+' de Sabiduría';
       status.textContent=confirming&&!buying?'Tu estado cambió. Revisa la compra.':'';
       choices();
-      if(old<h.count&&!buying)window.audio?.playSound('reward');
+      if(old<h.count&&!buying){
+        if(window.RewardShow)window.RewardShow.feedback(hud,'reward');
+        else window.audio?.playSound('reward');
+      }
       document.dispatchEvent(new CustomEvent('hearts-sync',{detail:h}));
     }
     tick();

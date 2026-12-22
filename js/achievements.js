@@ -1,11 +1,12 @@
 /* Salón de Logros. All progression and reward decisions belong to the server. */
 (()=>{'use strict';
 const $=s=>document.querySelector(s),panel=$('#ach-panel'),status=$('#ach-status'),dialog=$('#ach-detail'),detail=$('#ach-detail-content');
+const titleArt=JSON.parse($('#title-art')?.textContent||'{}');
 const labels={common:'Común',uncommon:'Poco común',rare:'Raro',epic:'Épico',legendary:'Legendario',mythic:'Mítico',special:'Especial'},states={claimed:'Reclamado',unlocked:'Premio por reclamar',near:'¡Ya casi!',in_progress:'En progreso',blocked:'Sin iniciar',secret:'Logro secreto',unavailable:'Próximamente'},fmt=n=>Number(n||0).toLocaleString('es-CO');
 function el(tag,cls,text){const e=document.createElement(tag);e.className=cls||'';if(text!==undefined)e.textContent=text;return e;}
 function img(path,cls='',size=68){const i=new Image(size,size);i.src=path||'imgs/mobile/icons/ranking-v1.webp';i.alt='';i.className=cls;i.loading='lazy';i.decoding='async';return i;}
 function button(text,fn,cls='action'){const b=el('button',cls,text);b.type='button';b.onclick=fn;return b;}
-function reward(r){const ch=data?.characters.find(c=>c.id===r.value);const types={xp:'XP',points:'puntos',wisdom:'sabiduría',title:'Título',frame:'Marco',skin:'Variante',character:'Personaje',medallion:'Medallón',badge:'Insignia',trophy:'Trofeo',collectible:'Coleccionable'};return ['xp','points','wisdom'].includes(r.type)?`+${fmt(r.value)} ${types[r.type]}`:`${types[r.type]||'Distinción'}${r.type==='character'?': '+(ch?.name||r.value):r.type==='title'?': '+r.value:''}${r.pending||['frame','skin'].includes(r.type)||r.type==='character'&&!ch?' · pendiente de producción':''}`;}
+function reward(r){const ch=data?.characters.find(c=>c.id===r.value);const types={xp:'XP',points:'puntos',wisdom:'sabiduría',title:'Título',frame:'Marco',skin:'Variante',character:'Personaje',medallion:'Medallón',badge:'Insignia',trophy:'Trofeo',collectible:'Coleccionable'};return ['xp','points','wisdom'].includes(r.type)?`+${fmt(r.value)} ${types[r.type]}`:`${types[r.type]||'Distinción'}${r.type==='character'?': '+(ch?.name||r.value):r.type==='title'?': '+(titleArt[r.value]?.name||r.value):''}${r.pending||['frame','skin'].includes(r.type)||r.type==='character'&&!ch?' · pendiente de producción':''}`;}
 async function api(body){const r=await fetch('php/api/achievements.php',{method:body?'POST':'GET',headers:body?{'Content-Type':'application/json','X-CSRF-Token':data.csrf}:{},body:body?JSON.stringify(body):undefined,cache:'no-store',signal:AbortSignal.timeout(20000)});const j=await r.json();if(!r.ok)throw new Error(j.error||'No pudimos completar la acción.');return j;}
 const familyNames={levels:'Niveles superados',login_best:'Rachas de inicio de sesión',activity_total:'Jornadas acumuladas',activity_best:'Rachas de aventura',perfect_best:'Primeras finalizaciones perfectas',perfect_levels:'Niveles perfectos acumulados',improvements:'Superación de marcas',stars:'Estrellas acumuladas',points_earned:'Frutos del camino',wisdom_earned:'Sabiduría acumulada',unique_correct:'Conocimiento general',answer_best:'Rachas de respuestas',additional_characters:'Nuevos compañeros',character_collection_v2:'Colección V2',titles:'Títulos coleccionados',showcase:'Trofeos destacados',frames:'Marcos de perfil'};
 const nav=$('#ach-nav'),base='imgs/mobile/achievements/';
@@ -25,6 +26,29 @@ const historyItems=()=>data.items.filter(a=>a.state==='claimed').sort((a,b)=>b.c
 const ready=c=>c.state==='claimable'||c.achievement_ready;
 const direct=()=>data.characters.filter(c=>c.state==='claimable'&&!c.achievement_id);
 const count=()=>claims().length+direct().length;
+function updateBadges(){
+ const info=window.RealmGrowth?.pending;
+ const extra=info?.appearance?.total||0;
+ const n=(info?.gifts??count())+extra;
+ const looks=panel.querySelector('[data-new-looks]');
+ if(looks){
+  looks.hidden=!extra;
+  looks.querySelector('p').textContent=extra===1?'Por tu progreso ya puedes recoger una pieza de apariencia.':'Por tu progreso ya puedes recoger '+extra+' piezas de apariencia. No necesitas repetir niveles.';
+ }
+ const button=nav.querySelector('[data-prizes]');
+ if(button){
+  button.querySelector('.bubble')?.remove();
+  if(n)button.append(el('b','bubble',n));
+ }
+ const allClear=panel.querySelector('[data-all-clear]');
+ if(allClear)allClear.hidden=Boolean(n||info?.pass.pending);
+ const shortcut=panel.querySelector('[data-claim-shortcut]');
+ if(shortcut){
+  shortcut.hidden=!n;
+  shortcut.querySelector('span').textContent=n===1?'1 premio por reclamar':'Reclamar premios · '+n;
+ }
+}
+window.addEventListener('realm:pending',()=>{if(data)updateBadges()});
 const norm=s=>String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 const date=s=>s?new Date(s.replace(' ','T')).toLocaleDateString('es-CO',{day:'numeric',month:'short',year:'numeric'}):'';
 const ratio=(n,t)=>t?Math.max(0,Math.min(1,n/t)):0;
@@ -77,17 +101,18 @@ function render(y=panel.scrollTop){
  nav.replaceChildren();panel.replaceChildren();panel.ariaBusy='false';
  for(const [id,[label,key]] of Object.entries(tabs)){
   const b=btn(label,()=>go(id),key,'tab');if(tab===id)b.setAttribute('aria-current','page');
-  if(id==='rewards'&&count())b.append(el('b','bubble',count()));nav.append(b);
+  if(id==='rewards')b.dataset.prizes='';nav.append(b);
  }
+ updateBadges();
  const body=wrap('chapter');panel.append(body);
  if(tab==='look')return location.replace('perfil#look');
  if(['treasures','bag','forge'].includes(tab)){panel.scrollTop=0;return Vault.mount(body,tab)}
  if(['summary','rewards','experience','barter'].includes(tab)){
   const links=wrap('gp-links');
   for(const [id,label,key] of [['experience','Pase del Reino','xp'],['treasures','Tesoros','sabiduria']]){
-   const b=button(label,()=>go(id),id===tab?'chosen':'');b.prepend(img('imgs/'+key+'-ui.webp','',30));links.append(b);
+   const b=button(label,()=>go(id),id===tab?'chosen':'');b.prepend(img('imgs/'+key+'-ui.webp','',30));if(id==='experience')b.dataset.gpMark='pass';links.append(b);
   }
-  body.append(links);
+  body.append(links);window.RealmGrowth?.paintIndicators();
  }
  if(['experience','barter'].includes(tab)){panel.scrollTop=0;return window.RealmGrowth?.panel(body,tab,(name,kicker,path,qty,won)=>{
   const box=sheet(name,kicker,img(path),el('strong','',won?'¡Recibiste ×'+qty+'!':'Cantidad ×'+qty));
@@ -194,7 +219,9 @@ function summary(host){
  const obtained=data.items.filter(earned).length,total=data.items.filter(active).length;
  const banner=wrap('hall',el('h1','','Salón de tesoros'),el('strong','',obtained+' de '+total+' logros · '+Math.floor(100*ratio(obtained,total))+' %'),meter(obtained,total,'Logros obtenidos'));
  host.append(banner);
- if(count())host.append(btn(count()===1?'1 premio por reclamar':'Reclamar premios · '+count(),()=>go('rewards'),'rewards','action gold wide'));
+ const shortcut=btn('',()=>go('rewards'),'rewards','action gold wide');
+ shortcut.append(el('span'));
+ shortcut.dataset.claimShortcut='';host.append(shortcut);updateBadges();
  const stats=wrap('columns');
  for(const [key,name,num,max,art] of [['characters','Personajes',data.characters.filter(c=>c.owned).length,data.characters.length,'characters'],['books','Medallones',data.summary.medallions,data.books.length,'token']]){
   const b=btn('',()=>go('album',key),art,'stat');b.append(wrap('',el('b','',name),el('strong','',num+' / '+max)));stats.append(b);
@@ -207,7 +234,10 @@ function summary(host){
  else host.append(btn('Descubrir objetivos',()=>go('achievements'),'path','action wide'));
  const recent=[...historyItems().map(a=>({time:a.claimed_at,tile:()=>goalCard(a,'past')})),...data.characters.filter(c=>c.owned&&c.acquiredAt&&!c.achievement_id).map(c=>({time:c.acquiredAt,tile:()=>companionRow(c)}))].sort((a,b)=>b.time.localeCompare(a.time));
  if(recent.length)host.append(heading('Últimas conquistas'),...recent.slice(0,2).map(x=>x.tile()));
- else if(!count())host.append(empty('Tu primer tesoro te espera','Completa una meta y reclama aquí tu premio.'));
+ else if(!count()){
+  const blank=empty('Tu primer tesoro te espera','Completa una meta y reclama aquí tu premio.');
+  blank.dataset.allClear='';host.append(blank);updateBadges();
+ }
 }
 
 function categoryCard(title,key,n,t,onClick,desc=''){
@@ -286,18 +316,22 @@ function pieces(k){
  });
 }
 function trophyItems(){return pieces('trophy').filter(a=>a.state==='claimed').sort((a,b)=>String(b.claimed_at).localeCompare(String(a.claimed_at)));}
-function pieceName(a,k){return k==='title'?a.rewards.find(r=>r.type==='title')?.value||a.name:a.name;}
+function titleKey(a){return a.rewards.find(r=>r.type==='title')?.value}
+function pieceName(a,k){return k==='title'?titleArt[titleKey(a)]?.name||titleKey(a)||a.name:a.name;}
 function trophyMark(a){
  const p=a.explanation?.progress;
  if(!p||p.unit==='%'||p.target<=1||a.rewards.some(r=>['medallion','character'].includes(r.type)))return null;
  const tag=el('span','milestone',fmt(p.target));tag.title=fmt(p.target)+' '+(p.unit||'');return tag;
 }
 function pieceArt(a,k){
+ if(k==='title'&&titleArt[titleKey(a)]&&window.RealmRibbon){
+  const ribbon=el('div');window.RealmRibbon(ribbon,titleArt[titleKey(a)]);return ribbon;
+ }
  const frame=wrap('piece-art',k==='trophy'?art(a):icon(k),icon(k==='trophy'?({epic:'laurels',legendary:'master'})[a.rarity]||'trophy':a.category,'seal'));
  const mark=k==='trophy'&&trophyMark(a);if(mark)frame.append(mark);
  frame.dataset.tier=a.rarity;return frame;
 }
-function shown(a,k){return k==='title'&&data.showcase.title===pieceName(a,k)?'Equipado':displayed().includes(a.id)?'En vitrina':'';}
+function shown(a,k){return k==='title'&&data.showcase.title===titleKey(a)?'Equipado':displayed().includes(a.id)?'En vitrina':'';}
 function characterState(c){
  if(c.state==='equipped')return c.adminPreview?'En prueba':'Equipado';
  if(c.owned)return 'Adquirido';
@@ -335,7 +369,7 @@ function companionRow(c,next=false){
  const b=button('',()=>characterDetail(c),'goal-face');
  const p=charProgress(c);
  b.append(wrap('lead',img(c.assets.portrait),badge(c.rarity)),wrap('info',el('strong','',c.name),note(next?c.requirement.label:characterState(c)),next&&progress(p),next&&el('b','remain',remaining({...p,unit:c.requirement.condition.metric.endsWith('stars')?'estrellas':'niveles'})),c.acquiredAt&&note(date(c.acquiredAt))),el('span','chev','›'));
- return wrap('goal',b,next?link('Ir al Camino','camino','jump'):ready(c)&&btn('Elegir y equipar',()=>characterDetail(c),'characters','action gold'));
+ return wrap('goal',b,next?link('Ir al Camino','camino','jump'):ready(c)&&btn('Ver personaje',()=>characterDetail(c),'characters','action gold'));
 }
 function medal(b,state=b.state){
  const i=img(b.art.center);i.onerror=()=>{i.onerror=null;i.src=b.art.placeholder;i.alt='Ilustración pendiente';};
@@ -360,15 +394,23 @@ function books(host){
  },null,66);
 }
 function rewards(host){
+ const looks=el('aside','gp-look-awards');
+ looks.dataset.newLooks='';looks.hidden=true;
+ looks.append(el('strong','','¡Tu esfuerzo tiene nuevas recompensas!'),el('p'),
+  link('Ver mis recompensas','perfil?pendientes=1#look','action gold wide'));
+ host.append(looks);
  window.RealmGrowth?.panel(host,'rewards');
  window.Stories?.portals(host);
  const rows=claims(),batch=rows.filter(a=>a.rewards.length&&a.rewards.every(r=>['character','medallion','badge','trophy','xp','points','wisdom','title','collectible'].includes(r.type)&&!r.choice&&!r.options&&!r.pending));
- host.append(heading('Por reclamar',count()));
+ if(count())host.append(heading('Por reclamar',count()));
  if(batch.length>1){
   host.append(claimButton(batch));
-  if(direct().length)host.append(note('Los '+direct().length+' personajes que se equipan al reclamar se eligen por separado.'));
+  if(direct().length)host.append(note(direct().length===1?'Hay un personaje para reclamar por separado.':('Los '+direct().length+' personajes se reclaman por separado. Después puedes elegir a quién equipar.')));
  }
- if(!count())host.append(empty('Todo al día','Los nuevos premios aparecerán aquí.'));
+ if(!count()){
+  const blank=empty('Todo al día','Los nuevos premios aparecerán aquí.');
+  blank.dataset.allClear='';host.append(blank);updateBadges();
+ }
  host.append(...rows.map(a=>goalCard(a,'claim')));
  if(direct().length)host.append(heading('Elige a tu compañero'),note('Se reclaman de uno en uno al equiparlos.'),...direct().map(c=>companionRow(c)));
  const past=historyItems();
@@ -397,13 +439,16 @@ function showcase(host){
  if(draft.title&&!titles.includes(draft.title))titles.unshift(draft.title);
  if(titles.length){
   const select=el('select');select.ariaLabel='Título del perfil';select.append(new Option('Sin título',''));
-  for(const title of titles)select.append(new Option(title,title));
+  for(const title of titles)select.append(new Option(titleArt[title]?.name||title,title));
   select.value=draft.title;select.onchange=()=>{draft.title=select.value;render();};
   host.append(heading('Título del perfil'),select);
+  if(titleArt[draft.title]&&window.RealmRibbon){
+   const ribbon=el('div');window.RealmRibbon(ribbon,titleArt[draft.title]);host.append(ribbon);
+  }
  }else host.append(btn(data.showcase.title||'Descubre los títulos',()=>go('album','title'),'title'));
  const ids=draft.ids.filter(Boolean);
  const changed=draft.dirty=JSON.stringify(displayed())!==JSON.stringify(ids)||draft.title!==(data.showcase.title||'');
- if(changed)host.append(btn('Guardar vitrina',()=>mutate(()=>api({action:'showcase',trophies:ids,title:draft.title}),()=>{draft=null;render();message('Vitrina guardada en tu perfil');}),'check','action gold wide'),button('Descartar cambios',()=>{draft=null;render();},'text'));
+ if(changed)host.append(btn('Guardar vitrina',()=>mutate(()=>api({action:'showcase',trophies:ids,title:draft.title}),()=>{window.RealmLook?.title(titleArt[draft.title]||(draft.title?{name:draft.title}:null));draft=null;render();message('Vitrina guardada en tu perfil');}),'check','action gold wide'),button('Descartar cambios',()=>{draft=null;render();},'text'));
  host.append(link('Ver mi perfil','perfil','action wide'));
 }
 function pick(index){
@@ -508,7 +553,7 @@ function characterDetail(c,again){
  }
  if(c.future)box.append(note('Hay preguntas de esta meta en preparación.'));
  if(c.adminPreview)box.append(note('El acceso de prueba no cuenta como adquisición.'));
- if(['claimable','unlocked'].includes(c.state))box.append(btn(c.adminPreview?'Probar personaje':c.owned?'Equipar':'Reclamar y equipar',()=>equip(c),'check','action gold wide'));
+ if(['claimable','unlocked'].includes(c.state))box.append(btn(c.adminPreview?'Probar personaje':c.owned?'Equipar':'Reclamar personaje',()=>equip(c),'check','action gold wide'));
  else if(!c.owned&&!ready(c)&&!c.future&&a?.state!=='unavailable')box.append(link('Ir al Camino','camino'));
  box.append(link('Abrir en el selector','perfil?character='+encodeURIComponent(c.id),'action wide'));
 }
@@ -558,21 +603,21 @@ async function mutate(task,done){
  const trigger=document.activeElement;
  const initial=trigger?.textContent;if(trigger?.tagName==='BUTTON')trigger.disabled=true;
  try{
-  const result=await task();await refresh();
+  const result=await task();await refresh();window.RealmGrowth?.rewardsChanged();
   if(dialog.open)dialog.close();
   render();done(result);
  }catch(e){
-  try{await refresh();if(dialog.open)dialog.close();render();}catch{}
+  try{await refresh();window.RealmGrowth?.rewardsChanged();if(dialog.open)dialog.close();render();}catch{}
   message(e.message||'Revisa tu conexión y actualiza la colección.');
  }finally{busy=false;if(trigger?.tagName==='BUTTON'){trigger.disabled=false;if(trigger.textContent.startsWith('Reclamando'))trigger.textContent=initial;}}
 }
 function equip(c){
  CompanionFX.prepare();
  mutate(async()=>{
-  const res=await fetch('php/api/save_avatar.php',{method:'POST',headers:{'Content-Type':'application/json','X-CSRF-Token':data.csrf},body:JSON.stringify({avatar:c.id})});
+  const res=await fetch('php/api/save_avatar.php',{method:'POST',headers:{'Content-Type':'application/json','X-CSRF-Token':data.csrf},body:JSON.stringify({avatar:c.id,action:c.state==='claimable'?'claim':'legacy'})});
   const json=await res.json();if(!json.success)throw Error(json.message);return json;
  },result=>{
-  if(result.claimed){characterDetail(cast(c.id));CompanionFX.reveal(detail.firstChild,cast(c.id));}
+  if(result.claimed)window.RewardShow.present({kind:'character',cast:[c.id],name:c.name,id:'cast-'+c.id,asset:c.assets.portrait},{characters:data.characters});
   else message(c.name+(c.adminPreview?' en prueba':' equipado'));
  });
 }
@@ -580,29 +625,67 @@ function claimButton(queue){
  const many=queue.length>1;
  return btn(many?(direct().length?'Reclamar juntos · ':'Reclamar todo · ')+queue.length:'Reclamar',e=>{
   CompanionFX.prepare();const button=e.currentTarget;
+  const previous=new Set(data.characters.filter(c=>c.owned).map(c=>c.id));
+  const delivered=[];
   mutate(async()=>{
    let i=0;
    for(const a of queue){
     button.textContent='Reclamando '+(i+1)+' / '+queue.length;
-    try{await api({action:'claim',id:a.id});i++;}
-    catch(error){throw Error((i?i+' entregas confirmadas. ':'')+error.message);}
+    try{
+     const receipt=await api({action:'claim',id:a.id});
+     if(!receipt.already)delivered.push({goal:a,rewards:receipt.rewards});
+     i++;
+    }catch(error){
+     if(!delivered.length)throw error;
+     return i+' solicitudes procesadas. '+error.message;
+    }
    }
-  },()=>reveal(queue.map(a=>byId(a.id))));
+  },warning=>{
+   if(warning)message(warning);
+   if(!delivered.length)return message('Estos premios ya estaban en tu colección.');
+   reveal(delivered.map(({goal,rewards})=>({...(byId(goal.id)||goal),rewards:rewards||goal.rewards})),previous);
+  });
  },'rewards','action gold wide');
 }
-function sparkle(){
- detail.classList.remove('won');void detail.offsetWidth;detail.classList.add('won');
- window.audio?.playSound('reward');
-}
-function reveal(list){
- const champion=list.flatMap(a=>a.rewards).filter(r=>r.type==='character').map(r=>cast(r.value)).find(c=>c?.owned);
- const a=champion?list.find(a=>a.rewards.some(r=>r.value===champion.id)):list.slice().sort((x,y)=>Object.keys(labels).indexOf(y.rarity)-Object.keys(labels).indexOf(x.rarity))[0];
- const box=sheet(list.length>1?list.length+' premios':a.name,'¡Conquista guardada!',champion?img(champion.assets.still):art(a),badge(champion?.rarity||a.rarity));
- if(champion){detail.firstChild.classList.add('character-hero');CompanionFX.reveal(detail.firstChild,champion);box.append(btn('Ver a '+champion.name,()=>characterDetail(champion),'characters','action gold wide'));}
- else sparkle();
- if(list.some(a=>a.rewards.some(r=>['points','wisdom','xp'].includes(r.type))))window.audio?.playSound('wallet');
- for(const x of list)box.append(wrap('reward-line',art(x),wrap('info',el('strong','',x.name),note(prizeText(x)))));
- box.append(button('Continuar',()=>dialog.close(),'action wide'));
+window.addEventListener('reward:equipped',async()=>{
+ try{await refresh();if(!dialog.open)render()}catch{message('Actualiza la colección para ver el cambio.')}
+});
+function reveal(list,previous){
+ const characters=list.flatMap(a=>a.rewards).filter(r=>r.type==='character'&&!previous.has(r.value)&&cast(r.value)?.owned).map(r=>r.value);
+ const a=list.slice().sort((x,y)=>Object.keys(labels).indexOf(y.rarity)-Object.keys(labels).indexOf(x.rarity))[0];
+ const piece=['medallion','title','trophy','badge','collectible'].map(k=>a.rewards.find(r=>r.type===k)).find(Boolean);
+ const medal=piece?.type==='medallion'?book(piece.value):null;
+ const kind=medal?'medal':piece?.type==='collectible'?'collection':piece?.type||'achievement';
+ // The stage already shows the main piece. Keep only the other rewards in its receipt.
+ const items=list.flatMap(x=>{
+  if(x!==a||characters.length)return [{name:x.name,text:prizeText(x),asset:x.asset}];
+  const extras=x.rewards.filter(r=>r!==piece&&(r.type!=='character'||characters.includes(r.value)));
+  return extras.map(r=>({name:reward(r),asset:({xp:'imgs/mobile/achievements/stars-v1.webp',points:'imgs/mobile/achievements/points-v1.webp',wisdom:'imgs/sabiduria-ui.webp'})[r.type]}));
+ });
+ const podium=list.flatMap(goal=>goal.rewards.filter(r=>!r.pending&&(r.type!=='character'||characters.includes(r.value))).map(r=>{
+  const ch=r.type==='character'?cast(r.value):null;
+  const med=r.type==='medallion'?book(r.value):null;
+  const banner=r.type==='title'?titleArt[r.value]:null;
+  const resource={xp:'imgs/xp-ui.webp',points:'imgs/puntos-ui.webp',wisdom:'imgs/sabiduria-ui.webp'}[r.type];
+  return {name:resource?reward(r):ch?.name||med?.name||banner?.name||goal.name,
+   asset:resource||ch?.assets.portrait||med?.art.center||banner?.asset||goal.asset,
+   text:resource?goal.name:goal.description,kind:r.type,appearance:banner};
+ }));
+ window.RewardShow.present({
+  podium:podium.length>1?podium:null,
+  id:'goals-'+list.map(x=>x.id).sort().join('-'),kind,cast:characters,
+  appearance:kind==='title'?titleArt[piece.value]:null,
+  name:medal?.name||(kind==='title'?titleArt[piece.value]?.name||piece.value:a.name),title:kind==='title'?piece.value:null,
+  player:document.querySelector('.game-hud-player strong')?.textContent,
+  rarity:a.rarity,grade:medal?seals[medal.state]:labels[a.rarity],asset:medal?.art.center||(kind==='title'&&titleArt[piece.value]?.asset)||a.asset,
+  description:a.description,items
+ },{characters:data.characters});
+ for(const x of list)for(const r of x.rewards){
+  if(r.type!=='title'||(r===piece&&!characters.length)||!titleArt[r.value])continue;
+  const appearance=titleArt[r.value];
+  window.RewardShow.present({kind:'title',id:'award-title-'+x.id+'-'+r.value,title:r.value,appearance,
+   asset:appearance.asset,name:appearance.name,rarity:x.rarity,description:x.description});
+ }
 }
 function evolutionNotice(){
  const key='realm-medallions-v2-'+data.owner+'-'+data.generation;
@@ -613,8 +696,11 @@ function evolutionNotice(){
   if(!prev)return;
   const changed=data.books.filter(b=>prev[b.key]&&rank.indexOf(prev[b.key])<rank.indexOf(b.state));
   if(!changed.length)return;
-  const b=changed.at(-1);bookDetail(b);sparkle();
-  $('.sheet-body').prepend(heading(changed.length>1?changed.length+' medallones evolucionaron':'¡Tu medallón ha evolucionado!'),wrap('evolve',medal(b,prev[b.key]),el('b','','→'),medal(b)));
+  const b=changed.at(-1);
+  window.RewardShow.present({kind:'medal',heading:changed.length>1?'Tus medallones han evolucionado':'¡Tu medallón ha evolucionado!',
+   name:b.name,asset:b.art.center,previous:b.art.center,fromGrade:prev[b.key],toGrade:b.state,
+   grade:seals[prev[b.key]]+' → '+seals[b.state],description:b.completed+' / '+b.count+' niveles',
+   items:changed.slice(0,-1).map(x=>({name:x.name,asset:x.art.center,text:seals[prev[x.key]]+' → '+seals[x.state]}))});
  }catch{}
 }
 async function start(){

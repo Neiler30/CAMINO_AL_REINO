@@ -25,9 +25,9 @@ auth_require_admin($conn,'../index.php');
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>Estudio de Tesoros · Camino al Reino</title>
 <link rel="stylesheet" href="css/admin-shell.css?v=2"><link rel="stylesheet" href="css/player-center.css?v=1">
 <link rel="stylesheet" href="../css/vault.css?v=4"><link rel="stylesheet" href="css/vault.css?v=4">
-<script defer src="js/admin-shell.js?v=2"></script><script src="../js/audio.js?v=16" data-effects-only></script>
+<script defer src="js/admin-shell.js?v=2"></script><script src="../js/audio.js?v=17" data-effects-only></script>
 <script defer src="../js/vault-scene.js?v=6" data-base="../"></script>
-<script defer src="js/vault.js?v=4"></script></head>
+<script defer src="js/vault.js?v=10"></script></head>
 <body class="admin-app" data-admin-page="tesoros"><div class="wrapper"><?php include __DIR__.'/includes/navigation.php';?><div id="content">
 <nav class="top-navbar"><button type="button" class="admin-menu-toggle" aria-label="Abrir menú" aria-controls="sidebar" aria-expanded="false">☰</button><h1 class="page-title">Estudio de Tesoros</h1><?php include_once __DIR__.'/includes/vibeswitch-widget.php';?></nav>
 <main id="admin-workspace" class="pc vt" data-csrf="<?=identity_csrf()?>">

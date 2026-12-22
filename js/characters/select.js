@@ -141,7 +141,7 @@ if(dialog){
     CompanionFX.paint(dialog,c);
     $('[data-name]').textContent=c.name;CompanionFX.badge($('[data-title]'),c,c.tier.name+' · '+c.title);
     $('[data-count]').textContent=(list.indexOf(c)+1)+' / '+list.length;
-    save.textContent=saving?'Guardando…':selected===saved?'✓ En tu aventura':link?(ready(c)?'Reclamar en Logros':'Ver logro'):locked?'Por desbloquear':ready(c)?'Reclamar y elegir':'Elegir compañero';
+    save.textContent=saving?'Guardando…':selected===saved?'✓ En tu aventura':link?(ready(c)?'Reclamar en Logros':'Ver logro'):locked?'Por desbloquear':ready(c)?'Reclamar personaje':'Elegir compañero';
     save.disabled=saving||selected===saved||locked&&!link;save.classList.toggle('is-equipped',selected===saved);
     const progress=c.progress+' / '+c.requirement.value+(link||c.steps?.length>1?' %':'');
     $('[data-unlock]').textContent=c.owned?'En tu colección · '+c.bio:(c.adminPreview?'Prueba de admin · ':c.future?'Campaña pendiente · ':'')+c.requirement.label+' · '+progress;
@@ -188,6 +188,13 @@ if(dialog){
     paused=!paused;stage.setActive(!paused);$('[data-motion]').setAttribute('aria-pressed',String(paused));
     $('[data-motion]').textContent=paused?'▶':'Ⅱ';$('[data-motion]').setAttribute('aria-label',paused?'Reanudar animación':'Pausar animación');
   });
+  window.addEventListener('reward:equipped',e=>{
+    const id=e.detail.id;if(!id||!characters.some(c=>c.id===id))return;
+    characterById(saved).state='unlocked';saved=config.selected=id;
+    const c=characterById(id);c.owned=true;c.state='equipped';profile.select(id);
+    const label=document.getElementById('profile-character-name');if(label)label.textContent=c.name;
+    strip();update();
+  });
   save.addEventListener('click',async()=>{
     if(saving||saved===selected)return;
     const c=characterById(selected);
@@ -198,9 +205,16 @@ if(dialog){
     if(ready(c))CompanionFX.prepare();
     const id=selected;saving=true;status.textContent='Guardando tu compañero…';update();
     try{
-      const response=await fetch('php/api/save_avatar.php',{method:'POST',headers:{'Content-Type':'application/json','X-CSRF-Token':characterCsrf},body:JSON.stringify({avatar:id}),signal:AbortSignal.timeout(15000)});
+      const response=await fetch('php/api/save_avatar.php',{method:'POST',headers:{'Content-Type':'application/json','X-CSRF-Token':characterCsrf},body:JSON.stringify({avatar:id,action:c.state==='claimable'?'claim':'legacy'}),signal:AbortSignal.timeout(15000)});
       const result=await response.json();if(!response.ok||!result.success)throw new Error(result.message||'No se pudo guardar.');
-      if(result.claimed){c.owned=true;c.acquiredAt=new Date().toISOString();status.textContent='';await CompanionFX.reveal(dialog,c);}
+      if(result.claimed){
+        c.owned=true;c.state='unlocked';status.textContent='';
+        options();strip();stage.setActive(false);window.RealmGrowth?.rewardsChanged();
+        saving=false;update();
+        await window.RewardShow?.present({kind:'character',id:'cast-'+id,cast:[id],name:c.name,asset:c.assets.portrait},{characters,owner:dialog});
+        if(dialog.open)stage.setActive(!paused);
+        return;
+      }
       characterById(saved).state='unlocked';c.state='equipped';saved=id;config.selected=id;profile.select(id);
       document.querySelectorAll('.game-hud-player img,#hudAvatar').forEach(img=>img.src=art(id,'portrait'));
       const name=document.getElementById('profile-character-name');if(name)name.textContent=characterById(id).name;

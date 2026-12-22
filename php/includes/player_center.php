@@ -132,7 +132,7 @@ function pc_read(mysqli $db,int $id,int $actor,array $catalog):array{
    'rarity'=>$d['rarity'],'dependencies'=>$d['dependencies'],'asset'=>reward_display_art($d,$items),
    'rewards'=>$items,'active'=>(bool)$d['active'],'pending'=>ach_pending_rewards($items),'state'=>$p['status']??'blocked',
    'progress'=>round(100*ach_condition($d['conditions'],$stats)['ratio'],1),'rule'=>$d['conditions'],'condition'=>ach_requirement($d['conditions']),
-   'earned'=>$p['unlocked_at']??null,'claimed'=>$p['claimed_at']??null,'delivered'=>$deliveries[$d['id']]??null];
+   'earned'=>$p['unlocked_at']??null,'claimed'=>$p['claimed_at']??null,'delivered'=>isset($flags['reopen']['goal-'.$d['id']])?null:($deliveries[$d['id']]??null)];
  }
  $inventory=$get('SELECT kind,item_key,reward_id,created_at FROM achievement_inventory WHERE user_id=?');
  $items=st_settings($db)['items'];$bag=st_bag($db,$id);

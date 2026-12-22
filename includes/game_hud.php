@@ -35,8 +35,8 @@ $gameHudAvatarSafe = htmlspecialchars($gameHudUser['avatar'], ENT_QUOTES, 'UTF-8
 $gameHudActive = in_array($gameHudActive, ['camino', 'profile', 'home', 'ranking', 'rewards'], true) ? $gameHudActive : 'home';
 ?>
 <?php include_once __DIR__ . '/mobile-icons.php'; ?>
-<link rel="stylesheet" href="<?= $gameHudPrefix ?>css/vault-look.css?v=1">
-<script src="<?= $gameHudPrefix ?>js/vault-look.js?v=1" data-look-self="<?=htmlspecialchars(json_encode($wtSelf),ENT_QUOTES,'UTF-8')?>" data-base="<?= $gameHudPrefix ?>" data-token="<?=identity_csrf()?>" defer></script>
+<link rel="stylesheet" href="<?= $gameHudPrefix ?>css/vault-look.css?v=9">
+<script src="<?= $gameHudPrefix ?>js/vault-look.js?v=8" data-look-self="<?=htmlspecialchars(json_encode($wtSelf),ENT_QUOTES,'UTF-8')?>" data-base="<?= $gameHudPrefix ?>" data-token="<?=identity_csrf()?>" defer></script>
 <header class="game-shared-top" aria-label="Barra del juego" data-base-path="<?= htmlspecialchars($gameHudPrefix, ENT_QUOTES, 'UTF-8') ?>">
     <a class="game-hud-player" href="<?= $gameHudPrefix ?>perfil" aria-label="Perfil de <?= $gameHudNameSafe ?>, nivel <?= (int)$gameHudUser['level'] ?>">
         <img src="<?= htmlspecialchars($gameHudPrefix.character_asset($gameHudUser['avatar'],'portrait'),ENT_QUOTES,'UTF-8') ?>" alt="" width="42" height="42" onerror="this.src='<?= $gameHudPrefix ?>imgs/personajes/perfil_peregrino.png'">
@@ -63,7 +63,7 @@ $gameHudActive = in_array($gameHudActive, ['camino', 'profile', 'home', 'ranking
     foreach ($gameHudLinks as $key => [$href, $asset, $label]):
         $activeClass = $gameHudActive === $key ? ' is-active' : '';
     ?>
-        <a class="game-hud-nav-item<?= $activeClass ?><?= $key === 'home' ? ' is-home' : '' ?>" href="<?= $gameHudPrefix . $href ?>" aria-label="<?= $label ?>"<?= $gameHudActive === $key ? ' aria-current="page"' : '' ?>>
+        <a data-gp-mark="<?= $key ?>" class="game-hud-nav-item<?= $activeClass ?><?= $key === 'home' ? ' is-home' : '' ?>" href="<?= $gameHudPrefix . $href ?>" aria-label="<?= $label ?>"<?= $gameHudActive === $key ? ' aria-current="page"' : '' ?>>
             <img class="realm-nav-art" src="<?= $gameHudPrefix ?>imgs/mobile/icons/<?= ['camino'=>'path','profile'=>'profile','home'=>'home-logo','ranking'=>'ranking','rewards'=>'gift'][$key] ?>-v1.webp" width="56" height="56" alt=""><span><?= $label ?></span>
         </a>
     <?php endforeach; ?>
@@ -84,9 +84,11 @@ $gameHudActive = in_array($gameHudActive, ['camino', 'profile', 'home', 'ranking
 <link rel="stylesheet" href="<?= $gameHudPrefix ?>css/discipline.css?v=2">
 <script src="<?= $gameHudPrefix ?>js/discipline.js?v=2" defer></script>
 <script src="<?= $gameHudPrefix ?>js/game-dialog.js?v=4" defer></script>
-<script src="<?= $gameHudPrefix ?>js/game-hud.js?v=21" defer></script>
-<link rel="stylesheet" href="<?= $gameHudPrefix ?>css/progression.css?v=5">
+<script src="<?= $gameHudPrefix ?>js/game-hud.js?v=22" defer></script>
+<link rel="stylesheet" href="<?= $gameHudPrefix ?>css/progression.css?v=7">
 <?php if(empty($campaignPreview)&&!empty($_SESSION['user_id'])): ?>
 <?php if(empty($isDemoMode)&&empty($_SESSION['campaign_test_user'])) include __DIR__.'/guide-hud.php'; ?>
-<script src="<?= $gameHudPrefix ?>js/progression.js?v=6" data-base="<?= $gameHudPrefix ?>" data-token="<?=identity_csrf()?>" defer></script>
+<link rel="stylesheet" href="<?= $gameHudPrefix ?>css/reward-show.css?v=9">
+<script src="<?= $gameHudPrefix ?>js/reward-show.js?v=9" data-player="<?= (int)$_SESSION['user_id'] ?>" data-token="<?= identity_csrf() ?>" defer></script>
+<script src="<?= $gameHudPrefix ?>js/progression.js?v=13" data-base="<?= $gameHudPrefix ?>" data-token="<?=identity_csrf()?>" defer></script>
 <?php endif; ?>

@@ -5,7 +5,8 @@ if(PHP_SAPI!=='cli')exit;
 $_SERVER['REQUEST_METHOD']='GET';
 require __DIR__.'/../php/includes/db.php';
 require_once __DIR__.'/../php/includes/discipline_admin.php';
-require_once __DIR__.'/../php/includes/vault_admin.php';
+require_once __DIR__.'/../php/includes/appearance_admin.php';
+require_once __DIR__.'/../php/includes/vault_look.php';
 mysqli_report(MYSQLI_REPORT_ERROR|MYSQLI_REPORT_STRICT);
 function pc_expect($ok,$message){if(!$ok)throw new RuntimeException($message);echo "OK $message\n";}
 $source=$conn->query('SELECT DATABASE()')->fetch_row()[0];
@@ -87,6 +88,85 @@ try{
  pc_expect($v['equipment']['frame']==='frame0'&&$v['editions']['jewel0']['odds']['frame0']['bp']===0,'Equipar y excluir piezas obtenidas en otras ediciones');
  $call($act('equip','reset'));
  pc_expect(isset($view()['owned']['frame0']),'Conserva propiedad');
+ $admin('adjust',['key'=>'frame19','qty'=>1]);
+ $gifts=wt_looks($conn,[$uid],true)[$pid]['grants'];
+ pc_expect(in_array('frame19',array_column($gifts,'code'))&&!isset(wt_looks($conn,[$pid])[$pid]['grants']),'Entrega especial privada');
+ $admin('adjust',['key'=>'frame19','qty'=>-1]);
+ pc_expect(!in_array('frame19',array_column(wt_looks($conn,[$uid],true)[$pid]['grants']??[],'code')),'Retirar antes de ver cancela la presentación');
+ $catalog=look_report($conn)['items'];
+ $conditions=look_conditions($conn,$uid,$cfg,$view()['owned']);
+ pc_expect(count($catalog)>=98&&count(array_unique(array_column($catalog,'asset')))===count($catalog),'Arte individual para toda la colección');
+ $printed=array_filter($catalog,fn($p)=>$p['kind']==='title'&&!empty($p['lettered'])&&str_contains($p['asset'],'/titles/named/'));
+ pc_expect(count($printed)===40&&!empty(look_title($catalog,look_key('title20',$catalog['title20']))['lettered']),'40 títulos oficiales con el nombre en el PNG y rotulación única en el HUD');
+ $previous=$cfg;unset($previous['items']['bloom']);
+ $previous['items']['stars1']['goal']='pass';$previous['items']['stars1']['target']=4;
+ $kept=look_catalog($previous);
+ pc_expect(look_pass_slots($kept)[3]==='stars1'&&$kept['items']['bloom']['goal']==='perfect','Conserva posiciones del Pase ya guardadas por el administrador');
+ $counts=[];$targets=[];
+ foreach($catalog as $key=>$piece){
+  if(!in_array($piece['goal'],['legacy','gratitude','vault'],true)){
+   $slot=$piece['goal'].'-'.$piece['target'];
+   if(isset($targets[$slot]))throw new Exception('Dos piezas en la misma meta · '.$slot);
+   $targets[$slot]=$key;
+  }
+  $goal=$piece['goal'];$counts[$goal]=1+($counts[$goal]??0);
+  if($goal==='vault'){
+   $e=$cfg['editions']['jewel'.$piece['family']];
+   if(!($e['pool'][$key]['rare']??false)||wt_odds($e,[])[$key]['bp']<=0||wt_odds($e,[$key=>true])[$key]['bp']!==0)throw new Exception('Sorteo inválido · '.$key);
+  }elseif($goal==='legacy'&&!str_starts_with($conditions[$key]['hint'],'Logro · '))throw new Exception('Logro sin título · '.$key);
+ }
+ pc_expect($counts['vault']===19&&$counts['pass']===16&&$counts['legacy']===9,'Distribución de piezas y exclusión de únicos');
+ $deny(fn()=>$call($act('collect','title2')),'No se obtiene un título del Pase sin reclamar su meta');
+ gp_mark($conn,$uid,'pass-1','Pase del Reino · 250 XP',250,['hint'=>1],'pass');
+ ach_q($conn,"UPDATE growth_marks SET claimed=NOW() WHERE user_id=? AND code='pass-1'",[$uid]);
+ $oldBag=st_bag($conn,$uid);
+ $retro=$call($act('collect','title2'));
+ pc_expect(isset($retro['owned']['title2'])&&st_bag($conn,$uid)===$oldBag,'Meta anterior permite recuperar solo la pieza');
+ $deny(fn()=>$call($act('collect','title2')),'Pieza retroactiva entregada una sola vez');
+ $deny(fn()=>$call($act('collect','frame19')),'Meta aún bloqueada');
+ $deny(fn()=>$call($act('equip','frame19')),'No equipa sin propiedad');
+ $deny(fn()=>$call($act('collect','frame1')),'Sin bienvenida automática');
+ $deny(fn()=>$call($act('collect','title1')),'El título exclusivo no es reclamable en la colección');
+ $deny(fn()=>$admin('grant',['key'=>'title1','amount'=>1]),'El título exclusivo no se entrega manualmente');
+ foreach(range(1,7) as $level){
+  ach_q($conn,"INSERT INTO user_level_progress(user_id,level_id,stars) VALUES(?,?,1) ON DUPLICATE KEY UPDATE stars=1",[$uid,$level]);
+  $conditions=look_conditions($conn,$uid,$cfg,$view()['owned']);
+  pc_expect($conditions[['frame1','glow','stars0','frame2','backdrop0','olive','title20'][$level-1]]['canClaim'],'Nivel distinto '.$level);
+ }
+ foreach(['frame1','title20','backdrop0','stars0','glow'] as $key){
+  pc_expect($conditions[$key]['canClaim'],'Inicio de campaña · '.$key);
+  $order=$act('collect',$key,['wear'=>true]);$call($order);$first=$call($order);
+  pc_expect($first['equipment'][$catalog[$key]['kind']]===$key,'Reclamar y equipar en la misma operación · '.$key);
+  $deny(fn()=>$call($act('collect',$key)),'Sin entregas duplicadas · '.$key);
+  $v=$call($act('equip',$key));
+  pc_expect($v['equipment'][$catalog[$key]['kind']]===$key,'Equipado · '.$key);
+ }
+ $look=wt_looks($conn,[$pid])[$pid];
+ pc_expect($look['effect']==='glow'&&$look['effectArt']===['motion'=>'glint','asset'=>$catalog['glow']['asset']],'El perfil incluye el movimiento y el motivo equipado');
+ $report=look_report($conn);
+ pc_expect($report['items']['glow']['equipped']>=1&&$report['items']['glow']['owned']>=1,'Efectos en el estudio');
+ $deny(fn()=>$call($act('collect','amethyst')),'No se reclama el efecto de cofre desde el perfil');
+ pc_expect($look['banner']['id']==='title20'&&$look['stars']===$catalog['stars0']['asset']&&$look['backdrop']&&$look['frame'],'Perfil y HUD reflejan el equipo');
+ $v=$call($act('equip','stars0',['off'=>true]));
+ pc_expect(!isset($v['equipment']['stars'])&&isset($v['owned']['stars0']),'Desequipar mantiene la propiedad');
+ $tamper=$cfg;$tamper['items']['frame1']['name']='Alteración';
+ $deny(fn()=>$admin('publish',['cfg'=>$tamper]),'No se edita por el formulario antiguo');
  $admin('publish',['cfg'=>$cfg]);
  pc_expect(wt_rules($conn)['revision']===$rev+1,'Publicación auditada');
+ $edit=['code'=>'title20','revision'=>$rev+1,'active'=>false,'reason'=>'Prueba de edición','name'=>'Testigo del amanecer']+$catalog['title20'];
+ $deny(fn()=>look_publish($conn,$uid,$edit,null),'Edición restringida a administradores');
+ $deny(fn()=>look_publish($conn,$actor,$edit,'no es una imagen'),'Archivo inválido rechazado');
+ $deny(fn()=>look_publish($conn,$actor,['goal'=>'pass','target'=>1,'active'=>true]+$edit,null),'El taller impide solapar dos piezas en la misma meta');
+ $report=look_publish($conn,$actor,$edit,null);
+ $deny(fn()=>look_publish($conn,$actor,$edit,null),'Rechaza revisiones antiguas');
+ $t=$report['items']['title20'];
+ pc_expect(!$t['lettered']&&$t['asset']==='imgs/mobile/appearance/titles/title20.png','Al renombrar se usa la base sin la inscripción anterior');
+ pc_expect($t['equipped']===1&&$t['owned']===1&&count($report['history'])>0&&$t['state']==='disabled','Informe, baja y auditoría');
+ pc_expect(wt_looks($conn,[$pid])[$pid]['banner']['name']===$edit['name']&&isset($view()['owned']['title20']),'Renombrar y retirar conserva el título equipado');
+ $effect=['code'=>'glow','revision'=>$report['revision'],'active'=>true,'reason'=>'Prueba de movimiento']+$catalog['glow'];
+ $deny(fn()=>look_publish($conn,$actor,['motion'=>'fuera']+$effect,null),'Solo movimientos disponibles en el taller');
+ $report=look_publish($conn,$actor,['motion'=>'bloom']+$effect,null);
+ pc_expect(wt_looks($conn,[$pid])[$pid]['effectArt']['motion']==='bloom','Cambiar movimiento conserva el efecto equipado');
+ $v=$call(['revision'=>$report['revision']]+$act('equip','reset'));
+ pc_expect(!$v['equipment']&&!$v['wallet']['title']&&isset($v['owned']['title20'],$v['owned']['glow']),'Restaurar no borra inventario');
 }finally{$conn->select_db($source);$conn->query("DROP DATABASE `$test`");}

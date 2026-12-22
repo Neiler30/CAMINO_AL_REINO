@@ -23,4 +23,4 @@
     </section>
 </dialog>
 <script id="daily-player" type="application/json"><?= json_encode(['id'=>(int)$userId], JSON_HEX_TAG|JSON_HEX_AMP|JSON_HEX_APOS|JSON_HEX_QUOT) ?></script>
-<script src="js/daily-rewards.js?v=2" defer></script>
+<script src="js/daily-rewards.js?v=4" defer></script>

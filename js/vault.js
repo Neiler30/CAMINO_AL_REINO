@@ -15,7 +15,7 @@ async function api(input){
 }
 async function mount(host,initial){
  const root=document.createElement('section');root.className='wt';host.append(root);
- let d,tab=initial,f=0,back=[],busy=false,stamp,quantity=1,filter='',rarity='',category='',operation=null;
+ let d,tab=initial,f=0,back=[],busy=false,stamp,quantity=1,operation=null;
  const dlg=document.createElement('dialog');dlg.className='wt wt-sheet';dlg.setAttribute('aria-label','Ficha del tesoro');root.append(dlg);
  const page=document.createElement('div');root.prepend(page);page.textContent='Abriendo la cámara…';
  function reward(id){
@@ -30,7 +30,7 @@ async function mount(host,initial){
  const on=(k,p)=>d.equipment[p.kind]===k;
  function preview(k='',p={}){
   const w=d.wallet,equip={...d.equipment,[p.kind]:k},frame=d.items[equip.frame],title=d.items[equip.title]?.name||w.title;
-  return `<div class="wt-preview" style="background-image:linear-gradient(90deg,#061c43e6,#073d7461),url('${esc(d.items[equip.backdrop]?.asset||src('chamber'))}')"><div>${art(d.portrait)}${frame?art(frame.asset):''}</div><strong>${esc(w.username)}<small>Nivel ${w.level}</small><small>${esc(title)}</small></strong></div>`;
+  return `<div class="wt-preview" style="background-image:linear-gradient(90deg,#061c43e6,#073d7461),url('${esc(d.items[equip.backdrop]?.asset||src('chamber'))}')"><div>${art(d.portrait)}${frame?art(frame.asset):''}</div><strong>${esc(w.username)}<small>Nivel ${w.level}</small><small data-title-preview>${esc(title)}</small></strong></div>`;
  }
  function modal(body,push=true){
   if(dlg.open&&push)back.push({html:dlg.innerHTML,y:dlg.scrollTop,f,quantity});
@@ -44,7 +44,7 @@ async function mount(host,initial){
  const panel=host.closest('#ach-panel');
  const motion=matchMedia('(prefers-reduced-motion: reduce)');
  let previous='',ambience;
- function stopAir(){if(ambience){ambience.pause();ambience=null}}
+ function stopAir(){ambience?.();ambience=null}
  function enter(){
   if(previous===tab)return;
   previous=tab;stopAir();
@@ -53,12 +53,7 @@ async function mount(host,initial){
   sound(id+'Enter',d.sounds);
   const files=d.sounds;
   window.dispatchEvent(new CustomEvent('realm:audio',{detail:{name:'treasure.'+event}}));
-  if(files[event]){
-   ambience=new Audio(files[event]);ambience.loop=true;
-   if(window.audio)window.audio.mixMedia(ambience,'sound',.26);
-   else ambience.volume=Math.min(1,Math.max(0,Number(localStorage.soundVolume??.65)))*.26;
-   if(localStorage.soundEnabled!=='false'&&!document.hidden)ambience.play().catch(()=>{});
-  }
+  if(files[event])ambience=window.audio?.ambience(new URL(files[event],document.baseURI).href);
  }
  function facts(e){
   const fam=d.families[e.family];
@@ -91,7 +86,7 @@ async function mount(host,initial){
   const forge=tab==='forge',main=tab==='treasures'||forge;
   root.style.setProperty('--aura',colors[f]);
   root.classList.toggle('vt-main',main);enter();
-  let h=tab==='look'?'<a href="perfil" class="wt-text">‹ Mi perfil</a>':`<nav>${Object.entries({treasures:'Cámara',forge:'Forja',bag:'Inventario',history:'Historial'}).map(([k,v])=>btn(v,'tab',k,tab===k?'is-current':'')).join('')}</nav>`;
+  let h=`<nav>${Object.entries({treasures:'Cámara',forge:'Forja',bag:'Inventario',history:'Historial'}).map(([k,v])=>btn(v,'tab',k,tab===k?'is-current':'')).join('')}</nav>`;
   if(main){
    h+=`<div class="vt-view"><div class="wt-wallet"><b>${art(wisdom)} ${fmt(d.wallet.sabiduria)}</b><span>${done}/${ed.length} tesoros</span>${btn('','tab','bag','wt-count')}</div>
    ${VaultScene.world(forge,f,d.families,d.bag,forge?fam.art:current()[1]?.art??fam.art)}
@@ -104,13 +99,7 @@ async function mount(host,initial){
    h+=Object.values(d.boosts).map(b=>`<p>${esc(b.name)} · <b data-end="${b.end}"></b></p>`).join('');
    for(const [k,p] of Object.entries(d.items))if(p.kind==='boost'||p.kind==='benefit'&&d.owned[k])h+=btn(art(p.asset)+`<span>${esc(p.name)}<small>${p.kind==='benefit'?'Permanente':'Disponibles · '+(d.bag[k]||0)}</small></span>›`,'item',k,'wt-row');
   }else{
-   h+=preview()+`<div class="wt-pair"><a href="perfil?character=${encodeURIComponent(d.wallet.avatar)}">Personaje</a>${btn('Restaurar','reset')}</div>`;
-   const all=Object.entries(d.items).filter(([,p])=>types[p.kind]&&p.kind!=='boost');
-   const options=(data,val)=>Object.entries(data).map(([k,v])=>`<option value="${k}" ${val===k?'selected':''}>${esc(v)}</option>`).join('');
-   const groups=Object.fromEntries(Object.entries(types).filter(([k])=>k!=='boost').map(([k,v])=>{const rows=all.filter(([,p])=>p.kind===k);return [k,v+' '+rows.filter(([id])=>d.owned[id]).length+'/'+rows.length]}));
-   h+=`<div class="wt-filters"><select aria-label="Categoría" data-filter="category">${options({'':'Todas las piezas',...groups},category)}</select><select aria-label="Rareza" data-filter="rarity">${options({'':'Rareza',...tiers},rarity)}</select><select aria-label="Estado" data-filter="filter">${options({'':'Estado',mine:'Obtenidos',locked:'Pendientes',worn:'Equipados'},filter)}</select></div><div class="wt-pieces">`;
-   h+=all.filter(([k,p])=>(!category||p.kind===category)&&(!rarity||+rarity===p.family)&&(!filter||(filter==='worn'?on(k,p):filter==='mine'?d.owned[k]:!d.owned[k]))).map(([k,p])=>btn(art(p.asset)+`<b>${esc(p.name)}</b><small>${on(k,p)?'Equipado':d.owned[k]?'Obtenido':tiers[p.family]}</small>`,'item',k,d.owned[k]?'owned':'')).join('')||'<p>Sin coincidencias.</p>';
-   h+='</div><a class="wt-text" href="premios#album">Colecciones y logros ›</a>';
+   h+='<a class="wt-text" href="perfil#look">Abrir mi apariencia ›</a>';
   }
   page.innerHTML=h;if(main)adjust();tick();
  }
@@ -119,7 +108,7 @@ async function mount(host,initial){
   if(expired&&!busy&&!dlg.open)load();
  }
  function item(k){
-  const p=reward(k),isBoost=p.kind==='boost',equippable=['backdrop','effect','frame','title'].includes(p.kind);
+  const p=reward(k),isBoost=p.kind==='boost',equippable=['backdrop','effect','frame','title','stars'].includes(p.kind);
   const sources=Object.entries(d.editions).filter(([,e])=>e.rewards[k]||e.pool[k]);
   let h=`<div class="wt-glory">${art(p.asset)}<small>${tiers[p.family??f]} · ${esc(types[p.kind]||'Premio')}</small><h2>${esc(p.name)}</h2></div><p>${esc(p.desc)}</p>`;
   if(equippable)h+=preview(k,p);
@@ -132,6 +121,8 @@ async function mount(host,initial){
   }
   if(sources.length)h+='<h3>Se consigue en</h3>'+sources.map(([id,e])=>btn(esc(e.name)+' ›','detail',id,'wt-text')).join('');
   modal(h);
+  const title=dlg.querySelector('[data-title-preview]'),banner=p.kind==='title'?p:d.items[d.equipment.title];
+  if(title&&banner&&window.RealmRibbon)window.RealmRibbon(title,banner);
  }
  function odds(e){
   const all=Object.entries(e.odds);
@@ -168,6 +159,33 @@ async function mount(host,initial){
   if(!root.isConnected)return;
   apply(d);
   const forged=r.action==='forge';
+  const ids=Object.keys(r.rewards);
+  const cast=ids.filter(k=>k.startsWith('cast_')).map(k=>k.slice(5));
+  const looks=ids.filter(k=>['title','frame','backdrop','effect','stars'].includes(reward(k).kind));
+  if((cast.length||looks.length)&&window.RewardShow){
+   const look=cast.length?null:looks.shift();
+   const p=reward(look||'cast_'+cast[0]);
+   const show=window.RewardShow.present({id:'vault-'+r.op,cast,kind:p.kind,name:p.name,asset:p.asset,
+    podium:ids.length>1?ids.map(k=>{
+     const item=reward(k);
+     return {kind:item.kind,name:item.name+(r.rewards[k]>1?' ×'+r.rewards[k]:''),asset:item.asset,
+      appearance:item.kind==='title'||item.kind==='effect'?item:null,text:item.desc};
+    }):null,
+    heading:r.name,avatar:d.portrait,player:d.wallet.username,look,appearance:p,revision:d.revision,
+    rarity:['common','uncommon','rare','epic','legendary'][p.family??r.family],
+    items:ids.filter(k=>!k.startsWith('cast_')&&!looks.includes(k)&&k!==look).map(k=>({name:reward(k).name+' ×'+r.rewards[k],asset:reward(k).asset}))});
+   const reveals=looks.map(key=>{
+    const extra=reward(key);
+    return window.RewardShow.present({id:'vault-'+r.op+'-'+key,kind:extra.kind,name:extra.name,asset:extra.asset,
+     avatar:d.portrait,player:d.wallet.username,look:key,appearance:extra,revision:d.revision,description:extra.desc,
+     rarity:['common','uncommon','rare','epic','legendary'][extra.family]});
+   });
+   d=await api({action:'seen',op:r.op});
+   await Promise.all([show,...reveals]);
+   if(root.isConnected){d=await api({action:'view'});apply(d);render()}
+   return;
+  }
+
   modal(`<div class="vt-earned" style="--aura:${colors[f]}">${forged?art(src('key'+r.art)):VaultScene.box(r.art)}<small>${forged?'Forja completada':r.amount>1?r.amount+' cofres abiertos':'Tesoro abierto'}</small><h2>${esc(r.name)}</h2></div>${lot(r.rewards,true)}${r.already.length?'<p>Ya tenías · '+r.already.map(id=>esc(reward(id).name)).join(', ')+'</p>':''}
   ${btn(forged?'Volver al tesoro':'Volver a la cámara','tab','treasures','wt-main')}<div class="vt-out">${forged?btn('Seguir forjando','close','','wt-text'):''}<a href="premios#album">Colección ›</a></div>`);
   const next=await api({action:'seen',op:r.op});d=next;stamp=Date.now();
@@ -180,21 +198,13 @@ async function mount(host,initial){
     if(operation?.sig!==sig)operation={sig,op:Array.from(crypto.getRandomValues(new Uint8Array(16)),n=>n.toString(16).padStart(2,'0')).join('')};
     input.op=operation.op;input.revision=d.revision;
    }
-   const res=await api(input);operation=null;
+   const res=await api(input);operation=null;if(input.action!=='view')window.RealmGrowth?.rewardsChanged();
    if(!root.isConnected)return;
    close();d=res;stamp=Date.now();if(!d.pending){if(!page.children.length&&tab==='treasures'){const key=new URLSearchParams(location.search).get('treasure');if(Object.hasOwn(d.editions,key)){f=d.editions[key].family;}}apply(res)}else{if(!page.children.length)render();await pending()}
   }catch(err){
    if(root.isConnected)modal(`<h2>Cámara de tesoros</h2><p>${esc(err.message)}</p>${btn('Actualizar inventario','refresh','','wt-main')}`,false);
   }finally{busy=false}
  }
- root.onchange=e=>{
-  if(!e.target.dataset.filter)return;
-  const v=e.target.value;
-  if(e.target.dataset.filter==='filter')filter=v;
-  if(e.target.dataset.filter==='category')category=v;
-  if(e.target.dataset.filter==='rarity')rarity=v;
-  render();
- };
  root.onclick=async ev=>{
   const b=ev.target.closest('[data-va]');if(!b||busy)return;
   const a=b.dataset.va,k=b.dataset.id;
@@ -203,7 +213,6 @@ async function mount(host,initial){
   if(a==='refresh')await load();
 
   if(a==='tab'||a==='compatible'||a==='detail'){
-   if(tab==='look'){location.assign('premios'+(a==='detail'?'?treasure='+encodeURIComponent(k):'')+'#treasures');return}
    close();
    if(a==='detail'){f=d.editions[k].family;}
    if(a==='compatible')f=+k;
@@ -234,23 +243,16 @@ async function mount(host,initial){
   }
   if(a==='open'||a==='activate')await load({action:a,code:k,amount:Number(b.dataset.amount||1),signature:d.editions[k]?.signature});
   if(a==='equip')await load({action:a,code:k,off:on(k,d.items[k])});
-  if(a==='reset'&&await GameDialog.confirm({title:'Restaurar apariencia',message:'Se quitarán el título, el marco, el fondo y el efecto. Conservarás tus piezas y tu personaje.',confirmText:'Restaurar'}))await load({action:'equip',code:'reset'});
  };
  const io=new IntersectionObserver(rows=>{
    for(const row of rows)row.target.classList.toggle('vt-away',!row.isIntersecting);
  });
  const watch=new MutationObserver(()=>{io.disconnect();const scene=page.querySelector('.vt-world');if(scene)io.observe(scene)});
  watch.observe(page,{childList:true});
- const pause=()=>{root.classList.toggle('vt-paused',document.hidden);if(ambience){if(document.hidden||localStorage.soundEnabled==='false')ambience.pause();else ambience.play().catch(()=>{})}};
+ const pause=()=>root.classList.toggle('vt-paused',document.hidden);
  document.addEventListener('visibilitychange',pause);
  const timer=setInterval(()=>{if(!root.isConnected){stopAir();watch.disconnect();io.disconnect();document.removeEventListener('visibilitychange',pause);clearInterval(timer)}else if(d&&!document.hidden)tick()},1000);
  await load();
 }
 window.Vault={mount};
-const appearance=document.querySelector('#wt-look');
-if(appearance){
- const show=()=>{if(location.hash==='#look'&&!appearance.open){appearance.showModal();mount(appearance.firstElementChild,'look')}};
- appearance.onclose=()=>location.replace('perfil');
- window.addEventListener('hashchange',show);show();
-}
 })();

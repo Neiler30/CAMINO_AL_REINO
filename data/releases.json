@@ -377,5 +377,44 @@
         "questions": 1800,
         "challenges": 20,
         "destination": "guide"
+    },
+    {
+        "id": 12,
+        "version": "1.6.0",
+        "revision": 5,
+        "type": "minor",
+        "date": "2026-12-21",
+        "title": "Tu colección del Reino",
+        "summary": "Tu aventura ya cuenta. Descubre los marcos, títulos, fondos, estrellas y efectos que puedes conseguir con tu progreso.",
+        "image": "imgs/mobile/appearance/backgrounds/backdrop0.webp",
+        "changes": [
+            "En Perfil, abre Mi apariencia y elige Por recibir. Si ya cobraste una meta del Pase, puedes recoger la pieza que faltaba sin repetir el nivel.",
+            "Prueba cómo lucen los efectos en tu perfil y al ganar una partida de campaña. Toca una pieza disponible para equiparla.",
+            "El regalo de DEKLAN dev se confirma por separado en Inicio durante el evento. Joven explorador estará disponible hasta el 25 de diciembre de 2026, hora de Colombia."
+        ],
+        "components": [
+            "characters",
+            "events",
+            "economy",
+            "treasures",
+            "achievements",
+            "notifications",
+            "design",
+            "audio",
+            "pwa",
+            "admin",
+            "docs"
+        ],
+        "books": {
+            "Génesis": 30,
+            "Éxodo": 30,
+            "Levítico": 30,
+            "Números": 30,
+            "Deuteronomio": 30,
+            "Josué": 30
+        },
+        "questions": 1800,
+        "challenges": 20,
+        "destination": "guide"
     }
 ]

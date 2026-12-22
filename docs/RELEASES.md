@@ -221,3 +221,42 @@ R005 actualiza el modal 9 de Inicio mediante `modal_id`. La publicación 10 cons
 ## 1.5.0 · Corazones del Camino y Puntos de Sala · R005
 
 19/12/2026. La publicación 11 reúne el cambio de economía y la nueva recuperación de vidas. Reutiliza la ilustración de Sala en grupo. El marcador interno se mantiene. La victoria entrega 10 Puntos de Sala, con un máximo inicial diario de 100 y sin abono al ranking global. La revisión editorial y los bancos se conservan. [Informe, administración, migración y pruebas](BALANCE.md).
+
+## 19/12/2026 · Mantenimiento local de audio y PWA
+
+Motor Web Audio 17, Cámara y Forja 6 y caché 89. Continúa la versión pública 1.5.0 · R005 · #11. Esta revisión interna mantiene el historial de avisos sin cambios. [Arquitectura, memoria, pruebas y procedimiento de entrega](AUDIO.md).
+
+## 19/12/2026 · Indicadores locales del HUD
+
+Perfil, Inicio y Premios avisan de entregas disponibles. El Pase del Reino mantiene la barra llena hasta reclamar. Comprobado con `php tests/progression.php` y en Chrome con cuentas de prueba a 320, 390, 430 y 1366 px. Se probaron dos metas consecutivas, un premio de rango y dos logros en bloque. Caché 90. Sin publicación, migración ni avisos globales.
+
+## 19/12/2026 · Presentación de premios y Centro de Jugadores en local
+
+La revisión de caché 94 incluye cartas de compañero, ascensos con el importe de Sabiduría, paneles ilustrados de premios y previsualización administrativa. El Centro de Jugadores incorpora una acción individual auditada para retirar premios reclamados y permitir una nueva reclamación. [Alcance, pruebas y entrega](REWARD_SHOW.md). Sin cambios en el historial público, avisos, base de producción ni banco de preguntas.
+
+## 19/12/2026 · Publicación de audio, HUD y premios en InfinityFree
+
+Publicadas las revisiones locales anteriores sobre 1.5.0 · R005 · #11. Se desplegaron 55 archivos distintos, incluidos Web Audio 17, los indicadores de premios, el Pase, las presentaciones de desbloqueo y la gestión individual de premios. Tras comprobar la revisión 94 se corrigió la zona táctil de la carta en ventanas bajas. El juego y el estudio cargan `reward-show.css?v=6`. El Service Worker publicado usa `camino-reino-pwa-v95`.
+
+Se verificó el ZIP SQL del titular (96 tablas) y se preparó una copia de reversión del código desde Git `ce992f9`. Sin migración SQL, cambios editoriales, retiradas de premios ni avisos globales. Ver [pruebas y precauciones de reversión](REWARD_SHOW.md) y [validación de audio](AUDIO.md).
+
+## Preparación inicial · Colección de apariencia
+
+Se prepararon 20 marcos, 40 títulos, 20 paisajes y 10 estilos de estrellas. Incluye [taller, inventario y procedimiento de publicación](APARIENCIA.md), conservación de claves, selección directa en la colección, reclamación y equipamiento atómicos, exportación de estandartes con nombre, marcos ampliados, fondo en el HUD y medias estrellas. Se ajustó el centrado de los marcos sobre el retrato en la vista previa, el perfil y el HUD superior sin cambiar su tamaño. Las 16 metas del Pase suman una pieza de apariencia a su premio base. Con los efectos incluidos, se distribuyeron 19 piezas en los cofres, 58 en metas y logros, y 5 en la bienvenida. Se conserva la propiedad previa y se pueden recuperar piezas de metas ya cobradas. Economía muestra cada vínculo y el Taller permite editarlo. Los 40 títulos incluyen el nombre ilustrado con ImageGen. El perfil da más espacio a Mi apariencia y se retiraron de esa pantalla el desplegable de beneficios y el botón Inventario. Se mantienen las bonificaciones y la bolsa. En el HUD superior, el estandarte se alinea con el nombre y alterna con el nivel cada tres segundos sin superposición, incluso al cambiar de título. La transición ahora incluye fundido y desplazamiento suave con una alternativa para movimiento reducido.
+
+Se renovó Lluvia del firmamento y se incorporaron siete efectos de personaje con [ilustraciones y condiciones de obtención](APARIENCIA.md). Se pueden probar en el vestidor, equipar desde la cuadrícula y editar en el Taller. Los efectos se ven en el perfil y al superar un nivel. Se añadió una prueba de perfil y de victoria y un filtro por origen. Las metas de una misma actividad se reparten en hitos distintos. Almendros en flor y Llamas de Pentecostés acompañan las metas de 1.000 y 30.000 XP del Pase. Celestial y Victoria pasan a los 5 y 20 niveles perfectos. Se conserva la propiedad anterior, sin migración SQL. Se validaron catálogo, equipo, premios, victoria y alternancia del HUD en local. La revisión local de caché es 100. La versión pública y los avisos permanecen intactos.
+
+## 21/12/2026 · Publicada 1.6.0 · R005 · #12
+
+La [guía pública](https://caminoalreino.gt.tc/documentacion) pasó de 1.5.0 a 1.6.0 y el Service Worker de v95 a v102. Las 98 piezas se distribuyen entre 16 metas del Pase, 19 sorteos, 53 metas, 9 logros y una edición limitada. La presentación incorpora dos voces, tiempos propios para Peregrina y Peregrino, movimiento de boca y control de escucha. Se registraron 39 premios pendientes para 5 cuentas. El regalo Joven explorador se activó el 21 de diciembre y admite confirmaciones hasta el día 25 inclusive, hora de Colombia.
+
+Se publicó un solo aviso, «Tu colección del Reino», con el paisaje Jardín del Edén. Se comprobó el modal en Inicio y el registro de 8 destinatarios para el envío 12. El [informe de producción](AGRADECIMIENTO.md) detalla las copias, la migración, los controles, las limitaciones y la reversión.
+
+## 21 de diciembre de 2026 · Ajustes locales posteriores a 1.6.0
+
+Pendientes de publicación. Caché del Service Worker preparada en v103. Se mantiene la versión pública y el historial de envíos. Este ajuste no crea avisos de lanzamiento ni requiere migraciones.
+
+- Corrección del espacio reservado a los marcos de perfil, clasificación y vistas sociales. Actualización del diario y la bolsa en Premios. El podio presenta los premios de los lotes por turnos, con pausa, miniaturas y controles. Se conservan las presentaciones de personajes y ascensos. Ver [Game UI Kit](GAME_UI_KIT.md).
+- Inicio y la campana comparten la misma consulta. Con el juego visible se vuelve a consultar tres segundos después de cada respuesta, o siete con ahorro de datos. Al recuperar visibilidad o conexión se comprueba de nuevo. Los errores espacian los intentos hasta un minuto. Las invitaciones y solicitudes nuevas actualizan la campana y su lista abierta.
+- El parámetro `watch` de `get_notifications.php` compara una huella privada por jugador de los últimos 50 avisos, su programación y lectura, el estado de la sala y las solicitudes pendientes de amistad y clan. Si coincide, devuelve HTTP 204. La sincronización completa se fuerza cada 30 segundos aproximadamente y al abrir la campana o responder. Las consultas intermedias omiten la escritura de presencia en `db.php` y conservan los controles de sesión. No se usa Firebase ni se piden permisos de notificación. No hay entrega en segundo plano.
+- Validación local con Chrome y datos simulados en 320, 360, 390, 430 y 1280 px. Pruebas de presentación, apariencia, recuento de avisos, respuesta 204 y rotación. La consulta de huella se probó con tablas temporales de MariaDB, incluidas altas de solicitudes, aislamiento de cuentas, cambios de sala, lectura y programación. Al desplegar, mantener las credenciales del hosting y comprobar con dos cuentas la latencia real y la carga del servidor.

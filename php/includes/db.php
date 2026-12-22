@@ -61,7 +61,7 @@ if(!empty($_SESSION['user_id'])){
 }
 
 // Si hay un usuario logueado, actualizar su última actividad
-if (isset($_SESSION['user_id'])) {
+if (isset($_SESSION['user_id']) && !defined('CAR_NOTICE_POLL')) {
     $current_user_id_db = (int)$_SESSION['user_id'];
     try {
         $conn->query("UPDATE users SET last_active = NOW() WHERE id = $current_user_id_db");

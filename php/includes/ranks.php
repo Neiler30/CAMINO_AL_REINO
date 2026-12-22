@@ -33,6 +33,17 @@ function gp_pass(int $xp,array $cfg):array{
  }
  return ['xp'=>$xp,'last'=>$last,'next'=>$next,'steps'=>$steps];
 }
+// La primera meta ganada sigue en primer plano hasta entregar su premio.
+function gp_pass_focus(array $pass,array $received,array $reopened=[]):array{
+ $pending=0;$first=null;
+ foreach($pass['steps'] as $i=>$threshold){
+  if($threshold>$pass['xp']&&!in_array('pass-'.$i,$reopened,true))continue;
+  if(in_array('pass-'.$i,$received,true))continue;
+  $first??=$threshold;
+  $pending++;
+ }
+ return ['xp'=>$pass['xp'],'target'=>$first??$pass['next'],'pending'=>$pending];
+}
 function gp_config(mysqli $db,bool $fresh=false):array{
  static $cache=[];
  $id=spl_object_id($db);

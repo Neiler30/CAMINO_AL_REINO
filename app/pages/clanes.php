@@ -50,7 +50,7 @@ if ($userInGroup) {
 <link rel="stylesheet" href="css/kingdom-mobile.css?v=9">
 <link rel="stylesheet" href="css/realm-cartoon.css?v=14">
 <link rel="stylesheet" href="css/clans-mobile.css?v=2">
-<script src="js/audio.js?v=16"></script>
+<script src="js/audio.js?v=17"></script>
 </head>
 <body class="kingdom-page kingdom-clans game-shared-page">
 <div class="game-container">

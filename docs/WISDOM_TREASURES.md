@@ -35,3 +35,7 @@ La opción de omitir la confirmación se guarda por identificador público de ju
 Con los precios actuales seis llaves de cada familia cuestan 19.800 de Sabiduría en total. Es una referencia de presupuesto para 30 aperturas. No garantiza obtener 30 piezas distintas. A 10 por primera victoria, los 1.980 niveles previstos aportarían 19.800 antes de bonificaciones. La campaña publicada aún no cubre todos esos niveles. Revisar el balance con movimientos reales antes de habilitar personajes.
 
 Ejecutar `php tests/vault.php` con permisos de creación de un esquema temporal. Cubre permisos, inventario, activación, equipamiento, pesos por enumeración de tiradas, lotes, rechazo de cantidades inválidas, publicación y recuperación idempotente. El ensayo borra únicamente su esquema aleatorio al finalizar.
+
+## Edición limitada de 2026
+
+El catálogo excluye `title1` de los lotes, sorteos y entregas administrativas. [Joven explorador](AGRADECIMIENTO.md) se equipa como los demás títulos después de recibirlo. Las piezas de campaña y del Pase se reclaman por separado. Véase [catálogo actualizado](APARIENCIA.md).

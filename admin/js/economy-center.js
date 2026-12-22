@@ -134,8 +134,8 @@ async function gpEditor(refresh=false){
  }).join('')+'</div>'+gpBtn('rank','Añadir rango');
  }
  if(active==='curve'){
- h+=box('xp','Pase del Reino',note('Cada meta entrega un premio una sola vez. Editar una posición o volver a añadirla conserva los cobros anteriores. La XP se mantiene.')+
- '<div class="pc-grid">'+c.pass.map((n,i)=>'<section class="pc-card">'+gpInput('pass.'+i,'Meta en XP',n)+gpSelect('passGifts.'+i+'.item','Premio',c.passGifts[i].item,{...gpChoices,sabiduria:'Sabiduría'})+gpInput('passGifts.'+i+'.qty','Cantidad',c.passGifts[i].qty)+'</section>').join('')+'</div>'+gpBtn('level','Añadir meta')+gpBtn('trim','Quitar última meta'));
+ h+=box('xp','Pase del Reino',note('Cada meta entrega el premio base y la pieza vinculada en el Taller de apariencia. Cambiar la XP conserva los cobros anteriores.')+
+ '<div class="pc-grid">'+c.pass.map((n,i)=>'<section class="pc-card"><strong>Meta '+(i+1)+'</strong>'+(r.passLooks?.[i]?'<div class="pc-flex">'+gpPicture(r.passLooks[i].asset)+esc(r.passLooks[i].name)+'</div>':'')+gpInput('pass.'+i,'Meta en XP',n)+gpSelect('passGifts.'+i+'.item','Premio base',c.passGifts[i].item,{...gpChoices,sabiduria:'Sabiduría'})+gpInput('passGifts.'+i+'.qty','Cantidad',c.passGifts[i].qty)+'</section>').join('')+'</div>'+gpBtn('level','Añadir meta')+gpBtn('trim','Quitar última meta'));
  }
  if(active==='products'){
  h+=box('sabiduria','Intercambios de campaña',gpInput('storage','Tope por ayuda en intercambios · 0 sin tope',c.storage)+'<a href="stories">Uso por partida y desafíos</a>');

@@ -1,5 +1,6 @@
 <?php
 require_once __DIR__.'/characters.php';
+require_once __DIR__.'/gratitude_rules.php';
 require_once __DIR__.'/achievement_presentation.php';
 require_once __DIR__.'/wisdom.php';
 require_once __DIR__.'/progression.php';require_once __DIR__.'/economy_rules.php';
@@ -93,27 +94,43 @@ function ach_public(mysqli $c,int $id):array{
  $collection=character_collection($c,$id);
  return ['recommend_until'=>ach_next_levels($c,(int)($s['levels']??0)),'showcase_configured'=>(bool)$show,'mysteries'=>ach_mysteries($list),'character_collection'=>$collection,'character_ownership'=>array_column(array_filter($collection,fn($ch)=>$ch['owned']),'id'),'owner'=>hash('sha256','medallions-'.$id),'generation'=>(int)$c->query('SELECT reset_generation FROM achievement_meta WHERE id=1')->fetch_assoc()['reset_generation'],'collections'=>ach_collections($s['_books']??[],$list),'summary'=>['available'=>count(array_filter($list,fn($a)=>$a['active'])),'obtained'=>count(array_filter($list,fn($a)=>in_array($a['state'],['claimed','unlocked']))),'trophies'=>count(array_filter($inventory,fn($i)=>$i['kind']==='trophy'&&str_starts_with($i['item_key'],'reward-'))),'medallions'=>(int)($s['books_completed']??0)],'items'=>$list,'categories'=>array_map(fn($cat)=>$cat+['display_art'=>reward_display_art(['asset_path'=>$cat['asset'],'category_id'=>$cat['id']],[])],$c->query('SELECT * FROM achievement_categories WHERE active=1 ORDER BY sort_order')->fetch_all(MYSQLI_ASSOC)),'books'=>$s['_books']??[],'inventory'=>$inventory,'showcase'=>$show?['trophies'=>json_decode($show['trophies'],true),'title'=>$show['title'],'frame'=>$show['frame']]:['trophies'=>[],'title'=>ach_q($c,'SELECT title FROM users WHERE id=?',[$id])->get_result()->fetch_assoc()['title'],'frame'=>null],'new'=>$new,'csrf'=>identity_csrf(),'characters'=>$collection,'stats'=>array_intersect_key($s,array_flip(['perfect_current','perfect_best','answer_current','answer_best','levels','stars','perfect_levels','login_current','login_best','login_total','activity_current','activity_best','activity_total','points_earned','wisdom_earned']))];
 }
-function ach_claim(mysqli $c,int $id,int $reward):array{
+function ach_claim(mysqli $c,int $id,int $reward,bool $receipt=false):array{
  $c->begin_transaction();
- try{$result=ach_claim_locked($c,$id,$reward);$c->commit();return $result;}
+ try{
+  if($receipt){
+   ach_q($c,'SELECT id FROM users WHERE id=? FOR UPDATE',[$id]);
+   $prior=ach_q($c,'SELECT 1 FROM achievement_deliveries WHERE user_id=? AND reward_id=?',[$id,$reward])->get_result()->num_rows;
+  }
+  $result=ach_claim_locked($c,$id,$reward);
+  if($receipt&&$prior&&empty($result['restored']))$result['already']=true;
+  $c->commit();return $result;}
  catch(Throwable $e){$c->rollback();throw $e;}
 }
 // Shared by the game and the player center. Caller owns the transaction.
 function ach_claim_locked(mysqli $c,int $id,int $reward,bool $evaluate=true):array{
  if(!$c->query('SELECT @@in_transaction')->fetch_row()[0])throw new LogicException('Se requiere transacción.');
- ach_q($c,'SELECT id FROM users WHERE id=? FOR UPDATE',[$id]);$definition=ach_q($c,"SELECT * FROM reward_definitions WHERE id=? AND catalog='official-v2'",[$reward])->get_result()->fetch_assoc();if(!$definition||str_starts_with((string)$definition['definition_key'],'gp-experience_level-'))throw new RuntimeException('Este premio pertenece al archivo histórico.');$prior=ach_q($c,'SELECT payload FROM achievement_deliveries WHERE user_id=? AND reward_id=?',[$id,$reward])->get_result()->fetch_assoc();if($prior){return json_decode($prior['payload'],true);}if($evaluate)ach_evaluate($c,$id,true);$p=ach_q($c,'SELECT p.*,d.name,d.rewards_json FROM user_reward_progress p JOIN reward_definitions d ON d.id=p.reward_id WHERE p.user_id=? AND p.reward_id=? FOR UPDATE',[$id,$reward])->get_result()->fetch_assoc();if(!$p||!in_array($p['status'],['unlocked','claimed']))throw new RuntimeException('Este logro todavía no está disponible.');if($p['status']==='claimed'){return ['already'=>true,'name'=>$p['name'],'rewards'=>[]];}
+ ach_q($c,'SELECT id FROM users WHERE id=? FOR UPDATE',[$id]);$definition=ach_q($c,"SELECT * FROM reward_definitions WHERE id=? AND catalog='official-v2'",[$reward])->get_result()->fetch_assoc();if(!$definition||str_starts_with((string)$definition['definition_key'],'gp-experience_level-'))throw new RuntimeException('Este premio pertenece al archivo histórico.');$prior=ach_q($c,'SELECT payload FROM achievement_deliveries WHERE user_id=? AND reward_id=?',[$id,$reward])->get_result()->fetch_assoc();$restore=$prior&&gp_consume_reopen($c,$id,'goal-'.$reward);
+ if($prior&&!$restore)return json_decode($prior['payload'],true);
+ if($evaluate)ach_evaluate($c,$id,true);$p=ach_q($c,'SELECT p.*,d.name,d.rewards_json FROM user_reward_progress p JOIN reward_definitions d ON d.id=p.reward_id WHERE p.user_id=? AND p.reward_id=? FOR UPDATE',[$id,$reward])->get_result()->fetch_assoc();if(!$p||!in_array($p['status'],['unlocked','claimed']))throw new RuntimeException('Este logro todavía no está disponible.');if($p['status']==='claimed'){return ['already'=>true,'name'=>$p['name'],'rewards'=>[]];}
  $rewards=json_decode($p['definition_snapshot']??$p['rewards_json'],true);if(!$definition['active']||ach_pending_rewards($rewards))throw new RuntimeException('Esta recompensa está pendiente de implementación.');$delivered=[];$pending=[];
- foreach($rewards as $r){$type=$r['type'];$value=$r['value'];if(!empty($r['pending'])||in_array($type,['skin','frame'])||($type==='character'&&!in_array($value,character_ids(),true))){$pending[]=$r;continue;}
- if(in_array($type,['xp','points','wisdom'])){$column=['xp'=>'xp','points'=>'points','wisdom'=>'sabiduria'][$type];$n=max(0,(int)$value);gp_change($c,$id,$column,$n,'achievement',(string)$reward,null,"achievement-$reward");$log=['xp'=>'xp','points'=>'puntos_nivel','wisdom'=>'sabiduria'][$type];ach_q($c,'INSERT INTO recompensas_log(user_id,tipo,valor,detalle,fecha) VALUES(?,?,?,?,NOW())',[$id,$log,$n,'Logro '.$reward]);}
+ foreach($rewards as $r){$type=$r['type'];$value=$r['value'];thanks_guard($type,$value);if(!empty($r['pending'])||in_array($type,['skin','frame'])||($type==='character'&&!in_array($value,character_ids(),true))){$pending[]=$r;continue;}
+ if(in_array($type,['xp','points','wisdom'])){$column=['xp'=>'xp','points'=>'points','wisdom'=>'sabiduria'][$type];$n=max(0,(int)$value);gp_change($c,$id,$column,$n,$restore?'reclaim':'achievement',(string)$reward,null,"achievement-$reward");$log=['xp'=>'xp','points'=>'puntos_nivel','wisdom'=>'sabiduria'][$type];if(!$restore)ach_q($c,'INSERT INTO recompensas_log(user_id,tipo,valor,detalle,fecha) VALUES(?,?,?,?,NOW())',[$id,$log,$n,'Logro '.$reward]);}
  elseif($type==='character'){ach_q($c,"INSERT IGNORE INTO user_characters(user_id,character_id,source) VALUES(?,?,'achievement')",[$id,$value]);}
  else ach_q($c,'INSERT IGNORE INTO achievement_inventory(user_id,kind,item_key,reward_id) VALUES(?,?,?,?)',[$id,$type,(string)$value,$reward]);$delivered[]=$r;}
  // The trophy is the permanent proof of the achievement, independent of economic items.
  ach_q($c,"INSERT IGNORE INTO achievement_inventory(user_id,kind,item_key,reward_id) VALUES(?,'trophy',?,?)",[$id,'reward-'.$reward,$reward]);
- $result=['name'=>$p['name'],'rewards'=>$delivered,'pending'=>$pending];ach_q($c,'INSERT INTO achievement_deliveries(user_id,reward_id,payload) VALUES(?,?,?)',[$id,$reward,json_encode($result)]);ach_q($c,"UPDATE user_reward_progress SET status='claimed',claimed_at=NOW() WHERE user_id=? AND reward_id=?",[$id,$reward]);ach_q($c,'UPDATE achievement_state SET last_evaluated=NULL WHERE user_id=?',[$id]);return $result;
+ $result=['name'=>$p['name'],'rewards'=>$delivered,'pending'=>$pending];
+ if($restore)$result['restored']=true;
+ else ach_q($c,'INSERT INTO achievement_deliveries(user_id,reward_id,payload) VALUES(?,?,?)',[$id,$reward,json_encode($result)]);
+ ach_q($c,"UPDATE user_reward_progress SET status='claimed',claimed_at=NOW() WHERE user_id=? AND reward_id=?",[$id,$reward]);ach_q($c,'UPDATE achievement_state SET last_evaluated=NULL WHERE user_id=?',[$id]);return $result;
  }
-function ach_save_showcase(mysqli $conn,int $id,array $d):array {
+function ach_save_showcase(mysqli $conn,int $id,array $d,bool $titleOnly=false):array {
  try{
    $conn->begin_transaction();ach_q($conn,'SELECT id FROM users WHERE id=? FOR UPDATE',[$id]);
+   if($titleOnly){
+    $saved=ach_q($conn,'SELECT trophies FROM achievement_showcase WHERE user_id=?',[$id])->get_result()->fetch_assoc();
+    $d['trophies']=json_decode($saved['trophies']??'[]',true);
+   }
    $ids=array_values(array_unique(array_map('intval',$d['trophies']??[])));if(count($ids)>3)throw new RuntimeException('Elige hasta tres trofeos.');
    foreach($ids as $r)if(!ach_q($conn,"SELECT 1 FROM achievement_inventory p JOIN reward_definitions d ON d.id=p.reward_id WHERE p.user_id=? AND p.reward_id=? AND p.kind='trophy' AND p.item_key=CONCAT('reward-',p.reward_id) AND d.catalog='official-v2'",[$id,$r])->get_result()->num_rows)throw new RuntimeException('Solo puedes exhibir trofeos que has reclamado.');
    $title=trim((string)($d['title']??''));if($title!==''&&!ach_q($conn,"SELECT 1 FROM achievement_inventory WHERE user_id=? AND kind='title' AND item_key=?",[$id,$title])->get_result()->num_rows)throw new RuntimeException('Todavía no tienes ese título.');

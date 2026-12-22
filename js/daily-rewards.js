@@ -13,7 +13,9 @@
     if(!values)return;
     Object.keys(currencies).forEach(key=>{
       const value=document.querySelector(`[data-wallet-value="${key}"]`);
-      if(value){value.textContent=format.format(values[key]);value.dataset.value=values[key];}
+      if(value){const previous=Number(value.dataset.value);
+        value.textContent=format.format(values[key]);value.dataset.value=values[key];
+        if(values[key]>previous)window.RewardShow?.feedback(value,null);}
     });
     window.dispatchEvent(new CustomEvent('wallet:updated',{detail:values}));
   }
@@ -34,6 +36,8 @@
     opener.setAttribute('aria-label',ready?'Recompensas diarias: regalo disponible':'Recompensas diarias');
   }
   function setState(data){
+    const changed=state&&available()!==(data.can_claim_today||data.can_claim_bonus);
+    if(changed||window.RealmGrowth?.pending?.daily!==Boolean(data.can_claim_today||data.can_claim_bonus))window.RealmGrowth?.rewardsChanged();
     state=data;resetAt=performance.now()+Math.max(0,data.reset_seconds)*1000;syncBadge();wallet(data.wallet);
     clearTimeout(refreshTimer);refreshTimer=setTimeout(()=>{if(!document.hidden&&!busy)refresh().then(()=>{if(dialog.open)render();}).catch(()=>{});},Math.min(Math.max(1000,data.reset_seconds*1000+500),2147483647));
   }

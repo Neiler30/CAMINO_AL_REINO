@@ -314,7 +314,10 @@
       coin.src='imgs/mobile/sala/points-v1.svg';coin.alt='';
       bank.append(coin,node('strong','','+'+(me.totals.roomPrize||0)+' Puntos de Sala'),node('span','','Total '+cfg.myRoomBalance));
       byId('breakdown').after(bank);
-      if(me.totals.roomPrize)window.audio?.playSound('wallet');
+      if(me.totals.roomPrize){
+        if(window.RewardShow)window.RewardShow.feedback(bank);
+        else window.audio?.playSound('wallet');
+      }
     }
     if(demo){
       byId('resultText').textContent='Resultado de prueba · Sin abono';

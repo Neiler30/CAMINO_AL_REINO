@@ -1,0 +1,34 @@
+{
+  "editions": {
+    "peregrina": "da32d9c0929489fd67b6325ed65f297ead030562aaa876de7a994aa84a0eaf5e"
+  },
+  "lines": [
+    "¡Hola! Antes de continuar nuestra aventura, tengo un mensaje muy especial para ti.",
+    "El creador de Camino al Reino y el estudio de desarrollo DEKLAN dev me han encargado transmitirte su más sincero agradecimiento.",
+    "Están muy felices de contar contigo desde los primeros pasos de este proyecto y quieren agradecerte por dedicar parte de tu tiempo a jugar, explorar y aprender de las Escrituras.",
+    "Camino al Reino es un proyecto que están construyendo con mucha dedicación, esfuerzo y cariño. Y tú, al formar parte de esta aventura, también estás siendo parte de su historia.",
+    "Todavía quedan muchos caminos por recorrer, grandes desafíos por superar y maravillosas enseñanzas por descubrir.",
+    "Por eso, como muestra de gratitud, el creador ha querido entregarte un regalo muy especial.",
+    "¡El título de Joven explorador!",
+    "Un reconocimiento por haber acompañado a Camino al Reino desde sus primeras etapas.",
+    "Espero que lo lleves con mucho orgullo.",
+    "De parte de su creador y de todo el estudio DEKLAN dev... ¡gracias por caminar con nosotros!",
+    "Y ahora, prepárate, porque nuestro viaje apenas comienza."
+  ],
+  "marksByActor": {
+    "peregrina": [0, 5.92, 14.37, 26.56, 39.09, 47.05, 53.26, 56.01, 61.36, 64.13, 70.58]
+  },
+  "marks": [
+    0,
+    5.34,
+    13,
+    24,
+    35.1,
+    42.4,
+    48.2,
+    50.8,
+    55.7,
+    58.2,
+    64.1
+  ]
+}

@@ -14,6 +14,7 @@ $assets=[];$root=realpath(__DIR__.'/../imgs/mobile');foreach(new RecursiveIterat
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
+    <link rel="stylesheet" href="../css/reward-show.css?v=9">
     <title>Estudio de diseño · Camino al Reino</title>
     <link rel="stylesheet" href="css/admin-shell.css?v=2">
     <link rel="stylesheet" href="css/admin-workspace.css?v=2">
@@ -44,7 +45,7 @@ $assets=[];$root=realpath(__DIR__.'/../imgs/mobile');foreach(new RecursiveIterat
                     </div>
                 </header>
                 <nav class="studio-tabs"><a href="#principles">Dirección artística</a><a
-                        href="#players">Jugadores</a><a href="#clans">Clanes</a><a href="#events">Eventos</a><a href="#economy">Economía</a><a href="#components">Componentes</a><a href="#animation">Personajes en vivo</a><a
+                        href="#players">Jugadores</a><a href="#clans">Clanes</a><a href="#events">Eventos</a><a href="#economy">Economía</a><a href="#components">Componentes</a><a href="apariencia">Taller de apariencia</a><a href="#reward-studio">Premios en vivo</a><a href="#animation">Personajes en vivo</a><a
                         href="#cinema">Voces y cinemáticas</a><a href="#studio-stories">Encuentros V2</a><a href="#wisdom">Sabiduría</a><a
                         href="#production">Contenido bíblico</a><a href="#assets">Assets</a><a
                         href="#patterns">Pantallas</a></nav>
@@ -144,6 +145,13 @@ $assets=[];$root=realpath(__DIR__.'/../imgs/mobile');foreach(new RecursiveIterat
                         <a class="pc-btn" href="economia">Abrir Economía</a>
                     </div>
                     <div class="pc-box">
+                        <h3>Efectos de perfil y victoria</h3>
+                        <p>Usa un solo motivo animado detrás del personaje. El Taller permite probar el movimiento y editar su origen.</p>
+                        <div class="pc-flex"><?php foreach (json_decode(file_get_contents(__DIR__.'/../data/appearance.json'),true) as $id=>$piece): if($piece['kind']!=='effect')continue; ?>
+                            <a href="apariencia#<?=htmlspecialchars($id)?>"><img loading="lazy" width="44" height="44" src="../imgs/mobile/appearance/effects/<?=htmlspecialchars($id)?>.png" alt="<?=htmlspecialchars($piece['name'])?>"></a>
+                        <?php endforeach; ?></div>
+                    </div>
+                    <div class="pc-box">
                         <h3>Recursos de una victoria</h3>
                         <div class="pc-flex"><?php foreach(['puntos'=>'Puntos','xp'=>'Experiencia','sabiduria'=>'Sabiduría'] as $key=>$name): ?>
                           <img src="../imgs/<?= $key ?>-ui.webp" alt=""><strong><?= $name ?></strong>
@@ -241,7 +249,7 @@ $assets=[];$root=realpath(__DIR__.'/../imgs/mobile');foreach(new RecursiveIterat
                     <div class="studio-patterns"><?php foreach(['Caminante','Explorador','Sabio','Escribas','Reino'] as $i=>$n): ?><a href="tesoros#lab"><img loading="lazy" src="../imgs/mobile/vault/icon<?=$i?>.webp" alt=""><img loading="lazy" src="../imgs/mobile/vault/small<?=$i?>.webp" alt=""><?=$n?></a><?php endforeach; ?></div>
                     <div class="studio-patterns"><a href="tesoros#lab"><img loading="lazy" src="../imgs/mobile/vault/hall2.webp" alt="">Cámara · apertura y premios</a><a href="tesoros#lab"><img loading="lazy" src="../imgs/mobile/vault/smith2.webp" alt="">Forja · materialización</a><a href="tesoros#sounds">Audio de tesoros</a></div>
                     <p>Ensaya las cinco familias y ajusta los anclajes de llave, cerradura y tapa. Las pruebas del laboratorio no consumen llaves ni Sabiduría.</p>
-                    <p>La estrella señala la XP acumulada. Cada meta abre una ficha de premio con su uso, cantidad y lectura. Reclamar conserva la XP. El pergamino abre la bolsa de ayudas de campaña.</p>
+                    <p>El punto rojo indica un premio listo. La barra se mantiene completa hasta cobrar la primera meta pendiente. La estrella señala la XP acumulada. Cada meta abre una ficha de premio con su uso, cantidad y lectura. Reclamar conserva la XP. El pergamino abre la bolsa de ayudas de campaña.</p>
                     <div class="studio-patterns">
                         <a href="../premios#experience"><img src="../imgs/xp-ui.webp" alt="">Pase del Reino</a>
                         <a href="../premios#treasures"><img src="../imgs/sabiduria-ui.webp" alt="">Tesoros de Sabiduría</a>
@@ -330,6 +338,26 @@ $assets=[];$root=realpath(__DIR__.'/../imgs/mobile');foreach(new RecursiveIterat
                         panel de detalles. En móvil, selección y regreso a la lista; el widget comparte el mismo orden.
                     </p><a href="vibeswitch"><img src="../imgs/mobile/icons/vibeswitch-v1.svg" width="50"
                             height="50" alt="">Probar dashboard y gestor rápido →</a>
+                </section>
+                <section id="reward-studio">
+                    <h2>Estudio de Presentación de Recompensas</h2>
+                    <p>Simulación local con el catálogo oficial. Ningún ensayo modifica el inventario ni el jugador.</p>
+                    <form id="rs-lab">
+                        <img src="../imgs/mobile/reveal/back-v1.webp" alt="Reverso de Camino al Reino" width="112" height="168" loading="lazy">
+                        <label>Premio<select name="kind"></select></label>
+                        <label>Personaje<select name="cast"></select></label>
+                        <label>Rareza<select name="rarity"><option value="">Original</option></select></label>
+                        <label>Presentación<select name="level"><option value="">Automática</option><option value="1">Cinemática</option><option value="2">Especial</option><option value="3">Compacta</option><option value="4">Contextual</option></select></label>
+                        <label>Iluminación<select name="visual"><option value="">Según rareza</option></select></label>
+                        <label>Sonido<select name="sound"><option value="">Según rareza</option><option value="off">Silencio</option></select></label>
+                        <label>Movimiento<select name="motion"><option value="right">Giro a la derecha</option><option value="left">Giro a la izquierda</option><option value="none">Reducido</option></select></label>
+                        <label>Giro en segundos<input name="duration" type="number" step=".1" min=".9" max="8" placeholder="Según rareza"></label>
+                        <label>Partículas<input name="particles" type="number" min="0" max="32" placeholder="Según rareza"></label>
+                        <label>Volumen<input type="range" name="volume" min="0" max="100" value="68"></label>
+                        <button type="submit">Reproducir muestra</button>
+                        <output aria-live="polite"></output>
+                    </form>
+                    <script type="application/json" id="rs-examples"><?=json_encode(['tiers'=>character_rarities(),'ranks'=>array_values(realm_ranks(gp_config($conn)))],JSON_HEX_TAG|JSON_UNESCAPED_UNICODE)?></script>
                 </section>
                 <section id="animation">
                     <h2>Compañeros con vida</h2>
@@ -560,9 +588,10 @@ $assets=[];$root=realpath(__DIR__.'/../imgs/mobile');foreach(new RecursiveIterat
     <script src="js/admin-shell.js?v=2" defer></script>
     <script src="../js/discipline.js?v=2" data-base="../"></script>
     <script src="../js/game-dialog.js?v=4"></script>
-    <script src="../js/audio.js?v=16" data-effects-only></script>
-<script src="../js/characters/reveal.js?v=3"></script>
-    <script type="module" src="js/design-studio.js?v=4"></script>
+    <script src="../js/audio.js?v=17" data-effects-only></script>
+<script src="../js/reward-show.js?v=9"></script>
+    <script src="../js/characters/reveal.js?v=4"></script>
+    <script type="module" src="js/design-studio.js?v=6"></script>
 </body>
 
 </html>

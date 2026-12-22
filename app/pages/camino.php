@@ -170,7 +170,7 @@ header_remove('Access-Control-Allow-Origin');
 <link rel="preload" as="image" href="imgs/mobile/world/v4/genesis-dawn-v1.webp">
 <?php endif; ?>
 
-<script src="js/audio.js?v=16"></script>
+<script src="js/audio.js?v=17"></script>
 
 <style><?= user_badge_render_styles() ?></style>
 
@@ -178,7 +178,7 @@ header_remove('Access-Control-Allow-Origin');
 <link rel="stylesheet" href="css/wisdom.css?v=1">
 <link rel="stylesheet" href="css/level-entry.css?v=1">
 <script src="js/level-entry.js?v=3" defer></script>
-<?php if($isLoggedIn&&!$campaignPreview): ?><meta name="story-token" content="<?= identity_csrf() ?>"><link rel="stylesheet" href="css/stories.css?v=4"><script defer src="js/stories.js?v=10"></script><link rel="stylesheet" href="css/balance.css?v=3"><script defer src="js/campaign-hearts.js?v=3"></script><?php endif; ?>
+<?php if($isLoggedIn&&!$campaignPreview): ?><meta name="story-token" content="<?= identity_csrf() ?>"><link rel="stylesheet" href="css/stories.css?v=5"><script defer src="js/stories.js?v=13"></script><link rel="stylesheet" href="css/balance.css?v=3"><script defer src="js/campaign-hearts.js?v=4"></script><?php endif; ?>
 </head>
 
 <body class="kingdom-page kingdom-map kingdom-saga game-shared-page<?= $campaign['opening']?' campaign-arrival':'' ?><?= $campaignPreview?' campaign-preview':'' ?>">

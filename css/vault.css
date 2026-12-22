@@ -213,8 +213,6 @@
 .vt-actions .vt-custom{background:#164472;border:1px solid #6098c6;padding:8px;min-height:42px;font-size:13px}
 .wt-sheet .vt-remember{display:flex;align-items:center;justify-content:center;min-height:44px;gap:7px;cursor:pointer;font-size:13px}
 .wt-sheet .vt-remember input{appearance:auto;accent-color:#156bae;width:21px;height:21px;flex:none}
-.wt-benefits{padding:10px 13px;background:#fff6db;border-radius:14px;color:#153f69;font-size:13px}
-.wt-benefits summary{font-weight:bold;cursor:pointer}
 @container(max-height:450px){
  .vt-ui .vt-actions{margin:0;width:100%;gap:5px}
  .vt-actions .wt-main,.vt-actions .vt-custom{font-size:12px;padding:4px}

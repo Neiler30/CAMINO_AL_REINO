@@ -215,7 +215,7 @@ function get_user_notifications($conn, $user_id, $limit = 50) {
     $check = $conn->query("SHOW TABLES LIKE 'notifications'");
     if ($check->num_rows == 0) return [];
 
-    $stmt = $conn->prepare("SELECT id, type, message, related_id, is_read, scheduled_at, created_at FROM notifications WHERE user_id = ? ORDER BY created_at DESC LIMIT ?");
+    $stmt = $conn->prepare("SELECT id, type, message, related_id, is_read, scheduled_at, created_at FROM notifications WHERE user_id = ? ORDER BY created_at DESC, id DESC LIMIT ?");
     $stmt->bind_param("ii", $user_id, $limit);
     $stmt->execute();
     $result = $stmt->get_result();
@@ -228,4 +228,22 @@ function get_user_notifications($conn, $user_id, $limit = 50) {
     return $notifications;
 }
 
-?>
+/** Detecta cambios del buzón sin cargar retratos ni sincronizar envíos en cada consulta. */
+function social_notice_stamp(mysqli $conn, int $user_id): string {
+    $watch = $conn->prepare("SELECT n.id,n.is_read,n.scheduled_at,gs.status AS room_state,
+        (SELECT MAX(id) FROM friends WHERE receiver_id=? AND status='pendiente') AS friend_id,
+        (SELECT MAX(id) FROM group_invitations WHERE invited_user_id=? AND status='pendiente') AS invitation_id
+        FROM (SELECT 1 AS seed) seed
+        LEFT JOIN (SELECT id,is_read,scheduled_at,type,related_id FROM notifications
+                   WHERE user_id=? ORDER BY created_at DESC,id DESC LIMIT 50) n ON 1=1
+        LEFT JOIN game_sessions gs ON n.type='room_invite' AND gs.id=n.related_id ORDER BY n.id");
+    $watch->bind_param('iii', $user_id, $user_id, $user_id);
+    $watch->execute();
+    $rows = $watch->get_result()->fetch_all(MYSQLI_ASSOC);
+    $watch->close();
+    $now = time();
+    foreach ($rows as $i => $row) {
+        $rows[$i]['scheduled_at'] = empty($row['scheduled_at']) || strtotime($row['scheduled_at']) <= $now;
+    }
+    return hash('sha256', json_encode([$user_id,$rows]));
+}

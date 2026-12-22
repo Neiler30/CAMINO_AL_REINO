@@ -6,6 +6,14 @@ require_once __DIR__.'/achievements.php';
 function gp_rows(mysqli $db,string $sql,array $args=[]):array{
  return ach_q($db,$sql,$args)->get_result()->fetch_all(MYSQLI_ASSOC);
 }
+// A receipt stays immutable. Only an audited reversal grants one restoration.
+function gp_is_reopened(mysqli $db,int $id,string $key):bool{
+ return (bool)ach_q($db,"SELECT 1 FROM player_admin_flags WHERE user_id=? AND kind='reopen' AND item=?",[$id,$key])->get_result()->num_rows;
+}
+function gp_consume_reopen(mysqli $db,int $id,string $key):bool{
+ if(!$db->query('SELECT @@in_transaction')->fetch_row()[0])throw new LogicException('Se requiere transacción.');
+ return ach_q($db,"DELETE FROM player_admin_flags WHERE user_id=? AND kind='reopen' AND item=?",[$id,$key])->affected_rows===1;
+}
 function gp_mark(mysqli $db,int $id,string $code,string $label,int $min,array $gift,string $source):bool{
  return ach_q($db,'INSERT IGNORE INTO growth_marks(user_id,code,label,threshold_value,gift,origin) VALUES(?,?,?,?,?,?)',[$id,$code,$label,$min,json_encode($gift,JSON_THROW_ON_ERROR),$source])->affected_rows===1;
 }
@@ -34,7 +42,7 @@ function gp_change(mysqli $db,int $uid,string $field,int $amount,string $source,
  if(($after<0&&$field!=='points')||abs($after)>2147483647||($field==='xp'&&$amount<0&&!$actor))throw new DomainException('Saldo fuera del límite.');
  $cfg=gp_config($db);$notice=null;
  ach_q($db,"UPDATE users SET $field=? WHERE id=?",[$after,$uid]);
- if($field==='points'){
+ if($field==='points'&&$source!=='revoke_claim'){
   $a=realm_rank($before,$cfg);$b=realm_rank($after,$cfg);
   if($a['key']!==$b['key']){
    $new=gp_unlock($db,$uid,$cfg,$after,$source);
@@ -60,10 +68,10 @@ function gp_summary(mysqli $db,int $id):array{
  foreach(gp_rows($db,"SELECT source,resource,SUM(GREATEST(delta,0)) plus_total,SUM(LEAST(delta,0)) minus_total,MAX(after_value) peak,COUNT(*) n FROM growth_log WHERE user_id=? AND resource IN ('points','sabiduria') GROUP BY source,resource",[$id]) as $r){
   $src=$r['source'];$n=(int)$r['plus_total'];
   if($r['resource']==='points'){
-   if(!in_array($src,['refund','undo']))$out['earned']+=$n;
+   if(!in_array($src,['refund','undo','reclaim']))$out['earned']+=$n;
    $out['record']=max($out['record'],(int)$r['peak']);
   }else{
-   if($n&&$src!=='undo'){$out['sources'][$src]=$n;$out['knowledge']+=$n;}
+   if($n&&!in_array($src,['undo','reclaim'],true)){$out['sources'][$src]=$n;$out['knowledge']+=$n;}
    if(in_array($src,['trade','forge']))$out['spent']-=$r['minus_total'];
    if($src==='trade')$out['trades']+=(int)$r['n'];
   }

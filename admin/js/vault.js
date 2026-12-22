@@ -37,6 +37,7 @@ function catalog(){
  keys[tab]=id;
  const config={name:'Nombre',art:['Arte',media],motion:['Animación',media],sound:['Sonido',list(Object.keys(cfg.sounds))],minLevel:'Nivel mínimo'};
  const picker=`<div class="va-tools"><select id="picker" aria-label="Seleccionar">${options(map(rows),id)}</select>${tab==='families'?'':btn('copy','Duplicar como borrador')}</div>`;
+ if(tab==='items'&&p.lookVersion)return picker.replace(btn('copy','Duplicar como borrador'),'')+section(esc(p.name),`<img src="../${esc(p.asset)}" alt=""><p>${esc(p.desc)}</p><a href="apariencia#${id}">Editar en el Taller de apariencia →</a>`);
  if(tab==='families')return picker+section(p.name,`<img src="${src('icon'+p.art)}" alt=""><img src="${src('small'+p.art)}" alt="">`+grid(fields(p,{...config,key:'Llave',price:'Sabiduría',enabled:'Forja activa'})));
  if(tab==='items')return picker+section(id,(p.asset&&p.state==='published'?`<img src="../${esc(p.asset)}" alt="">`:'')+grid(fields(p,{name:'Nombre',desc:'Descripción',state:['Estado',phase],family:['Rareza',family],asset:'Ruta de arte',source:'Origen',...(['boost','benefit'].includes(p.kind)?{factor:'Factor'}:{}),...(p.kind==='boost'?{minutes:'Minutos'}:{})}))+`<p>Tipo · ${esc(p.kind)} · ${esc(p.scope)}</p>`);
  const prizes={...map(data.items),xp:'XP',...map(cfg.items),...Object.fromEntries(Object.entries(data.cast).map(([k,c])=>['cast_'+k,c.name]))};

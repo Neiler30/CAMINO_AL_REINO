@@ -1,13 +1,133 @@
 wt-frame{position:absolute;z-index:3;pointer-events:none;display:block;background:center/contain no-repeat}
-wt-frame.mini{width:32px;height:32px;right:2%;bottom:14%;background-position:center;background-size:100%,76%;border-radius:50%}
+wt-frame.mini{width:32px;height:32px;right:2%;bottom:14%;background-position:center;background-size:100%,59%;border-radius:50%}
 .room-player-role wt-frame.mini{right:-24px;bottom:-17px}
 .game-hud-player .wt-level{display:grid!important;position:relative;height:1.22em;white-space:nowrap;max-width:clamp(90px,33vw,159px);line-height:1.2;overflow:hidden}
 .wt-level b,.wt-level em{display:block;grid-area:1/1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font:inherit}
 .wt-level em{color:#fff6bc;font-size:clamp(9px,2.4vw,11px);opacity:0}
-.wt-profile-frame{float:right;position:relative;width:43px;height:43px;margin:8px 4px 0 0}
+.wt-profile-frame{position:relative}
 .wt-profile-frame img{position:absolute;inset:0;width:100%;height:100%;background:#ffedca;border-radius:50%}
-.wt-profile-frame img+img{inset:-15%;width:130%;height:130%;background:none;border-radius:0}
-.wt-firmament .victory-page:after{content:"";position:absolute;inset:0 0 58%;pointer-events:none;background:radial-gradient(circle at 12% 27%,#fff 1px,#3189ff77 2px,transparent 5px) 0 0/63px 47px,radial-gradient(circle at 73% 67%,#ffe88b 1px,#fff5bb77 2px,transparent 4px) 0 0/69px 90px}
-@media(prefers-reduced-motion:no-preference){.wt-level.titled>*{animation:wt-title 6s infinite}.wt-level.titled em{animation-delay:-3s}.wt-firmament .victory-page:after{animation:wt-fall 3s ease-out both}}
-@keyframes wt-title{0%,44%{opacity:1;transform:translateY(0)}50%,94%{opacity:0;transform:translateY(-100%)}95%{opacity:0;transform:translateY(100%)}100%{opacity:1;transform:translateY(0)}}
-@keyframes wt-fall{from{transform:translateY(-35%);opacity:0}25%,65%{opacity:1}to{transform:translateY(70%);opacity:0}}
+.wt-profile-frame img+img{background:none;border-radius:0}
+/* El contenido cambia solo cuando el contenedor es invisible. */
+@keyframes wt-alternate{0%{--wt-show-title:0}50%{--wt-show-title:1}}
+.game-hud-player .wt-level.titled{animation:wt-alternate 6s steps(1,end) infinite!important}
+.game-hud-player .wt-level.titled>b{opacity:calc(1 - var(--wt-show-title,0))}
+.game-hud-player .wt-level.titled>em{opacity:var(--wt-show-title,0)}
+@media(prefers-reduced-motion:no-preference){
+ .game-hud-player .wt-level.titled{transform-origin:left center;animation:wt-alternate 6s steps(1,end) infinite,wt-breathe 3s ease-in-out infinite!important}
+}
+@keyframes wt-breathe{
+ 0%{opacity:0;transform:translateY(4px) scale(.97)}
+ 9%,93%{opacity:1;transform:none}
+ 100%{opacity:0;transform:translateY(-4px) scale(.98)}
+}
+
+.look-ribbon{display:grid;place-items:center;container-type:inline-size;text-align:center;background:center / 100% 100% no-repeat;aspect-ratio:4.25;width:100%;max-width:340px;filter:drop-shadow(0 2px 2px #00152f66);line-height:1.04;font-style:normal;box-sizing:border-box}
+.look-ribbon u{display:block;width:70%;white-space:normal;text-decoration:none;text-wrap:balance;overflow-wrap:anywhere;line-height:1.03;font-family:'Trebuchet MS',system-ui,sans-serif;font-weight:900;text-shadow:0 1px 2px #27121a,0 0 3px #1e1135;letter-spacing:-.025em}
+.look-ribbon[data-font=serif] u{font-family:Georgia,serif}
+.look-ribbon[data-font=bold] u{font-family:Arial,sans-serif}
+.game-hud-player>img.wt-framed{transform:scale(.78);border:0!important;box-shadow:0 0 0 4px #ffedca!important}
+.game-hud-player>span{width:100%;min-width:0}
+.game-hud-player .wt-level.titled{height:26px;align-items:center;margin:0;max-width:174px;width:100%;overflow:visible}
+.game-hud-player .wt-level.titled .look-ribbon{display:grid;background-position:left center;height:26px;aspect-ratio:auto;overflow:visible;margin:0}
+.game-hud-player .wt-level.titled .look-ribbon u{font-size:clamp(9px,7.6cqw,11px)!important;line-height:1;letter-spacing:-.04em;width:82%}
+.game-hud-player .wt-level.titled .look-ribbon u::first-line{line-height:1}
+.profile-hero .profile-equipped-title.look-ribbon{display:grid;margin:3px 0 5px;padding:0;max-width:245px;background-color:transparent;border:0;box-shadow:none;min-height:38px}
+.profile-hero .profile-equipped-title[hidden],.profile-hero .wt-profile-frame[hidden]{display:none}
+
+.profile-hero.look-landscape{background:linear-gradient(0deg,#fff1ccf7 0,transparent 34%),linear-gradient(90deg,transparent 29%,#fff5dcd9 58%,#fff8e6f5),var(--profile-bg) 38% center/cover}
+.look-landscape .profile-character-caption{background:#fff6dfed;border-radius:16px;padding:3px;box-shadow:0 2px 3px #37240d35}
+.look-landscape .profile-character-caption small{color:#3f5940}
+
+.game-shared-top.look-hud,.al-identity.look-hud{background:linear-gradient(90deg,#09295040,#072851a6 26%,#05204e36 61%,#05214a99),var(--look-land) center 48% / cover no-repeat,#16487a;border-color:#ffde8f;border-bottom-color:#976024;box-shadow:0 3px #62421e,0 5px 10px #0319364d}
+.game-shared-top.look-hud .game-hud-player strong,.look-hud .wt-level b,.al-identity.look-hud :is(strong,small){text-shadow:0 1px 2px #001327,0 0 5px #01142d,0 0 9px #00142d}
+.game-shared-top.look-hud .game-hud-actions{filter:drop-shadow(0 2px 2px #081735)}
+.game-shared-top .game-hud-player.with-frame{gap:11px;padding-left:3px;overflow:visible}
+.with-frame wt-frame{filter:drop-shadow(0 2px 1px #2f170788)}
+.al-avatar:has(>img+img)>img:first-child{box-shadow:0 0 0 4px #fff2c6}
+.al-avatar>img+img,.profile-hero .wt-profile-frame>img+img,.game-hud-player.with-frame>wt-frame{translate:-1.5% -2.3%}
+@media(max-width:350px){.game-shared-top .game-hud-player.with-frame{gap:9px;padding-left:1px}}
+
+.look-ribbon .look-caption,.look-ribbon canvas{grid-area:1/1}
+.look-ribbon .look-caption{opacity:0;pointer-events:none}
+.look-ribbon canvas{width:100%;height:100%;min-width:0;min-height:0;display:block;pointer-events:none}
+.look-ribbon:has(canvas){grid-template-rows:minmax(0,1fr);grid-template-columns:minmax(0,1fr)}
+
+/* Un único motivo por escena. No se animan las ilustraciones de la cuadrícula. */
+.look-fx{position:absolute;inset:0;overflow:hidden;container-type:size;pointer-events:none;--period:3s;--path:fx-glint}
+.al-scene>.look-fx,.victory-scene>.look-fx{right:58%}
+.profile-character-stage>.look-fx{inset:0 -5% 18%}
+.look-fx>i{position:absolute;display:block;width:18px;width:clamp(16px,var(--size),30px);aspect-ratio:1;translate:-50% -50%;background:var(--fx-art) center/contain no-repeat;filter:drop-shadow(0 1px 3px #ffeb9799)}
+.look-fx[data-motion=drift]{--path:fx-drift;--period:5s}
+.look-fx[data-motion=bloom]{--path:fx-bloom;--period:4.2s}
+.look-fx[data-motion=flutter]{--path:fx-flutter;--period:4s}
+.look-fx[data-motion=meteor]{--path:fx-meteor;--period:2.6s}
+.look-fx[data-motion=meteor]>i{width:clamp(19px,15cqmin,31px)}
+.look-fx[data-motion=ember]{--path:fx-ember;--period:3.2s}
+.look-fx[data-motion=float]{--path:fx-feather;--period:5.6s}
+.look-fx[data-motion=burst]{--path:fx-burst;--period:3.3s}
+@media(prefers-reduced-motion:no-preference){
+ .look-fx:not(.still)>i{animation:var(--path) var(--period) ease-in-out calc(var(--period)*var(--delay)) infinite both!important}
+ .look-fx[data-motion=flutter]:not(.still)>i{animation:fx-flutter 4s ease-in-out calc(4s * var(--delay)) infinite,fx-wings .44s ease-in-out calc(1s * var(--delay)) infinite!important}
+ body:has(#wt-look[open]) .profile-character-stage .look-fx>i{animation-play-state:paused!important}
+}
+@keyframes fx-glint{
+ 0%,100%{opacity:0;transform:scale(.15) rotate(-45deg)}
+ 45%{opacity:1;transform:scale(1.22) rotate(0deg)}
+ 70%{opacity:.8;transform:scale(.72) rotate(20deg)}
+}
+@keyframes fx-drift{
+ 0%{opacity:0;transform:translate(-6cqw,-25cqh) rotate(-40deg)}
+ 33%{opacity:1;transform:translate(5cqw,-6cqh) rotate(30deg)}
+ 70%{opacity:1;transform:translate(-3cqw,12cqh) rotate(-12deg)}
+ 100%{opacity:0;transform:translate(6cqw,31cqh) rotate(55deg)}
+}
+@keyframes fx-bloom{
+ 0%{opacity:0;transform:rotate(-65deg) translateX(7cqw) scale(.12)}
+ 43%{opacity:1;transform:rotate(65deg) translateX(3cqw) scale(1.15)}
+ 74%{opacity:1;transform:rotate(130deg) translateX(5cqw) scale(.95)}
+ 100%{opacity:0;transform:rotate(195deg) translateX(7cqw) scale(.35)}
+}
+@keyframes fx-flutter{
+ 0%,100%{transform:translate(-3cqw,7cqh) rotate(-14deg)}
+ 28%{transform:translate(6cqw,-4cqh) rotate(18deg)}
+ 62%{transform:translate(-4cqw,-9cqh) rotate(-18deg)}
+ 82%{transform:translate(4cqw,0) rotate(12deg)}
+}
+@keyframes fx-wings{50%{scale:.56 1}}
+@keyframes fx-meteor{
+ 0%{opacity:0;transform:translate(-24cqw,-29cqh) scale(.45)}
+ 20%,53%{opacity:1}
+ 78%,100%{opacity:0;transform:translate(19cqw,29cqh) scale(1.35)}
+}
+@keyframes fx-ember{
+ 0%{opacity:0;transform:translateY(33cqh) scale(.3)}
+ 34%{opacity:1;transform:translate(-2cqw,6cqh) scale(1.12) rotate(-7deg)}
+ 65%{opacity:1;transform:translate(2cqw,-6cqh) scale(.85) rotate(8deg)}
+ 100%{opacity:0;transform:translateY(-24cqh) scale(.2)}
+}
+@keyframes fx-feather{
+ 0%,100%{transform:translate(2cqw,-6cqh) rotate(9deg)}
+ 50%{transform:translate(-5cqw,9cqh) rotate(-52deg)}
+}
+@keyframes fx-burst{
+ 0%{opacity:0;transform:translate(calc(-1 * var(--dx)),calc(-1 * var(--dy))) scale(.1)}
+ 42%{opacity:1;transform:scale(1.15) rotate(35deg)}
+ 68%{opacity:1;transform:scale(.94) rotate(-7deg)}
+ 100%{opacity:0;transform:translateY(8cqh) scale(.35)}
+}
+
+/* The portrait keeps its layout slot. Only the picture shrinks inside the rim. */
+img[data-look].wt-framed{scale:.65;flex-shrink:0;border-color:#ffe4a9}
+.hall-row,.community-person-link,.clan-row{position:relative}
+.hall-row-avatar{flex-shrink:0}
+.hall-winner-person.wt-framed{position:relative}
+.hall-winner-person wt-frame.mini,.room-player wt-frame.mini{top:4px;right:0;bottom:auto;width:min(30%,30px);height:auto;aspect-ratio:1;filter:drop-shadow(0 1px 2px #30201088)}
+.profile-hero .profile-rank.has-frame{display:grid;grid-template-columns:clamp(30px,9vw,42px) minmax(0,1fr) clamp(44px,13.5vw,60px);gap:4px;margin-block:9px}
+.profile-hero .profile-rank.has-frame>img{width:100%;height:auto}
+.profile-hero .profile-rank.has-frame>div{min-width:0;overflow-wrap:anywhere}
+.profile-hero .profile-rank.has-frame small{letter-spacing:.65px}
+.profile-hero .profile-rank.has-frame strong{font-size:clamp(14px,4.1vw,19px);line-height:1.08}
+.profile-hero .profile-rank .wt-profile-frame{display:block;float:none;margin:0;width:100%;height:auto;aspect-ratio:1}
+.profile-hero .profile-rank .wt-profile-frame[hidden]{display:none}
+.profile-hero .profile-rank .wt-profile-frame img:first-child{inset:21%;width:58%;height:58%;box-shadow:0 0 0 2px #ffedca}
+.profile-hero .profile-rank .wt-profile-frame img+img{inset:0;width:100%;height:100%}

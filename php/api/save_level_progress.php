@@ -213,6 +213,7 @@ if ($saved) {
         'previous_stars' => (float)($existing['stars']??0),
         'first_completion' => $isFirstTime,
         'improved' => $stars>(float)($existing['stars']??0),
+        'previous_max_level' => $currentMaxLevel,
         'new_level_unlocked' => $newMaxLevel>$currentMaxLevel,
         'book_completed' => $newMaxLevel>$currentMaxLevel && $levelId%30===0,
         'correct_answers' => $correctAnswers,

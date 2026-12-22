@@ -18,12 +18,12 @@ if(!$isOwnProfile){$q=$conn->prepare("SELECT id,requester_id,receiver_id,status 
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#145c96">
 <title><?= profile_escape($profile['username']) ?> · Camino al Reino</title><link rel="icon" href="imgs/icono.jpg">
-<link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/game-ui.css"><link rel="stylesheet" href="css/kingdom-mobile.css?v=9"><link rel="stylesheet" href="css/realm-cartoon.css?v=14"><link rel="stylesheet" href="css/character-select.css?v=6"><link rel="stylesheet" href="css/companions.css?v=2"><script defer src="js/characters/reveal.js?v=3"></script><link rel="preload" as="image" href="<?= profile_escape(character_asset($userAvatar)) ?>"><link rel="stylesheet" href="css/player-identity.css?v=1"><link rel="stylesheet" href="css/profile-mobile.css?v=3">
+<link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/game-ui.css"><link rel="stylesheet" href="css/kingdom-mobile.css?v=9"><link rel="stylesheet" href="css/realm-cartoon.css?v=14"><link rel="stylesheet" href="css/character-select.css?v=6"><link rel="stylesheet" href="css/companions.css?v=2"><script defer src="js/characters/reveal.js?v=4"></script><link rel="preload" as="image" href="<?= profile_escape(character_asset($userAvatar)) ?>"><link rel="stylesheet" href="css/player-identity.css?v=1"><link rel="stylesheet" href="css/profile-mobile.css?v=3">
 <style><?= user_badge_render_styles() ?></style>
-<script src="js/audio.js?v=16"></script>
+<script src="js/audio.js?v=17"></script>
 <?php if($isOwnProfile): ?>
-<meta name="story-token" content="<?=identity_csrf()?>"><link rel="stylesheet" href="css/vault.css?v=4">
-<script defer src="js/vault-scene.js?v=6"></script><script defer src="js/vault.js?v=5"></script>
+<meta name="story-token" content="<?=identity_csrf()?>">
+<link rel="stylesheet" href="css/appearance.css?v=3"><script defer src="js/appearance.js?v=3"></script>
 <?php endif; ?>
 </head>
 <body class="kingdom-page kingdom-profile game-shared-page profile-world">
@@ -32,7 +32,7 @@ if(!$isOwnProfile){$q=$conn->prepare("SELECT id,requester_id,receiver_id,status 
 <main class="central-scene profile-world-scroll">
 <?php if(!$isOwnProfile): ?><nav class="profile-context"><a href="comunidad" aria-label="Volver a la comunidad">‹</a><span>COMPAÑERO DEL REINO</span></nav><?php endif; ?>
 <?php $wtProfile=$isOwnProfile?$wtSelf:(wt_looks($conn,[$profilePlayerId])[$profilePlayerId]??[]); ?>
-<section class="profile-hero" <?=empty($wtProfile['backdrop'])?'':'style="--profile-bg:url('.profile_escape($wtProfile['backdrop']).')"'?> aria-label="Personaje e identidad del jugador">
+<section data-profile-look="<?=profile_escape(json_encode($wtProfile))?>" class="profile-hero" aria-label="Personaje e identidad del jugador">
     <div class="profile-top-row">
         <div class="character-stage profile-character-stage">
             <div class="character-shadow" aria-hidden="true"></div>
@@ -44,10 +44,9 @@ if(!$isOwnProfile){$q=$conn->prepare("SELECT id,requester_id,receiver_id,status 
             <span class="profile-player-kicker"><?= $isOwnProfile?'TU AVENTURA':'SU AVENTURA' ?></span>
             <h1 class="profile-player-name"><?= user_badge_render_name($profile['username'],!empty($profile['is_admin']),['compact'=>true]) ?></h1>
             <span class="profile-level">Campaña <?= $profile['level'] ?> <span>· <?= profile_escape($profile['book']) ?></span></span>
-            <?php if($profile['title']): ?><p class="profile-equipped-title"><?= profile_escape($profile['title']) ?></p><?php endif; ?>
+            <div class="profile-equipped-title" hidden></div>
             <div class="profile-identity"><button type="button" id="copy-player-id" data-player-id="<?= $profilePlayerId ?>" aria-label="Copiar ID de jugador <?= $profilePlayerId ?>"><span>ID</span><b><?= $profilePlayerId ?></b><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 8V3H3v13h5"/></svg></button><?php if($isOwnProfile): ?><button type="button" class="rename-player" id="rename-player">Editar nombre</button><?php endif; ?></div>
-            <?php if(!empty($wtProfile['frame'])): ?><div class="wt-profile-frame"><img src="<?=profile_escape(character_asset($profile['avatar'],'portrait'))?>" alt=""><img src="<?=profile_escape($wtProfile['frame'])?>" alt="Marco equipado"></div><?php endif; ?>
-            <div class="profile-rank"><img src="<?= profile_escape($profile['rank_asset']) ?>" alt="" width="54" height="54"><div><small>RANGO ACTUAL</small><strong><?= profile_escape($profile['rank']) ?></strong></div></div>
+            <div class="profile-rank"><img src="<?= profile_escape($profile['rank_asset']) ?>" alt="" width="54" height="54"><div><small>RANGO ACTUAL</small><strong><?= profile_escape($profile['rank']) ?></strong></div><span class="wt-profile-frame" hidden><img src="<?=profile_escape(character_asset($profile['avatar'],'portrait'))?>" alt=""><img alt="Marco equipado"></span></div>
             <dl class="profile-stats">
             <?php foreach([['xp','Experiencia','xp-ui.webp'],['sabiduria','Sabiduría','sabiduria-ui.webp'],['points','Puntos','puntos-ui.webp']] as [$key,$label,$asset]): ?><div><dt><img src="imgs/<?= $asset ?>" alt="" width="34" height="34"><span><?= $label ?></span></dt><dd><?= number_format($profile[$key],0,',','.') ?></dd></div><?php endforeach; ?>
             <div><dt><img src="imgs/mobile/icons/ranking-v1.webp" alt="" width="34" height="34"><span>Clasificación</span></dt><dd><?= !empty($profile['is_test'])?'Prueba':'#'.number_format($profile['position'],0,',','.') ?></dd></div>
@@ -61,28 +60,22 @@ if(!$isOwnProfile){$q=$conn->prepare("SELECT id,requester_id,receiver_id,status 
 <div class="profile-content">
     <?php if($isOwnProfile):
       $gx=$profile['experience'];
-      $paid=$conn->prepare("SELECT code FROM growth_marks WHERE user_id=? AND code LIKE 'pass-%' AND claimed IS NOT NULL");
+      $paid=$conn->prepare("SELECT code,claimed FROM growth_marks WHERE user_id=? AND code LIKE 'pass-%'");
       $paid->bind_param('i',$targetUserId);$paid->execute();
-      $received=array_column($paid->get_result()->fetch_all(MYSQLI_ASSOC),'code');$paid->close();
-      $pendingPass=0;
-      foreach($gx['steps'] as $index=>$threshold)if($gx['xp']>=$threshold&&!in_array('pass-'.$index,$received,true))$pendingPass++;
+      $marks=$paid->get_result()->fetch_all(MYSQLI_ASSOC);$paid->close();
+      $received=array_column(array_filter($marks,fn($r)=>$r['claimed']!==null),'code');
+      $focus=gp_pass_focus($gx,$received,array_diff(array_column($marks,'code'),$received));
+      $target=$focus['target']??$gx['xp'];
+      $pendingPass=$focus['pending'];
     ?>
-    <a href="premios#experience" class="gp-experience">
-      <img src="imgs/xp-ui.webp" alt="" width="42"><div><b>Pase del Reino</b> · <?= number_format($gx['xp'],0,',','.') ?> XP
-      <?php if($gx['next']): ?><progress aria-label="Avance hacia la próxima meta de XP" value="<?= $gx['xp'] ?>" max="<?= $gx['next'] ?>"></progress>
-      <small>Faltan <?= number_format($gx['next']-$gx['xp'],0,',','.') ?> XP para la próxima meta</small><?php else: ?><small>¡Todas las metas alcanzadas!</small><?php endif; ?><?php if($pendingPass): ?><small class="gp-ready-count"><?= $pendingPass===1?'1 premio listo para reclamar':$pendingPass.' premios listos para reclamar' ?></small><?php endif; ?></div>›
+    <a href="premios#experience" data-gp-mark="pass" class="gp-experience<?= $pendingPass?' gp-ready':'' ?>">
+      <img src="imgs/xp-ui.webp" alt="" width="42"><div><b>Pase del Reino</b> · <span data-pass-xp><?= number_format($gx['xp'],0,',','.') ?> XP</span>
+      <progress aria-label="Avance del Pase del Reino" value="<?= $pendingPass?$target:min($gx['xp'],$target) ?>" max="<?= $target ?>"></progress>
+      <small data-pass-status><?php if($pendingPass): ?>¡Meta de <?= number_format($target,0,',','.') ?> XP completa!<?php elseif($focus['target']): ?>Faltan <?= number_format($target-$gx['xp'],0,',','.') ?> XP para la próxima meta<?php else: ?>¡Todas las metas alcanzadas!<?php endif; ?></small>
+      <small class="gp-ready-count" <?= $pendingPass?'':'hidden' ?>><?= $pendingPass===1?'1 premio listo para reclamar':$pendingPass.' premios listos para reclamar' ?></small></div>›
     </a>
-    <div class="gp-links"><a href="premios#treasures">Tesoros de Sabiduría</a><a href="premios#rewards">Mis premios</a></div>
-    <?php
-    $wtBenefits=st_rows($conn,"SELECT item_key FROM achievement_inventory WHERE user_id=? AND kind='benefit'",[$targetUserId]);
-    if($wtBenefits):
-      $wtItems=wt_rules($conn)['items']; ?>
-      <details class="wt-benefits"><summary>Beneficios permanentes · <?=count($wtBenefits)?></summary>
-      <?php foreach($wtBenefits as $piece): $perk=$wtItems[$piece['item_key']]??null;if(!$perk)continue; ?>
-        <p><?=profile_escape($perk['name'])?> · XP ×<?=profile_escape((string)$perk['factor'])?></p>
-      <?php endforeach; ?>Se aplica el mayor multiplicador de campaña.</details>
-    <?php endif; ?>
-    <div class="gp-links"><a href="#look">Mi apariencia</a><a href="premios#bag">Inventario</a></div>
+    <div class="gp-links"><a href="premios#treasures">Tesoros de Sabiduría</a><a data-gp-mark="gifts" href="premios#rewards">Mis premios</a></div>
+    <div class="gp-links"><a data-gp-mark="appearance" href="#look"><img src="imgs/mobile/appearance/frames/frame19.png" width="32" height="32" alt=""> Mi apariencia</a></div>
     <nav class="profile-social-links" aria-label="Tu comunidad">
         <a href="comunidad"><img src="imgs/mobile/clans/invite-v1.webp" alt="" width="58" height="58"><span><strong>Amigos</strong><small><?= $profile['friends'] ?> compañeros<?= $profile['requests']?' · '.$profile['requests'].' solicitudes':'' ?></small></span><b aria-hidden="true">›</b></a>
         <a href="clanes"><img src="<?= $profile['clan']?'imgs/mobile/clans/shield-'.max(1,min(6,(int)$profile['clan']['shield_id'])).'-v1.webp':'imgs/mobile/icons/clan-v1.webp' ?>" alt="" width="58" height="58"><span><strong><?= $profile['clan']?profile_escape($profile['clan']['name']):'Tu clan' ?></strong><small><?= $profile['clan']?'Tu comunidad':'Encuentra tu equipo' ?></small></span><b aria-hidden="true">›</b></a>
@@ -108,5 +101,5 @@ if(!$isOwnProfile){$q=$conn->prepare("SELECT id,requester_id,receiver_id,status 
 <?php include dirname(__DIR__, 2).'/includes/profile-character-selector.php';include dirname(__DIR__, 2).'/includes/profile-name-dialog.php'; ?>
 <dialog class="identity-sheet profile-collection-dialog" id="profile-collection-dialog" aria-labelledby="profile-all-rewards"><div class="identity-handle" aria-hidden="true"></div><button class="identity-close" type="button" aria-label="Cerrar colección">×</button><img src="imgs/mobile/icons/ranking-v1.webp" alt="" width="84" height="84"><small>LOGROS CONSEGUIDOS</small><h2 id="profile-all-rewards">Una historia de conquistas</h2><div class="profile-all-rewards"><?php foreach($rewards as $reward): ?><article><img src="<?= profile_reward_art($reward) ?>" alt="" width="48" height="48" loading="lazy"><div><strong><?= profile_escape($reward['name']) ?></strong><p><?= profile_escape($reward['description']) ?></p><small>Conseguido · <?= $reward['claimed_at']?date('d/m/Y',strtotime($reward['claimed_at'])):'En tu colección' ?></small></div></article><?php endforeach; ?></div></dialog>
 <script src="js/player-identity.js?v=2" defer></script><script src="js/profile-mobile.js?v=1" defer></script>
-<?php if($isOwnProfile): ?><dialog id="wt-look" aria-label="Mi apariencia"><div id="wt-look-body"></div></dialog><?php endif; ?>
+<?php if($isOwnProfile): ?><dialog id="wt-look" class="wt-look" aria-label="Mi apariencia"><div id="wt-look-body" class="wt-look-body"></div></dialog><?php endif; ?>
 </body></html>

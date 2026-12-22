@@ -215,7 +215,7 @@ $jsPlayerNames = isset($roomData['room']['players'])
     <link rel="stylesheet" href="css/game-ui.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="icon" href="imgs/icono.jpg" type="image/jpeg">
-    <script src="js/audio.js?v=16"></script>
+    <script src="js/audio.js?v=17"></script>
     <style>
         @import url('https://fonts.googleapis.com/css2?family=Fredoka+One&display=swap');
 
@@ -799,12 +799,12 @@ $jsPlayerNames = isset($roomData['room']['players'])
 <link rel="stylesheet" href="css/kingdom-mobile.css?v=9">
 <meta name="theme-color" content="#153d53">
 <link rel="stylesheet" href="css/realm-cartoon.css?v=14">
-<?php if ($section === 'game' && $modo === 'aventura'): ?><link rel="stylesheet" href="css/adventure-mobile.css?v=1"><meta name="story-token" content="<?= identity_csrf() ?>"><link rel="stylesheet" href="css/stories.css?v=4"><script defer src="js/stories.js?v=10"></script><script defer src="js/campaign-hearts.js?v=3"></script><link rel="stylesheet" href="css/wisdom.css?v=1"><script defer src="js/wisdom.js?v=2"></script><?php endif; ?>
+<?php if ($section === 'game' && $modo === 'aventura'): ?><link rel="stylesheet" href="css/adventure-mobile.css?v=1"><meta name="story-token" content="<?= identity_csrf() ?>"><link rel="stylesheet" href="css/stories.css?v=5"><script defer src="js/stories.js?v=13"></script><script defer src="js/campaign-hearts.js?v=4"></script><link rel="stylesheet" href="css/wisdom.css?v=1"><script defer src="js/wisdom.js?v=2"></script><?php endif; ?>
 <link rel="stylesheet" href="css/room-mobile.css?v=4">
 <link rel="stylesheet" href="css/room-stage.css?v=2">
 <script src="js/room-stage.js?v=2" defer></script>
 <link rel="stylesheet" href="css/balance.css?v=3"><script src="js/room-presentation.js?v=13" defer></script>
-<link rel="stylesheet" href="css/character-select.css?v=4"><link rel="stylesheet" href="css/victory-results.css?v=5"><script>window.victoryReady=import("./js/victory-results.js?v=9");</script>
+<link rel="stylesheet" href="css/character-select.css?v=4"><link rel="stylesheet" href="css/victory-results.css?v=5"><script>window.victoryReady=import("./js/victory-results.js?v=13");</script>
 <?php if ($section === 'game' && $modo === 'aventura'): ?><link rel="stylesheet" href="css/level-entry.css?v=1"><?php endif; ?>
 </head>
 

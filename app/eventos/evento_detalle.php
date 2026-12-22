@@ -28,7 +28,7 @@ function event_date_label(string $value): string { $date=DateTimeImmutable::crea
 <link rel="stylesheet" href="../css/kingdom-mobile.css?v=9">
 <link rel="stylesheet" href="../css/realm-cartoon.css?v=14">
 <link rel="stylesheet" href="../css/events-mobile.css?v=2">
-<script src="../js/audio.js?v=16"></script>
+<script src="../js/audio.js?v=17"></script>
 </head>
 <body class="kingdom-page kingdom-events game-shared-page event-hub-page event-detail-screen">
 <div class="game-container">
@@ -66,6 +66,6 @@ function event_date_label(string $value): string { $date=DateTimeImmutable::crea
 </div>
 <dialog class="event-sheet" id="event-sheet-dates" aria-labelledby="event-dates-title"><div class="event-sheet-handle" aria-hidden="true"></div><button class="event-sheet-close" type="button" aria-label="Cerrar panel">×</button><img class="event-sheet-art" src="../imgs/mobile/icons/events-v1.webp" alt="" width="94" height="94"><small>RESERVA UN MOMENTO</small><h2 id="event-dates-title">Calendario del evento</h2><p><?= event_player_escape($view['name']) ?></p><dl class="event-calendar"><div><dt>Comienza</dt><dd><?= event_player_escape(event_date_label($view['dates'][0])) ?></dd></div><div><dt>Termina</dt><dd><?= event_player_escape(event_date_label($view['dates'][1])) ?></dd></div></dl><p class="event-sheet-muted">Fechas y horas del calendario del juego.</p><button type="button" class="event-primary event-sheet-close">Entendido</button></dialog>
 <dialog class="event-sheet" id="event-sheet-rewards" aria-labelledby="event-rewards-title"><div class="event-sheet-handle" aria-hidden="true"></div><button class="event-sheet-close" type="button" aria-label="Cerrar panel">×</button><img class="event-sheet-art" src="../imgs/mobile/daily/chest-open-v1.webp" alt="" width="110" height="100"><small>TESOROS DEL EVENTO</small><h2 id="event-rewards-title"><span id="event-prize-title">Premios del evento</span></h2><?php event_player_reward_strip($view); ?><p id="event-prize-body"><?=event_player_escape($view['task'])?> <?php if($view['delivery']!=='info'): ?>Un premio por jugador. Los cofres se abren juntos. Los compañeros que ya tengas se conservan sin duplicarse.<?php endif; ?></p><button type="button" class="event-primary event-sheet-close">Entendido</button></dialog>
-<script src="../js/events-mobile.js?v=3" defer></script>
+<script src="../js/events-mobile.js?v=5" defer></script>
 </body>
 </html>

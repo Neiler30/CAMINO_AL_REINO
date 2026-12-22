@@ -165,7 +165,7 @@ $isHost = (bool)$roomData['room']['is_host'];
 
     <?php $combatPlayerId=identity_public_id($conn,$userId); include dirname(__DIR__,2).'/includes/room-arena.php'; ?>
 <script src="js/room-stage.js?v=2" defer></script>
-<script src="js/audio.js?v=16" data-effects-only></script>
-<link rel="stylesheet" href="css/balance.css?v=3"><script src="js/room-combat.js?v=9" defer></script>
+<script src="js/audio.js?v=17" data-effects-only></script>
+<link rel="stylesheet" href="css/balance.css?v=3"><script src="js/room-combat.js?v=10" defer></script>
 </body>
 </html>

@@ -73,6 +73,7 @@ function character_collection(mysqli $conn,int $userId,bool $presentation=true):
   if($row['reward_type']==='avatar')$owned[$row['reward_value']]??='';
  }
  $goals=character_goals($conn,$userId);
+ $reopen=array_column(ach_q($conn,"SELECT item FROM player_admin_flags WHERE user_id=? AND kind='reopen' AND item LIKE 'cast-%'",[$userId])->get_result()->fetch_all(MYSQLI_ASSOC),'item');
  $stats=['wisdom_earned'=>gp_summary($conn,$userId)['knowledge']];ach_campaign_metrics($conn,$userId,$stats);
  $result=[];$catalog=character_catalog();$future=$presentation?character_future_goals($conn,$catalog):[];
  foreach($catalog as $c){
@@ -102,24 +103,31 @@ function character_collection(mysqli $conn,int $userId,bool $presentation=true):
    $ready=!in_array($r['type'],['event','treasure'],true)&&$value>=(int)$r['value'];
    $c['progress']=min($value,(int)$r['value']);
   }
+  if(in_array('cast-'.$id,$reopen,true))$ready=true;
   $c['state']=$equipped?'equipped':(($has||$preview)?'unlocked':(($ready&&$c['published'])?'claimable':'locked'));
   $result[]=$c;
  }
  return $result;
 }
 
-function character_equip(mysqli $conn,int $uid,string $id):bool {
+function character_equip(mysqli $conn,int $uid,string $id,bool $claimOnly=false,bool $ownedOnly=false):bool {
  $found=null;
  $conn->begin_transaction();try{
   $q=$conn->prepare('SELECT id FROM users WHERE id=? FOR UPDATE');$q->execute([$uid]);$q->get_result()->fetch_assoc();$q->close();
   foreach(character_collection($conn,$uid,false) as $c)if($c['id']===$id)$found=$c;
   if(!$found||!in_array($found['state'],['unlocked','equipped','claimable'],true)){throw new DomainException('Todavía no has desbloqueado este personaje.');}
+  if($claimOnly&&$found['state']!=='claimable')throw new DomainException('El personaje ya se obtuvo o no se puede reclamar.');
+  if($ownedOnly&&!$found['owned'])throw new DomainException('Este personaje aún no está en tu colección.');
   if(!$found['adminPreview']){
+   if($found['state']==='claimable')gp_consume_reopen($conn,$uid,'cast-'.$id);
    $source=$found['requirement']['type']==='milestone'?'achievement':'progress';
    $q=$conn->prepare("INSERT IGNORE INTO user_characters(user_id,character_id,source) VALUES(?,?,?)");
    $q->execute([$uid,$id,$source]);
   }
-  $q=$conn->prepare('UPDATE users SET avatar=? WHERE id=?');$q->bind_param('si',$id,$uid);$q->execute();$conn->commit();
+  if(!$claimOnly){
+   $q=$conn->prepare('UPDATE users SET avatar=? WHERE id=?');$q->bind_param('si',$id,$uid);$q->execute();
+  }
+  $conn->commit();
   return $found['state']==='claimable';
  }catch(Throwable $e){
   $conn->rollback();throw $e;

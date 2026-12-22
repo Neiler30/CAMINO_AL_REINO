@@ -1,6 +1,7 @@
 <?php
 declare(strict_types=1);
 require_once __DIR__.'/player_center.php';
+require_once __DIR__.'/player_reopen.php';
 
 function pc_campaign(mysqli $db,int $id,array $op,array $catalog):void{
  $live=array_flip($catalog['live']);$mode=$op['mode']??'set';
@@ -94,7 +95,8 @@ function pc_reward(mysqli $db,int $id,array $op):void{
  foreach(array_unique($ids) as $rid){
   pc_int($rid,1,PHP_INT_MAX);$d=$defs[$rid]??null;st_check($d,'Logro desconocido.');
   $p=st_one($db,'SELECT * FROM user_reward_progress WHERE user_id=? AND reward_id=? FOR UPDATE',[$id,$rid]);
-  $paid=($p['status']??'')==='claimed'||st_one($db,'SELECT 1 FROM achievement_deliveries WHERE user_id=? AND reward_id=?',[$id,$rid]);
+  $reopened=gp_is_reopened($db,$id,'goal-'.$rid);
+  $paid=($p['status']??'')==='claimed'||(!$reopened&&st_one($db,'SELECT 1 FROM achievement_deliveries WHERE user_id=? AND reward_id=?',[$id,$rid]));
   $prizes=json_decode($p['definition_snapshot']??$d['rewards_json'],true);
   if($mode==='trophy'||$mode==='hide'){
    if($mode==='trophy'){
@@ -108,7 +110,7 @@ function pc_reward(mysqli $db,int $id,array $op):void{
   }
   if(in_array($mode,['grant','remove'],true)){
    $item=$prizes[pc_int($op['index']??null,0,count($prizes)-1)];
-   $type=$item['type'];$key=(string)$item['value'];
+   $type=$item['type'];$key=(string)$item['value'];thanks_guard($type,$key);
    st_check(!in_array($type,['points','wisdom','xp','character','medallion','trophy'],true),'Usa la sección de ese recurso.');
    if($mode==='grant'){
     st_check($d['active']&&!ach_pending_rewards([$item]),'Este recurso aún no está publicado.');
@@ -263,6 +265,7 @@ function pc_apply(mysqli $db,int $id,int $actor,array $op,array $catalog,string 
    }break;
   case 'bag':pc_bag($db,$id,$actor,$op,$reason);break;
   case 'character':pc_character($db,$id,$op);break;
+  case 'reopen_rewards':pc_reopen_rewards($db,$id,$actor,$reason);break;
   case 'reward':pc_reward($db,$id,$op);break;
   case 'story':pc_story($db,$id,$op,$catalog);break;
   case 'reset':foreach($op['keys'] as $key)pc_reset($db,$id,$actor,$key,$reason);break;

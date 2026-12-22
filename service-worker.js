@@ -1,5 +1,5 @@
 const PREFIX = 'camino-reino-pwa-';
-const SHELL = PREFIX + 'v88';
+const SHELL = PREFIX + 'v103';
 const ASSETS = SHELL + '-assets';
 const OFFLINE = new URL('offline.html', self.registration.scope).href;
 const CORE = [OFFLINE, './imgs/app-192.png', './imgs/mobile/icons/home-logo-v1.webp'];

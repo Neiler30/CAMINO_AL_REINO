@@ -131,3 +131,7 @@ El [Game UI Kit](GAME_UI_KIT.md) y el [Estudio de Diseño](../admin/design-studi
 6. Prueba de regresión con `php tests/character_collection_v2.php` en CLI y una base local con el esquema del juego. Utiliza tablas temporales que solo existen durante esa conexión. Revisar el selector en 320, 390, 430 px y escritorio, con y sin movimiento, al modificar los estilos.
 
 Ver los tamaños y las fuentes de los [emblemas y fichas ilustradas](GAME_UI_KIT.md#emblemas-y-fichas-ilustradas).
+
+## Presentación y recuperación
+
+Al reclamar, la carta muestra la ilustración estática de la ficha y el emblema de su rareza. Al terminar se puede equipar o continuar. La adquisición queda confirmada antes de la animación. El perfil y el salón comparten la misma presentación. El servidor distingue reclamar, equipar un personaje propio y selección anterior. [Detalles de la presentación](REWARD_SHOW.md) y [reapertura administrativa](PLAYER_CENTER.md#quitar-todos-los-premios-de-un-jugador).

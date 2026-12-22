@@ -58,3 +58,7 @@ Con Playwright y Chrome locales, ejecutar `node output/mobile/rewards-v3/smoke.c
 ## Economía y progresión V2
 
 Las rutas #experience y #treasures usan el panel de progresión. Cada estación del Pase del Reino abre la ficha inferior compartida. Tras reclamar, la ficha enlaza a Mis ayudas o a Tesoros. El premio de rango pertenece a #rewards. Véase [Diseño de economía y progresión](GAME_ECONOMY_PROGRESSION.md).
+
+## Reconciliación de apariencia
+
+El cobro de una pieza faltante de una meta ya premiada no reabre el premio base. Los estados y las vías para reclamar se detallan en [Mi apariencia](APARIENCIA.md). La única vía nueva para Joven explorador es la [edición limitada](AGRADECIMIENTO.md). Su propiedad queda protegida al reabrir otras recompensas.

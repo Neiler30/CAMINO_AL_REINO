@@ -18,11 +18,15 @@ function wt_validate(array $cfg,array $old):array{
   st_check($path===''||(preg_match('~^sonidos/[a-zA-Z0-9_ /-]+\.(?:mp3|ogg|wav)$~D',$path)&&is_file(__DIR__.'/../../'.$path)),'Falta el sonido de '.$s);
  }
  st_check(!array_diff_key($old['items'],$cfg['items'])&&!array_diff_key($old['editions'],$cfg['editions']),'Archiva las piezas y ediciones para conservar sus recibos.');
- $names=[];
+ $names=[];$titles=[];
  foreach($cfg['items'] as $id=>$p){
   st_check(preg_match('/^[a-z][a-z0-9_]{1,30}$/D',$id)&&in_array($p['kind'],WT_KINDS,true)&&!in_array($id,[...GP_ITEMS,'points','xp','sabiduria'])&&!preg_match('/^(cast_|key)/',$id));
   $k=$p['kind'];$prior=$old['items'][$id]??null;
-  st_check(!$prior||($prior['kind']===$k&&($k!=='title'||$prior['name']===$p['name'])),'El identificador y el nombre de un título son permanentes.');
+  st_check(!$prior||($prior['kind']===$k&&($k!=='title'||look_key($id,$prior)===look_key($id,$p))),'El identificador y el nombre de un título son permanentes.');
+  if($k==='title'){
+   $storage=mb_strtolower(look_key($id,$p));
+   st_check(!isset($titles[$storage]),'Esa clave de título ya pertenece a otra pieza.');$titles[$storage]=1;
+  }
   $n=$k.'-'.mb_strtolower(gp_text($p['name'],75));
   st_check(!isset($names[$n]),'Nombre repetido.');$names[$n]=1;
   gp_int($p['family'],0,4);gp_text($p['desc'],260);
@@ -34,12 +38,13 @@ function wt_validate(array $cfg,array $old):array{
   }
   if($p['state']==='published'||$p['asset']!==''&&$p['state']==='disabled'){
    st_check(in_array($k,WT_LIVE,true)&&$p['scope']==='personal'&&wt_asset($p['asset']),'Pieza sin arte o función disponible · '.$p['name']);
-   if($k==='effect')st_check($id==='sky');
+   if($k==='effect')st_check(is_string($p['motion']??null)&&isset(LOOK_MOTIONS[$p['motion']]),'El efecto necesita un movimiento válido.');
    if($k==='benefit')st_check(in_array($id,['perk0','perk1','perk2','perk3']));
   }
   if($prior&&$prior['state']==='published')st_check(wt_asset($p['asset']),'Conserva el arte de las piezas adquiridas.');
  }
  $cast=wt_cast();$live=[];
+ foreach($cfg['editions'] as $e)st_check(!isset($e['pool'][THANKS_KEY])&&!isset($e['rewards'][THANKS_KEY]),'Título reservado al evento del creador.');
  foreach($cfg['editions'] as $id=>$e){
   st_check(preg_match('/^[a-z][a-z0-9_]{1,47}$/D',$id)&&is_bool($e['unique']));
   if(isset($old['editions'][$id])&&$old['editions'][$id]['unique'])st_check($e['unique'],'Una edición única conserva su límite.');
@@ -96,12 +101,12 @@ function wt_report(mysqli $db):array{
  $audit=st_rows($db,'SELECT actor,user_id,reason,created FROM vault_audit ORDER BY id DESC LIMIT 30');
  return compact('cfg','cast','issues','counts','totals','audit')+['items'=>st_settings($db)['items'],'kinds'=>WT_KINDS];
 }
-function wt_admin(mysqli $db,int $actor,array $in):array{
+function wt_admin(mysqli $db,int $actor,array $in,?array $appearance=null):array{
  $action=$in['action']??'report';
  st_check(st_one($db,'SELECT id FROM users WHERE id=? AND is_admin=1 AND suspended=0 AND is_test=0',[$actor]),'Solo administradores.');
  if($action==='report')return wt_report($db);
  $id=($action==='publish')?$actor:identity_internal_id($db,$in['player']??'');st_check((bool)$id,'Jugador desconocido.');
- return st_tx($db,$id,function()use($db,$actor,$id,$in,$action){
+ return st_tx($db,$id,function()use($db,$actor,$id,$in,$action,$appearance){
   $cfg=wt_rules($db);$s=wt_state($db,$id);
   if($action==='player')return wt_view($db,$id,$cfg,$s);
   $reason=gp_text($in['reason']??'',180);$op=$in['op']??'';
@@ -109,6 +114,11 @@ function wt_admin(mysqli $db,int $actor,array $in):array{
   st_check(!st_one($db,'SELECT id FROM vault_audit WHERE actor=? AND op=?',[$actor,$op]),'Operación ya realizada.');
   st_check($cfg['revision']===$in['revision'],'Recarga el estudio antes de aplicar.');
   if($action==='publish'){
+   if(!$appearance)foreach($in['cfg']['items'] as $key=>$item){
+    $old=$cfg['items'][$key]??null;
+    if(isset($old['lookVersion'])||isset($item['lookVersion'])||(!$old&&in_array($item['kind'],LOOK_KINDS,true)))
+     st_check($item===$old,'Edita las piezas de colección en el Taller de apariencia.');
+   }
    $next=wt_validate($in['cfg'],$cfg);
    ach_q($db,'INSERT INTO vault_versions(revision,actor,reason,config) VALUES(?,?,?,?)',[$cfg['revision']+1,$actor,$reason,st_json($next)]);
    $before=$cfg['revision'];$after=$before+1;
@@ -122,9 +132,17 @@ function wt_admin(mysqli $db,int $actor,array $in):array{
     st_check($n!==0&&is_string($key)&&!in_array($key,['points','xp','sabiduria'],true));
     if($n<0){
      st_check(!in_array($key,$s['equipment'],true)&&!isset($s['boosts'][$key]),'Desequipa o desactiva la pieza antes de retirarla.');
-     if(($cfg['items'][$key]['kind']??'')==='title')st_check($before[3]!==$cfg['items'][$key]['name'],'Título equipado.');
+     if(($cfg['items'][$key]['kind']??'')==='title')st_check($before[3]!==look_key($key,$cfg['items'][$key]),'Título equipado.');
     }
     st_check(wt_give($db,$id,$cfg,$key,$n,$op,$actor,$reason),'Sin cambios. Comprueba la propiedad.');
+    if(isset($cfg['items'][$key]['lookVersion'])){
+     if($n<0)ach_q($db,"UPDATE vault_receipts SET seen=1 WHERE action='grant' AND user_id=? AND code=?",[$id,$key]);
+     else{
+      $gift=$cfg['items'][$key];
+      $receipt=['name'=>$gift['name'],'rewards'=>[$key=>1]];
+      ach_q($db,"INSERT INTO vault_receipts(user_id,op,action,code,family,version,amount,cost,receipt,created,seen) VALUES(?,?,'grant',?,?,?,1,0,?,?,0)",[$id,$op,$key,$gift['family'],$cfg['revision'],st_json($receipt),time()]);
+     }
+    }
    }elseif($action==='stop'){
     st_check(isset($s['boosts'][$key]));unset($s['boosts'][$key]);wt_save($db,$id,$s);
    }elseif($action==='trial'){
@@ -139,7 +157,7 @@ function wt_admin(mysqli $db,int $actor,array $in):array{
    $after=$action==='replay'?['opening'=>$key,'seen'=>0]:$snapshot();
    ach_evaluate($db,$id,true);
   }
-  ach_q($db,'INSERT INTO vault_audit(actor,user_id,op,reason,changes) VALUES(?,?,?,?,?)',[$actor,$id,$op,$reason,st_json(compact('action','before','after'))]);
+  ach_q($db,'INSERT INTO vault_audit(actor,user_id,op,reason,changes) VALUES(?,?,?,?,?)',[$actor,$id,$op,$reason,st_json(compact('action','before','after')+($appearance?['appearance'=>$appearance]:[]))]);
   return $action==='publish'?['ok'=>true]:wt_view($db,$id,$cfg,$s);
  });
 }

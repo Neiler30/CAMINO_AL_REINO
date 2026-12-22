@@ -43,17 +43,17 @@
       const response=await fetch('../php/api/event_claim.php',{method:'POST',body:new URLSearchParams({...claim.dataset})});
       const data=await response.json();
       if(!response.ok)throw new Error(data.error);
-      if(!data.already){
-        window.audio?.playSound('reward');
-        if(data.wallet_changed)window.audio?.playSound('wallet');
-      }
+      window.RealmGrowth?.rewardsChanged();
       claim.textContent='Premio recibido';
       status.textContent=data.summary;
-      document.querySelector('#event-prize-title').textContent=data.already?'Ya recibiste este premio':'¡Tesoro conseguido!';
-      document.querySelector('#event-prize-body').textContent=data.summary;
-      const sheet=document.querySelector('#event-sheet-rewards');
-      sheet.addEventListener('close',()=>location.reload(),{once:true});
-      if(!sheet.open)sheet.showModal();
+      if(!data.already&&window.RewardShow){
+        const modal=claim.closest('dialog');if(modal?.open)modal.close();
+        await window.RewardShow.present({kind:'event',id:'event-'+claim.dataset.id,
+          name:document.querySelector('.event-world-title h1')?.textContent||'Evento del Reino',
+          cast:data.character?[data.character]:[],asset:'imgs/mobile/icons/events-v1.webp',
+          items:[{name:data.summary}],rarity:'rare'});
+        location.reload();
+      }
     }catch(error){
       status.textContent=error.message||'Inténtalo de nuevo.';
       claim.disabled=false;

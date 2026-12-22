@@ -9,7 +9,7 @@ function pc_diff(array $before,array $after):array{
   $a=$before[$table];$b=$after[$table];if($a===$b)continue;
   $key=match($table){
    'user_level_progress','achievement_first_levels'=>'level_id','story_bag'=>'item','user_characters'=>'character_id',
-   'user_reward_progress','achievement_deliveries'=>'reward_id','story_readings'=>'story_id','campaign_onboarding'=>'cue',
+   'growth_marks'=>'code','user_reward_progress','achievement_deliveries'=>'reward_id','story_readings'=>'story_id','campaign_onboarding'=>'cue',
    'achievement_inventory'=>'item_key','player_admin_flags'=>'item','campaign_guide_preferences'=>'guide',default=>null
   };
   if(in_array($table,['discipline_cycles','discipline_bans'],true)){
@@ -36,6 +36,7 @@ function pc_diff(array $before,array $after):array{
     $k=isset($r['kind'])?$r['kind'].' · '.$r[$key]:$r[$key];
     $out[$k]=match($table){
      'user_level_progress'=>$r['stars'].' ★','achievement_first_levels'=>$r['half_stars']/2 .' ★',
+     'growth_marks'=>$r['label'].' · '.($r['claimed']?'Recibido':'Por reclamar').' · '.$r['gift'],
      'user_reward_progress'=>$r['status'].' · '.$r['current_progress'],
      'story_readings'=>$r['outcome'].' · '.($r['prize']?:'sin premio'),
      'campaign_onboarding'=>$r['status'].' #'.$r['generation'],
@@ -79,7 +80,7 @@ function pc_process(mysqli $db,int $id,int $actor,array $d,array $catalog):array
   if($lab||$action==='save'||count($ops)>1)st_check($u['is_test'],'Este escenario requiere una cuenta de prueba.');
   $safe=['growth','discipline','campaign','bag','wallet','reward','character','story','cue','stats','practice','reset','guide','evaluate'];
   foreach($ops as $op){
-   st_check(is_array($op)&&is_string($op['type'])&&in_array($op['type'],[...$safe,'restore','profile','security','undo'],true));
+   st_check(is_array($op)&&is_string($op['type'])&&in_array($op['type'],[...$safe,'reopen_rewards','restore','profile','security','undo'],true));
    if($lab||$action==='save'||count($ops)>1)st_check(in_array($op['type'],$safe,true),'No se puede combinar con un escenario.');
    if(isset($op['mode']))st_check(is_string($op['mode']),'Modalidad no válida.');
    if(in_array($op['type'],['bag','wallet'],true))st_check(!empty($op['values'])&&in_array($op['mode']??'set',['set','delta'],true),'Revisa las cantidades.');
@@ -109,10 +110,10 @@ function pc_process(mysqli $db,int $id,int $actor,array $d,array $catalog):array
   }
   st_check(count($ops)>0,'Añade al menos un cambio.');
   $reason=pc_text($d['reason']??null,180);
-  $title=($lab?'Laboratorio · ':'').implode(', ',$types);
+  $title=$types===['reopen_rewards']?'Quitar todos los premios':($lab?'Laboratorio · ':'').implode(', ',$types);
   $sensitive=(bool)array_intersect(['profile','security'],$types);
-  if($sensitive||in_array('restore',$types,true)||in_array('undo',$types,true))st_check($policy==='only','No se admite reevaluación para esta operación.');
-  $critical=$sensitive||in_array('restore',$types,true)||in_array('reset',$types,true)||$u['is_admin'];
+  if($sensitive||in_array('reopen_rewards',$types,true)||in_array('restore',$types,true)||in_array('undo',$types,true))st_check($policy==='only','No se admite reevaluación para esta operación.');
+  $critical=$sensitive||in_array('reopen_rewards',$types,true)||in_array('restore',$types,true)||in_array('reset',$types,true)||$u['is_admin'];
   if($sensitive)st_check(!$u['is_admin'],'Modifica los datos de administrador desde su perfil.');
   $before=pc_state($db,$id,true);
   $before['user']+=array_intersect_key($u,array_flip(['username','email','sexo','suspended','is_test','session_epoch']));
@@ -124,7 +125,9 @@ function pc_process(mysqli $db,int $id,int $actor,array $d,array $catalog):array
   }
   // Campaign changes affect cumulative stars and medallions.
   if($reportCampaign){$priorMap=[];ach_campaign_metrics($db,$id,$priorMap);}
-  $version=hash('sha256',st_json([$actor,$id,$before,$catalog,$ops,$policy,$reason,$lab]));
+  if(in_array('reopen_rewards',$types,true))st_check(!$before['user']['attempts'],'Espera a que el jugador termine su partida de campaña.');
+  $rules=in_array('reopen_rewards',$types,true)?gp_config($db)['revision']:null;
+  $version=hash('sha256',st_json([$actor,$id,$before,$catalog,$ops,$policy,$reason,$lab,$rules]));
   if($action==='apply'){
    $ticket=$_SESSION['pc_ticket']??[];unset($_SESSION['pc_ticket']);
    st_check(($ticket['until']??0)>=time()&&hash_equals($ticket['token']??'',(string)($d['ticket']??''))&&hash_equals($ticket['version']??'',$version),'La cuenta cambió o la vista previa caducó. Revisa de nuevo.');

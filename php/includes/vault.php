@@ -18,7 +18,7 @@ function wt_expire(mysqli $db,int $uid,array &$s):void{
 }
 function wt_owned(mysqli $db,int $uid,array $cfg):array{
  $out=[];$titles=[];
- foreach($cfg['items'] as $k=>$p)if($p['kind']==='title')$titles[$p['name']]=$k;
+ foreach($cfg['items'] as $k=>$p)if($p['kind']==='title')$titles[look_key($k,$p)]=$k;
  foreach(st_rows($db,"SELECT kind,item_key,created_at FROM achievement_inventory WHERE user_id=?",[$uid]) as $r){
   $key=$r['item_key'];$id=$r['kind']==='title'?($titles[$key]??null):$key;
   if(isset($cfg['items'][$id])&&$cfg['items'][$id]['kind']===$r['kind'])$out[$id]=$r['created_at'];
@@ -77,7 +77,7 @@ function wt_view(mysqli $db,int $uid,array $cfg,array $s):array{
  $wallet=wt_wallet($db,$uid);$owned=wt_owned($db,$uid,$cfg);$items=[];
  foreach($cfg['items'] as $k=>$p)if($p['state']==='published'||isset($owned[$k])){
   $items[$k]=$p;
-  if($p['kind']==='title'&&$p['name']===$wallet['title'])$s['equipment']['title']=$k;
+  if($p['kind']==='title'&&look_key($k,$p)===$wallet['title'])$s['equipment']['title']=$k;
  }
  foreach(wt_cast() as $id=>$p)if($p['published']&&character_ready($p))$items["cast_$id"]=['kind'=>'character','name'=>$p['name'],'desc'=>$p['bio'],'asset'=>$p['assets']['portrait'],'family'=>array_search($p['rarity'],WT_TIERS)];
  $history=st_rows($db,'SELECT op,code,action,created,amount,cost,receipt,version FROM vault_receipts WHERE user_id=? ORDER BY created DESC LIMIT 100',[$uid]);
@@ -99,10 +99,11 @@ function wt_give(mysqli $db,int $uid,array $cfg,string $key,int $n,string $op,?i
   $id=substr($key,5);$c=wt_cast()[$id]??null;st_check($c&&$c['published']&&character_ready($c)&&$n===1);
   return ach_q($db,"INSERT IGNORE INTO user_characters(user_id,character_id,source) VALUES(?,?,'treasure')",[$uid,$id])->affected_rows===1;
  }
+ st_check($key!==THANKS_KEY,'Título reservado al evento del creador.');
  $p=$cfg['items'][$key]??null;
  st_check($p&&$p['state']==='published'&&abs($n)===1);
- $value=$p['kind']==='title'?$p['name']:$key;
- return ach_q($db,$n>0?'INSERT IGNORE INTO achievement_inventory(user_id,kind,item_key) VALUES(?,?,?)':'DELETE FROM achievement_inventory WHERE user_id=? AND kind=? AND item_key=?',[$uid,$p['kind'],$value])->affected_rows===1;
+ if($n>0)return look_grant($db,$uid,$key,$p);
+ return ach_q($db,'DELETE FROM achievement_inventory WHERE user_id=? AND kind=? AND item_key=?',[$uid,$p['kind'],look_key($key,$p)])->affected_rows===1;
 }
 function wt_action(mysqli $db,int $uid,array $in):array{
  return st_tx($db,$uid,function()use($db,$uid,$in){
@@ -128,7 +129,18 @@ function wt_action(mysqli $db,int $uid,array $in):array{
   st_check($cfg['revision']===($in['revision']??null),'La cámara cambió. Revisa la ficha de nuevo.');
   $bag=st_bag($db,$uid,true);$owned=wt_owned($db,$uid,$cfg);
   $rewards=[];$already=[];$odds=[];$bonus=null;$draws=[];$family=null;$cost=0;$name=$code;$art=$motion=0;$notice='';$sound='';
-  if($action==='forge'){
+  if($action==='collect'){
+   $p=$cfg['items'][$code]??[];
+   st_check($amount===1&&!isset($owned[$code])&&look_unlockable($p,look_progress($db,$uid)),'Esta pieza aún no está disponible o ya es tuya.');
+   st_check(wt_give($db,$uid,$cfg,$code,1,$op),'Ya tienes la pieza.');
+   // Entrega y puesta en uso comparten bloqueo, recibo y transacción.
+   if(($in['wear']??false)===true){
+    st_check(in_array($p['kind'],LOOK_KINDS,true));
+    if($p['kind']==='title')wt_title($db,$uid,look_key($code,$p));
+    else $s['equipment'][$p['kind']]=$code;
+   }
+   $name=$p['name'];$family=$p['family'];$rewards=[$code=>1];
+  }elseif($action==='forge'){
    st_check(preg_match('/^key[0-4]$/D',$code)===1);
    $family=(int)substr($code,-1);$f=$cfg['families'][$family];$cost=$f['price']*$amount;
    st_check($f['enabled']&&$w['level']>=$f['minLevel']&&$cost===($in['cost']??null)&&$w['sabiduria']>=$cost,'Revisa el precio, el nivel y tu Sabiduría.');
@@ -178,9 +190,9 @@ function wt_action(mysqli $db,int $uid,array $in):array{
    if($code==='reset'){$s['equipment']=[];wt_title($db,$uid,'');}
    else{
     $p=$cfg['items'][$code]??null;
-    st_check($p&&isset($owned[$code])&&in_array($p['kind'],['frame','effect','title','backdrop'],true),'No posees esta pieza.');
+    st_check($p&&isset($owned[$code])&&in_array($p['kind'],['frame','effect','title','backdrop','stars'],true),'No posees esta pieza.');
     $name=$p['name'];$off=($in['off']??false)===true;
-    if($p['kind']==='title')wt_title($db,$uid,$off?'':$name);
+    if($p['kind']==='title')wt_title($db,$uid,$off?'':look_key($code,$p));
     elseif($off)unset($s['equipment'][$p['kind']]);else $s['equipment'][$p['kind']]=$code;
    }
   }else throw new DomainException('Acción no permitida.');

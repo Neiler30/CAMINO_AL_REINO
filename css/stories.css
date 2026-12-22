@@ -23,17 +23,10 @@ dialog.st-window{position:fixed;inset:0;margin:auto;border:0;padding:0;border-ra
 .st-guide-art{margin:-22px -16px 8px;height:min(28dvh,190px);overflow:hidden}
 .st-guide-art img{height:122%;margin-top:5px}
 .st-aid .st-body>img{width:88px}
-.st-portals{margin:10px 0 14px}
+.st-portals{display:flex;gap:9px;margin:10px 0 14px}
 .st-portals .st-portal{display:flex;align-items:center;gap:5px;flex:1;text-align:left;font-size:clamp(12px,3.6vw,15px);padding:6px 8px;min-height:63px}
 .st-portals .st-portal:last-child{background:linear-gradient(#29888c,#085462);box-shadow:inset 0 2px 1px #fff7,0 4px #053645}
 .st-portals .st-portal img{width:36%;max-width:54px}
-.st-diary .st-body{background:linear-gradient(#fff9e8e6,#fff2d5) center top/100% 100%,url(../imgs/mobile/achievements/shelf-v1.webp) center top/cover}
-.st-entry{text-align:left;margin:10px 0;padding:12px 10px;gap:10px;background:#fffaf1;border-radius:18px;border:1px solid #e8bf77;box-shadow:0 3px #e6bf75}
-.st-entry img{width:22%;border-radius:14px;align-self:start}
-.st-entry>div{flex:1;min-width:0}
-.st-entry strong,.st-entry small{display:block}
-.st-entry p,.st-entry .st-btn{font-size:14px}
-.st-entry small{color:#8d5215}
 .st-bar{display:grid;grid-template-columns:repeat(4,1fr);gap:5px;width:min(100%,370px);margin:10px auto 0;padding:4px 5px 6px;background:#0d4264;border-radius:20px;box-shadow:inset 0 2px 3px #06284577,0 2px #fff8}
 .st-bar .st-tool{position:relative;display:grid;justify-items:center;padding:2px;color:#fffaeb;background:#23688b;border-radius:15px;font-size:12px;min-height:53px}
 .st-tool img{width:39px;height:37px;object-fit:contain}
@@ -252,3 +245,48 @@ body:has(.ec-roadside) .game-hud-brand,body:has(.ec-roadside) .game-hud-actions,
 .ec-waiting .ec-head .ec-control:last-child{visibility:visible;position:fixed;top:calc(12px + env(safe-area-inset-top,0px));right:max(12px,50vw - 224px)}
 
 body:has(.ec-invitation.visible) #saga-scroll-hint,body:has(.ec-roadside) #saga-scroll-hint{visibility:hidden}
+
+/* Diario y bolsa. La cabecera permanece fuera de la lista desplazable. */
+dialog.st-diary[open]{display:flex;flex-direction:column;max-height:min(90dvh,790px);border:2px solid #ffe29b;border-radius:24px;background:#ffefcd}
+.st-binding{flex:none;background:linear-gradient(105deg,#062957 1%,#075790ed 52%,#1477b27d),url(../imgs/mobile/achievements/terrace-v1.webp) center 47%/cover;color:white;border-bottom:3px solid #efad36;box-shadow:0 2px 5px #60331138;z-index:1}
+.st-cover,.st-meter,.st-supply,.st-line,.st-citation,.st-logline{display:flex;align-items:center;gap:10px}
+.st-cover{padding:14px 51px 10px 15px;text-shadow:0 2px #062b52;text-align:left}
+.st-cover>img{width:clamp(40px,13vw,54px);filter:drop-shadow(0 3px 2px #001a3566)}
+.st-cover small{display:block;font-size:10px;letter-spacing:2px;color:#ffdf86;font-weight:900}
+.st-cover h2{font-size:clamp(19px,5.6vw,25px);line-height:1.08;color:white;font-weight:900;margin:3px 0 0}
+.st-meter{margin:0 12px 12px;background:#001e46b0;border-radius:14px;padding:8px 13px;font-size:13px;justify-content:space-evenly}
+.st-meter b+b{border-left:1px solid #c6edf688;padding-left:14px}
+.st-meter p{margin:0}
+.st-meter progress{min-width:0;width:35%;flex:1;height:10px;border:none;border-radius:9px;overflow:hidden;accent-color:#ffc644;background:#011b34}
+.st-meter progress::-webkit-progress-bar{background:#001b35}
+.st-meter progress::-webkit-progress-value{background:linear-gradient(#fff194,#ffa40c);border-radius:9px}
+.st-diary .st-body{min-height:0;background:linear-gradient(#fff8e9,#ffebbd);padding:13px 12px 18px;scrollbar-width:thin;text-align:left}
+.st-diary .st-instructions{font-size:13px;line-height:1.2;text-align:center;margin:0 auto 12px;color:#655032}
+.st-supply,.st-chapter,.st-booklog{background:#fffdf6;border:1px solid #ebc681;border-radius:17px;padding:12px;box-shadow:0 3px #d7ab63,0 5px 8px #63300814}
+.st-body>:is(.st-supply,.st-chapter,.st-booklog)+*{margin-top:12px}
+.st-chapter.read{background:linear-gradient(150deg,#fffcf3,#fff3cc);border-color:#e7ae42}
+.st-chapter.locked{background:#fff9e990;color:#655c4e;padding-block:9px;box-shadow:0 2px #dfc497}
+.st-tile{width:54px;height:54px;flex:none;display:grid;place-items:center;border-radius:16px;background:radial-gradient(circle at 55% 21%,#6be1ff,#1568af 72%);box-shadow:inset 0 0 0 2px #ffe18a,0 2px #ac6829}
+.st-tile img{width:88%;height:88%;object-fit:contain;filter:drop-shadow(0 2px 1px #612d204a)}
+.st-chapter.read .st-tile,.st-chapter.read .st-tile img{border-radius:50%}
+.st-chapter.read .st-tile{width:62px;height:62px;background:#fff5ca}
+.st-supply.empty .st-tile,.st-chapter.locked .st-tile{background:#eee4d1;box-shadow:inset 0 0 0 2px #dfc594}
+.st-chapter.locked .st-tile{width:41px;height:41px}
+.st-info{min-width:0;flex:1}
+.st-info strong{display:block;font-size:16px;line-height:1.1;font-weight:900}
+.st-info small,.st-byline,.st-logline small{display:block;font-size:12px;color:#85541b;line-height:1.25}
+.st-info small{font-weight:800;margin-block:3px}
+.st-byline{margin-top:4px;color:#546678}
+.st-diary .st-chapter p{font-size:15px;font-weight:500;line-height:1.4;margin:13px 0 7px}
+.st-citation{font-size:13px;color:#714615;gap:6px}
+.st-citation img,.st-logline img{width:25px}
+.st-chapter .st-btn{margin:12px 0 4px;font-size:15px}
+.st-supply{padding:11px 10px}
+.st-diary .st-supply p{font-size:13px;line-height:1.28;margin:4px 0;font-weight:500;color:#344c63}
+.st-stock{flex:none;margin-left:auto;font-size:13px;border-radius:15px;padding:3px 9px;background:#087258;color:white;font-weight:900}
+.empty .st-stock{color:#625943;background:#eee6d4}
+.st-booklog summary{cursor:pointer;font-weight:800;font-size:14px}
+.st-logline{font-size:13px;margin-top:10px;padding-top:9px;border-top:1px solid #ebd8b5}
+.st-logline b{margin-left:auto;color:#944116}
+.st-logline b.gain{color:#047359}
+@media(max-width:355px){.st-supply .st-tile{width:43px;height:43px}.st-info strong{font-size:15px}.st-line{gap:6px}}

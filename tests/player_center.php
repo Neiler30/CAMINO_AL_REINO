@@ -14,7 +14,7 @@ try{
  $conn->select_db($test);
  foreach($conn->query("SHOW TABLES FROM `$source`")->fetch_all() as [$name]){
   $conn->query("CREATE TABLE `$name` LIKE `$source`.`$name`");
-  if(in_array($name,['balance_settings','discipline_rules','books','questions','reward_definitions','achievement_categories','achievement_meta','story_settings','story_editions','campaign_cinematics','config_economia'],true)){
+  if(in_array($name,['vault_versions','balance_settings','discipline_rules','books','questions','reward_definitions','achievement_categories','achievement_meta','story_settings','story_editions','campaign_cinematics','config_economia'],true)){
    $conn->query("INSERT INTO `$name` SELECT * FROM `$source`.`$name`");
   }
  }
@@ -122,6 +122,50 @@ try{
  $p=pc_process($conn,$id,$actor,['action'=>'preview']+$d,$catalog);
  pc_write($conn,$id,'xp',333);
  $reject(fn()=>pc_process($conn,$id,$actor,['action'=>'apply','ticket'=>$p['ticket']]+$d,$catalog),'edición concurrente rechazada');
+
+ // Fresh non-test account. Use real receipts from all three claim paths.
+ require_once __DIR__.'/../php/includes/treasures.php';
+ $new=identity_create_user($conn,'Premios QA','prizes@example.com',password_hash($secret,PASSWORD_DEFAULT));
+ $uid=$new['id'];
+ $op=['ops'=>[['type'=>'reopen_rewards']],'policy'=>'only','reason'=>'Prueba de reclamación'];
+ $preview=fn()=>pc_process($conn,$uid,$actor,['action'=>'preview']+$op,$catalog);
+ $apply=fn($p,$confirm)=>pc_process($conn,$uid,$actor,['action'=>'apply','ticket'=>$p['ticket'],'confirm'=>$confirm]+$op,$catalog);
+ $shop=fn($what,$args=[])=>gp_action($conn,$uid,['action'=>$what]+$args);
+ $reject($preview,'no retirar si no hay premios');
+ $changeNew=fn($key,$n)=>st_tx($conn,$uid,fn()=>gp_change($conn,$uid,$key,$n,'campaign','qa'));
+ $changeNew('points',1000);$changeNew('xp',80);
+ $grant=(int)$defs['levels-10']['id'];
+ st_tx($conn,$uid,fn()=>pc_reward($conn,$uid,['mode'=>'claim','ids'=>[$grant]]));
+ $takePass=fn()=>$shop('claim-pass',['slot'=>0,'revision'=>gp_config($conn)['revision']]);
+ $takeRank=fn()=>$shop('claim',['code'=>'rank-silver']);
+ $takeRank();$takePass();
+ pc_expect(isset(wt_owned($conn,$uid,wt_rules($conn))['frame3']),'El Pase añade el marco al inventario');
+ $changeNew('sabiduria',-1);
+ $prior=pc_state($conn,$uid);
+ $reject($preview,'rechazar lote sin Sabiduría suficiente');
+ pc_expect($prior===pc_state($conn,$uid),'no retira una parte al fallar');
+ $changeNew('sabiduria',1);
+ $prior=pc_state($conn,$uid);$knowledge=gp_summary($conn,$uid)['knowledge'];$p=$preview();
+ pc_expect($p['critical']&&$prior===pc_state($conn,$uid),'previsualización sin escritura con confirmación obligatoria');
+ $reject(fn()=>$apply($p,'000'),'rechazar ID ajeno');
+ $p=$preview();$apply($p,$new['player_id']);
+ $reject(fn()=>$apply($p,$new['player_id']),'impedir reuso del ticket');
+ $reject($preview,'no retirar dos veces');
+ $shopView=$shop('view');
+ pc_expect(!isset(wt_owned($conn,$uid,wt_rules($conn))['frame3']),'La reapertura retira la pieza del recibo');
+ pc_expect($shopView['wallet']['xp']==80&&$shopView['wallet']['sabiduria']==0&&$shopView['bag']['half']===0,'descuento de XP, Sabiduría y ayuda');
+ pc_expect($shopView['pass']['focus']['pending']===1&&!$shopView['summary']['marks']['rank-silver']['claimed'],'rango y pase vuelven a reclamables incluso con XP retirada');
+ pc_expect(!st_one($conn,"SELECT * FROM achievement_inventory WHERE user_id=? AND reward_id=?",[$uid,$grant]),'retirada de trofeo');
+ $takePass();$takeRank();
+ $reject($takeRank,'no duplicar rango reabierto');
+ $reject($takePass,'no duplicar pase reabierto');
+ $restore=ach_claim($conn,$uid,$grant,true);
+ pc_expect(!empty($restore['restored'])&&!empty(ach_claim($conn,$uid,$grant,true)['already']),'volver a reclamar un logro una sola vez');
+ $state=pc_state($conn,$uid);
+ pc_expect($state['user']===$prior['user']&&st_bag($conn,$uid)['half']===1&&count($state['achievement_inventory'])===count($prior['achievement_inventory']),'saldo e inventario originales');
+ pc_expect(count($state['recompensas_log'])===count($prior['recompensas_log'])&&gp_summary($conn,$uid)['knowledge']===$knowledge,'sin inflar ganancias históricas');
+ $apply($preview(),$new['player_id']);$takePass();$takeRank();ach_claim($conn,$uid,$grant);
+ pc_expect(pc_state($conn,$uid)['user']===$prior['user']&&st_bag($conn,$uid)['half']===1,'segunda retirada completa con ledger único');
 }finally{
  $conn->select_db($source);
  if(preg_match('/^car_qa_[a-f0-9]{12}$/D',$test))$conn->query("DROP DATABASE `$test`");

@@ -1,11 +1,12 @@
 <?php
 declare(strict_types=1);
-require_once __DIR__.'/treasures.php';
+require_once __DIR__.'/stories.php';
 require_once __DIR__.'/vault_draw.php';
 const WT_ART='imgs/mobile/vault/';
 const WT_TIERS=['common','uncommon','rare','epic','legendary'];
 const WT_KINDS=['frame','title','backdrop','effect','plate','banner','stars','clan','benefit','boost','arrival','emblem','ornament'];
-const WT_LIVE=['frame','title','backdrop','effect','boost','benefit'];
+require_once __DIR__.'/appearance.php';
+const WT_LIVE=['stars','frame','title','backdrop','effect','boost','benefit'];
 const WT_SOUNDS=['hallEnter','hallAir','smithEnter','smithAir','pedestal','materialize','chest','key','forge','gather','form','obtain','fly','insert','turn','unlock','shake','common','uncommon','rare','epic','legendary','reveal','character','benefit','update'];
 function wt_cast():array{
  return array_column(array_filter(character_catalog(true),fn($c)=>$c['requirement']['type']==='treasure'),null,'id');
@@ -59,7 +60,7 @@ function wt_defaults():array{
 function wt_rules(mysqli $db):array{
  $r=st_one($db,'SELECT revision,config FROM vault_versions ORDER BY revision DESC LIMIT 1');
  $cfg=wt_series(['revision'=>(int)$r['revision']]+json_decode($r['config'],true,32,JSON_THROW_ON_ERROR));
- $cfg['sounds']+=array_fill_keys(WT_SOUNDS,'');return $cfg;
+ $cfg['sounds']+=array_fill_keys(WT_SOUNDS,'');return look_catalog($cfg);
 }
 function wt_asset(string $path):bool{
  return preg_match('~^imgs/mobile/[\w/-]+\.(?:webp|png|svg)$~D',$path)&&is_file(__DIR__.'/../../'.$path);

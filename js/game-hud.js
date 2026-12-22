@@ -47,8 +47,7 @@
 
   window.openGameNotifications = async function () {
     openPanel('gameHudNotifications');
-    if (typeof window.checkUnreadNotifications === 'function') window.checkUnreadNotifications();
-    await loadNotifications();
+    await refreshBadge();
   };
 
   window.closeGameHudPanel = function (id) {
@@ -87,13 +86,20 @@
     panel.querySelector('button')?.focus();
   }
 
-  async function loadNotifications() {
-    const list = byId('gameHudNotificationList');
-    if (!list) return;
+  let rendered='';
+  const dismissedInvites=new Set();
+  function renderNotifications(result){
+    const list=byId('gameHudNotificationList');
+    if(!list||list.querySelector('button:disabled'))return;
+    const key=JSON.stringify(result.data);
+    if(rendered===key&&list.querySelector('article'))return;
+    rendered=key;
+    const scroll=list.scrollTop;
+    const focused=document.activeElement;
+    const focusId=focused?.closest('.game-hud-notification')?.dataset.id;
+    const label=focusId&&focused.textContent;
     list.replaceChildren();
     try {
-      const response = await fetch(basePath + 'php/api/get_notifications.php', { cache: 'no-store' });
-      const result = await response.json();
       const notifications = Array.isArray(result.data) ? result.data.filter(item => item.type !== 'admin_alert') : [];
       if (!result.success || notifications.length === 0) {
         list.innerHTML = '<p class="game-hud-empty">No tienes notificaciones nuevas.</p>';
@@ -102,6 +108,7 @@
       for (const notification of notifications) {
         const item = document.createElement('article');
         item.className = 'game-hud-notification';
+        item.dataset.id=notification.id;
         if (notification.is_read == 0) item.classList.add('is-unread');
         const message = document.createElement('p');
         message.textContent = String(notification.message || 'Tienes un nuevo aviso.');
@@ -134,7 +141,8 @@
           content.appendChild(message);
         }
         const status = String(extra.status || 'pendiente').toLowerCase();
-        const pending = ['pendiente', 'pending'].includes(status);
+        const dismissed=notification.type==='room_invite' && dismissedInvites.has(notification.id);
+        const pending = !dismissed && ['pendiente', 'pending'].includes(status);
         const actionType = ({ friend_request: 'friend', group_invite: 'group_invite', join_request: 'join_request', room_invite: 'room_invite' })[notification.type];
         if (pending && actionType && (notification.type !== 'room_invite' || extra.room_code)) {
           const actions = document.createElement('div');
@@ -154,9 +162,10 @@
           const unavailable = document.createElement('small');
           unavailable.textContent = 'Invitación no disponible';
           content.appendChild(unavailable);
-        } else if (actionType && status !== 'pendiente' && status !== 'pending') {
+        } else if (actionType && !pending) {
           const state = document.createElement('small');
-          state.textContent = ['aceptada', 'accepted', 'aceptado'].includes(status) ? 'Aceptado' : 'Rechazado';
+          state.textContent = status === 'expirada' ? 'Ya no disponible' :
+            ['aceptada', 'accepted', 'aceptado'].includes(status) ? 'Aceptado' : 'Rechazado';
           content.appendChild(state);
         } else if (notification.is_read == 0) {
           const read = document.createElement('button');
@@ -167,7 +176,11 @@
         }
         item.appendChild(content);
         list.appendChild(item);
+        if(focusId===item.dataset.id){
+          [...item.querySelectorAll('button,a')].find(el=>el.textContent===label)?.focus({preventScroll:true});
+        }
       }
+      list.scrollTop=scroll;
     } catch (error) {
       list.innerHTML = '<p class="game-hud-empty">No se pudieron cargar los avisos. Intenta de nuevo.</p>';
     }
@@ -210,6 +223,7 @@
         body: JSON.stringify({ notification_id: notification.id })
       });
       item.classList.remove('is-unread');
+      if(type==='room_invite'&&!accept)dismissedInvites.add(notification.id);
       actions.replaceChildren();
       const state = document.createElement('small');
       state.textContent = accept ? 'Aceptado' : 'Rechazado';
@@ -222,12 +236,48 @@
     }
   }
 
-  async function refreshBadge() {
-    try {
-      const response = await fetch(basePath + 'php/api/get_notifications.php', { cache: 'no-store' });
-      const result = await response.json();
-      if (!result.success) return;
-      window.audio?.observeNotifications(result.data);
+  let stamp='',lastFull=0,refreshTimer,request,failed=0,forceNext=false,seen=null;
+  function scheduleRefresh(){
+    clearTimeout(refreshTimer);
+    if(document.hidden||!navigator.onLine)return;
+    const normal=navigator.connection?.saveData?7000:3000;
+    refreshTimer=setTimeout(()=>refreshBadge(forceNext),forceNext?0:Math.min(60000,normal*2**failed));
+  }
+  async function refreshBadge(force=true){
+    if(request){forceNext ||= force;return request}
+    forceNext=false;
+    clearTimeout(refreshTimer);
+    request=(async()=>{
+      try{
+        const full=force||performance.now()-lastFull>=30000;
+        const response=await fetch(basePath+'php/api/get_notifications.php?watch='+(full?'':stamp),
+          {cache:'no-store',signal:AbortSignal.timeout?.(10000)});
+        if(response.status===204){failed=0;return}
+        const result=await response.json();
+        if(!response.ok||!result.success||!Array.isArray(result.data))throw Error('Avisos no disponibles');
+        failed=0;lastFull=performance.now();
+        stamp=response.headers.get('X-Notice-Stamp')||'';
+        const fresh=seen&&result.data.find(n=>!seen.has(n.id)&&n.is_read==0&&
+          ['room_invite','friend_request','group_invite','join_request'].includes(n.type)&&
+          ['pendiente','pending'].includes(n.extra?.status||'pendiente'));
+        seen=new Set(result.data.map(n=>n.id));
+        if(fresh&&!document.hidden&&!document.querySelector('dialog[open],.game-hud-overlay.is-open'))
+          window.GameDialog?.toast?.(fresh.message);
+        updateBadges(result);
+        window.receiveHomeNotifications?.(result);
+        if(byId('gameHudNotifications')?.classList.contains('is-open'))renderNotifications(result);
+      }catch(_){
+        failed=Math.min(5,failed+1);
+        window.receiveHomeNotifications?.({success:false});
+        const list=byId('gameHudNotificationList');
+        if(list&&!list.querySelector('article'))list.textContent='No se pudieron cargar los avisos. Reintentando…';
+      }finally{request=null;scheduleRefresh()}
+    })();
+    return request;
+  }
+
+  function updateBadges(result){
+      window.audio?.observeNotifications?.(result.data);
       const ds=result.data?.find?.(n=>n.is_read==0&&n.type?.startsWith('discipline_'));
       if(ds&&window.GameDialog&&!document.hidden&&!document.querySelector('dialog[open]')){
         const key='car:discipline:notice';
@@ -247,7 +297,6 @@
         homeBadge.textContent = String(unread);
         homeBadge.style.display = unread ? 'flex' : 'none';
       }
-    } catch (_) {}
   }
 
   document.addEventListener('keydown', event => {
@@ -304,9 +353,13 @@
 
   document.addEventListener('DOMContentLoaded', () => {
     if (!byId('gameHudNotifBadge') && !byId('notifBadge')) return;
-    refreshBadge();
-    {
-      window.setInterval(() => { if (!document.hidden) refreshBadge(); }, 30000);
-    }
+    const resume=()=>{if(!document.hidden&&navigator.onLine)refreshBadge(false);else clearTimeout(refreshTimer)};
+    document.addEventListener('visibilitychange',resume);
+    window.addEventListener('online',resume);
+    window.addEventListener('offline',resume);
+    window.addEventListener('pageshow',e=>{if(e.persisted)resume()});
+    window.addEventListener('pagehide',()=>clearTimeout(refreshTimer));
+    window.checkUnreadNotifications=refreshBadge;
+    if(!document.hidden)refreshBadge();
   });
 })();

@@ -6,12 +6,25 @@ header('Content-Type: application/json');
 
 date_default_timezone_set('America/Bogota');
 
+// La sincronización completa mantiene la presencia. Las consultas intermedias solo leen.
+if (!empty($_GET['watch'])) define('CAR_NOTICE_POLL', true);
 require_once __DIR__ . '/../includes/db.php';
 require_once __DIR__ . '/../includes/social_helpers.php';
 
 $user_id = get_authenticated_user();
 if (!$user_id) {
     send_json_response(false, 'Usuario no autenticado');
+}
+
+header('Cache-Control: private, no-store');
+// El HUD consulta una huella por cuenta. Las solicitudes se pueden crear antes de su aviso.
+if (isset($_GET['watch'])) {
+    $stamp = social_notice_stamp($conn, $user_id);
+    header('X-Notice-Stamp: '.$stamp);
+    if ($_GET['watch'] === $stamp) {
+        http_response_code(204);
+        exit;
+    }
 }
 
 require_once __DIR__.'/../includes/discipline.php';

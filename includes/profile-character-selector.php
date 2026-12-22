@@ -72,5 +72,5 @@
         </article>
     </dialog>
     <?php endif; ?>
-    <script type="module" src="js/characters/select.js?v=10"></script>
+    <script type="module" src="js/characters/select.js?v=11"></script>
 
