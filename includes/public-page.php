@@ -1,4 +1,5 @@
 <?php
+require_once __DIR__.'/../app/studio.php';
 $installPage = $page === 'download';
 $docsPage = $page === 'documentation';
 ?>
@@ -6,6 +7,7 @@ $docsPage = $page === 'documentation';
 <html lang="es">
 <head>
 <meta charset="utf-8">
+<meta name="author" content="<?= CAR_STUDIO ?>">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="description" content="Explora la Biblia con preguntas, historias y desafíos en Camino al Reino. Conoce los personajes y los niveles disponibles e instala el juego en tu dispositivo.">
 <title><?= $docsPage ? 'Guía y versiones' : ($installPage ? 'Instalar el juego' : 'Una aventura por la Biblia') ?> · Camino al Reino</title>
@@ -13,7 +15,7 @@ $docsPage = $page === 'documentation';
 <link rel="stylesheet" href="css/public.css?v=6">
 <?php if ($docsPage): ?>
 <link rel="stylesheet" href="css/documentation.css?v=1">
-<link rel="stylesheet" href="css/release-dialog.css?v=2">
+<link rel="stylesheet" href="css/release-dialog.css?v=4">
 <script src="js/documentation.js?v=1" defer></script>
 <?php else: ?>
 <script src="js/<?= $installPage ? 'install' : 'info' ?>.js?v=4" defer></script>

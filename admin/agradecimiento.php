@@ -35,13 +35,13 @@ $errors=st_one($conn,"SELECT COUNT(*) n FROM gratitude_log WHERE action='error'"
 ?>
 <!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Gracias por caminar con nosotros · Eventos</title>
-<link rel="stylesheet" href="css/admin-shell.css?v=2"><link rel="stylesheet" href="css/player-center.css?v=1">
-<link rel="stylesheet" href="../css/gratitude.css?v=2"><script defer src="js/admin-shell.js?v=2"></script>
-<script defer src="../js/gratitude.js?v=2"></script></head>
+<?php require __DIR__.'/includes/theme.php'; ?><link rel="stylesheet" href="css/player-center.css?v=1">
+<link rel="stylesheet" href="../css/gratitude.css?v=3"><script defer src="js/admin-shell.js?v=2"></script>
+<script defer src="../js/gratitude.js?v=3" data-studio="<?=CAR_STUDIO?>" data-logo="<?=CAR_STUDIO_LOGO?>"></script></head>
 <body class="admin-app" data-admin-page="agradecimiento"><div class="wrapper"><?php include __DIR__.'/includes/navigation.php';?><div id="content">
 <nav class="top-navbar"><button type="button" class="admin-menu-toggle" aria-label="Abrir menú">☰</button><h1 class="page-title">Regalo del creador</h1></nav>
 <main id="admin-workspace" class="pc th-admin" data-admin-thanks data-now="<?=$ev['now']?>" data-end="<?=$ev['ends']?>" data-token="<?=$h(identity_csrf())?>" data-rev="<?=$ev['revision']?>">
-<header class="pc-banner"><div><small>DEKLAN dev · gracias2026 · 1.6.0</small><h2>Gracias por caminar con nosotros</h2><strong>Joven explorador · Edición limitada</strong></div>
+<header class="pc-banner"><div><small><?=CAR_STUDIO?> · gracias2026 · 1.6.0</small><h2>Gracias por caminar con nosotros</h2><strong>Joven explorador · Edición limitada</strong></div>
 <img style="width:min(240px,60%);height:auto" alt="Joven explorador" src="../imgs/mobile/appearance/titles/named/title1.png"></header>
 <section class="pc-box"><h3><?=match($ev['status']){'scheduled'=>'Sin activar','active'=>'Activo','closed'=>'Finalizado'}?> · <span id="remaining"></span></h3>
 <p>Inicio · <?=$when($ev['started'])?> · Cierre · <?=$when(thanks_end()-1)?> · America/Bogota</p>
@@ -59,7 +59,7 @@ $errors=st_one($conn,"SELECT COUNT(*) n FROM gratitude_log WHERE action='error'"
  $preview=thanks_payload($conn,$uid,$actor);$live=$preview['voice'];$draft=$ev['voices'][$actor]['draft']??null;
  $clip=$draft??$live;$preview['draft']=$draft; ?>
 <section class="pc-box" data-actor="<?=$actor?>"><h3><?=$h(ucfirst($actor))?> · <?=$live['src']?'Voz publicada':'Solo subtítulos'?></h3>
-<small><?=$actor?>_agradecimiento_deklan_dev.mp3</small>
+<small>Audio de agradecimiento · MP3</small>
 <script type="application/json"><?=json_encode($preview,JSON_HEX_TAG|JSON_THROW_ON_ERROR)?></script>
 <?php foreach(['Publicada'=>$live,'Borrador'=>$draft] as $name=>$v):if(empty($v['src']))continue;?>
 <p><?=$name?> · <?=$v['seconds']?> s</p><audio controls preload="none" src="../<?=$h($v['src'])?>"></audio>

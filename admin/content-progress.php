@@ -17,7 +17,7 @@ require_once __DIR__.'/../php/includes/player_identity.php';
     <title>Contenido · Administración de Camino al Reino</title>
     <link rel="icon" href="../imgs/icon-192.png">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css">
-    <link rel="stylesheet" href="css/admin-shell.css?v=2">
+    <?php require __DIR__.'/includes/theme.php'; ?>
     <link rel="stylesheet" href="css/content-progress.css?v=2">
 </head>
 

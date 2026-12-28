@@ -18,7 +18,7 @@ test('Regalo con ambos guías, avisos, omisión, respuesta perdida y cierre',asy
    await page.route('**/*',r=>{
     const u=new URL(r.request().url()),file=u.pathname.slice(1);
     if(u.origin!=='http://qa.test')return r.abort();
-    if(!file)return r.fulfill({contentType:'text/html',body:'<!doctype html><meta charset="UTF-8"><link rel="stylesheet" href="css/gratitude.css"><script>let busy=true;window.homeAlertsPending=()=>busy</script><script defer src="js/gratitude.js" data-token="test"></script>'});
+    if(!file)return r.fulfill({contentType:'text/html',body:'<!doctype html><meta charset="UTF-8"><link rel="stylesheet" href="css/gratitude.css"><script>let busy=true;window.homeAlertsPending=()=>busy</script><script defer src="js/gratitude.js" data-token="test" data-studio="DEKLAN STUDIO" data-logo="imgs/mobile/studio/deklan-studio.svg"></script>'});
     if(file==='php/api/gratitude.php'){
      assert.equal(r.request().headers()['x-csrf-token'],'test');
      if(r.request().postData()==='op=view'){views++;return r.fulfill({json:offer})}
@@ -37,6 +37,7 @@ test('Regalo con ambos guías, avisos, omisión, respuesta perdida y cierre',asy
    assert.ok(await page.locator('.th-reveal img').evaluate(i=>i.naturalWidth>0));
    const shot=async name=>{if(process.env.CAR_SHOTS)await page.locator('.th-show').screenshot({path:process.env.CAR_SHOTS+'/'+name+width+'.png'})};
    await shot('gift');await page.click('.th-skip');await page.waitForTimeout(530);await shot('thanks');
+   assert.equal(await page.locator('.th-final img[alt="DEKLAN STUDIO"]').count(),1);
    assert.equal(claims,0);assert.equal(await page.locator('.th-final').evaluate(d=>d.scrollWidth<=d.clientWidth&&[...d.querySelectorAll('img')].every(i=>i.naturalWidth>0)),true);
    await page.click('.th-confirm');
    if(width===320||width===390){await page.waitForFunction(()=>document.querySelector('.th-final [role=status]').textContent!=='Confirmando…');await page.click('.th-confirm')}

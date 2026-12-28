@@ -5,7 +5,7 @@ $routes = require __DIR__.'/app/routes.php';
 $path = explode('?', $_SERVER['REQUEST_URI'] ?? '/', 2)[0];
 // A document navigation gets the player shell. Its frame still executes the
 // original controller, including session checks, redirects and form handlers.
-$playerRoutes = array_diff(array_keys($routes), ['entrar','registro','salir','info','descarga','documentacion']);
+$playerRoutes = array_diff(array_keys($routes), ['entrar','registro','salir','info','descarga','documentacion','api']);
 $playerRoutes[] = 'eventos/detalle';
 function player_shell(string $route, array $routes): void {
     if ($_SERVER['REQUEST_METHOD'] !== 'GET' || !in_array($route, $routes, true)

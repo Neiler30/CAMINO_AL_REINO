@@ -16,8 +16,7 @@ $assets=[];$root=realpath(__DIR__.'/../imgs/mobile');foreach(new RecursiveIterat
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <link rel="stylesheet" href="../css/reward-show.css?v=9">
     <title>Estudio de diseño · Camino al Reino</title>
-    <link rel="stylesheet" href="css/admin-shell.css?v=2">
-    <link rel="stylesheet" href="css/admin-workspace.css?v=2">
+    <?php require __DIR__.'/includes/theme.php'; ?>
     <link rel="stylesheet" href="../css/game-dialog.css?v=1">
     <link rel="stylesheet" href="../css/discipline.css?v=2">
     <link rel="stylesheet" href="../css/character-select.css?v=6"><link rel="stylesheet" href="../css/companions.css?v=2">
@@ -42,6 +41,8 @@ $assets=[];$root=realpath(__DIR__.'/../imgs/mobile');foreach(new RecursiveIterat
                         <p>Una aventura bíblica. Un mismo lenguaje visual.</p><a href="characters">Gestionar la
                             colección →</a>
                         <a href="#publicaciones">Novedades y estado de envío →</a>
+                        <a href="command-center#produccion">DEKLAN STUDIO · Investigación bíblica simulada →</a>
+                        <a href="api-platform">DEKLAN STUDIO · Explorador OpenAPI →</a>
                     </div>
                 </header>
                 <nav class="studio-tabs"><a href="#principles">Dirección artística</a><a
@@ -79,6 +80,9 @@ $assets=[];$root=realpath(__DIR__.'/../imgs/mobile');foreach(new RecursiveIterat
                 </section>
                 <section id="principles">
                     <h2>El lenguaje del Reino</h2>
+                    <p>En el menú lateral, prueba <strong>Modo oscuro</strong> debajo del buscador.
+                        Cambia el tema del panel y vuelve a abrir esta página para comprobar la preferencia.
+                        Las muestras de color y las vistas del juego conservan su paleta.</p>
                     <p>Cartoon animado, juvenil y familiar. Cabezas expresivas, siluetas claras y volúmenes redondeados.
                         Luz cálida desde arriba a la izquierda, contornos marrones y sombras cortas. El personaje y la
                         aventura mandan; sin realismo, destellos excesivos ni decoración que compita con la acción.</p>
@@ -95,6 +99,12 @@ $assets=[];$root=realpath(__DIR__.'/../imgs/mobile');foreach(new RecursiveIterat
                                 Nombres largos se ajustan sin ocultar la identidad.</p>
                         </article>
                         <article>
+                            <h3>Kingdom Pulse 2.0</h3>
+                            <p>En Inicio, la paloma y la campana dorada anuncian los avisos del Reino. Solo «Activar notificaciones» solicita el permiso del dispositivo. El interruptor de Ajustes activa o desactiva los avisos solo en el dispositivo actual.</p>
+                            <p>El diseñador combina nueve categorías, dos guías e ilustraciones para el formato expandido. Comprueba el texto compacto y las acciones antes de probar el envío en tu Android. Avisos y mensajes distribuye las publicaciones a los dispositivos vinculados de su audiencia.</p>
+                            <a class="studio-link" href="pulse">Ver avisos y dispositivos</a>
+                        </article>
+                        <article>
                             <h3>Ritmo y proporciones</h3>
                             <p>Base 4 px · espacios 8 / 12 / 16 / 24. Botones táctiles de 44 px o más. Área central
                                 móvil hasta 480 px. Safe areas y HUD siempre considerados.</p>
@@ -105,7 +115,7 @@ $assets=[];$root=realpath(__DIR__.'/../imgs/mobile');foreach(new RecursiveIterat
                     <div class="pc-banner">
                         <img src="../imgs/mobile/icons/profile-v1.webp" alt="">
                         <div><small>ADMINISTRACIÓN · COMUNIDAD</small><h2>Centro de jugadores</h2>
-                        <p>Ficha individual, explorador de campaña y laboratorio de pruebas.</p></div>
+                        <p>Ficha individual, explorador de campaña y laboratorio de pruebas. En Recompensas, las siete casillas semanales separan días recibidos, pendientes y futuros. El cofre muestra el bono y su historial.</p></div>
                         <a class="pc-btn gold" href="usuarios">Gestionar jugadores</a>
                     </div>
                     <div class="pc-box">

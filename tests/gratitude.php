@@ -52,8 +52,8 @@ try{
  thanks_admin($conn,$actor,['op'=>'draft','revision'=>0]+$v);
  thanks_admin($conn,$actor,['op'=>'publish','revision'=>1]+$v);
  thanks_admin($conn,$actor,['op'=>'review','revision'=>2]);
- thanks_admin($conn,$actor,['op'=>'activate','revision'=>3,'confirm'=>'DEKLAN dev']);
- pc_expect($denied(fn()=>thanks_admin($conn,$actor,['op'=>'activate','revision'=>4,'confirm'=>'DEKLAN dev'])),'Sin reactivación');
+ thanks_admin($conn,$actor,['op'=>'activate','revision'=>3,'confirm'=>'DEKLAN STUDIO']);
+ pc_expect($denied(fn()=>thanks_admin($conn,$actor,['op'=>'activate','revision'=>4,'confirm'=>'DEKLAN STUDIO'])),'Sin reactivación');
  $offer=thanks_payload($conn,$id);
  pc_expect($offer['offer']&&$offer['actor']==='peregrina'&&str_contains($offer['voice']['src'],'/peregrina/')&&$offer['voice']['seconds']>76,'Guía femenina con su propia voz y subtítulos');
  pc_expect($offer['voice']['marks'][6]===53.26&&$src['marks'][6]===48.2&&count(thanks_marks(implode(' ',$offer['voice']['marks']),$offer['voice']['seconds']))===11,'Tiempos independientes para las dos grabaciones');

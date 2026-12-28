@@ -44,7 +44,7 @@ function studio_art(string $path, ?array $upload): string {
     return $path;
 }
 
-function studio_save(mysqli $db, array $data, ?array $upload): string {
+function studio_save(mysqli $db, array $data, ?array $upload, ?int &$savedId=null): string {
     $id=(int)($data['id']??0);
     $revision=(int)($data['revision']??0);
     $title=trim($data['titulo']??'');
@@ -81,6 +81,7 @@ function studio_save(mysqli $db, array $data, ?array $upload): string {
     }
     $stmt->execute($args);
     studio_changed($stmt);
+    $savedId=$id?: (int)$stmt->insert_id;
     if (!$enabled) return 'Aviso guardado sin publicar.';
     return $start>modal_now() ? 'Modal programado.' : 'Modal activo en Inicio.';
 }

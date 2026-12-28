@@ -68,6 +68,8 @@ if (!$target_id_raw || empty($message)) {
 }
 
 try {
+    require_once __DIR__.'/../includes/pulse_notices.php';
+    $conn->begin_transaction();
     // 3. Insertar la notificación
     if ($target_id_raw === 'all') {
         $stmt = $conn->prepare("INSERT INTO notifications (user_id, type, message, related_id, scheduled_at) 
@@ -84,14 +86,18 @@ try {
     }
 
     if ($stmt->execute()) {
+        if($stmt->affected_rows>0)kp_direct_notice($conn,(int)$stmt->insert_id,$message,$scheduled_at,$target_id_raw==='all'?null:$target_id);
+        $conn->commit();
+        kp_after_publication($conn);
         echo json_encode(['success' => true, 'message' => "Comunicado enviado correctamente"]);
     } else {
         throw new Exception($stmt->error);
     }
-} catch (Exception $e) {
-    echo json_encode(['success' => false, 'message' => 'Error de Base de Datos: ' . $e->getMessage()]);
+} catch (Throwable $e) {
+    $conn->rollback();
+    error_log('Aviso de administración · '.$e->getCode());
+    echo json_encode(['success' => false, 'message' => 'No se pudo guardar el comunicado.']);
 }
 
-$stmt->close();
-$conn->close();
+if(isset($stmt)&&$stmt instanceof mysqli_stmt)$stmt->close();
 ?>

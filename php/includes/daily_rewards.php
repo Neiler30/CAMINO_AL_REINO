@@ -46,25 +46,38 @@ function daily_reward_claim(mysqli $conn, int $userId, ?DateTimeImmutable $at = 
     $conn->begin_transaction();
     try {
         // Serialize claims across all sessions, including the first day of a week.
-        $previous=daily_reward_wallet($conn,$userId,true);$rules=economy_read($conn);$catalog=economy_calendar($rules);$week=daily_reward_week($conn,$userId,$clock['week'],true);
-        if(!isset($week['id'])){
-            $stmt=$conn->prepare('INSERT INTO daily_rewards (user_id, week_start) VALUES (?, ?)');
-            $stmt->bind_param('is',$userId,$clock['week']);$stmt->execute();$stmt->close();
-        }
+        $previous=daily_reward_wallet($conn,$userId,true);$rules=economy_read($conn);$week=daily_reward_week($conn,$userId,$clock['week'],true);
         $column=$days[$clock['day']-1];$claimDay=!$week[$column];$firstSix=true;
         foreach(array_slice($days,0,6) as $day)if(!$week[$day])$firstSix=false;
         $bonus=$clock['day']===7&&$firstSix&&!$week['bonus_claimed'];
-        $earned=['points'=>$claimDay?$catalog[$clock['day']]['points']:0,'xp'=>$claimDay?$catalog[$clock['day']]['xp']:0,'sabiduria'=>0];
-        if($bonus)foreach(economy_week($rules) as $k=>$v)$earned[$k]+=$v;
-        if($claimDay||$bonus){
-            if($earned['points']&&!registrarPuntosNivel($conn,$userId,0,$earned['points']))throw new RuntimeException('No se pudieron guardar los puntos');
-            if($earned['xp']&&!ganarXP($conn,$userId,$earned['xp'],'Recompensa diaria '.$clock['date']))throw new RuntimeException('No se pudo guardar la experiencia');
-            if($earned['sabiduria']&&!ganarSabiduria($conn,$userId,$earned['sabiduria'],'Bonus semanal '.$clock['week']))throw new RuntimeException('No se pudo guardar la sabiduría');
-            // The column is from a fixed server-side list, never a request value.
-            $stmt=$conn->prepare("UPDATE daily_rewards SET $column = 1".($bonus?', bonus_claimed = 1':'').' WHERE user_id = ? AND week_start = ?');
-            $stmt->bind_param('is',$userId,$clock['week']);$stmt->execute();$stmt->close();
-        }
+        $earned=daily_reward_credit_locked($conn,$userId,$clock,$week,$rules,$claimDay,$bonus);
         $state=daily_reward_snapshot($conn,$userId,$clock['now']);$conn->commit();
         return ['success'=>true,'already_claimed'=>!$claimDay&&!$bonus,'points_earned'=>$earned['points'],'xp_earned'=>$earned['xp'],'sabiduria_earned'=>$earned['sabiduria'],'bonus_claimed'=>$bonus,'day'=>$clock['day'],'wallet'=>$state['wallet'],'previous_wallet'=>$previous,'state'=>$state];
     } catch(Throwable $e){$conn->rollback();throw $e;}
+}
+
+// Both callers hold the account and week locks. The caller owns commit/rollback.
+function daily_reward_credit_locked(mysqli $conn,int $userId,array $clock,array $week,array $rules,bool $claimDay,bool $bonus):array {
+    $column=daily_reward_days()[$clock['day']-1];
+    $catalog=economy_calendar($rules);
+    if (($claimDay && $week[$column]) || ($bonus && $week['bonus_claimed'])) {
+        throw new DomainException('Este premio ya fue entregado.');
+    }
+    if(!isset($week['id'])){
+        $stmt=$conn->prepare('INSERT INTO daily_rewards (user_id, week_start) VALUES (?, ?)');
+        $stmt->bind_param('is',$userId,$clock['week']);$stmt->execute();$stmt->close();
+    }
+    $earned=['points'=>$claimDay?$catalog[$clock['day']]['points']:0,'xp'=>$claimDay?$catalog[$clock['day']]['xp']:0,'sabiduria'=>0];
+    if($bonus)foreach(economy_week($rules) as $k=>$v)$earned[$k]+=$v;
+    if($claimDay||$bonus){
+        if($earned['points']&&!registrarPuntosNivel($conn,$userId,0,$earned['points']))throw new RuntimeException('No se pudieron guardar los puntos');
+        if($earned['xp']&&!ganarXP($conn,$userId,$earned['xp'],'Recompensa diaria '.$clock['date']))throw new RuntimeException('No se pudo guardar la experiencia');
+        if($earned['sabiduria']&&!ganarSabiduria($conn,$userId,$earned['sabiduria'],'Bonus semanal '.$clock['week']))throw new RuntimeException('No se pudo guardar la sabiduría');
+        // The column is from a fixed server-side list, never a request value.
+        $fields=$claimDay?["$column = 1"]:[];
+        if($bonus)$fields[]='bonus_claimed = 1';
+        $stmt=$conn->prepare('UPDATE daily_rewards SET '.implode(', ',$fields).' WHERE user_id = ? AND week_start = ?');
+        $stmt->bind_param('is',$userId,$clock['week']);$stmt->execute();$stmt->close();
+    }
+    return $earned;
 }

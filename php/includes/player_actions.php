@@ -224,6 +224,23 @@ function pc_reset_cue(mysqli $db,int $id,string $key):void{
  ach_q($db,"INSERT INTO campaign_onboarding(user_id,cue,generation) VALUES(?,?,1)
  ON DUPLICATE KEY UPDATE status='not_started',step=0,generation=generation+1",[$id,$key]);
 }
+function pc_daily_grant(mysqli $db,int $id,array $op,?DateTimeImmutable $at=null):void{
+ $now=daily_reward_clock($at);
+ st_check(($op['week']??null)===$now['week'],'Cambió la semana. Recarga la ficha.');
+ $week=daily_reward_week($db,$id,$now['week'],true);
+ $rules=economy_read($db);
+ $bonus=($op['day']??null)==='bonus';
+ if($bonus){
+  st_check($now['day']===7&&!$week['bonus_claimed'],'El bono solo se entrega una vez el domingo.');
+  foreach(array_slice(daily_reward_days(),0,6) as $key)st_check($week[$key],'Falta completar de lunes a sábado.');
+  $target=$now;
+ }else{
+  $day=pc_int($op['day']??null,1,$now['day']);
+  $target=daily_reward_clock($now['now']->modify(($day-$now['day']).' days'));
+ }
+ daily_reward_credit_locked($db,$id,$target,$week,$rules,!$bonus,$bonus);
+}
+
 function pc_apply(mysqli $db,int $id,int $actor,array $op,array $catalog,string $reason,bool $undo=false):void{
  $u=pc_user($db,$id);$type=$op['type'];$mode=$op['mode']??'set';
  switch($type){
@@ -265,6 +282,7 @@ function pc_apply(mysqli $db,int $id,int $actor,array $op,array $catalog,string 
    }break;
   case 'bag':pc_bag($db,$id,$actor,$op,$reason);break;
   case 'character':pc_character($db,$id,$op);break;
+  case 'grant_daily':pc_daily_grant($db,$id,$op);break;
   case 'reopen_rewards':pc_reopen_rewards($db,$id,$actor,$reason);break;
   case 'reward':pc_reward($db,$id,$op);break;
   case 'story':pc_story($db,$id,$op,$catalog);break;

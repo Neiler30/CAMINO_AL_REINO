@@ -28,7 +28,7 @@ auth_require_admin($conn,'../index.php');
 ?>
 <!doctype html><html lang="es"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>Taller de apariencia · Camino al Reino</title>
-<link rel="stylesheet" href="css/admin-shell.css?v=2"><link rel="stylesheet" href="css/player-center.css?v=1">
+<?php require __DIR__.'/includes/theme.php'; ?><link rel="stylesheet" href="css/player-center.css?v=1">
 <link rel="stylesheet" href="../css/vault-look.css?v=8"><link rel="stylesheet" href="css/appearance.css?v=3">
 <script defer src="js/admin-shell.js?v=2"></script><script defer src="../js/vault-look.js?v=7" data-base="../"></script><script defer src="js/appearance.js?v=4"></script></head>
 <body class="admin-app" data-admin-page="apariencia"><div class="wrapper"><?php include __DIR__.'/includes/navigation.php';?><div id="content">

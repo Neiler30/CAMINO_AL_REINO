@@ -17,6 +17,7 @@ body:has(.dispatch[open]) { overflow:hidden }
 .dispatch button { cursor:pointer; font:inherit; font-weight:900; touch-action:manipulation }
 .dispatch-cover { position:relative; background:#229eda; border-bottom:3px solid #ffbf46 }
 .dispatch-cover img { width:100%; height:clamp(95px,22dvh,173px); display:block; object-fit:cover }
+.dispatch-cover img[src$="dispatch-2-samuel-v1.webp"] { object-position:center top; min-height:min(142px,25dvh) }
 .dispatch .dispatch-x { position:absolute; right:8px; top:8px; width:44px; height:44px; padding:0; background:#0b5088; border:2px solid #fff; border-radius:50%; font:900 28px/1 Arial; color:white; box-shadow:0 3px #073258 }
 .dispatch-cover span { position:absolute; left:50%; bottom:-15px; transform:translateX(-50%); padding:5px 18px; white-space:nowrap; color:white; background:linear-gradient(#137bba,#014581); border-radius:24px; border:2px solid #ffdc7c; font-size:13px; font-weight:900; box-shadow:0 2px #9c581f }
 .dispatch-body { padding:28px 6% 16px }

@@ -55,8 +55,7 @@ function cinema_field(string $label,string $name,string $value,int $limit):void{
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <title>Introducciones y cinemáticas · Camino al Reino</title>
-    <link rel="stylesheet" href="css/admin-shell.css?v=2">
-    <link rel="stylesheet" href="css/admin-workspace.css?v=2">
+    <?php require __DIR__.'/includes/theme.php'; ?>
     <link rel="stylesheet" href="css/cinematics.css?v=3">
     <script src="js/admin-shell.js?v=2" defer></script>
 </head>

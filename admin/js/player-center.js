@@ -66,6 +66,7 @@ function diff(rows){
 }
 const gpLab={gpSilver:'A un punto de Plata',gpGold:'A un punto de Oro',gpDown:'Cerca de descender',gpDebt:'A un punto de recuperarse',gpNext:'A 1 XP de la próxima meta',gpRewards:'Pase con varias metas alcanzadas',gpRich:'Sabiduría para canjear',gpPoor:'Sabiduría insuficiente',gpBag:'Bolsa llena',gpBest:'Récord superior al rango actual'};
 function describe(op){
+ if(op.type==='grant_daily')return (op.day==='bonus'?'Bono semanal':data.daily.day_names[op.day-1])+' · '+dailyAmount(op.day==='bonus'?data.daily.bonus_reward:data.daily.day_rewards[op.day-1])+' · Semana del '+op.week;
  if(op.type==='reopen_rewards')return 'Quitar todos los premios reclamados · '+data.u.username+' · ID '+data.u.player_id;
  if(op.type==='growth')return 'Economía · '+gpLab[op.mode];
  if(op.type==='discipline')return 'Disciplina · '+DisciplineAdmin.scenarios[op.mode];
@@ -77,7 +78,7 @@ function describe(op){
 function review(list,policy='only',lab=false){
  let ops=Array.isArray(list)?list:[list];
  if(!data.u.canEdit)throw Error('Ficha de solo lectura.');
- const sensitive=ops.some(o=>['security','profile','restore','undo','reopen_rewards'].includes(o.type)),add=data.u.is_test&&!sensitive&&!lab;
+ const sensitive=ops.some(o=>['security','profile','restore','undo','reopen_rewards','grant_daily'].includes(o.type)),add=data.u.is_test&&!sensitive&&!lab;
  if(!ops.length)throw Error('Selecciona al menos un cambio.');
  let explanation=ops.map(o=>`<p>${esc(describe(o))}</p>`).join('');
  const effects={only:'Solo lo seleccionado',metrics:'Actualizar datos derivados',evaluate:'Evaluar logros y desbloqueos',collect:'Entregar nuevos logros reclamables'};
@@ -215,6 +216,37 @@ function cast(){
  list=>`<div class="pc-flex">${button('Dar selección',()=>give(checkIds('cast')))}${button('Dar publicados del filtro',()=>give(list.filter(c=>!c.owned&&c.ready&&c.published).map(c=>c.id)),'pale')}${action('Volver a iniciales',{type:'character',mode:'initial'},'danger')}</div>`)
 }
 const rewardsText=d=>d.rewards.map(r=>(labels[r.type]||r.type)+' · '+r.value).join(' / ');
+function dailyAmount(reward){
+ return [[reward.points,'pts'],[reward.xp,'XP'],[reward.sabiduria,'Sabiduría']]
+  .filter(([n])=>Number(n)>0).map(([n,label])=>fmt(n)+' '+label).join(' · ')||'Sin saldo adicional';
+}
+function dailyPanel(d){
+ if(!d.days)return note('Actualiza la ficha para consultar la semana.');
+ const grant=(day,label)=>action(label,{type:'grant_daily',week:d.week_start,day},'gold',!data.u.canEdit);
+ const date=new Date(d.week_start+'T12:00:00Z');
+ const format=new Intl.DateTimeFormat('es-CO',{day:'numeric',month:'short',timeZone:'UTC'});
+ const tiles=d.days.map((paid,i)=>{
+  const n=i+1,today=n===d.current_day,future=n>d.current_day;
+  const stamp=format.format(date);date.setUTCDate(date.getUTCDate()+1);
+  return `<li class="${paid?'paid':future?'future':'due'}" ${today?'aria-current="date"':''}>
+   <div><b>${esc(d.day_names[i])}</b><small>${stamp}${today?' · Hoy':''}</small></div>
+   <span>${dailyAmount(d.day_rewards[i])}</span>
+   <strong>${paid?'✓ Recibido':future?'Próximo':today?'Disponible':'Sin reclamar'}</strong>
+   ${!paid&&!future?grant(n,'Entregar'):''}</li>`;
+ }).join('');
+ const count=d.days.slice(0,6).filter(Boolean).length;
+ const status=d.bonus_status==='claimed'?'✓ Recibido':d.can_claim_bonus?'Disponible':count===6?'Disponible el domingo':'Faltan '+(6-count)+' de 6 días';
+ return box(`<div class="pc-head"><h3>Recompensas diarias</h3>${tag(d.claimed_days+' de 7 recibidas','good')}</div>
+  <small>Semana del ${esc(d.week_start)} · Hora de Bogotá</small>
+  <ol class="pc-week">${tiles}</ol>
+  <div class="pc-week-bonus">
+   ${img('imgs/mobile/daily/chest-'+(d.bonus_status==='claimed'?'open':'closed')+'-v1.webp')}
+   <div><b>Bono semanal · ${status}</b><div>${dailyAmount(d.bonus_reward)}</div>
+    <small>Se habilita el domingo al completar de lunes a sábado.</small></div>
+   <div><b>Bonos recibidos · ${fmt(d.bonus_count)}</b><small>${d.last_bonus_week?'Último en la semana del '+esc(d.last_bonus_week):'Sin entregas registradas'}</small></div>
+   ${d.can_claim_bonus?grant('bonus','Entregar bono'):''}
+  </div>`);
+}
 function goals(rewards=false){
  const list=data.defs.map(d=>({...d,filter:data.flags.revoked?.[d.id]?'Revocado':!d.active||d.pending?'En preparación':labels[d.state]||d.state}));
  const op=(d,mode)=>({type:'reward',mode,ids:[d.id]});
@@ -225,9 +257,9 @@ function goals(rewards=false){
  ${d.state!=='claimed'&&d.active&&!d.pending?action(d.delivered&&!data.flags.reopen?.['goal-'+d.id]?'Recuperar sin pagar':'Entregar',op(d,'claim')):''}
  ${data.flags.revoked?.[d.id]?action('Volver a evaluar',op(d,'auto'),'pale'):['unlocked','claimed'].includes(d.state)?button('Revocar',()=>modal('Revocar logro',note('Retira el reconocimiento y lo quita de la vitrina. Se conservan los bienes entregados. No podrá volver a cobrarse.'),action('Revisar',op(d,'revoke'),'danger')),'danger'):''}</footer>`),
  ()=>`<div class="pc-flex">${button('Dejar selección pendiente',()=>review({type:'reward',mode:'pending',ids:checkIds('goal').map(Number)}))}${button('Entregar selección',()=>review({type:'reward',mode:'claim',ids:checkIds('goal').map(Number)}),'pale')}${button('Recalcular',()=>review({type:'evaluate'},'evaluate'),'pale')}</div>`,rewards&&list.some(d=>d.filter==='Por reclamar')?'Por reclamar':'');
- if(rewards)$('pc-body').insertAdjacentHTML('afterbegin',box(`<div class="pc-flex">${icon('rewards')}<div><h3>Premios reclamados</h3><small>Logros · Personajes del Camino · Rangos · Pase del Reino</small></div></div>
+ if(rewards)$('pc-body').insertAdjacentHTML('afterbegin',dailyPanel(data.daily)+box(`<div class="pc-flex">${icon('rewards')}<div><h3>Premios reclamados</h3><small>Logros · Personajes del Camino · Rangos · Pase del Reino</small></div></div>
  <p>Devuelve los premios a «Por reclamar» y descuenta lo entregado. Conserva el progreso y las estrellas. Los eventos, cofres y regalos diarios quedan aparte.</p>
- <footer>${action('Quitar todos los premios',{type:'reopen_rewards'},'danger',!data.u.canEdit)}</footer>`)+box(`<h3>Regalo diario</h3><p>${data.daily.can_claim_today?'Disponible hoy':'Ya reclamado'} · Día ${data.daily.current_day} · ${data.daily.can_claim_bonus?'Bonus disponible':'Sin bonus pendiente'}</p>`))
+ <footer>${action('Quitar todos los premios',{type:'reopen_rewards'},'danger',!data.u.canEdit)}</footer>`))
 }
 function collection(){
  const items=[];

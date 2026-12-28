@@ -544,7 +544,7 @@ if (isset($_POST['action']) && $_POST['action'] === 'create_user') {
         }
     }
     </style>
-    <link rel="stylesheet" href="css/admin-shell.css?v=2">
+    <?php require __DIR__.'/includes/theme.php'; ?>
 <link rel="stylesheet" href="css/player-center.css?v=1"></head>
 
 <body class="admin-app" data-admin-page="usuarios">
@@ -1305,6 +1305,7 @@ if (isset($_POST['action']) && $_POST['action'] === 'create_user') {
     </script>
     <script src="js/admin-shell.js?v=2" defer></script>
     <script src="js/admin-phone-preview.js?v=2" defer></script>
+<script src="../js/pulse-dispatch.js?v=1" data-key="<?=identity_csrf()?>" defer></script>
 </body>
 
 </html>

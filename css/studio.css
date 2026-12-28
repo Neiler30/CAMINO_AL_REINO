@@ -1,0 +1,53 @@
+/* La firma del estudio es secundaria respecto a la identidad del juego. */
+.studio-credit {
+    display: grid;
+    justify-items: center;
+    gap: 3px;
+    text-align: center;
+    color: #f7f8f7;
+    font: 500 12px/1.4 system-ui, sans-serif;
+    letter-spacing: normal;
+    text-transform: none;
+}
+.studio-credit .studio-label {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: #b8dceb;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+}
+.studio-label::before, .studio-label::after {
+    content: "";
+    width: 26px;
+    height: 1px;
+    background: currentColor;
+    opacity: .55;
+}
+.studio-credit img { display: block; width: 120px; height: auto; margin: 3px auto; }
+.studio-settings { margin: 15px auto 10px; color: #0d1117; }
+.studio-settings .studio-label { color: #365765; }
+.studio-public { margin: 12px auto; gap: 5px; }
+.studio-public img { width: 169px; margin: 6px auto; }
+.studio-public .studio-tagline { color: #b8dceb; text-wrap: balance; margin-bottom: 6px; }
+.studio-admin { border-top: 1px solid #ffffff29; margin-top: 16px; padding-top: 15px; }
+.studio-admin .studio-label { font-size: 9px; }
+.studio-admin img { width: 108px; }
+.auth-page .auth-layout { position: relative; max-width: none; padding-bottom: max(14px,env(safe-area-inset-bottom)); }
+.auth-layout > .auth-card { max-width: 428px; margin-block: auto; }
+.auth-layout > .studio-auth {
+    padding-top: 28px;
+    flex: none;
+    text-shadow: 0 1px 3px #0d1117;
+}
+.auth-layout > .studio-auth::before {
+    content: "";
+    position: absolute;
+    inset: auto 0 0;
+    height: calc(120px + env(safe-area-inset-bottom));
+    pointer-events: none;
+    background: linear-gradient(transparent, #0d1117de 55%, #0d1117f5);
+    z-index: -1;
+}

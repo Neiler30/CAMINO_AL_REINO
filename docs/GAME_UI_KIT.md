@@ -1,5 +1,47 @@
 # Camino al Reino Game UI Kit
 
+## Campaña · 2 Samuel completo
+
+R009 presenta a [David ante Jerusalén](../imgs/mobile/dispatch-2-samuel-v1.webp) en el aviso y el historial. WebP de 960 × 540 px y 125.238 bytes. El rostro, la corona y la ciudad ocupan la zona central para el recorte móvil. El texto y las acciones se muestran fuera de la ilustración. Referencia de continuidad visual `dispatch-samuel-v1.webp`. Original de ImageGen `exec-a3a776b0-9dcd-4a6e-b566-c4d02f8fda75.png`.
+
+> Create a new wide horizontal 16:9 full bleed announcement illustration for Camino al Reino, the sequel banner to the reference. Reference only for style and identity of David. Same luminous painterly cartoon 3D storybook finish. David is now a grown young king with the same curly auburn hair, short auburn beard and kind brown eyes, wearing a beautiful modest gold crown, rich teal tunic and crimson mantle with gold trim. Waist up just left of center, three-quarter view facing right, he smiles thoughtfully and rests one hand on his heart as he looks toward the sunlit honey-colored ancient walled hill city of Jerusalem on the right. Warm late afternoon light, clear turquoise sky, a few white doves in flight, soft distant mountains, olive foliage framing upper corners. The face, crown and city are in the central 70 percent width and central 75 percent height for mobile cropping. Clear appealing silhouettes, no lettering, no logos or UI, no instruments, no sheep, no modern architecture, no domes.
+
+## Campaña · 1 Samuel completo
+
+R008 reutiliza el mismo [arte de David](../imgs/mobile/dispatch-samuel-v1.webp) en el modal y el historial. WebP de 960 × 540 px y 120.478 bytes. Los textos y las acciones permanecen fuera de la imagen. Referencia del catálogo `david-still-v1.webp`. Original de ImageGen `exec-9fc1cbbd-94b0-4c20-bde7-0c73fb5cbad6.png`.
+
+> Create a wide horizontal 16:9 mobile game announcement illustration for Camino al Reino, polished luminous biblical cartoon in exactly this game's style. Same David from reference with his curly auburn hair, tan headband, gold vest and turquoise tunic, waist up in center-right, playing his small wooden lyre, gentle smile, eyes looking to the left where a small white lamb listens at his elbow. Framing olive tree, golden hillside of Bethlehem, sheep in meadow, distant stone houses, beautiful layered hills at golden hour with beams of sunlight and teal sky. Strong silhouettes, bright painterly 3D storybook finish. Keep face, lamb and lyre inside central horizontal band, full bleed, no lettering, logos, borders or UI.
+
+## Kingdom Pulse 2.0 · Diseño y pruebas
+
+El diseñador usa tarjetas de dos columnas en escritorio y una en móvil, con vista compacta o expandida. El título y el mensaje deben entenderse sin ilustración. Los botones de la maqueta son rótulos de ejemplo. Android decide cuáles se muestran. Las escenas de 554 × 274 px y la máscara de campana de 96 × 96 px se guardan en [pulse](../imgs/mobile/pulse). El catálogo de personajes proporciona los retratos. No precargar la biblioteca. Ver [fuentes y validación](KINGDOM_PULSE_2.md).
+
+## Kingdom Pulse · Preferencias y avisos
+
+El [interruptor de Ajustes](../includes/pulse.php) incluye una campana SVG, un estado escrito y un control con dos posiciones. Toda la fila es pulsable. Permite usar el teclado, mantiene el foco visible y muestra el estado del dispositivo actual. El movimiento de la perilla respeta la preferencia de movimiento reducido. El [diálogo de Inicio](../js/pulse.js) presenta una sola acción dorada y espera a que terminen los avisos de bienvenida. La [ilustración original](../imgs/mobile/pulse-invite-v1.webp) se carga bajo demanda en WebP de 828 × 466 px. Fondo completo, sin texto incrustado. Mantener el título sobre la unión del paisaje y el pergamino. El botón y el texto siguen disponibles si la imagen falla. Los destellos y la entrada respetan movimiento reducido en [pulse.css](../css/pulse.css).
+
+<details><summary>Fuente y prompt de ImageGen · Avisos del Reino</summary>
+
+Wide landscape 16:9 original hero illustration for the Spanish biblical adventure mobile game Camino al Reino. One edge-to-edge magical scene only, an in-game announcement about receiving mobile notifications. Absolutely NO TEXT, no letters, no numbers, no logo, no frames, no UI copy. Polished AAA family-friendly mobile game key art, painterly cartoon 3D with rich dimensional forms, strong graphic silhouettes, bright warm rim lighting, clean crisp detailing readable when reduced to 340 pixels. Center stage: an oversized very recognizable smartphone upright, tilted 10 degrees, in a thick glossy royal-blue and gold beveled case, bright blue screen. A big beautiful golden notification bell with a glowing red alert dot bursts OUT of the phone screen, ringing, accented with two small curved golden ringing marks. To the left a cute joyful white messenger dove in flight with spread wings, carrying a tiny sealed parchment scroll in its beak, looking toward the bell. To the right near the phone base a jewel-blue gift box with a lavish golden bow. A few four-point star glints and a swooping trail of light tie the three together. They sit against a sapphire-to-turquoise blue sky with fluffy ivory clouds, heavenly sunshine and golden rays behind the bell, a softly painted sunlit hillside ancient Jerusalem with sandstone towers on the far right and green olive tree branches at the outer corners. Make the bell the clear star, charming high-end bespoke game splash art. Compose as a compact triangular group keeping all main objects within central 85% width and 84% height, full silhouettes, no cropping. No text whatsoever. No mockup or composite, no borders.
+
+</details>
+
+El selector de pruebas de Kingdom Pulse presenta categoría, variante y vista previa con destino y etiqueta de prueba. En pantallas pequeñas se apilan los selectores. El botón de envío se separa de invalidar y desvincular. La vista de [administración](../admin/pulse.php) sigue el tema global de DEKLAN STUDIO. Su símbolo de pulso es un trazado SVG original dentro de la cabecera. La gráfica usa barras HTML y etiquetas legibles. Ningún componente solicita permisos al cargarse. Ver [arquitectura, variantes y pruebas](KINGDOM_PULSE.md).
+
+## Administración · Modo oscuro
+
+En [Estudio de diseño](../admin/design-studio.php#principles), el interruptor **Modo oscuro** está bajo el buscador del menú lateral. En móvil se accede con el botón de menú. Admite clic, toque, Intro y Espacio. El control mide al menos 44 px de alto y omite la transición con movimiento reducido.
+
+Las vistas administrativas cargan [theme.php](../admin/includes/theme.php) en la cabecera y [navigation.php](../admin/includes/navigation.php) al comienzo del panel. El tema oscuro es el predeterminado. La clave local `camino.admin.theme` guarda `dark` o `light` por navegador y origen. Las pestañas abiertas y el historial recuperan la elección. Si el navegador bloquea el almacenamiento, el interruptor funciona en la página actual.
+
+La [paleta del panel](../admin/css/admin-theme.css) distingue el fondo azul noche, las tarjetas elevadas y los campos. Usar azul para acciones, dorado para selección, verde para confirmación y coral para alertas, siempre con una etiqueta. Conservar el arte original de las vistas del jugador. Los espacios independientes de DEKLAN STUDIO mantienen su propio tema oscuro.
+
+## DEKLAN STUDIO · Espacio de desarrollo
+
+El [mapa editorial](../admin/js/editorial-flow.js) dibuja las rutas con SVG y botones accesibles. Cada etapa lleva un pictograma vectorial original. La conexión activa se ilumina, las cuatro alternativas convergen en Validación y los bloqueos abren una ruta de corrección hasta Redacción. Los controles del mapa comparten el reproductor del expediente. La vista estrecha usa dos columnas, desplazamiento táctil y centrado en la intervención actual. Con movimiento reducido se mantienen las flechas estáticas y el centrado inmediato.
+
+El [centro y el portal](STUDIO_PLATFORM.md) usan el logotipo corporativo existente, fondo #0D1117, blanco #F7F8F7 y azul #B8DCEB. Componentes en `css/platform.css` e `includes/studio-workspace.php`. El mapa de operaciones usa iconos SVG originales en línea, navegación por teclado, acercamiento y arrastre. El recorrido de producción destaca en ámbar las dos fuentes simuladas, en azul las etapas editoriales y en verde los controles locales. Texto y estados acompañan el color. El panel lateral pasa arriba en móvil. El movimiento reducido desactiva destellos y desplazamiento de líneas. La presentación sigue permitiendo pausar o elegir etapas. Sin recursos externos ni cambios al HUD del juego.
+
 ## Balance · Corazones del Camino y Puntos de Sala
 
 [Ventana de recuperación](../js/campaign-hearts.js) y [estilos](../css/balance.css). El HUD y el mapa abren un diálogo sobre el paisaje del Reino. Corazones dorados y rojos, huecos grises, contador, barra, pergamino de Sabiduría y ofertas. El botón verde permite esperar. Para una compra múltiple, cada corazón pasa del gris al rojo en 400 ms con 440 ms entre inicios. El sonido de estrella acompaña cada aparición. La celebración termina con destellos. Con movimiento reducido se actualiza todo al instante.
@@ -421,6 +463,8 @@ La referencia interactiva está en [Estudio de Diseño · Jugadores](../admin/de
 - El explorador .pc-levels muestra 30 posiciones por libro. Mantener el estado escrito junto al color, incluidas las medias estrellas y los niveles en preparación.
 - El diálogo nativo muestra el motivo y la tabla .pc-changes antes de confirmar. En móvil se apoya en la parte inferior. Mantener controles de 44 px, desplazamiento de pestañas, foco de teclado y movimiento reducido. Comprobar 320, 390, 430 px y escritorio.
 
+- En la ficha de Recompensas, `.pc-week` organiza siete casillas con fecha, estado escrito e importe. A 600 px o menos se presenta como lista. El botón dorado de entrega mide al menos 44 px. El cofre de `.pc-week-bonus` reutiliza los WebP de `imgs/mobile/daily/`. Se comprobó en Chrome con movimiento reducido, tema claro y oscuro, a 320, 390, 430 y 1366 px.
+
 ## Centros administrativos de Clanes y Economía
 
 La muestra está en [Estudio de diseño](../admin/design-studio.php#clans) y los procedimientos en [Clanes y economía](CLANS_ECONOMY.md). Se reutilizan la cabecera azul, las métricas, la navegación lateral o desplazable, los controles táctiles y el diálogo de diferencias de Jugadores. Antes de confirmar, se identifica siempre al destinatario o el alcance global.
@@ -588,3 +632,26 @@ En Premios, `.gp-look-awards` conduce a `perfil?pendientes=1#look`. El Pase usa 
 - En Premios, `Stories.portals(host)` abre el diario y la bolsa. La cabecera azul conserva el progreso o los límites durante el desplazamiento. Las historias descubiertas incluyen retrato, cita y acceso a la escena. Las bloqueadas ocultan el relato. Al volver de una escena se recupera el desplazamiento. Mis ayudas distingue existencias, usos, restricciones y movimientos.
 - Para entregas conjuntas, pasar a `RewardShow.present` una lista `podium` con nombre y recurso gráfico por premio (`name`, `asset`). Opcionalmente incluir `text`, `kind` y `appearance`. Los premios confirmados se turnan cada tres segundos. Tocar una miniatura o una flecha pausa el recorrido. La reproducción automática se detiene al ocultar la página y queda desactivada con movimiento reducido. Continuar cierra el panel. La entrega y el saldo pertenecen al servidor.
 - Se reutilizan la terraza, el pedestal, los iconos de historias y el arte del catálogo. No se requieren imágenes nuevas. Las pruebas visuales en `tests/reward-views.cjs` utilizan respuestas simuladas y admiten la variable `CAR_SHOTS` para guardar capturas.
+
+## Firma del estudio
+
+La identidad principal de la PWA, el icono de instalación, la portada y las pantallas de carga pertenecen a Camino al Reino. La firma «Desarrollado por DEKLAN STUDIO» se reserva para créditos, acceso y presentación del estudio.
+
+- Fuentes aportadas por el estudio en «Tres logotipos premium para Deklan Studio.png» e «Identidad visual de Deklan Studio.png». El [SVG](../imgs/mobile/studio/deklan-studio.svg) reproduce en trazados la D con el oso en negativo, las letras y la franja azul. Mantener su transparencia y proporción de 623 × 200. No necesita fuentes ni imágenes externas.
+- Sobre fondos claros se usa el SVG directamente en negro #0D1117. Sobre oscuros se añade el fragmento `#inverse` para usar blanco #F7F8F7. Ambas variantes comparten el acento #B8DCEB. Mantener el nombre accesible en el atributo `alt`.
+- Cargar `app/studio.php` con `require_once` y llamar a `studio_credit($surface, $prefix)`. El prefijo lleva desde la página al directorio del juego. Usar `auth` debajo de la tarjeta de entrada, `settings` sobre fondo claro, `admin` en el menú lateral y `public` en el pie con lema, autor y versión. El componente enlaza `css/studio.css` una vez por documento.
+- La presentación de agradecimiento recibe el nombre y la ruta desde PHP mediante `data-studio` y `data-logo`. Se mantiene la transición de la escena sin añadir animaciones al logotipo.
+
+### Aviso de Jueces · R006
+
+La portada `imgs/mobile/dispatch-jueces-v1.webp` mide 960 × 437 px y pesa 93 770 bytes. Se utiliza la misma imagen en la guía y el aviso. El título y los controles se dibujan fuera de la ilustración. El encuadre conserva a Gedeón y la antorcha en pantallas estrechas.
+
+Referencia de ImageGen en el catálogo del juego, `imgs/mobile/characters/gedeon-still-v1.webp`. Prompt de composición para futuras adaptaciones.
+
+> Panorámica 2,2:1. Gedeón de Jueces 7 con antorcha y cántaro, en primer plano en la franja central. Atardecer azul y dorado sobre el valle con tiendas y luces. Estilo cartoon bíblico 3D, sin texto ni logotipos.
+
+## Campaña · Rut y 1 Samuel
+
+Portada de la revisión R007 en `imgs/mobile/dispatch-rut-v1.webp` (960 × 540). Fuente ImageGen, 27 de diciembre de 2026. La interfaz aporta los textos y controles.
+
+> Horizontal 16:9. Rut con un haz de cebada junto a Noemí con su bastón, de camino a Belén al atardecer. Rostros cercanos y sonrientes en el centro, manto turquesa y pañuelo lavanda. Cosecha dorada y colinas, cartoon bíblico 3D de formas suaves, sin textos ni marcos.

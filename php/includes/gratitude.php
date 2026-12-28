@@ -1,5 +1,6 @@
 <?php
 declare(strict_types=1);
+require_once __DIR__.'/../../app/studio.php';
 require_once __DIR__.'/vault.php';
 require_once __DIR__.'/vault_look.php';
 require_once __DIR__.'/guide_audio.php';
@@ -95,7 +96,7 @@ function thanks_admin(mysqli $db,int $uid,array $in,array $file=[]):array{
   $detail=[];
   if($op==='review'||$op==='simulate')$detail=thanks_review($db,$op==='review');
   elseif($op==='activate'){
-   st_check(!$ev['started']&&$ev['status']==='scheduled'&&($in['confirm']??'')==='DEKLAN dev','Activación no permitida.');
+   st_check(!$ev['started']&&$ev['status']==='scheduled'&&($in['confirm']??'')===CAR_STUDIO,'Activación no permitida.');
    st_check(st_one($db,"SELECT id FROM gratitude_log WHERE action='review' LIMIT 1"),'Registra primero los pendientes.');
    st_check(wt_asset(wt_rules($db)['items'][THANKS_KEY]['asset']));
    ach_q($db,'UPDATE gratitude_event SET started=?,editor=? WHERE id=1 AND started IS NULL',[time(),$uid]);

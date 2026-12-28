@@ -19,6 +19,8 @@ if($_SERVER['REQUEST_METHOD']==='POST'){
         if($apiLoginRequested)login_reply(false,'Tu sesión expiró. Vuelve a intentarlo.',[],403);
         $errors[]='Tu sesión expiró. Vuelve a intentarlo.';
     }elseif(!$apiLoginRequested && (isset($input['switch_account']) || isset($input['create_account']) || isset($input['forget_device']))){
+        require_once dirname(__DIR__,2).'/php/includes/pulse_device.php';
+        kp_forget($conn);
         if(isset($input['forget_device']))device_forget($conn);
         $_SESSION=[];
         session_regenerate_id(true);

@@ -1,6 +1,6 @@
 # Gracias por caminar con nosotros
 
-**DEKLAN dev · Primera edición limitada · gracias2026**  
+**DEKLAN STUDIO · Primera edición limitada · gracias2026**<br>
 Publicada el 21 de diciembre de 2026 en [Camino al Reino](https://caminoalreino.gt.tc/documentacion). La versión pasó de **1.5.0 · R005 · #11** a **1.6.0 · R005 · #12** y la caché de v95 a v102. El contenido bíblico se conserva.
 
 ## Estado y alcance

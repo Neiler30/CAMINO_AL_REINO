@@ -1,3 +1,9 @@
+# Server credentials must stay outside the web root
+**/sender.json
+**/*firebase-adminsdk*.json
+**/camino-al-reino-653e9-*.json
+**/service-account*.json
+
 # Local settings / editor state
 .env
 .env.*

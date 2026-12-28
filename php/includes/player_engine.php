@@ -80,7 +80,7 @@ function pc_process(mysqli $db,int $id,int $actor,array $d,array $catalog):array
   if($lab||$action==='save'||count($ops)>1)st_check($u['is_test'],'Este escenario requiere una cuenta de prueba.');
   $safe=['growth','discipline','campaign','bag','wallet','reward','character','story','cue','stats','practice','reset','guide','evaluate'];
   foreach($ops as $op){
-   st_check(is_array($op)&&is_string($op['type'])&&in_array($op['type'],[...$safe,'reopen_rewards','restore','profile','security','undo'],true));
+   st_check(is_array($op)&&is_string($op['type'])&&in_array($op['type'],[...$safe,'grant_daily','reopen_rewards','restore','profile','security','undo'],true));
    if($lab||$action==='save'||count($ops)>1)st_check(in_array($op['type'],$safe,true),'No se puede combinar con un escenario.');
    if(isset($op['mode']))st_check(is_string($op['mode']),'Modalidad no válida.');
    if(in_array($op['type'],['bag','wallet'],true))st_check(!empty($op['values'])&&in_array($op['mode']??'set',['set','delta'],true),'Revisa las cantidades.');
@@ -111,6 +111,10 @@ function pc_process(mysqli $db,int $id,int $actor,array $d,array $catalog):array
   st_check(count($ops)>0,'Añade al menos un cambio.');
   $reason=pc_text($d['reason']??null,180);
   $title=$types===['reopen_rewards']?'Quitar todos los premios':($lab?'Laboratorio · ':'').implode(', ',$types);
+  if($types===['grant_daily']){
+   st_check($policy==='only','Entrega el premio por separado.');
+   $title='Premio diario · '.(($ops[0]['day']??null)==='bonus'?'Bono semanal':'Día '.pc_int($ops[0]['day']??null,1,7));
+  }
   $sensitive=(bool)array_intersect(['profile','security'],$types);
   if($sensitive||in_array('reopen_rewards',$types,true)||in_array('restore',$types,true)||in_array('undo',$types,true))st_check($policy==='only','No se admite reevaluación para esta operación.');
   $critical=$sensitive||in_array('reopen_rewards',$types,true)||in_array('restore',$types,true)||in_array('reset',$types,true)||$u['is_admin'];
@@ -153,6 +157,10 @@ function pc_process(mysqli $db,int $id,int $actor,array $d,array $catalog):array
     $after['user'][$name]=(int)st_one($db,"SELECT COUNT(*) n FROM $table WHERE user_id=?",[$id])['n'];
   }
   $changes=pc_diff($before,$after);
+  if($types===['grant_daily']){
+   $changes=array_values(array_filter($changes,fn($c)=>$c[0]!==PC_TABLES['daily_rewards']));
+   array_unshift($changes,[$title.' · Semana del '.$ops[0]['week'],'Pendiente','Entregado']);
+  }
   if($reportCampaign){
    $nextMap=[];ach_campaign_metrics($db,$id,$nextMap);
    foreach(['stars'=>'Estrellas','levels'=>'Niveles superados','books_completed'=>'Libros completos'] as $k=>$label)

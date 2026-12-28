@@ -6,8 +6,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <title>Reiniciar pruebas · Administración</title>
-    <link rel="stylesheet" href="css/admin-shell.css?v=2">
-    <link rel="stylesheet" href="css/admin-workspace.css?v=2">
+    <?php require __DIR__.'/includes/theme.php'; ?>
     <link rel="stylesheet" href="css/achievements.css?v=1">
     <style>
     .reset-panel {

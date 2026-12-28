@@ -201,7 +201,7 @@ $weeklyBonus=economy_week(economy_read($conn));
         color: #94a3b8 !important;
     }
     </style>
-    <link rel="stylesheet" href="css/admin-shell.css?v=2">
+    <?php require __DIR__.'/includes/theme.php'; ?>
 </head>
 
 <body class="admin-app" data-admin-page="recompensas">

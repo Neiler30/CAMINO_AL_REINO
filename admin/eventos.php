@@ -10,7 +10,7 @@ header('Cache-Control: private,no-store');
 <!doctype html><html lang="es"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Eventos · Administración de Camino al Reino</title>
-<link rel="stylesheet" href="css/admin-shell.css?v=2">
+<?php require __DIR__.'/includes/theme.php'; ?>
 <link rel="stylesheet" href="css/player-center.css?v=1">
 <link rel="stylesheet" href="css/event-center.css?v=1">
 <script defer src="js/admin-shell.js?v=2"></script>

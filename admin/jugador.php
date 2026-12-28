@@ -10,11 +10,11 @@ if(!identity_valid_id($pid)){header('Location: usuarios');exit;}
 <!doctype html><html lang="es"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Detalles del jugador · Camino al Reino</title>
-<link rel="stylesheet" href="css/admin-shell.css?v=2">
-<link rel="stylesheet" href="css/player-center.css?v=1">
+<?php require __DIR__.'/includes/theme.php'; ?>
+<link rel="stylesheet" href="css/player-center.css?v=2">
 <script defer src="js/admin-shell.js?v=2"></script>
 <link rel="stylesheet" href="css/discipline.css?v=1"><script defer src="js/discipline.js?v=2"></script>
-<script defer src="js/player-center.js?v=7"></script>
+<script defer src="js/player-center.js?v=8"></script>
 <link rel="stylesheet" href="css/balance.css?v=1"><script defer src="js/balance.js?v=1"></script>
 </head><body class="admin-app" data-admin-page="jugador">
 <div class="wrapper"><?php include __DIR__.'/includes/navigation.php';?><div id="content">

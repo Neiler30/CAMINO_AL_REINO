@@ -70,8 +70,6 @@ h2 { font-size:clamp(30px,4vw,43px); text-shadow:0 2px white }
 .quiz .wrong { border-color:#c55232; background:#ffdfcc }
 #result { margin-top:18px }
 footer { padding:20px 12px calc(20px + env(safe-area-inset-bottom)); background:#042b50; text-align:center; color:#d2e8fa }
-.kingdom-credit { display:grid; gap:3px; font-size:13px }
-.kingdom-credit strong { color:#ffda6f; font-size:16px }
 .download { background:#074d86; min-height:100vh; min-height:100svh; display:flex; flex-direction:column }
 .install-main { flex:1; display:grid; place-items:center; background:linear-gradient(#06518e22 65%,#042b50),url(../imgs/auth/galilee-v1.webp) center 55% / cover; padding:calc(137px + env(safe-area-inset-top)) 14px 32px }
 .install-card { text-align:center; width:min(100%,460px); box-shadow:0 5px #c48a46,0 15px 48px #03245175; padding:0 26px 20px; min-width:0 }

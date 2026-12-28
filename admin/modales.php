@@ -20,20 +20,32 @@ if ($_SERVER['REQUEST_METHOD']==='POST') {
     }
     $version=$action==='release_window';
     $ok=false;
+    require_once __DIR__.'/../php/includes/pulse_notices.php';
+    $savedId=(int)($_POST['id']??0);
+    $transaction=in_array($action,['save','pause','enable'],true);
     try {
+        if($transaction)$conn->begin_transaction();
         $message=match ($action) {
             'release_window'=>notice_update($conn,$releases,$_POST),
-            'save'=>studio_save($conn,$_POST,$_FILES['cover']??null),
+            'save'=>studio_save($conn,$_POST,$_FILES['cover']??null,$savedId),
             'delete','pause','enable'=>studio_action($conn,$_POST),
             default=>throw new InvalidArgumentException('Acción desconocida.')
         };
+        if($transaction){
+            kp_modal_notice($conn,$savedId);
+            $conn->commit();
+            kp_after_publication($conn);
+        }
         $ok=true;
     } catch (InvalidArgumentException $e) {
+        if($transaction)$conn->rollback();
         $message=$e->getMessage();
     } catch (Throwable $e) {
+        if($transaction)$conn->rollback();
         error_log('Estudio de avisos '.$e->getCode());
         $message='No se pudo guardar el aviso. Revisa los datos y vuelve a intentarlo.';
     }
+    if ($ok && $action==='delete')kp_modal_notice($conn,$savedId);
     if ($ok || $action!=='save') $_SESSION['notice_flash']=$message;
     if ($action==='save') {
         header('Content-Type: application/json; charset=utf-8');
@@ -77,8 +89,8 @@ $displayDate=static fn($v)=>$v?substr($v,8,2).'/'.substr($v,5,2).'/'.substr($v,0
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Avisos y mensajes · Administración</title>
-<link rel="stylesheet" href="css/admin-shell.css?v=2">
-<link rel="stylesheet" href="../css/release-dialog.css?v=3">
+<?php require __DIR__.'/includes/theme.php'; ?>
+<link rel="stylesheet" href="../css/release-dialog.css?v=4">
 <link rel="stylesheet" href="css/release-board.css?v=1">
 <link rel="stylesheet" href="css/notice-studio.css?v=1">
 </head>
@@ -92,6 +104,7 @@ $displayDate=static fn($v)=>$v?substr($v,8,2).'/'.substr($v,5,2).'/'.substr($v,0
 </nav>
 <?php require __DIR__.'/includes/toolbar.php'; ?>
 <main class="main-container studio" id="admin-workspace" tabindex="-1">
+<p><a href="pulse"><strong>Kingdom Pulse</strong> · Historial de envíos</a> · Al publicar, cada dispositivo vinculado de los destinatarios recibirá un aviso. Se respeta el horario de descanso. Guardar pausado no envía nada.</p>
 <nav class="ns-tabs" aria-label="Tipo de aviso">
 <a href="#manuales"><img src="../imgs/mobile/icons/events-v1.webp" alt="">Modales</a>
 <a href="#publicaciones"><img src="../imgs/mobile/icons/bible-v1.webp" alt="">Versiones</a>
@@ -148,5 +161,6 @@ $displayDate=static fn($v)=>$v?substr($v,8,2).'/'.substr($v,5,2).'/'.substr($v,0
 <script id="ns-data" type="application/json"><?= json_encode(compact('templates','modals','nowLocal','csrf'), JSON_HEX_TAG|JSON_INVALID_UTF8_SUBSTITUTE) ?></script>
 <script src="js/admin-shell.js?v=3" defer></script>
 <script src="js/admin-phone-preview.js?v=2" defer></script>
-<script src="js/notice-studio.js?v=1" defer></script>
+<script src="../js/pulse-dispatch.js?v=1" data-key="<?= $h($csrf) ?>" defer></script>
+<script src="js/notice-studio.js?v=2" defer></script>
 </body></html>

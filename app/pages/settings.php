@@ -284,7 +284,7 @@ $difficulty = 'normal';
             <div class="divider"></div>
 
 
-            <?php include dirname(__DIR__,2).'/includes/audio-mixer.php'; ?>
+            <?php include dirname(__DIR__,2).'/includes/audio-mixer.php'; include dirname(__DIR__,2).'/includes/pulse.php'; ?>
             <!-- IDIOMA -->
             <div class="settings-item">
                 <div class="settings-icon">
@@ -311,7 +311,6 @@ $difficulty = 'normal';
                 <div class="settings-content">
                     <p class="settings-label">Guardado en Nube</p>
                     <p class="settings-value">Tu progreso se guarda automáticamente</p>
-                    <?php include dirname(__DIR__, 2).'/includes/developer-credit.php'; ?>
                 </div>
                 <button class="settings-toggle active" disabled>
                     <div class="toggle-circle"></div>
@@ -339,6 +338,7 @@ $difficulty = 'normal';
             <div class="settings-footer">
                 <p class="footer-text">Camino al Reino</p>
                 <p class="footer-text">Aprende la Biblia jugando</p>
+                <?php include dirname(__DIR__, 2).'/includes/developer-credit.php'; ?>
             </div>
         </div>
     </div>

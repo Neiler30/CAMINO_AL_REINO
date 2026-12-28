@@ -10,6 +10,8 @@ No retirar personajes adquiridos ni progreso real. Los permisos de administrador
 
 Trabajar en local hasta que el usuario pida desplegar. Seguir `docs/RELEASES.md` y documentar todos los cambios.
 
+Para las subidas autorizadas a InfinityFree, preferir FTPS directo con `tools/production.ps1`. Comparar primero la lista explícita de archivos sin `-Publish`. Consultar el procedimiento de respaldo y verificación en `docs/RELEASES.md`. Mantener las credenciales fuera del repositorio.
+
 - Para ajustes menores, correcciones visuales y mantenimiento interno, registrar el cambio únicamente en la documentación. No crear una entrada en `data/releases.json`, ilustración, modal ni notificación.
 - Reservar los avisos para novedades importantes para los jugadores, como un libro completado, una ampliación significativa de la campaña o una mecánica nueva. Agruparlas en una entrada con ilustración y secciones afectadas. Activar el registro al final del despliegue autorizado.
 

@@ -499,7 +499,7 @@ $levels = $conn->query($sql)->fetch_all(MYSQLI_ASSOC);
         color: #fff;
     }
     </style>
-    <link rel="stylesheet" href="css/admin-shell.css?v=2">
+    <?php require __DIR__.'/includes/theme.php'; ?>
     <link rel="stylesheet" href="../css/wisdom.css?v=1">
     <link rel="stylesheet" href="css/wisdom-editor.css?v=1">
     <script defer src="../js/wisdom.js?v=1"></script>

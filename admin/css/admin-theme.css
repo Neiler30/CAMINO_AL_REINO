@@ -1,0 +1,299 @@
+/* The drawer uses the same dark ocean palette in both modes. */
+.admin-app #admin-dark-mode {
+    display:flex;
+    align-items:center;
+    gap:10px;
+    width:100%;
+    min-height:44px;
+    margin-top:6px;
+    padding:6px 10px;
+    border:0;
+    border-radius:10px;
+    background:transparent;
+    color:#e4f2ff;
+    font-size:13px;
+    font-weight:600;
+    cursor:pointer;
+}
+.admin-app #admin-dark-mode:hover { background-color:#ffffff12 }
+#admin-dark-mode svg { color:#c4dfef }
+#admin-dark-mode[aria-checked=true] svg { color:#ffda7c }
+#admin-dark-mode span {
+    margin-left:auto;
+    width:38px;
+    padding:3px;
+    border-radius:15px;
+    background:#10293f;
+    box-shadow:inset 0 0 0 1px #7196ae;
+}
+#admin-dark-mode span::after {
+    content:"";
+    display:block;
+    width:16px;
+    height:16px;
+    background:#eaf4fd;
+    border-radius:50%;
+    box-shadow:0 1px 3px #0004;
+}
+#admin-dark-mode[aria-checked=true] span { background:#ffce66; box-shadow:none }
+#admin-dark-mode[aria-checked=true] span::after { transform:translateX(16px); background:#0c304c }
+@media (prefers-reduced-motion:no-preference) {
+    #admin-dark-mode span::after { transition:transform .16s ease-out }
+}
+
+/* Admin only. Keep game artwork and player-facing previews in their original palette. */
+html[data-bs-theme=dark] {
+    color-scheme:dark;
+    --desk:#0b1623;
+    --surface:#142639;
+    --raised:#1b3249;
+    --field:#0d1e30;
+    --line:#30495f;
+    --edge-ui:#496781;
+    --accent-ui:#88d4ff;
+    --blue-ui:#183e5c;
+    --mint:#83e4bb;
+    --green-ui:#133e37;
+    --amber:#ffda87;
+    --gold-ui:#48361c;
+    --coral:#ffada5;
+    --red-ui:#4b2830;
+    --admin-ink:#ecf4fc;
+    --admin-muted:#aec4d6;
+    --bs-body-bg:var(--desk);
+    --bs-body-color:var(--admin-ink);
+    --bs-secondary-color:var(--admin-muted);
+    --bs-border-color:var(--line);
+    --bs-link-color:var(--accent-ui);
+    background:var(--desk);
+}
+[data-bs-theme=dark] .admin-app {
+    --admin-ink:inherit;
+    --admin-muted:inherit;
+    --card-dark:var(--surface);
+    --border-dark:var(--line);
+    --bg-dark:var(--desk);
+    --text-light:var(--admin-ink);
+    background:var(--desk)!important;
+    accent-color:#289cd9;
+}
+[data-bs-theme=dark] .admin-app #sidebar {
+    background:linear-gradient(165deg,#102f49,#0d2236 65%,#0d1e30)!important;
+    border-color:var(--line);
+}
+[data-bs-theme=dark] .admin-app .top-navbar { background:#102134f5!important; border-color:var(--line) }
+[data-bs-theme=dark] .admin-app .top-navbar :is(h1,h2,.page-title,.panel-title),
+[data-bs-theme=dark] .admin-app #content :is(h2,h5,.section-title,.panel-title,.text-white):not(#ns-sample *) {
+    color:var(--admin-ink)!important;
+}
+[data-bs-theme=dark] .admin-app :is(.admin-context-bar p,.admin-metrics div span,.admin-block-heading span,
+    .admin-module-grid p,.admin-task small,.admin-recent-player small,.admin-list-tools label,.admin-list-count,
+    .admin-list-empty,.admin-command small,.admin-command p,.admin-command label,.summary-card p,.panel__head p,
+    .text-muted,.text-secondary,.text-light,.text-white-50) {
+    color:var(--admin-muted)!important;
+}
+[data-bs-theme=dark] .admin-app :is(.admin-context-search,.admin-game-link,.admin-text-button,
+    .admin-block-heading>a,.admin-command [data-command],.admin-task,.admin-recent-player,.admin-module-grid h3,
+    .admin-event-card__title,.summary-card strong,.day-name,.reward-val,.text-info,.user-name-cell,
+    .form-label,.form-check-label,.wizard-progress,.custom-modal .modal-section-title) { color:var(--accent-ui)!important }
+[data-bs-theme=dark] .admin-app :is(.admin-task,.admin-list-tools,.admin-command [data-command],
+    .admin-record-table td,.admin-record-table tr,.modal-header,.modal-footer) { border-color:var(--line)!important }
+[data-bs-theme=dark] .admin-app :is(.admin-metrics>a,.admin-module-grid>a,.admin-surface,
+    .admin-command,.admin-skip,.admin-record-table tr,.custom-modal,.modal-content,
+    .card,.cardx,.card-dark,.panel,.summary-card,.empty-card,.day-card,.bonus-box,.evento-card) {
+    background:var(--surface)!important;
+    color:var(--admin-ink)!important;
+    border-color:var(--line)!important;
+    box-shadow:0 4px 12px #02091224!important;
+}
+[data-bs-theme=dark] .admin-app :is(.admin-list-pager,.card-header,.wizard-shell,.custom-modal-footer,
+    .admin-event-card,.evento-card__head,.form-section,.evento-form-section,.bg-dark,.bg-light,
+    .avatar-option,.admin-record-table tbody,.admin-command [data-command]:hover) {
+    background:var(--raised)!important;
+    color:var(--admin-ink)!important;
+    border-color:var(--line)!important;
+}
+[data-bs-theme=dark] .admin-app :is(.admin-menu-toggle,.admin-phone-toggle,.admin-command header button,
+    .admin-jump-links a,.admin-list-pager button,.filter-btn:not(.active),.btn-light,.btn-outline-light,
+    .btn-outline-info,.btn-outline-secondary,.lvl-badge,.admin-group__title span,.avatar-option.active) {
+    background:var(--blue-ui)!important;
+    color:var(--accent-ui)!important;
+    border-color:var(--edge-ui)!important;
+}
+[data-bs-theme=dark] .admin-app :is(.admin-metrics>a,.admin-module-grid>a,.admin-jump-links a,.btn):hover {
+    border-color:var(--accent-ui)!important;
+}
+[data-bs-theme=dark] .admin-app .table {
+    --bs-table-color:var(--admin-ink);
+    --bs-table-bg:var(--surface);
+    --bs-table-hover-bg:var(--raised);
+    --bs-table-hover-color:var(--admin-ink);
+    --bs-table-border-color:var(--line);
+    background:var(--surface)!important;
+    color:var(--admin-ink)!important;
+}
+[data-bs-theme=dark] .admin-app .table th {
+    background:var(--raised)!important;
+    color:var(--admin-muted)!important;
+    border-color:var(--line)!important;
+}
+[data-bs-theme=dark] .admin-app .table td { border-color:var(--line)!important }
+[data-bs-theme=dark] .admin-app :is(input:not([type=checkbox],[type=radio],[type=range],[type=color],[type=image],[type=hidden],[type=submit],[type=button]),select,textarea) {
+    background-color:var(--field)!important;
+    color:var(--admin-ink)!important;
+    border-color:var(--edge-ui)!important;
+}
+[data-bs-theme=dark] .admin-app :is(input,textarea)::placeholder { color:#97adc3!important }
+[data-bs-theme=dark] .admin-app :is(input,select,textarea):focus { border-color:var(--accent-ui)!important }
+[data-bs-theme=dark] .admin-app :is(button,a,input,select,textarea,summary):focus-visible { outline:3px solid #72d1ff; outline-offset:3px }
+[data-bs-theme=dark] .admin-app dialog { background-color:var(--surface); color:var(--admin-ink); border-color:var(--edge-ui) }
+[data-bs-theme=dark] .admin-app dialog::backdrop { background-color:#020b19ba }
+[data-bs-theme=dark] .admin-app :is(.admin-session-label,.admin-economy-note,.reward-icon-box) {
+    background:var(--gold-ui); color:var(--amber); border-color:#866434;
+}
+[data-bs-theme=dark] .admin-app :is(.admin-economy-note a,.text-warning,code,.reset-count) { color:var(--amber)!important }
+[data-bs-theme=dark] .admin-app :is(.admin-status,.bg-success,.reset-result) { color:var(--mint)!important; background:var(--green-ui)!important; border-color:#2a675b }
+[data-bs-theme=dark] .admin-app .text-success { color:var(--mint)!important }
+[data-bs-theme=dark] .admin-app .btn-outline-danger { background:var(--red-ui)!important; border-color:#934851!important; color:var(--coral)!important }
+[data-bs-theme=dark] .admin-app .text-danger { color:var(--coral)!important }
+
+/* Workspaces, editors and shared player tools. */
+[data-bs-theme=dark] .admin-app :is(.studio,.cp,.rs,.ns,.news-board,.cinema-admin,#guide-studio,#admin-workspace.pc,#bal-panel) {
+    --ink:var(--admin-ink);
+    --card:var(--surface);
+    --line:#30495f;
+    --muted:var(--admin-muted);
+    --ocean:var(--accent-ui);
+    color:var(--admin-ink);
+}
+[data-bs-theme=dark] .admin-app :is(.pc-box,.pc-counts a,.pc-person,.pc-metric,.pc-row,.pc dialog footer,
+    .cp-hero,.cp-box,.cp-era,.rs-panel,.ns-card,.ns details,.ns-list article,.ns-proof,
+    .studio fieldset,.studio>section:not(.ns-hero,.news-hero),.victory-lab-grid>section,
+    .ns-save,.news-card,.reset-panel,.aa-dialog,.ev-save,.ev .ev-preview,
+    .cinema-admin section,.cinema-admin footer,.la-layout>*,.atelier details,.vt .va-card,
+    #guide-studio article,#guide-studio form,#guide-studio .gs-filter,#guide-studio details,#guide-studio aside,
+    #ns-confirm,#ns-empty,#ns-upcoming,#wisdom-editor,#cp-modal) {
+    background:var(--surface);
+    color:var(--admin-ink);
+    border-color:var(--line);
+}
+[data-bs-theme=dark] .admin-app :is(.studio-intro,.studio-asset,.studio-palette button,.cp-hero footer,
+    .th-stats div,.cast-counts b,.pc-levels button:not(.current,.open),.ds .ds-check,.cc .cc-recipients label,.ev .ev-photo,
+    .ev .ev-gallery button:not([aria-pressed=true]),.ns .ns-levels span:not(.here,.live,.pending),.news-facts,.gs-stats div,.ns-draft,
+    .cinema-flags label,.cinema-clips article,.vt .va-grid p,#wc-list article,#cp-tabs,
+    #cp-modal pre,#cc-sample,#guide-studio .gs-audience,.aa-dialog [readonly]) {
+    background:var(--raised);
+    color:var(--admin-ink);
+    border-color:var(--line);
+}
+[data-bs-theme=dark] .admin-app :is(.pc p,.pc small,.rs p,.rs-item small,.rs-stats small,.rs label,.ns small,
+    .studio small,.studio fieldset p,.news-copy p,.news-board label,.news-facts span,.ns-tabs a,.ns-heading>span,
+    .victory-lab .lab-note,.preview-caption span,.atelier small,.th-stats dt,#rs-results) { color:var(--admin-muted) }
+[data-bs-theme=dark] .admin-app :is(.pc label,.rs-item strong,.ns header small,#ns-empty strong) { color:var(--admin-ink) }
+[data-bs-theme=dark] .admin-app #content :is(.pc-banner small,.ns-hero small,.news-board .news-hero small,.rs-banner small) { color:var(--amber) }
+[data-bs-theme=dark] .admin-app #content .pc-banner p { color:#e9f6ff }
+[data-bs-theme=dark] .admin-app :is(.pc-metric b,.ds .ds-metrics strong,.ec .pc-row a,.ev #ev-receipts a,
+    .studio a:not(.pc-btn,.btn,.cast-list>a,.companion-tier),.cp-hero a,.cp-group[open]>summary,.cp-question details summary,
+    .rs-stats b,.rs-production b,.rs-production summary,.rs-production .rs-percent,.gs-stats strong,
+    .news-tools a,.news-board summary,.ns-tabs a[aria-current],.cinema-admin summary,
+    #guide-studio summary,#wc-list summary,#phase,#ns-url summary,#pc-nav a) { color:var(--accent-ui) }
+[data-bs-theme=dark] .admin-app :is(.pc .pale,.pc-tag,.pc-levels button.open,#pc-nav a:hover,#pc-nav a[aria-current],
+    .ns .tag,.ns-counts b,.studio :is(.ns-actions,.ns-heading,.ns-save) button:not(.gold,.danger),
+    .score-options button:not([aria-pressed=true]),.cinema-admin button:not(.cinema-scenes button,footer button),.cinema-narrators a:not([aria-current]),
+    .atelier #pieces button:not(:hover,[aria-pressed=true]),.news-board button:not([value]),.cp button:not([aria-pressed=true],.cp-action,[data-run=refresh],.cp-levels button),
+    .rs button:not(.rs-primary,[aria-pressed=true]),#guide-studio button:not(.chosen,.danger):not(:hover),
+    #wisdom-editor button:not([id=wc-save],[aria-pressed=true],.wc-special),#rs-description) {
+    background:var(--blue-ui);
+    color:#c6e9ff;
+    border-color:var(--edge-ui);
+}
+[data-bs-theme=dark] .admin-app :is(.rs,.cp,.studio,.cinema-admin,#guide-studio,#wisdom-editor,.pc) button:not(:disabled):hover {
+    outline:2px solid var(--accent-ui);
+    outline-offset:1px;
+}
+[data-bs-theme=dark] .admin-app :is(.pc .good,.ns .ok,.ns .ns-levels .live,.rs-tag,.studio .notice,
+    .cinema-admin [role=status],[data-state=Activo] .ns-state) {
+    background:var(--green-ui);
+    color:var(--mint);
+    border-color:#2a675b;
+}
+[data-bs-theme=dark] .admin-app :is(.cinema-clips small,#wc-list details strong,#guide-studio .gs-Listo,#wc-message) { color:var(--mint) }
+[data-bs-theme=dark] .admin-app :is(.pc .bad,.pc .danger,.cinema-admin [role=alert],.studio .ns-actions .danger,
+    .news-board button[value=pause],#guide-studio .danger,#guide-studio .gs-Revisar) {
+    background:var(--red-ui);
+    color:var(--coral);
+    border-color:#934851;
+}
+[data-bs-theme=dark] .admin-app :is(.ns-save [role=alert],.ev [role=alert],#wc-message.wc-warning,#ec-error,#cc-error,#rs-error,#pc-error) { color:var(--coral)!important }
+[data-bs-theme=dark] .admin-app :is(.pc-counts a.chosen,.pc .selected,.pc .pc-note,.pc-levels button.current,
+    .aa-pending-reason,.cp p.cp-caution,.ec .changed,.gp-admin .gp-save,.ev button[aria-pressed=true],
+    .ns .warn,.ns .ns-levels .pending,.news-flash,.score-options button[aria-pressed=true],
+    .cc .cc-recipients label:has(:checked),.cc .cc-emblems [aria-pressed=true],
+    .atelier #pieces button:is(:hover,[aria-pressed=true]),#rs-batches .rs-line,#rs-selected,
+    #ns-status:not(:empty),#wc-list .wc-selected,#wc-levels button.wc-special:not([aria-pressed=true])) {
+    background:var(--gold-ui);
+    color:var(--amber);
+    border-color:#cd9941;
+}
+[data-bs-theme=dark] .admin-app :is(.atelier output,.ds .ds-time,.news-copy small,#guide-studio .gs-Pendiente,#rs-record) { color:var(--amber) }
+[data-bs-theme=dark] .admin-app :is(.pc .pc-changes>div,.ds details,.ev-history,.gs-audio,.rs-item,
+    .rs-mode,.rs-buttons,.rs-try,.rs-production details,.studio details,.cinema-admin summary,.aa-dialog fieldset) { border-color:var(--line) }
+[data-bs-theme=dark] .admin-app .cast-list>a {
+    background:linear-gradient(120deg,var(--raised),var(--surface));
+    color:var(--admin-ink);
+    border-color:var(--line);
+    border-left-color:var(--edge);
+}
+[data-bs-theme=dark] .cast-list b { color:var(--accent-ui) }
+[data-bs-theme=dark] .cast-list>a:hover { box-shadow:0 0 0 2px var(--edge) }
+[data-bs-theme=dark] .admin-app .studio-asset>img { background:repeating-conic-gradient(#213449 0% 25%,#192c40 0% 50%) 50%/20px 20px }
+[data-bs-theme=dark] .admin-app :is(#ns-sample,.ev-preview .event-banner,.aa-preview,.gp-preview,#wc-scene,#cast-preview,iframe) { color-scheme:light }
+[data-bs-theme=dark] .admin-app .gp-admin .gp-preview :is(p,small,label) { color:#173f63 }
+[data-bs-theme=dark] .admin-app .rs-answer:has(:checked) input[type=text] {
+    background-color:var(--green-ui)!important;
+    border-color:var(--mint)!important;
+}
+[data-bs-theme=dark] .admin-app :is(.rs-tabs,.rs-production progress,.cp progress) { background-color:var(--field) }
+[data-bs-theme=dark] .rs-production progress::-webkit-progress-bar { background-color:var(--field) }
+[data-bs-theme=dark] .admin-app .cp { --soft:var(--raised); --tone:var(--admin-muted) }
+[data-bs-theme=dark] .cp .done { --soft:var(--green-ui); --tone:var(--mint) }
+[data-bs-theme=dark] .cp .partial { --soft:var(--blue-ui); --tone:var(--accent-ui) }
+[data-bs-theme=dark] .cp :is(.warning,.review) { --soft:var(--gold-ui); --tone:var(--amber) }
+[data-bs-theme=dark] .cp .error { --soft:var(--red-ui); --tone:var(--coral) }
+[data-bs-theme=dark] .admin-app #content .cp .cp-levels button:not([aria-pressed=true]) { color:var(--tone); background:var(--soft); border-top-color:var(--accent,var(--edge-ui)) }
+[data-bs-theme=dark] .admin-app .admin-record-table td::before { color:var(--admin-muted) }
+[data-bs-theme=dark] .admin-app .cp-group>summary::before { color:var(--accent-ui) }
+[data-bs-theme=dark] .admin-app .ns-tabs { border-color:var(--line) }
+[data-bs-theme=dark] .admin-app .cp summary:hover { color:var(--accent-ui); background:var(--raised) }
+
+/* VibeSwitch appears both as a full page and as a popover in other tools. */
+[data-bs-theme=dark] .admin-app :is(.vibe-widget,.vibe-dashboard,.vibe-popover,.vibe-dialog) {
+    --vibe-soft:var(--raised);
+    --vibe-available:var(--mint);
+    --vibe-using:var(--accent-ui);
+    --vibe-exhausted:var(--amber);
+    border-color:var(--line);
+}
+[data-bs-theme=dark] .admin-app :is(.vibe-widget>button,.vibe-button:not(.primary,.danger),.vibe-popover button,
+    .vibe-dialog button:not(.primary,.danger),.vibe-list-index,.vibe-manual) {
+    background:var(--raised); color:var(--admin-ink); border-color:var(--edge-ui);
+}
+[data-bs-theme=dark] .admin-app :is(.vibe-widget>button,.vibe-button:not(.primary,.danger),.vibe-popover button):hover { background:var(--blue-ui) }
+[data-bs-theme=dark] .admin-app :is(.vibe-account-row,.vibe-detail-state,.vibe-quick-row,.vibe-badge.using) {
+    background:var(--blue-ui); color:var(--accent-ui); border-color:#376c91;
+}
+[data-bs-theme=dark] .admin-app :is(.vibe-account-row,.vibe-detail-state,.vibe-quick-row).available,
+[data-bs-theme=dark] .admin-app .vibe-badge:not(.using,.exhausted) {
+    background:var(--green-ui); color:var(--mint); border-color:#2a675b;
+}
+[data-bs-theme=dark] .admin-app :is(.vibe-account-row,.vibe-detail-state,.vibe-quick-row,.vibe-badge).exhausted {
+    background:var(--gold-ui); color:var(--amber); border-color:#866434;
+}
+[data-bs-theme=dark] .admin-app .vibe-account-row[aria-pressed=true] { border-color:currentColor }
+[data-bs-theme=dark] .admin-app :is(.vibe-list-copy small,.vibe-eyebrow,.vibe-stat small,.vibe-list-group,
+    .vibe-detail-eyebrow,.vibe-detail-note,.vibe-detail-state p,.vibe-quick-actions small,.vibe-back-to-list) { color:var(--admin-muted) }
+[data-bs-theme=dark] .admin-app :is(.vibe-detail-title,.vibe-account-row .vibe-row-arrow,.vibe-status-word) { color:inherit }
+[data-bs-theme=dark] .admin-app :is(.vibe-popover>a,.vibe-list-group.using) { color:var(--accent-ui) }
+[data-bs-theme=dark] .admin-app :is(.vibe-list-group.available,.vibe-account-timer.available) { color:var(--mint) }
+[data-bs-theme=dark] .admin-app :is(.vibe-detail-timer,.vibe-list-group.exhausted,.vibe-list-meta .vibe-mono,
+    #vibe-widget-next,#vibe-status,#vibe-quick-error) { color:var(--amber) }

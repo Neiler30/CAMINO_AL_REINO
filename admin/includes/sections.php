@@ -1,5 +1,8 @@
 <?php
 $adminSections = [
+    'pulse' => ['Kingdom Pulse', 'Avisos push, automatizaciones y dispositivos.', 'events', 'DEKLAN STUDIO'],
+    'command-center' => ['MCP Command Center', 'Agentes, conexiones y trazas de campaña.', 'vibeswitch', 'DEKLAN STUDIO'],
+    'api-platform' => ['Camino al Reino API', 'Contrato OpenAPI y explorador interno.', 'bible', 'DEKLAN STUDIO'],
     'cinematics' => ['Introducciones y cinemáticas', 'Configura la llegada a Génesis y el paso a Mateo.', 'path', 'AJUSTES'],
     'stories' => ['Estudio Narrativo', 'Edita las historias, voces y ayudas del Camino.', '../stories/studio', 'AJUSTES'],
     'guides' => ['Estudio de tutoriales', 'Edita los guiones, prepara las voces y ensaya las guías.', 'bible', 'AJUSTES'],

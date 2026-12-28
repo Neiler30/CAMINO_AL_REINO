@@ -8,8 +8,7 @@ session_start();require __DIR__.'/../php/includes/db.php';require __DIR__.'/../p
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <title>Logros y recompensas · Administración</title>
-    <link rel="stylesheet" href="css/admin-shell.css?v=2">
-    <link rel="stylesheet" href="css/admin-workspace.css?v=2">
+    <?php require __DIR__.'/includes/theme.php'; ?>
     <link rel="stylesheet" href="css/achievements.css?v=2">
     <link rel="stylesheet" href="../css/achievements.css?v=2">
     <script src="js/achievements.js?v=4" defer></script>

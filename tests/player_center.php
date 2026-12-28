@@ -166,6 +166,52 @@ try{
  pc_expect(count($state['recompensas_log'])===count($prior['recompensas_log'])&&gp_summary($conn,$uid)['knowledge']===$knowledge,'sin inflar ganancias históricas');
  $apply($preview(),$new['player_id']);$takePass();$takeRank();ach_claim($conn,$uid,$grant);
  pc_expect(pc_state($conn,$uid)['user']===$prior['user']&&st_bag($conn,$uid)['half']===1,'segunda retirada completa con ledger único');
+ // The fake account gets its own history, independent of real calendar dates.
+ $pid=identity_create_user($conn,'Calendario QA','calendar@example.com','!')['id'];
+ $now=daily_reward_clock();
+ $grant=['type'=>'grant_daily','week'=>$now['week'],'day'=>$now['day']];
+ $request=['ops'=>[$grant],'reason'=>'Recuperación de prueba'];
+ $previewDaily=fn()=>pc_process($conn,$pid,$actor,['action'=>'preview']+$request,$catalog);
+ $before=pc_state($conn,$pid);
+ $ticket=$previewDaily();
+ pc_expect(pc_state($conn,$pid)===$before,'la vista previa del día no paga');
+ $applyDaily=fn()=>pc_process($conn,$pid,$actor,['action'=>'apply','ticket'=>$ticket['ticket']]+$request,$catalog);
+ $applyDaily();
+ $after=daily_reward_snapshot($conn,$pid);
+ pc_expect(!$after['can_claim_today']&&$after['claimed_days']===1&&$after['wallet']['xp']===$before['user']['xp']+$after['current_reward']['xp'],'entrega administrativa de hoy');
+ $reject($applyDaily,'ticket consumido');
+ $reject($previewDaily,'fecha ya entregada');
+ pc_expect(daily_reward_claim($conn,$pid)['already_claimed'],'cobro normal después de entrega administrativa');
+ $sun=new DateTimeImmutable('2025-02-09 12:00',new DateTimeZone('America/Bogota'));
+ $mon=$sun->modify('-6 days');
+ $past=['week'=>'2025-02-03'];
+ $run=function($day,$at)use($conn,$pid,$past){
+  $conn->begin_transaction();
+  try{daily_reward_wallet($conn,$pid,true);pc_daily_grant($conn,$pid,$past+['day'=>$day],$at);$conn->commit();}
+  catch(Throwable $e){$conn->rollback();throw $e;}
+ };
+ $reject(fn()=>$run(2,$mon),'no anticipar días');
+ $reject(fn()=>$run(1,$sun->modify('+1 day')),'semana caducada');
+ $reject(fn()=>$run('bonus',$sun),'bono incompleto');
+ for($i=1;$i<=6;$i++)$run($i,$sun);
+ $reject(fn()=>$run('bonus',$sun->modify('-1 day')),'bono antes del domingo');
+ $prior=daily_reward_snapshot($conn,$pid,$sun);
+ $run('bonus',$sun);
+ $reject(fn()=>$run('bonus',$sun),'bono duplicado');
+ $paid=daily_reward_snapshot($conn,$pid,$sun);
+ pc_expect($paid['can_claim_today']&&!$paid['can_claim_bonus']&&$paid['wallet']['sabiduria']===$prior['wallet']['sabiduria']+$prior['bonus_reward']['sabiduria'],'bono independiente del domingo');
+ $normal=daily_reward_claim($conn,$pid,$sun);
+ pc_expect(!$normal['bonus_claimed']&&$normal['state']['claimed_days']===7,'domingo sigue disponible sin duplicar bono');
+ $detail=pc_read($conn,$pid,$actor,$catalog)['daily'];
+ pc_expect(count($detail['days'])===7&&$detail['bonus_count']===1&&$detail['last_bonus_week']===$past['week'],'historial de bonos y siete días');
+ $race=identity_create_user($conn,'Jugador QA','race@example.com','!')['id'];
+ $ticket=pc_process($conn,$race,$actor,['action'=>'preview']+$request,$catalog);
+ $claimed=daily_reward_claim($conn,$race);
+ $reject(fn()=>pc_process($conn,$race,$actor,['action'=>'apply','ticket'=>$ticket['ticket']]+$request,$catalog),'cobro del jugador entre vista previa y confirmación');
+ pc_expect(daily_reward_wallet($conn,$race)===$claimed['wallet'],'el cobro simultáneo no duplica el saldo');
+ $reject(fn()=>pc_process($conn,$race,$actor,['action'=>'preview','policy'=>'collect']+$request,$catalog),'la entrega diaria no cobra otros premios');
+ for($i=0;$i<7;$i++)$normal=daily_reward_claim($conn,$race,$mon->modify("+$i days"));
+ pc_expect($normal['bonus_claimed']&&$normal['state']['claimed_days']===7&&daily_reward_claim($conn,$race,$sun)['already_claimed'],'el cobro habitual conserva domingo y bono juntos una sola vez');
 }finally{
  $conn->select_db($source);
  if(preg_match('/^car_qa_[a-f0-9]{12}$/D',$test))$conn->query("DROP DATABASE `$test`");

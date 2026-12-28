@@ -29,7 +29,7 @@ auth_require_admin($conn,'../index.php');
 <!doctype html><html lang="es"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Economía · Administración de Camino al Reino</title>
-<link rel="stylesheet" href="css/admin-shell.css?v=2">
+<?php require __DIR__.'/includes/theme.php'; ?>
 <link rel="stylesheet" href="css/player-center.css?v=1">
 <link rel="stylesheet" href="css/economy-center.css?v=2">
 <script src="js/admin-shell.js?v=2" defer></script>

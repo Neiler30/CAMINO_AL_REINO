@@ -6,6 +6,7 @@ return [
     'salir' => 'logout',
     'info' => 'info',
     'documentacion' => 'documentation',
+    'api' => 'api-portal',
     'descarga' => 'descarga',
     'inicio' => 'home',
     'camino' => 'camino',

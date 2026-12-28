@@ -8,7 +8,7 @@
 
 Una aventura de preguntas bíblicas para móvil. Recorre el mapa, descubre qué pistas ofrece cada pasaje y comparte el desafío con tu grupo.
 
-<p><img src="docs/readme/estado.svg" width="572" alt="Versión 1.5.0 · Jugable · PWA instalable · En desarrollo"></p>
+<p><img src="docs/readme/estado.svg" width="572" alt="Versión 1.6.0 · Jugable · PWA instalable · En desarrollo"></p>
 
 [El juego](#sobre-el-juego) · [Galería](#recorrido-visual) · [Desafío](#prueba-un-desafío) · [Campaña](#estado-de-la-campaña) · [Instalación](#instalación) · [Documentación](#documentación) · [Autoría](#autoría)
 
@@ -26,7 +26,7 @@ Puedes jugar a tu ritmo, repasar en familia o abrir una sala para tu grupo de j�
 
 **El parche 1.1.4** muestra los avisos activos en cada entrada al juego con un acceso directo a su detalle. El parche 1.1.3 permite pausar y ampliar los avisos de versiones desde Administración. El parche 1.1.2 incorpora el avance automático de los tutoriales y reinicia sus explicaciones para todas las cuentas. La [versión 1.1.0](docs/RELEASES.md) incorporó la Guía del Reino y los avisos de publicación.
 
-**La versión 1.0.0 es el primer lanzamiento jugable.** El Pentateuco está completo y ya puedes jugar los primeros 15 de los 30 niveles de Josué. El desarrollo continúa.
+**La versión 1.0.0 es el primer lanzamiento jugable.** La revisión R007 de la versión 1.6.0 incluye ocho libros completos hasta Rut y los primeros 15 niveles de 1 Samuel. Hay 255 niveles con 2.550 preguntas, incluidos 32 Desafíos de Sabiduría. El desarrollo continúa.
 
 ## Recorrido visual
 
@@ -188,12 +188,17 @@ La [Guía del Reino](app/pages/documentation.php) está en `/documentacion` dent
 
 <div align="center">
 
-<img src="imgs/mobile/icons/crown-v1.webp" width="62" alt="">
+Desarrollado por<br>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="imgs/mobile/studio/deklan-studio.svg#inverse">
+  <img src="imgs/mobile/studio/deklan-studio.svg" alt="DEKLAN STUDIO" width="184">
+</picture>
 
-**DEKL4N dev**<br>
-Desarrollado por **Neyller Castro** · 2026
+Software Development · Technology · Digital Experiences
 
-[Versión 1.5.0](data/releases.json) · Guía y novedades del Reino
+**Neyller Castro** · 2026
+
+[Versión 1.6.0](data/releases.json) · Guía y novedades del Reino
 
 [Volver al inicio](#camino-al-reino)
 

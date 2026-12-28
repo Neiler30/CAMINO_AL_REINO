@@ -41,7 +41,8 @@ dialog.th-show{position:fixed;inset:0;width:min(100%,480px);height:100%;height:1
 .th-sparks i:nth-child(3n){filter:hue-rotate(55deg)}
 .th-show.th-complete :is(.th-guide,.th-top,.th-message,.th-reveal){display:none}
 .th-final{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:safe center;gap:clamp(8px,2dvh,18px);padding:5%;overflow:auto}
-.th-final small{color:#ffde82;letter-spacing:2px}
+.th-top b img,.th-final small img{display:block;width:min(32vw,116px);height:auto;filter:drop-shadow(0 1px 4px #031537)}
+.th-final small img{width:min(42vw,155px)}
 .th-final h2{font-size:clamp(24px,7vw,32px);line-height:1.08;text-shadow:0 3px 0 #053265;color:#fff5c3;margin:0;text-wrap:balance}
 .th-final p{margin:0;color:#fff;font-size:14px;max-width:36ch}
 .th-profile{width:100%;min-height:160px;height:clamp(160px,30dvh,280px);display:flex;align-items:center;position:relative;padding:4%;border:2px solid #ffdc86;box-shadow:0 5px #905119;background:linear-gradient(100deg,#06234d30,#011739bf),var(--scene) center/cover;border-radius:25px}

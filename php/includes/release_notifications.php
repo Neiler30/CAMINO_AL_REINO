@@ -59,6 +59,8 @@ function release_dispatch(mysqli $db, array $history): void {
     if ($last >= array_key_last($history)) return;
     // Schema creation must finish before the first transaction starts.
     release_schema($db, $history);
+    require_once __DIR__.'/pulse_notices.php';
+    $push=(bool)$db->query("SHOW TABLES LIKE 'pulse_jobs'")->num_rows;
     foreach ($history as $id => $entry) {
         if ($id <= max(1, $last)) continue;
         $db->begin_transaction();
@@ -77,6 +79,7 @@ function release_dispatch(mysqli $db, array $history): void {
                 $send = $db->prepare("INSERT INTO notifications (user_id, type, message, related_id)
                     SELECT id, 'game_release', ?, ? FROM users");
                 $send->execute([$text, $id]);
+                if($push)kp_publish_notice($db,'release',(int)$id,$entry['title'],$entry['summary'],'documentacion#publicacion-'.$id);
                 $db->prepare('UPDATE game_release_log SET recipients=? WHERE release_id=?')
                     ->execute([$send->affected_rows, $id]);
             }
@@ -130,6 +133,15 @@ function release_sync(mysqli $db, ?int $player = null): array {
     if (count($history) < 2 || !release_delivery_enabled()) return [];
     try {
         release_dispatch($db, $history);
+        // Keep deliveries separate from login, even on hosting without a cron service.
+        if(PHP_SAPI!=='cli' && $db->query("SELECT 1 FROM pulse_jobs WHERE status='pending' AND reason LIKE 'notice-%' AND due<=UNIX_TIMESTAMP() LIMIT 1")->fetch_row()){
+            register_shutdown_function(static function()use($db){
+                if(session_status()===PHP_SESSION_ACTIVE)session_write_close();
+                if(function_exists('fastcgi_finish_request'))fastcgi_finish_request();
+                try{require_once __DIR__.'/pulse_notices.php';kp_drain_notices($db);}
+                catch(Throwable $e){error_log('Pulse · cola de avisos '.$e->getCode());}
+            });
+        }
         if ($player !== null) return release_pending($db, $player, $history);
     } catch (Throwable $e) {
         // The game remains available. An uncommitted publication is retried on the next visit.

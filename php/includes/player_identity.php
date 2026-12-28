@@ -69,6 +69,10 @@ function identity_same_pool(mysqli $db,int $a,int $b):bool{
 }
 function identity_csrf(): string { $_SESSION['auth_csrf']??=bin2hex(random_bytes(32));return $_SESSION['auth_csrf']; }
 function identity_start_session(array $user): void {
+    if(!empty($_COOKIE['car_pulse']) && isset($GLOBALS['conn'])){
+        require_once __DIR__.'/pulse_device.php';
+        kp_forget($GLOBALS['conn'],(int)$user['id']);
+    }
     session_regenerate_id(true);
     $_SESSION['player_epoch']=(int)($user['session_epoch']??0);
     $_SESSION['user_id']=(int)$user['id'];$_SESSION['player_id']=(string)$user['player_id'];

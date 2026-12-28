@@ -20,7 +20,7 @@ function rs_options($choices,$chosen=''){
 <!doctype html><html lang="es"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Centro de Sala · Camino al Reino</title>
-<link rel="stylesheet" href="css/admin-shell.css?v=2">
+<?php require __DIR__.'/includes/theme.php'; ?>
 <link rel="stylesheet" href="css/sala.css?v=2">
 <script defer src="js/admin-shell.js?v=2"></script>
 <script defer src="js/sala.js?v=4"></script>

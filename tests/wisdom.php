@@ -195,3 +195,144 @@ $draft = $jos;
 [$draft['levels'][5], $draft['levels'][6]] = [$draft['levels'][6], $draft['levels'][5]];
 check_wisdom((bool)wisdom_audit($joshua, $draft)['errors'], 'Debe rechazarse el traslado de un desafío a otro nivel');
 echo "OK · Josué, $published niveles con sus desafíos y pistas.\n";
+
+$judges = $catalog[6];
+$jue = json_decode(file_get_contents(wisdom_path($judges)), true, 512, JSON_THROW_ON_ERROR);
+$audit = wisdom_audit($judges, $jue);
+check_wisdom(!$audit['errors'], implode("\n", $audit['errors']));
+check_wisdom(empty($jue['allow_trailing_empty_levels']), 'Jueces debe estar cerrado');
+check_wisdom($audit['special'] === content_plan(7), 'Plan de Sabiduría de Jueces');
+$seen = [];
+foreach ($jue['levels'] as $n => $level) {
+    check_wisdom(count($level['questions']) === CONTENT_SLOTS, "Cobertura de Jueces $n");
+    [$entry, $local] = questions_map_global_level_to_book(180 + $n);
+    check_wisdom($entry['slug'] === 'judges' && $local === $n, "Mapa de Jueces $n");
+    foreach ($level['questions'] as $i => $q) {
+        $id = sprintf('JUE-%d-%02d', $n, $i+1);
+        $stem = explode(' (Jue ', $q['pregunta'])[0];
+        check_wisdom($q['referencia'] === $id && !isset($seen[$stem]), "Identidad de $id");
+        $seen[$stem] = true;
+        check_wisdom(str_starts_with($q['referencia_biblica'], 'Jueces ') && !empty($q['academic_discipline']), "Contexto de $id");
+        check_wisdom($q['pregunta'] === $stem.' (Jue '.substr($q['referencia_biblica'], 7).')', "Pasaje de $id");
+        $challenge = !empty($q['is_wisdom_challenge']);
+        check_wisdom($challenge ? ($q['difficulty'] === 'advanced' && empty($q['pista'])) : !empty($q['pista']), "Ayudas de $id");
+    }
+}
+$draft = $jue;
+$draft['levels'][14]['questions'] = [];
+check_wisdom((bool)wisdom_audit($judges, $draft)['errors'], 'Jueces no admite huecos intermedios');
+$draft = $jue;
+array_pop($draft['levels'][30]['questions']);
+check_wisdom((bool)wisdom_audit($judges, $draft)['errors'], 'Jueces no admite un último nivel incompleto');
+$draft = $jue;
+[$draft['levels'][29], $draft['levels'][30]] = [$draft['levels'][30], $draft['levels'][29]];
+check_wisdom((bool)wisdom_audit($judges, $draft)['errors'], 'El desafío final de Jueces debe permanecer en el nivel 210');
+echo "OK · Jueces 181–210, 295 regulares y cinco desafíos avanzados.\n";
+
+$ruth = $catalog[7];
+$rut = json_decode(file_get_contents(wisdom_path($ruth)), true, 512, JSON_THROW_ON_ERROR);
+$audit = wisdom_audit($ruth, $rut);
+check_wisdom(!$audit['errors'], implode("\n", $audit['errors']));
+check_wisdom(empty($rut['allow_trailing_empty_levels']), 'Rut debe estar cerrado');
+check_wisdom($audit['special'] === content_plan(8), 'Plan de Sabiduría de Rut');
+$seen = [];
+foreach ($rut['levels'] as $n => $level) {
+    check_wisdom(count($level['questions']) === CONTENT_SLOTS, "Cobertura de Rut $n");
+    [$entry, $local] = questions_map_global_level_to_book(210 + $n);
+    check_wisdom($entry['slug'] === 'ruth' && $local === $n, "Mapa de Rut $n");
+    foreach ($level['questions'] as $i => $q) {
+        $id = sprintf('RUT-%d-%02d', $n, $i+1);
+        $stem = explode(' (Rut ', $q['pregunta'])[0];
+        check_wisdom($q['referencia'] === $id && !isset($seen[$stem]), "Identidad de $id");
+        $seen[$stem] = true;
+        check_wisdom(!empty($q['academic_discipline']) && str_starts_with($q['referencia_biblica'], 'Rut ')
+            && $q['pregunta'] === $stem.' ('.$q['referencia_biblica'].')', "Contexto de $id");
+        if (!empty($q['is_wisdom_challenge'])) {
+            check_wisdom($q['difficulty'] === 'advanced' && empty($q['pista']), "Desafío de $id");
+        } else {
+            check_wisdom(!empty($q['pista']) && mb_stripos($q['pista'], $q['respuesta_correcta']) === false, "Pista de $id");
+        }
+    }
+}
+$draft = $rut;
+$draft['levels'][8]['questions'] = [];
+check_wisdom((bool)wisdom_audit($ruth, $draft)['errors'], 'Rut no admite huecos intermedios');
+$draft = $rut;
+array_pop($draft['levels'][30]['questions']);
+check_wisdom((bool)wisdom_audit($ruth, $draft)['errors'], 'Rut no admite niveles a medias');
+$draft = $rut;
+[$draft['levels'][11], $draft['levels'][12]] = [$draft['levels'][12], $draft['levels'][11]];
+check_wisdom((bool)wisdom_audit($ruth, $draft)['errors'], 'El segundo desafío de Rut debe permanecer en el nivel 222');
+$draft = $rut;
+[$draft['levels'][29], $draft['levels'][30]] = [$draft['levels'][30], $draft['levels'][29]];
+check_wisdom((bool)wisdom_audit($ruth, $draft)['errors'], 'El desafío final de Rut debe permanecer en el nivel 240');
+echo "OK · Rut 211–240, 295 regulares y cinco desafíos avanzados.\n";
+
+$samuel = $catalog[8];
+$batch = json_decode(file_get_contents(wisdom_path($samuel)), true, 512, JSON_THROW_ON_ERROR);
+$audit = wisdom_audit($samuel, $batch);
+check_wisdom(!$audit['errors'], implode("\n", $audit['errors']));
+check_wisdom($audit['special'] === [6=>1, 12=>1, 18=>1, 24=>1, 30=>1], 'Plan completo de 1 Samuel');
+$seen = [];
+foreach ($batch['levels'] as $n => $level) {
+    check_wisdom(count($level['questions']) === CONTENT_SLOTS, "Cobertura de 1 Samuel $n");
+    [$entry, $local] = questions_map_global_level_to_book(240 + $n);
+    check_wisdom($entry['slug'] === '1_samuel' && $local === $n, "Mapa de 1 Samuel $n");
+    foreach ($level['questions'] as $i => $q) {
+        $id = sprintf('1SAM-%d-%02d', $n, $i+1);
+        $stem = explode(' (1 Samuel ', $q['pregunta'])[0];
+        check_wisdom($q['referencia'] === $id && !isset($seen[$stem]), "Identidad de $id");
+        $seen[$stem] = true;
+        check_wisdom(!empty($q['academic_discipline']) && str_starts_with($q['referencia_biblica'], '1 Samuel ')
+            && $q['pregunta'] === $stem.' ('.$q['referencia_biblica'].')', "Contexto de $id");
+        if (!empty($q['is_wisdom_challenge'])) {
+            check_wisdom($i === CONTENT_SLOTS-1 && $q['difficulty'] === 'advanced' && empty($q['pista']), "Desafío de $id");
+        } else {
+            check_wisdom(!empty($q['pista']) && mb_stripos($q['pista'], $q['respuesta_correcta']) === false, "Pista de $id");
+        }
+    }
+}
+$draft = $batch;
+$draft['levels'][8]['questions'] = [];
+check_wisdom((bool)wisdom_audit($samuel, $draft)['errors'], '1 Samuel no admite huecos intermedios');
+$draft = $batch;
+array_pop($draft['levels'][15]['questions']);
+check_wisdom((bool)wisdom_audit($samuel, $draft)['errors'], '1 Samuel no admite niveles a medias');
+$draft = $batch;
+[$draft['levels'][11], $draft['levels'][12]] = [$draft['levels'][12], $draft['levels'][11]];
+check_wisdom((bool)wisdom_audit($samuel, $draft)['errors'], 'El segundo desafío de 1 Samuel debe permanecer en 252');
+echo "OK · 1 Samuel 241–270, 295 regulares y cinco desafíos avanzados.\n";
+
+$secondSamuel = $catalog[9];
+$batch = json_decode(file_get_contents(wisdom_path($secondSamuel)), true, 512, JSON_THROW_ON_ERROR);
+$audit = wisdom_audit($secondSamuel, $batch);
+check_wisdom(!$audit['errors'], implode("\n", $audit['errors']));
+check_wisdom($audit['special'] === [6=>1, 12=>1, 18=>1, 24=>1, 30=>1], 'Plan completo de 2 Samuel');
+check_wisdom(empty($batch['allow_trailing_empty_levels']), '2 Samuel exige los treinta niveles');
+$seen = [];
+for ($n = 1; $n <= 30; $n++) {
+    [$entry, $local] = questions_map_global_level_to_book(270 + $n);
+    $items = $batch['levels'][$n]['questions'];
+    check_wisdom($entry['slug'] === '2_samuel' && $local === $n && count($items) === CONTENT_SLOTS,
+        "Mapa y cobertura de 2 Samuel $n");
+    foreach ($items as $i => $q) {
+        $id = sprintf('2SAM-%d-%02d', $n, $i + 1);
+        $stem = explode(' (2 Samuel ', $q['pregunta'])[0];
+        check_wisdom($q['referencia'] === $id && !isset($seen[$stem]), "Identidad de $id");
+        $seen[$stem] = true;
+        check_wisdom(!empty($q['academic_discipline']) && str_starts_with($q['referencia_biblica'], '2 Samuel ')
+            && $q['pregunta'] === $stem.' ('.$q['referencia_biblica'].')', "Contexto de $id");
+        if (!empty($q['is_wisdom_challenge'])) {
+            check_wisdom($i === CONTENT_SLOTS-1 && $q['difficulty'] === 'advanced' && empty($q['pista']), "Desafío de $id");
+        } else {
+            check_wisdom(!empty($q['pista']) && mb_stripos($q['pista'], $q['respuesta_correcta']) === false, "Pista de $id");
+        }
+    }
+}
+$draft = $batch;
+$draft['levels'][30]['questions'] = [];
+check_wisdom((bool)wisdom_audit($secondSamuel, $draft)['errors'], '2 Samuel no admite un cierre vacío');
+$draft = $batch;
+[$draft['levels'][23], $draft['levels'][24]] = [$draft['levels'][24], $draft['levels'][23]];
+check_wisdom((bool)wisdom_audit($secondSamuel, $draft)['errors'], 'El cuarto desafío debe permanecer en 294');
+echo "OK · 2 Samuel 271–300, 295 regulares y cinco desafíos avanzados.\n";

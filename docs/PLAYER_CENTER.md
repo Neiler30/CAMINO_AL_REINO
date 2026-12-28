@@ -1,5 +1,15 @@
 # Centro de jugadores
 
+## Recompensas diarias
+
+En Jugadores → Detalles del jugador → Recompensas se ven los siete días de la semana de Bogotá. Cada casilla distingue recibido, disponible hoy, sin reclamar o próximo. Las cantidades se consultan en la configuración vigente de Economía. El total de bonos recibidos cuenta las semanas registradas con bono cobrado, incluidas las entregas administrativas. Se indica la semana más reciente.
+
+1. Selecciona **Entregar** en un día pendiente de la semana actual, hasta hoy inclusive. Comprueba la cuenta y escribe el motivo.
+2. Previsualiza el cambio de saldo y confirma. Se registra en Historial. Si la ficha cambió, vuelve a cargarla. La vista previa caduca en cinco minutos.
+3. El domingo, con los primeros seis días completos, puedes usar **Entregar bono**. El regalo del domingo y el bono se gestionan por separado. El cobro habitual del jugador sigue entregando ambos cuando corresponden.
+
+La operación individual `grant_daily` reutiliza la transacción de la ficha y la acreditación de `daily_rewards.php`. La cuenta y la semana se bloquean antes de validar. El servidor calcula la fecha y los importes, comprueba el rol, rechaza duplicados y excluye lotes, escenarios y reevaluaciones. No se reinician semanas ni se crean saldos paralelos.
+
 ## Acceso y componentes
 
 Se entra por [Jugadores](../admin/usuarios.php) → **Detalles del jugador**. La URL utiliza el Player ID público de ocho dígitos, incluidos sus ceros iniciales. El directorio mantiene el alta, las notificaciones y la búsqueda paginada. «En línea» estima presencia por actividad en los últimos cinco minutos. El filtro de activos cubre 30 días y el de altas, siete días.

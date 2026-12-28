@@ -74,8 +74,7 @@ $csrf='<input type="hidden" name="csrf" value="'.admin_escape(identity_csrf()).'
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <link rel="stylesheet" href="css/guide-studio.css?v=4"><script src="js/guide-studio.js?v=3" defer></script>
     <title>Estudio de tutoriales · Camino al Reino</title>
-    <link rel="stylesheet" href="css/admin-shell.css?v=2">
-    <link rel="stylesheet" href="css/admin-workspace.css?v=2">
+    <?php require __DIR__.'/includes/theme.php'; ?>
     <link rel="stylesheet" href="css/cinematics.css?v=3">
     <script src="js/admin-shell.js?v=2" defer></script>
 </head>

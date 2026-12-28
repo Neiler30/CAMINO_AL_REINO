@@ -1,0 +1,38 @@
+.kp-launch,.kp-dialog,.kp-toast{font:600 15px/1.35 system-ui,sans-serif;color:#123b5b;box-sizing:border-box}
+.kp-launch[hidden]{display:none}
+.kp-launch{display:flex;align-items:center;justify-content:center;gap:9px;width:100%;min-height:48px;padding:10px 8px;border-radius:17px;background:linear-gradient(#fffdf1,#ffedc8);border:1px solid #e0b55d;box-shadow:0 3px #bc853d;margin:12px 0;cursor:pointer}
+.kp-launch:disabled{cursor:default;opacity:1}
+.kp-launch svg{flex:none}
+.kp-launch span{flex:1;min-width:0;text-align:left;overflow-wrap:anywhere}
+.kp-launch small{display:block;margin-top:2px;color:#6b553a;font:600 11px/1.3 system-ui}
+.kp-launch i{flex:none;width:50px;height:28px;box-sizing:border-box;border-radius:18px;background:#786958;padding:3px;box-shadow:inset 0 2px 4px #45231177,0 1px white}
+.kp-launch i::before{content:"";display:block;width:22px;height:22px;border-radius:50%;background:linear-gradient(white,#ffeab4);box-shadow:0 2px 3px #472a1599}
+.kp-launch[aria-checked=true] i{background:#108367}
+.kp-launch[aria-checked=true] i::before{transform:translateX(22px)}
+.kp-launch[aria-checked=true] small{color:#106248}
+.kp-launch:focus-visible{outline:3px solid #0874ad;outline-offset:3px}
+@media(prefers-reduced-motion:no-preference){.kp-launch i::before{transition:transform .18s ease-out}}
+dialog.kp-dialog{width:min(392px,92vw);padding:0 0 21px;margin:auto;background:radial-gradient(ellipse at 50% 56%,#fffefa 15%,#fff0cc 72%,#ffdc91);border:3px solid #ffda77;border-radius:27px;box-shadow:inset 0 0 0 2px #fffce4,0 5px #b06523,0 18px 64px #01112899;max-height:91dvh;overflow:auto;overscroll-behavior:contain;text-align:center}
+.kp-dialog::backdrop{background:#031933bf;backdrop-filter:blur(5px)}
+.kp-dialog .kp-art{position:relative;background:linear-gradient(#1475be,#98e7ff);border-bottom:3px solid #e99b22;overflow:hidden}
+.kp-dialog .kp-art img{width:100%;height:auto;display:block}
+.kp-dialog .kp-art i{position:absolute;left:32%;top:10%;background:#fffceb;width:7%;aspect-ratio:1;clip-path:polygon(50% 0,60% 39%,100% 50%,60% 60%,50% 100%,39% 60%,0 50%,39% 39%);opacity:0}
+.kp-dialog .kp-art i:nth-of-type(2){left:72%;top:46%;width:9%;animation-delay:.45s}
+.kp-dialog .kp-art i:nth-of-type(3){left:30%;top:59%;width:8%;animation-delay:.87s}
+.kp-dialog #kp-heading{position:relative;display:inline-block;padding:8px 19px;margin:-24px auto 0;color:white;font:900 clamp(19px,5.7vw,23px)/1.16 system-ui;letter-spacing:-.6px;background:linear-gradient(#1a9fe0,#065396 70%,#064381);border:2px solid #ffe38a;border-radius:15px 15px 22px 22px;box-shadow:0 3px #99521a,inset 0 2px #8de1ff;text-shadow:0 2px #06396e}
+.kp-dialog #kp-intro{color:#5c4d39;font:500 14px/1.4 system-ui;margin:16px 19px;text-wrap:balance}
+.kp-dialog #kp-intro strong{display:block;color:#133e65;font:800 clamp(16px,4.6vw,18px)/1.25 system-ui;margin-bottom:8px}
+.kp-dialog #kp-link{position:relative;overflow:hidden;font:850 clamp(16px,4.7vw,18px)/1.3 system-ui;cursor:pointer;width:89%;min-height:51px;border:2px solid #fff9ca;border-radius:17px;color:#663309;background:linear-gradient(#fff296,#ffcd44 48%,#ffbb25 51%,#ffac1a);padding:10px 4px;box-shadow:0 4px #ad5d10,0 6px 9px #c4812840,inset 0 -3px #ec8a1099;text-shadow:0 1px #fff9b9}
+.kp-dialog #kp-link:focus:not(:focus-visible){outline:none}
+.kp-dialog #kp-link:focus-visible{outline:3px solid #1476bb;outline-offset:3px}
+.kp-dialog #kp-link:active{transform:translateY(2px);box-shadow:0 2px #ad5d10}
+.kp-toast{position:fixed;bottom:18%;left:50%;transform:translateX(-50%);width:min(350px,90vw);padding:14px;background:#123b5b;border-radius:16px;color:white;z-index:99999}
+@media(max-height:510px){.kp-dialog .kp-art img{max-height:30dvh;object-fit:cover;object-position:50% 42%}.kp-dialog #kp-intro{margin:10px 15px}}
+@media(prefers-reduced-motion:no-preference){
+  .kp-dialog[open]{animation:kp-enter .27s ease-out}
+  .kp-dialog[open] .kp-art i{animation:kp-star 1.5s ease-in-out 2}
+  .kp-dialog[open] #kp-link::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 35%,#fff9,transparent 65%);transform:translateX(-100%);animation:kp-shine 1s .65s ease-out}
+}
+@keyframes kp-enter{from{transform:translateY(12px) scale(.97);opacity:0}}
+@keyframes kp-star{0%,100%{transform:scale(.25) rotate(-35deg);opacity:0}50%{transform:scale(1);opacity:1}}
+@keyframes kp-shine{to{transform:translateX(100%)}}

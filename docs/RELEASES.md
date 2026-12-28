@@ -1,6 +1,132 @@
 # Publicaciones y avisos del Reino
 
+## 28 de diciembre de 2026 · 1.6.0 R009 · 2 Samuel completo
+
+La [publicación #16](https://caminoalreino.gt.tc/documentacion#publicacion-16) reúne las dos tandas revisadas y aprobadas por el titular. [Niveles 271–285](CONTENT_PROGRESS.md#2-samuel--primera-tanda-niveles-271285) y [niveles 286–300](CONTENT_PROGRESS.md#2-samuel--segunda-tanda-niveles-286300) suman 300 preguntas, incluidos cinco desafíos de Sabiduría en 276, 282, 288, 294 y 300. La campaña en producción confirmó 10 libros, 300 niveles, 3.000 preguntas jugables, 40 desafíos y un avance del 15,15 %.
+
+Pasaron las pruebas de Sabiduría, contenido, rutas y publicaciones con base de prueba aislada. Se verificaron por FTPS la [portada de David ante Jerusalén](GAME_UI_KIT.md#campaña--2-samuel-completo), el banco de 2 Samuel y la ficha pública antes de activar el historial. Respaldos de contenido en `20261228-115805-001730` y del historial en `20261228-115954-526235`. Las quince entradas anteriores coinciden con el respaldo.
+
+Inicio mostró el aviso y «Ver detalle» abrió la publicación #16. Se comprobaron la campana de ocho cuentas y la vigencia del modal hasta el 1 de enero de 2027 a las 12:00 de Bogotá. Kingdom Pulse registró un único dispositivo activo. Firebase aceptó `notice-release-16` y el dispositivo confirmó recepción y visualización a las 12:06, con imagen verificada. Sin envío manual adicional.
+
+Se ajustó el encuadre superior únicamente para la portada de 2 Samuel en `css/release-dialog.css`. Inicio, la guía y la vista previa administrativa usan la revisión 4 de la hoja de estilos. Respaldo FTPS `20261228-120320-173421`. Se verificó el aviso publicado en Brave a 320 y 430 px y en escritorio, con el rostro y la corona visibles. Se conservó el aviso original.
+
+## 28 de diciembre de 2026 · 2 Samuel completo en local
+
+Los niveles 286–300 añaden 150 preguntas de 2 Samuel 13–24. Los desafíos corresponden a 288, 294 y 300. Se comprobó la conservación de la primera tanda y pasaron las pruebas de Sabiduría, contenido y rutas. [Lecturas, fuentes y criterios para la revisión editorial de la segunda tanda](CONTENT_PROGRESS.md#2-samuel--segunda-tanda-niveles-286300). Durante la preparación local, producción permaneció en R008 hasta la aprobación de ambas tandas.
+
+## 28 de diciembre de 2026 · Preparación local de 2 Samuel
+
+Primera tanda de 150 preguntas para los niveles 271–285. Los desafíos corresponden a 276 y 282. Se ampliaron las pruebas de contenido y Sabiduría. [Lecturas, fuentes y revisión pendiente](CONTENT_PROGRESS.md#2-samuel--primera-tanda-niveles-271285). Se mantiene R008 en producción, sin activar avisos ni notificaciones.
+
+## 27 de diciembre de 2026 · 1.6.0 R008 · 1 Samuel completo
+
+La [publicación #15](https://caminoalreino.gt.tc/documentacion#publicacion-15) completa los niveles 256–270. El titular revisó y aprobó las 150 preguntas nuevas, incluidos los desafíos de 258, 264 y 270. Ver [distribución y fuentes](CONTENT_PROGRESS.md#1-samuel--segunda-tanda-niveles-256270) y [arte de David](GAME_UI_KIT.md#campaña--1-samuel-completo). Se conservan la versión de la aplicación, la caché PWA y los avisos anteriores.
+
+Pasaron las pruebas de rutas, Sabiduría, contenido y publicaciones con base aislada. El cargador local confirmó 270 niveles sin errores. El panel de producción mostró nueve libros completos, 2.700 preguntas y 35 desafíos. Se revisó el diálogo en Brave a 320 y 430 px y en escritorio. La portada WebP, el JSON de 1 Samuel y la ficha de campaña se verificaron por FTPS antes de activar el historial. Respaldo local de contenido en `20261227-214811-809558`. La entrega se gestiona desde Avisos y Kingdom Pulse sin crear un comunicado adicional.
+
+El respaldo del historial está en `20261227-214946-693444`. Se compararon las catorce entradas anteriores y los primeros quince niveles de 1 Samuel con los respaldos sin detectar diferencias. Inicio mostró el modal y «Ver detalle» abrió la publicación #15. El panel registró ocho envíos a la campana y una vigencia hasta el 31 de diciembre a las 21:50 de Bogotá. Al publicar había seis registros desvinculados y ningún dispositivo activo en Pulse, sin envíos de esta publicación a Firebase. La campana y el modal funcionan independientemente de la inscripción en el dispositivo.
+
+Tras la activación del Android a las 21:57, se comprobó que una sola cuenta tenía un dispositivo válido, la campana de la publicación y ningún trabajo previo para esa novedad. A petición del titular se insertó en producción un único trabajo de noticias con la clave habitual de la publicación, sin replicar el modal ni la campana. Kingdom Pulse confirmó el trabajo 12, `notice-release-15`, pendiente para el 28 de diciembre de 2026 a las 08:00 de Bogotá, al terminar el descanso. Destino `documentacion#publicacion-15`. La ejecución requiere actividad del sitio o del trabajador. Comprobar el envío en el historial antes de considerar una repetición.
+
+El titular pidió una copia inmediata para su cuenta personal. El trabajo 13 usó una clave independiente y mantuvo el texto, la presentación de Noticias y el enlace originales. Firebase aceptó el envío y el Android confirmó la recepción a las 22:03 de Bogotá. La visualización quedó sin confirmar. Se verificó que el trabajo 12 seguía pendiente para las 08:00 del día siguiente y se retiró la utilidad administrativa temporal. La copia no generó otra entrada en la campana ni otro modal.
+
+## 27 de diciembre de 2026 · Kingdom Pulse 2.0
+
+El interruptor conserva el alta en el dispositivo al salir. El diseñador, la entrega enriquecida y los avisos de administración comparten historial. La PWA usa caché v109. Ver [informe, pruebas y límites](KINGDOM_PULSE_2.md).
+
+En cada publicación importante autorizada, activar el registro al final y comprobar en Kingdom Pulse los envíos de la novedad a todos los dispositivos habilitados. El aviso de versión ya incluye la notificación y el modal. Evitar duplicarlo creando un comunicado separado. Respetar los destinatarios privados, permisos y descansos. Las correcciones pequeñas solo se documentan. Las pruebas se limitan al Android administrador.
+
+## 27 de diciembre de 2026 · Pruebas de Kingdom Pulse por categoría
+
+El panel de administración ofrece 17 variantes con vista previa y confirmación individual. Los destinos se validan en el servidor. El historial conserva los envíos anteriores y permite distinguir las pruebas nuevas. Sin migración, cambios de versión pública ni anuncios generales. [Procedimiento](KINGDOM_PULSE.md).
+
+## 27 de diciembre de 2026 · Interruptor de notificaciones en Ajustes
+
+Un único interruptor permite desactivar y volver a activar los avisos en la instalación actual. No cambia el permiso del sistema ni las otras instalaciones. Se valida la sesión y se protegen las bajas frente a renovaciones en curso. Sin migración, anuncio general ni nueva versión pública. Caché PWA v106. [Documentación y pruebas](KINGDOM_PULSE.md).
+
+## 27 de diciembre de 2026 · Activación de notificaciones en Inicio
+
+Tras la prueba física de Android con apertura de Premios, se abre el registro voluntario a todas las cuentas. El aviso ilustrado de Inicio y el acceso en Ajustes muestran una sola acción. Las pruebas siguen limitadas al administrador designado. Se corrige el desfase entre los relojes de PHP y MySQL en Pulse y se actualiza la caché a v105. Sin envíos masivos ni cambios de progreso. Los recordatorios programados requieren un trabajador externo. Ver [Kingdom Pulse](KINGDOM_PULSE.md).
+
+## 27 de diciembre de 2026 · Kingdom Pulse en producción con acceso restringido
+
+Se habilita la prueba para una cuenta administradora autorizada. El servidor verifica el ID y el rol. La migración añadió seis tablas sin modificar estructuras previas. Se respaldó el esquema anterior y los archivos reemplazados. Firebase HTTP v1 aceptó la validación desde el servidor con el remitente cifrado. Se conserva 1.6.0 R007, sin aviso masivo. No se habilita cron ni se programa el PC. Consultar [Kingdom Pulse](KINGDOM_PULSE.md) para el procedimiento de prueba y las limitaciones.
+
+## 27 de diciembre de 2026 · Kingdom Pulse en desarrollo local
+
+[Kingdom Pulse](KINGDOM_PULSE.md) incorpora preferencias de notificaciones web, alta verificada por dispositivo, reglas, historial, pruebas individuales y un trabajador PHP. La PWA local usa caché v104. La migración es aditiva. Se probó con una cuenta aislada de escritorio y Firebase HTTP v1. La activación pública, la validación física en móviles y la infraestructura de programación de producción quedan pendientes. Se conserva la versión publicada, el historial y los avisos de juego.
+
+## 27 de diciembre de 2026 · 1.6.0 R007 · Rut y 1 Samuel
+
+El titular confirmó la revisión independiente de las dos tandas de Rut y la primera de 1 Samuel. La campaña incorpora los niveles 211–255 con 443 preguntas regulares y siete Desafíos de Sabiduría. Tanto el cargador local como el panel de producción muestran 255 niveles y 2.550 preguntas. El avance llega al 12,88 % y el próximo nivel es el 256. El aviso conjunto #14 utiliza la [portada de Rut y Noemí](../imgs/mobile/dispatch-rut-v1.webp). Se conserva el historial anterior, la versión de la aplicación y su caché.
+
+### Administración
+
+- En [Recompensas de la ficha individual](PLAYER_CENTER.md#recompensas-diarias), los siete días y el bono muestran estado e importe. El administrador puede recuperar regalos pendientes de esta semana o entregar el bono del domingo si corresponde. El contador incluye todas las semanas registradas con bono. La operación exige motivo, vista previa y confirmación, con registro en Historial.
+- Las 24 vistas de administración con menú compartido incluyen modo oscuro. El [Centro de Operaciones y el portal de API](STUDIO_PLATFORM.md) separan el contrato público del espacio de trabajo privado. Las consultas a Indubiblia y e-Sword siguen identificadas como simulaciones.
+- Se validaron las rutas, el banco de campaña, el historial de avisos con base aislada, la inicialización repetida de las cuatro tablas del estudio y los contratos de API. Las pruebas de la ficha cubren también el cobro entre vista previa y confirmación, el bloqueo por fecha y el bono separado. Para repetirlas en desarrollo, ejecutar `php tests/player_center.php` y `node --test tests/admin-daily.cjs tests/admin-theme.cjs`.
+
+El despliegue por FTPS respalda y coteja cada archivo. Se conserva la configuración privada. Las pruebas de pago se ejecutaron con usuarios de prueba en una base aislada. En producción se revisó la ficha en modo de consulta. Se verificaron 57 archivos modificados, los 13 registros anteriores intactos, la apertura del centro privado, el contrato público de un solo recurso, el modal en Inicio, la ficha de la guía y los ocho envíos registrados a la campana para el aviso #14.
+
+## 27 de diciembre de 2026 · 1 Samuel 1–15 en local
+
+La [primera tanda de 1 Samuel](CONTENT_PROGRESS.md#1-samuel--primera-tanda-local-niveles-241255) añade 148 preguntas con pista y dos Desafíos de Sabiduría en 246 y 252. La ficha local alcanza 255 niveles, 2.550 preguntas y 32 desafíos. Queda pendiente la revisión editorial independiente. Se conserva la versión pública 1.6.0 R006 y su historial de avisos.
+
+## 26 de diciembre de 2026 · Tema de administración en local
+
+Las 24 vistas con navegación compartida incorporan el [modo oscuro](GAME_UI_KIT.md#administración--modo-oscuro) y conservan la opción clara. La preferencia se guarda en el navegador del administrador. Cambio interno sin migraciones, avisos ni cambios de versión del juego.
+
+## 25 de diciembre de 2026 · Rut completo en local
+
+La [segunda tanda de Rut](CONTENT_PROGRESS.md#rut--segunda-tanda-local-niveles-226240) completa los niveles 226–240 con 147 preguntas regulares y tres Desafíos de Sabiduría en 228, 234 y 240. La ficha local de campaña refleja 2.400 preguntas y 30 desafíos en ocho libros. Ambas tandas requieren revisión editorial independiente antes de su publicación. La versión pública 1.6.0 R006 y los avisos siguen sin cambios.
+
+## 24 de diciembre de 2026 · Rut 1–2 en local
+
+La [primera tanda de Rut](CONTENT_PROGRESS.md#rut--primera-tanda-local-niveles-211225) añade 15 niveles con 148 preguntas regulares y dos Desafíos de Sabiduría. Las pruebas de campaña cubren hasta el nivel 225. Pendiente de revisión editorial independiente y autorización de publicación. Se conserva la versión pública 1.6.0 R006 y el historial de avisos.
+
+## 23 de diciembre de 2026 · Jueces completo · #13 · v1.6.0 R006
+
+El titular revisó y aprobó las dos tandas de Jueces. Los niveles 181–210 añaden 295 preguntas con pista y cinco Desafíos de Sabiduría sin pista. La campaña llega a siete libros completos, 210 niveles, 2.100 preguntas y 25 desafíos. La próxima etapa comienza en Rut. Se conserva la versión de la aplicación y la caché existente.
+
+Se publicó por FTPS la [portada de Gedeón](../imgs/mobile/dispatch-jueces-v1.webp), seguida de `php/api/questions/antiguo/jueces.json` y `data/public-campaign.json`. Tras verificar la página de información y la portada se activó `data/releases.json`. Los doce registros anteriores se mantuvieron intactos. No se desplegaron herramientas del estudio ni se migraron cuentas.
+
+- Pruebas locales de progreso, Sabiduría e historial. Los envíos y cierres se probaron con base aislada. La [guía pública](https://caminoalreino.gt.tc/documentacion#publicacion-13) y su aviso se revisaron a 320, 390, 430 y 1366 px. Información y Descarga conservan la versión 1.6.0.
+- Administración confirmó 2.100 preguntas jugables y 10,61 % de avance. En Inicio, «Ver detalle» abrió la publicación #13. El Estudio de diseño registró ocho notificaciones enviadas y un cierre durante la comprobación. El recuento de envíos no acredita la lectura individual.
+- Respaldos en `%LOCALAPPDATA%\CaminoAlReino\backups`. El directorio `20261223-222742-548333` registra el arte nuevo, `20261223-222856-995417` contiene los datos de campaña anteriores y `20261223-222948-977678` el historial previo. Si surge un problema editorial, pausar la ventana en Avisos y corregir el contenido conservando los identificadores, el historial de envíos y el progreso de los jugadores.
+- En la herramienta local de despliegue, los archivos WebP y JSON se verifican con extensión temporal `.tmp`. Ante un corte al subir, se vuelve a leer el temporal antes de decidir si se puede renombrar. Toda diferencia binaria cancela el reemplazo. Se retiró el temporal vacío de un intento interrumpido. Ocho pruebas del cliente FTPS pasaron en local.
+
+### En desarrollo local · Herramientas de DEKLAN STUDIO
+
+El recorrido editorial muestra las entregas entre nodos, las ramas A–D y el retorno de correcciones. Incluye zoom, centrado y reproducción sincronizada. Se conservan los tiempos de lectura y los expedientes anteriores.
+
+Se incorporaron el centro MCP, el recorrido de producción bíblica con expedientes y fuentes simuladas y el portal de API. Véase el [informe de instalación y pruebas](STUDIO_PLATFORM.md). Requiere la migración del estudio. Cambio de herramientas y documentación sin aviso a jugadores ni cambio de versión del juego.
+
 La [Guía del Reino](../app/pages/documentation.php) se abre en `documentacion`. Contiene el manual, la campaña jugable, el historial de versiones y la vista previa del mismo aviso que se muestra en Inicio. Se puede consultar sin iniciar sesión. Las cuentas, las cifras de destinatarios y las herramientas de administración quedan fuera de esta página.
+
+## Publicar por FTPS en InfinityFree
+
+Desde el 23 de diciembre de 2026, usar el perfil de Windows del proyecto para los despliegues de archivos autorizados. La configuración de esta herramienta es local. No genera versiones, avisos, migraciones ni publicaciones automáticas.
+
+Desde la raíz de `juego`, con PowerShell y Python 3.11 o posterior, comprobar el destino y comparar la lista concreta del cambio. Sin argumentos se verifica únicamente la conexión y el manifiesto.
+
+```powershell
+.\tools\production.ps1
+.\tools\production.ps1 css/studio.css imgs/mobile/studio/deklan-studio.svg
+```
+
+Solo tras una petición de publicación, ejecutar con la misma lista revisada y el parámetro `-Publish`. Ejemplo de sintaxis para un cambio en dos archivos:
+
+```powershell
+.\tools\production.ps1 -Publish css/studio.css imgs/mobile/studio/deklan-studio.svg
+```
+
+- La credencial está en `%LOCALAPPDATA%\CaminoAlReino\infinityfree.credential.xml` con la contraseña cifrada para el usuario y equipo de Windows mediante `Export-Clixml`. Si cambia la clave, renovar el perfil con `Get-Credential` y `Export-Clixml` desde ese usuario. No copiar la credencial al repositorio, al hosting, a un ZIP ni al chat.
+- `tools/production_ftps.py` usa FTPS explícito en el puerto 21 de `ftpupload.net`, valida el certificado, exige cifrado de datos y verifica `/htdocs` y el nombre del manifiesto. Reintenta las consultas interrumpidas. No usa FTP en claro.
+- Solo acepta rutas de ejecución explícitas dentro del proyecto. Omite los archivos iguales. Respeta el orden indicado salvo el Service Worker y el historial de versiones, que van al final en ese orden. Mantener las dependencias antes de las vistas. El flujo de preparación de avisos y las migraciones siguen siendo independientes.
+- Antes de escribir, descarga las versiones anteriores de los archivos que van a cambiar y verifica el respaldo en `%LOCALAPPDATA%\CaminoAlReino\backups\<fecha-hora>`. Revisa otra vez las huellas antes de subir. Verifica cada temporal antes de renombrarlo y lee de nuevo el archivo final. No elimina archivos antiguos del sitio para sincronizar carpetas.
+- La publicación es por archivo. Ante un fallo, consultar `plan.json` y `operaciones.txt` del respaldo, repetir la comparación y revisar cualquier diferencia inesperada antes de continuar. Si hace falta revertir, restaurar solo los archivos afectados desde la copia previa, conservando el trabajo local y revisando aparte los nuevos. Comprobar las rutas públicas y la PWA al terminar.
+
+**Validación inicial.** Acceso real por TLS 1.3 y comparación binaria de `css/studio.css`, `imgs/mobile/studio/deklan-studio.svg` y `data/releases.json` con resultado idéntico. Se recuperó una lectura interrumpida. Las escrituras, los respaldos y los fallos se ensayaron con un servidor simulado mediante `python -I -B tests/production_ftps.py`. La primera publicación autorizada deberá verificar que el alojamiento permita subir y renombrar temporales.
 
 ## Punto de partida
 
@@ -70,7 +196,7 @@ php tools/prepare-release.php --type=minor --guide --areas=docs,notifications,ad
 
 ## Entrega y privacidad
 
-Inicio y la consulta autenticada de la campana llaman a `release_sync`. La primera de esas solicitudes tras la activación distribuye el aviso en el servidor a las cuentas existentes en ese momento. Todas las cuentas, incluidas las nuevas, pueden ver los modales vigentes en Inicio. El historial público sigue disponible al vencer el plazo. Es una notificación interna, sin push del sistema operativo, correo ni permisos del navegador.
+Inicio y la consulta autenticada de la campana llaman a `release_sync`. La primera de esas solicitudes tras la activación distribuye el aviso en el servidor a las cuentas existentes en ese momento. Todas las cuentas, incluidas las nuevas, pueden ver los modales vigentes en Inicio. El historial público sigue disponible al vencer el plazo. Con Kingdom Pulse 2.0, la misma transacción también programa la entrega a dispositivos vinculados de cuentas habilitadas. Se respetan preferencias y descanso. Consultar el historial de Pulse para distinguir lo programado, lo aceptado por Firebase y lo mostrado en el dispositivo.
 
 En Windows, CLI y servidores en loopback, la entrega está desactivada por defecto. En el alojamiento Linux se activa con dirección de servidor no local. La variable de entorno de servidor `CAR_RELEASES_ENABLED=0` permite deshabilitarla en un entorno de ensayo. El valor `1` la activa de forma explícita. Para ensayar entregas, usar exclusivamente una base desechable. Nunca habilitarla en una copia conectada a producción.
 
@@ -252,11 +378,42 @@ La [guía pública](https://caminoalreino.gt.tc/documentacion) pasó de 1.5.0 a 
 
 Se publicó un solo aviso, «Tu colección del Reino», con el paisaje Jardín del Edén. Se comprobó el modal en Inicio y el registro de 8 destinatarios para el envío 12. El [informe de producción](AGRADECIMIENTO.md) detalla las copias, la migración, los controles, las limitaciones y la reversión.
 
-## 21 de diciembre de 2026 · Ajustes locales posteriores a 1.6.0
+## 21 de diciembre de 2026 · Mantenimiento publicado sobre 1.6.0
 
-Pendientes de publicación. Caché del Service Worker preparada en v103. Se mantiene la versión pública y el historial de envíos. Este ajuste no crea avisos de lanzamiento ni requiere migraciones.
+Publicado en [Camino al Reino](https://caminoalreino.gt.tc/inicio). Se instalaron los 21 archivos del parche y después el Service Worker. El dominio entregaba v102 antes de la intervención y v103 al terminar. Se mantiene la versión pública y el historial de envíos. Este ajuste no crea avisos de lanzamiento ni requiere migraciones.
 
 - Corrección del espacio reservado a los marcos de perfil, clasificación y vistas sociales. Actualización del diario y la bolsa en Premios. El podio presenta los premios de los lotes por turnos, con pausa, miniaturas y controles. Se conservan las presentaciones de personajes y ascensos. Ver [Game UI Kit](GAME_UI_KIT.md).
 - Inicio y la campana comparten la misma consulta. Con el juego visible se vuelve a consultar tres segundos después de cada respuesta, o siete con ahorro de datos. Al recuperar visibilidad o conexión se comprueba de nuevo. Los errores espacian los intentos hasta un minuto. Las invitaciones y solicitudes nuevas actualizan la campana y su lista abierta.
 - El parámetro `watch` de `get_notifications.php` compara una huella privada por jugador de los últimos 50 avisos, su programación y lectura, el estado de la sala y las solicitudes pendientes de amistad y clan. Si coincide, devuelve HTTP 204. La sincronización completa se fuerza cada 30 segundos aproximadamente y al abrir la campana o responder. Las consultas intermedias omiten la escritura de presencia en `db.php` y conservan los controles de sesión. No se usa Firebase ni se piden permisos de notificación. No hay entrega en segundo plano.
-- Validación local con Chrome y datos simulados en 320, 360, 390, 430 y 1280 px. Pruebas de presentación, apariencia, recuento de avisos, respuesta 204 y rotación. La consulta de huella se probó con tablas temporales de MariaDB, incluidas altas de solicitudes, aislamiento de cuentas, cambios de sala, lectura y programación. Al desplegar, mantener las credenciales del hosting y comprobar con dos cuentas la latencia real y la carga del servidor.
+- Validación local con Chrome y datos simulados en 320, 360, 390, 430 y 1280 px. Pruebas de presentación, apariencia, recuento de avisos, respuesta 204 y rotación. La consulta de huella se probó con tablas temporales de MariaDB, incluidas altas de solicitudes, aislamiento de cuentas, cambios de sala, lectura y programación.
+- Comprobación en producción con Chrome y una sesión autenticada. Se revisaron Inicio, Perfil, Amigos, el podio y la lista del Ranking, la campana, Historias del Camino y Mis ayudas. La consulta de avisos devolvió HTTP 200 y después cuatro respuestas HTTP 204 sin cambios, separadas por unos 3,3 s. Se comprobó la entrega del código del carrusel, los logros, el Pase y Tesoros. La rotación se ensayó con datos simulados para conservar los premios de los jugadores. Falta medir el tiempo desde una invitación real entre dos cuentas y comprobar la actualización en teléfonos instalados.
+- El directorio privado Camino-parche-v103 en Descargas contiene los dos paquetes, el manifiesto de huellas y respaldo102.zip. La reversión se reconstruyó con la copia anterior de htdocs y los archivos de publicación de 1.6.0. Conservar db.local.php y el historial de envíos. Si hay que revertir, restaurar los componentes afectados y publicar el Service Worker estable con una revisión de caché superior.
+
+## Identidad de DEKLAN STUDIO · Publicado el 21 de diciembre de 2026
+
+La firma identifica al estudio y conserva el crédito de Neyller Castro. Se mantiene la versión del juego, el historial de envíos, el manifiesto, la caché de la PWA y la identidad de Camino al Reino. El texto del regalo se corrigió en la entrada que ya existía. No se genera un anuncio ni un nuevo evento.
+
+### Archivos y alcance
+
+| Área | Archivos |
+| --- | --- |
+| Identidad compartida | `app/studio.php`, `css/studio.css`, `imgs/mobile/studio/deklan-studio.svg` |
+| Acceso, cuenta guardada y Ajustes | `includes/auth-screen.php`, `includes/developer-credit.php`, `app/pages/settings.php`, `css/game-ui.css` |
+| Información, descarga, guía y pie | `includes/public-page.php`, `includes/public-footer.php`, `css/public.css`, `app/guide.php` |
+| Administración, Inicio y agradecimiento | `admin/includes/navigation.php`, `admin/agradecimiento.php`, `app/pages/home.php`, `js/gratitude.js`, `css/gratitude.css`, `php/includes/gratitude.php` |
+| Subtítulos, colección e historial | `data/agradecimiento.json`, `data/appearance.json`, `data/releases.json` |
+| Documentación | `README.md`, `docs/AGRADECIMIENTO.md`, `docs/GAME_AUDIO_KIT.md`, `docs/GAME_UI_KIT.md`, `docs/RELEASES.md` |
+| Pruebas | `tests/studio-brand.cjs`, `tests/gratitude.cjs`, `tests/gratitude.php` |
+
+### Compatibilidad y comprobaciones
+
+La confirmación de activación en el panel exige escribir «DEKLAN STUDIO». La interfaz y la validación del servidor usan el mismo nombre. La edición, los permisos y los premios permanecen intactos. Para conservar el acceso a las voces anteriores, se mantienen los nombres internos de los dos MP3, su resolución y almacenamiento en `php/includes/gratitude.php` y la prueba `tests/gratitude-voice.cjs`. Las grabaciones no se reeditaron y pueden pronunciar la marca anterior.
+
+Se revisaron textos, nombres de archivo y variantes de escritura del estudio en el árbol local. La prueba `node --test tests/studio-brand.cjs tests/gratitude.cjs tests/gratitude-voice.cjs` pasó con Chrome y datos simulados. Cubre las firmas en 320, 360, 390, 430 y 1280 px, el diálogo de agradecimiento y la reproducción con ambos guías. También se validaron la sintaxis PHP, el JavaScript y los JSON. Las pruebas locales se ejecutaron sin conexión a la base de datos.
+
+### Publicación en InfinityFree
+
+Se publicaron 20 archivos en tres paquetes en [Camino al Reino](https://caminoalreino.gt.tc/info). Primero se instalaron el SVG, el componente, su CSS y la cabecera pública. Después se integraron las pantallas y el agradecimiento. Por último se sustituyó únicamente el texto de la marca en la publicación #12. Se conserva la versión 1.6.0 R005 y la caché v103. Las páginas se sirven por red, el SVG tiene una ruta nueva y la escena usa la revisión 3 de su CSS y JS.
+
+- En Brave se comprobó la nueva firma en Información, Descarga, Guía, registro, cuenta guardada y Ajustes. El navegador cargó las dos variantes del SVG. Se verificó el cambio de nombre en el texto del historial. Los tamaños de los otros 19 archivos coinciden con los que muestra el gestor de archivos. No se activó el evento ni se probó la reclamación con cuentas reales.
+- En Descargas, la carpeta privada Camino-DEKLAN-STUDIO-20261221 contiene los tres ZIP, las huellas locales y respaldo-v103.zip. El respaldo de los 17 archivos sustituidos se reconstruyó desde la copia previa de htdocs y las entregas de 1.6.0 y v103, comparadas con la revisión local anterior. Para revertir, restaurar esos 17 archivos en htdocs. Los tres recursos nuevos quedarían sin referencias. No hay cambios de esquema ni migraciones.

@@ -11,6 +11,15 @@ if (!isset($_SESSION['user_id'])) {
     header('Location: ./');
     exit();
 }
+if(isset($_SESSION['pulse_return'])){
+    $pending=$_SESSION['pulse_return'];
+    unset($_SESSION['pulse_return']);
+    require_once 'php/includes/pulse_device.php';
+    if($pending['until']>=time() && $pending['uid']===(int)$_SESSION['user_id'] && $pending['installation']===kp_installation()){
+        header('Location: '.$pending['path'],true,303);
+        exit;
+    }
+}
 require_once 'php/includes/release_notifications.php';
 require_once 'php/includes/player_identity.php';
 $dispatches = release_sync($conn, (int)$_SESSION['user_id']);
@@ -352,7 +361,7 @@ $displayUserName = user_badge_render_name($userName, $isAdminUser, ['glow' => tr
 <link rel="stylesheet" href="css/daily-rewards.css?v=1">
 <link rel="stylesheet" href="css/daily-word.css?v=1">
 <script src="js/daily-word.js?v=1" defer></script>
-<?php if ($dispatches || $manualNotices): ?><link rel="stylesheet" href="css/release-dialog.css?v=3"><?php endif ?>
+<?php if ($dispatches || $manualNotices): ?><link rel="stylesheet" href="css/release-dialog.css?v=4"><?php endif ?>
 </head>
 <body class="kingdom-page kingdom-home home-page game-shared-page">
     <div class="game-container">
@@ -997,8 +1006,8 @@ $displayUserName = user_badge_render_name($userName, $isAdminUser, ['glow' => tr
     </script>
     <script src="js/social.js?v=2"></script>
     <?php if(empty($isDemoMode)&&empty($_SESSION['campaign_test_user'])): ?>
-    <link rel="stylesheet" href="css/gratitude.css?v=2">
-    <script defer src="js/gratitude.js?v=2" data-token="<?=identity_csrf()?>"></script>
+    <link rel="stylesheet" href="css/gratitude.css?v=3">
+    <script defer src="js/gratitude.js?v=3" data-studio="<?=CAR_STUDIO?>" data-logo="<?=CAR_STUDIO_LOGO?>" data-token="<?=identity_csrf()?>"></script>
     <?php endif;?>
 </body>
 </html>

@@ -152,6 +152,7 @@
   dialog.addEventListener('click',event=>{if(event.target===dialog)close();});
   dialog.addEventListener('cancel',rememberFlights);
   dialog.addEventListener('close',()=>{animateFlights();opener.focus({preventScroll:true});});
+  if(location.hash==='#diaria')open();
   window.showDailyRewards=open;window.closeDailyRewards=close;window.checkDailyRewards=()=>refresh().catch(()=>{});
   document.addEventListener('visibilitychange',()=>{if(!document.hidden&&!busy)refresh().then(()=>{if(dialog.open&&!receipt)render();}).catch(()=>{});});
   window.addEventListener('storage',event=>{if(event.key==='camino.daily.refresh'&&!busy){try{if(JSON.parse(event.newValue).userId===player.id)refresh().then(()=>{if(dialog.open&&!receipt)render();}).catch(()=>{});}catch{}}});

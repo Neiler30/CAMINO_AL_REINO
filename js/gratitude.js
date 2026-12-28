@@ -13,17 +13,26 @@ function present(data,preview=false){
  dialog.className='th-show';dialog.setAttribute('aria-label','Gracias por caminar con nosotros');
  dialog.innerHTML=`<section class="th-stage">
  <div class="th-light"></div><div class="th-sparks" aria-hidden="true"></div>
- <div class="th-top"><b>DEKLAN dev</b><button type="button" class="th-skip">Omitir narración ›</button></div>
+ <div class="th-top"><b></b><button type="button" class="th-skip">Omitir narración ›</button></div>
  <div class="th-guide"><img alt=""><canvas hidden></canvas></div>
  <div class="th-reveal"><img alt="Joven explorador"></div>
  <div class="th-message"><header><b></b><button hidden type="button" class="th-hear">Escuchar</button></header><div aria-live="polite"></div></div>
- <div class="th-final" hidden><small>DEKLAN dev</small><h2>¡Gracias por caminar con nosotros!</h2>
+ <div class="th-final" hidden><small></small><h2>¡Gracias por caminar con nosotros!</h2>
  <p>Estudio de desarrollo de Camino al Reino</p>
  <div class="th-profile"><img class="th-hero" alt=""><div><div class="th-avatar"><img alt=""><img alt=""></div><strong></strong><img class="th-banner" alt="Joven explorador"></div></div>
  <b>Joven explorador · Edición limitada</b>
  <p>Confirma para equipar tu título antes del 26 de diciembre de 2026, hora de Colombia.</p>
  <button class="th-confirm" type="button"></button><p role="status"></p></div>
  </section>`;
+
+ if(script.dataset.logo){
+  for(const holder of dialog.querySelectorAll('.th-top b, .th-final small')){
+   const logo=document.createElement('img');
+   logo.src=url(script.dataset.logo+'#inverse');
+   logo.alt=script.dataset.studio;
+   holder.append(logo);
+  }
+ }
  const get=s=>dialog.querySelector(s),card=get('.th-final'),accept=get('.th-confirm'),skip=get('.th-skip'),hear=get('.th-hear');
  const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
  const mixer=preview?null:window.audio;
@@ -223,7 +232,7 @@ if(admin){
   const op=button.dataset.op,box=button.closest('[data-actor]'),out=box?.querySelector('[role=status]')||admin.querySelector('#report');
   const body=new FormData();body.set('op',op);body.set('revision',admin.dataset.rev);
   if(op==='activate'){
-   const text=prompt('Activar una sola vez para todos los jugadores. Escribe DEKLAN dev para confirmar.');
+   const text=prompt('Activar una sola vez para todos los jugadores. Escribe '+script.dataset.studio+' para confirmar.');
    if(!text)return;body.set('confirm',text);
   }
   if(box){

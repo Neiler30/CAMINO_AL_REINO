@@ -9,8 +9,7 @@ auth_require_admin($conn,'../index.php');$activePage='stories';
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="story-token" content="<?= identity_csrf() ?>">
 <title>Estudio Narrativo · Camino al Reino</title>
-<link rel="stylesheet" href="css/admin-shell.css?v=2">
-<link rel="stylesheet" href="css/admin-workspace.css?v=2">
+<?php require __DIR__.'/includes/theme.php'; ?>
 <link rel="stylesheet" href="../css/stories.css?v=4">
 <link rel="stylesheet" href="css/stories.css?v=7">
 <link rel="stylesheet" href="../css/saga-landmarks.css?v=1">

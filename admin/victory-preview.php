@@ -60,8 +60,7 @@ $stage=isset($_GET['stage']);
 
 </html>
 <?php exit;endif; ?>
-<link rel="stylesheet" href="css/admin-shell.css?v=2">
-<link rel="stylesheet" href="css/admin-workspace.css?v=2">
+<?php require __DIR__.'/includes/theme.php'; ?>
 <link rel="stylesheet" href="css/design-studio.css?v=1">
 <link rel="stylesheet" href="css/victory-preview.css?v=1">
 </head>

@@ -390,7 +390,7 @@
         "changes": [
             "En Perfil, abre Mi apariencia y elige Por recibir. Si ya cobraste una meta del Pase, puedes recoger la pieza que faltaba sin repetir el nivel.",
             "Prueba cómo lucen los efectos en tu perfil y al ganar una partida de campaña. Toca una pieza disponible para equiparla.",
-            "El regalo de DEKLAN dev se confirma por separado en Inicio durante el evento. Joven explorador estará disponible hasta el 25 de diciembre de 2026, hora de Colombia."
+            "El regalo de DEKLAN STUDIO se confirma por separado en Inicio durante el evento. Joven explorador estará disponible hasta el 25 de diciembre de 2026, hora de Colombia."
         ],
         "components": [
             "characters",
@@ -416,5 +416,129 @@
         "questions": 1800,
         "challenges": 20,
         "destination": "guide"
+    },
+    {
+        "id": 13,
+        "version": "1.6.0",
+        "revision": 6,
+        "type": "content",
+        "date": "2026-12-23",
+        "title": "¡Jueces ya está completo!",
+        "summary": "Después de Josué, Israel enfrenta decisiones que marcarán su historia. Sigue a Débora, Gedeón y Sansón en los niveles 181 al 210.",
+        "image": "imgs/mobile/dispatch-jueces-v1.webp",
+        "changes": [
+            "Jueces · +30 niveles (30 de 30)",
+            "300 preguntas nuevas con su explicación.",
+            "Pon a prueba tu interpretación en cinco Desafíos de Sabiduría, sin pistas."
+        ],
+        "components": [
+            "campaign"
+        ],
+        "books": {
+            "Génesis": 30,
+            "Éxodo": 30,
+            "Levítico": 30,
+            "Números": 30,
+            "Deuteronomio": 30,
+            "Josué": 30,
+            "Jueces": 30
+        },
+        "questions": 2100,
+        "challenges": 25
+    },
+    {
+        "id": 14,
+        "version": "1.6.0",
+        "revision": 7,
+        "type": "content",
+        "date": "2026-12-27",
+        "title": "¡Rut completo y el comienzo de 1 Samuel!",
+        "summary": "Acompaña a Rut y Noemí hasta Belén y descubre cómo Samuel escuchó el llamado de Dios. Te esperan 45 niveles nuevos en el Camino.",
+        "image": "imgs/mobile/dispatch-rut-v1.webp",
+        "changes": [
+            "Rut · +30 niveles (30 de 30)",
+            "1 Samuel · +15 niveles (15 de 30)",
+            "450 preguntas nuevas con su explicación.",
+            "Pon a prueba tu lectura con siete nuevos Desafíos de Sabiduría."
+        ],
+        "components": [
+            "campaign"
+        ],
+        "books": {
+            "Génesis": 30,
+            "Éxodo": 30,
+            "Levítico": 30,
+            "Números": 30,
+            "Deuteronomio": 30,
+            "Josué": 30,
+            "Jueces": 30,
+            "Rut": 30,
+            "1 Samuel": 15
+        },
+        "questions": 2550,
+        "challenges": 32
+    },
+    {
+        "id": 15,
+        "version": "1.6.0",
+        "revision": 8,
+        "type": "content",
+        "date": "2026-12-27",
+        "title": "¡1 Samuel ya está completo!",
+        "summary": "Acompaña a David desde los campos de Belén hasta la crisis de Siclag. Descubre cómo Abigail evitó una venganza y qué ocurrió con Saúl en Gilboa.",
+        "image": "imgs/mobile/dispatch-samuel-v1.webp",
+        "changes": [
+            "1 Samuel · +15 niveles (30 de 30)",
+            "150 preguntas nuevas con su explicación.",
+            "Niveles 256–270 · Tres Desafíos de Sabiduría te esperan en los niveles 258, 264 y 270."
+        ],
+        "components": [
+            "campaign"
+        ],
+        "books": {
+            "Génesis": 30,
+            "Éxodo": 30,
+            "Levítico": 30,
+            "Números": 30,
+            "Deuteronomio": 30,
+            "Josué": 30,
+            "Jueces": 30,
+            "Rut": 30,
+            "1 Samuel": 30
+        },
+        "questions": 2700,
+        "challenges": 35
+    },
+    {
+        "id": 16,
+        "version": "1.6.0",
+        "revision": 9,
+        "type": "content",
+        "date": "2026-12-28",
+        "title": "¡2 Samuel ya está completo!",
+        "summary": "David llega al trono y hace de Jerusalén su ciudad. Descubre la promesa que recibe y las decisiones que ponen a prueba a su familia y a su reino.",
+        "image": "imgs/mobile/dispatch-2-samuel-v1.webp",
+        "changes": [
+            "2 Samuel · +30 niveles (30 de 30)",
+            "300 preguntas nuevas con su explicación.",
+            "Niveles 271–300 · Cinco Desafíos de Sabiduría en 276, 282, 288, 294 y 300."
+        ],
+        "components": [
+            "campaign"
+        ],
+        "books": {
+            "Génesis": 30,
+            "Éxodo": 30,
+            "Levítico": 30,
+            "Números": 30,
+            "Deuteronomio": 30,
+            "Josué": 30,
+            "Jueces": 30,
+            "Rut": 30,
+            "1 Samuel": 30,
+            "2 Samuel": 30
+        },
+        "questions": 3000,
+        "challenges": 40
     }
 ]

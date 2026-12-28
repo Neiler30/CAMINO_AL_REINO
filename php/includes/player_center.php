@@ -155,6 +155,10 @@ function pc_read(mysqli $db,int $id,int $actor,array $catalog):array{
  $clans=$get('SELECT g.id,g.name,g.is_active,m.role,m.joined_at FROM group_members m JOIN groups g ON g.id=m.group_id WHERE m.user_id=?');
  $rooms=$get('SELECT s.room_code,s.status,s.created_at,p.score FROM game_session_players p JOIN game_sessions s ON s.id=p.session_id WHERE p.user_id=? ORDER BY s.id DESC LIMIT 50');
  $daily=daily_reward_snapshot($db,$id);
+ $bonus=st_one($db,'SELECT COUNT(*) total, MAX(week_start) last_week FROM daily_rewards WHERE user_id=? AND bonus_claimed=1',[$id]);
+ $daily['bonus_count']=(int)$bonus['total'];
+ $daily['last_bonus_week']=$bonus['last_week'];
+ $daily['days']=array_map(fn($key)=>(bool)$daily['week_data'][$key],daily_reward_days());
  return compact('u','books','stats','levels','performance','attempts','cast','defs','inventory','items','bag','stories','cues','states','guide','narrator','history','saves','social','clans','rooms','daily','flags')+$catalog+[
  'snapshot'=>array_values(PC_TABLES),'ledger'=>$get("SELECT item,delta,source,IF(source='campaign','Partida',origin) origin,reason,created_at FROM story_ledger WHERE user_id=? ORDER BY id DESC LIMIT 100"),
  'money'=>$get('SELECT tipo,valor,detalle,fecha FROM recompensas_log WHERE user_id=? ORDER BY id DESC LIMIT 100'),

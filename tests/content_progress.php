@@ -28,7 +28,7 @@ expect_content($r['totals']['plannedLevels']===587 && $r['totals']['planned']===
 expect_content(count(array_filter($books,fn($b)=>$b['testament']==='antiguo'))===39,'Testamentos');
 expect_content(array_values(array_count_values(array_column($books,'collection'))) === [5,12,5,5,12,4,1,13,8,1],'Colecciones');
 $checked=0;
-foreach (array_slice($books,0,6) as $b) {
+foreach (array_slice($books,0,10) as $b) {
     $db=questions_get_book_by_slug($conn,$b['slug']);
     $entry=questions_book_catalog()[$b['order']-1];
     foreach ($b['levels'] as $l) {
@@ -38,9 +38,9 @@ foreach (array_slice($books,0,6) as $b) {
         expect_content($l['valid']===10 && $l['live']===10 && count($questions)===10,'Carga en nivel '.$l['global']);
         $active=count(array_filter($questions,fn($q)=>$q['is_wisdom_challenge']));
         expect_content($active===$l['active'] && $active===$l['planned'],'Desafíos en nivel '.$l['global']);
-        if ($b['order']===6) foreach ($questions as $q) {
+        if ($b['order']>=6) foreach ($questions as $q) {
             $special=$q['is_wisdom_challenge'];
-            expect_content($special===empty($q['pista']), 'Pista de Josué en '.$l['global']);
+            expect_content($special===empty($q['pista']), 'Pista de campaña en '.$l['global']);
             expect_content($q['difficulty']===($special?'advanced':'standard'),'Dificultad en '.$l['global']);
         }
     }
@@ -66,6 +66,35 @@ expect_content(array_column($deuteronomy,'global')===[130,140,150],'Desafíos de
 $joshua=$books[5]['levels'];
 expect_content(array_column(array_filter($joshua,fn($l)=>$l['active']>0),'global')===[156,162,168,174,180],'Desafíos de Josué');
 expect_content(array_sum(array_column($joshua,'live'))===300 && !$books[5]['errors'],'Cierre de Josué');
+$judges=$books[6]['levels'];
+expect_content(array_column(array_filter($judges,fn($l)=>$l['active']>0),'global')===[186,192,198,204,210],'Desafíos de Jueces');
+expect_content(array_sum(array_column($judges,'live'))===300 && !$books[6]['errors'],'Cierre de Jueces');
+$throughJudges=content_totals(array_slice($books,0,7));
+expect_content($throughJudges['done']===7 && $throughJudges['complete']===210 && $throughJudges['live']===2100 &&
+    $throughJudges['active']===25 && $public['levels']>=210,'Ruta jugable hasta Jueces 21');
+$ruth=$books[7]['levels'];
+expect_content(array_column(array_filter($ruth,fn($l)=>$l['active']>0),'global')===[216,222,228,234,240],'Desafíos de Rut');
+expect_content(array_sum(array_column($ruth,'live'))===300 && !$books[7]['errors'],'Cierre de Rut');
+$throughRuth=content_totals(array_slice($books,0,8));
+expect_content($throughRuth['done']===8 && $throughRuth['complete']===240 && $throughRuth['live']===2400 &&
+    $throughRuth['active']===30 && $public['levels']>=240,'Ruta jugable hasta Rut 4');
+$samuel=$books[8]['levels'];
+expect_content(array_column(array_filter($samuel,fn($l)=>$l['active']>0),'global')===[246,252,258,264,270],
+    'Desafíos de 1 Samuel completo');
+expect_content(array_sum(array_column($samuel,'live'))===300 && !$books[8]['errors'] && $public['levels']>=270,
+    'Ruta continua hasta 1 Samuel 31');
+$throughSamuel=content_totals(array_slice($books,0,9));
+expect_content($throughSamuel['done']===9 && $throughSamuel['complete']===270 && $throughSamuel['live']===2700 &&
+    $throughSamuel['active']===35,'Ruta jugable hasta Gilboa');
+
+$secondSamuel=$books[9]['levels'];
+expect_content(array_column(array_filter($secondSamuel,fn($l)=>$l['active']>0),'global')===[276,282,288,294,300],
+    'Desafíos de 2 Samuel completo');
+expect_content(array_sum(array_column($secondSamuel,'live'))===300 && !$books[9]['errors'] && $public['levels']>=300,
+    'Ruta continua hasta 2 Samuel 24');
+$throughSecondSamuel=content_totals(array_slice($books,0,10));
+expect_content($throughSecondSamuel['done']===10 && $throughSecondSamuel['complete']===300 &&
+    $throughSecondSamuel['live']===3000 && $throughSecondSamuel['active']===40, 'Ruta hasta la era de Arauna');
 
 $entry=questions_book_catalog()[0];
 $notes=[];

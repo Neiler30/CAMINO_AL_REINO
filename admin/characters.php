@@ -124,8 +124,7 @@ $filtered=array_filter($catalog,function($ch)use($states){
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <title>Personajes · Administración</title>
-    <link rel="stylesheet" href="css/admin-shell.css?v=2">
-    <link rel="stylesheet" href="css/admin-workspace.css?v=2">
+    <?php require __DIR__.'/includes/theme.php'; ?>
     <link rel="stylesheet" href="css/design-studio.css?v=1">
     <link rel="stylesheet" href="../css/companions.css?v=2">
     <link rel="stylesheet" href="css/collection.css?v=1">

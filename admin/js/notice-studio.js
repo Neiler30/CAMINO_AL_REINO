@@ -199,7 +199,7 @@
     const active=e.submitter?.value==='1';
     const start=fields.scheduled_at.value, end=fields.expires_at.value;
     if(end && (end<=start||active&&end<=localNow()))return warn('Revisa el cierre. Debe ser posterior al inicio y estar vigente para publicar.');
-    if(active&&!await confirmAction('¿'+$('.ns-save .gold').textContent+' este aviso?', 'Todos los jugadores · '+fields.modo_envio.selectedOptions[0].textContent+' · '+$('#ns-schedule').textContent, $('.ns-save .gold').textContent))return;
+    if(active&&!await confirmAction('¿'+$('.ns-save .gold').textContent+' este aviso?', 'Todos los jugadores · Incluye notificación en dispositivos vinculados al publicar por primera vez · '+fields.modo_envio.selectedOptions[0].textContent+' · '+$('#ns-schedule').textContent, $('.ns-save .gold').textContent))return;
     const body=new FormData(editor);
     body.set('action','save');body.set('csrf',csrf);body.set('activo',active?'1':'0');
     if(file)body.set('cover',file,'portada.webp');
@@ -268,7 +268,7 @@
     const batch=image?(pictures.length?pictures:[c.url.value].filter(u=>/^https?:\/\//i.test(u))).map(url=>({mode:'image',url}))
       :[{mode:'text',title:c.title.value.trim()||'Mensaje del Reino',body:c.body.value.trim(),gStart:c.gStart.value,gEnd:c.gEnd.value}];
     if(!batch.length||!image&&!batch[0].body){status.textContent='Completa el comunicado antes de enviar.';return}
-    if(!await confirmAction(when?'¿Programar envío?':'¿Enviar ahora?', c.recipient.selectedOptions[0].textContent+' · '+batch.length+' mensaje(s)'+(when?' · '+display(when):''),when?'Programar':'Enviar'))return;
+    if(!await confirmAction(when?'¿Programar envío?':'¿Enviar ahora?', c.recipient.selectedOptions[0].textContent+' · '+batch.length+' mensaje(s) con notificación a dispositivos vinculados'+(when?' · '+display(when):''),when?'Programar':'Enviar'))return;
     direct.inert=true;
     let sent=0;
     try{
